@@ -1,7 +1,9 @@
-"""Save this season's weekly player stats and injury reports as CSV files.
+"""Save the season's weekly player stats and injury reports as CSV files.
 
-data/player_games.csv    one row per QB, RB, WR and TE for each game he played
-data/injury_reports.csv  one row per QB, RB, WR and TE on each weekly report
+data/player_games_2026.csv    one row per QB, RB, WR and TE for each game he played
+data/injury_reports_2026.csv  one row per QB, RB, WR and TE on each weekly report
+
+Each season has its own files, so a new season never replaces an old one.
 
 The numbers come from nflverse, a free public source. Fantasy points use the
 league's own scoring rules from Sleeper.
@@ -14,7 +16,7 @@ import io
 import urllib.error
 import urllib.request
 
-from rosters import DATA, PLAYERS_FILE, POSITIONS, save
+from rosters import DATA, PLAYERS_FILE, POSITIONS, save_season
 from sleeper import LEAGUE_ID, fetch
 
 NFLVERSE = "https://github.com/nflverse/nflverse-data/releases/download"
@@ -218,8 +220,8 @@ def main():
     ids = PlayerIds(weekly_rosters)
     games = build_games(stats, snaps, players, ids, league["scoring_settings"])
     reports = build_injuries(injuries, ids)
-    save(DATA / "player_games.csv", GAME_COLUMNS, games)
-    save(DATA / "injury_reports.csv", INJURY_COLUMNS, reports)
+    save_season(DATA / f"player_games_{season}.csv", GAME_COLUMNS, games)
+    save_season(DATA / f"injury_reports_{season}.csv", INJURY_COLUMNS, reports)
 
     weeks = sorted({row["week"] for row in games})
     print(f"Saved {len(games)} player games, weeks {weeks[0]} to {weeks[-1]}.")

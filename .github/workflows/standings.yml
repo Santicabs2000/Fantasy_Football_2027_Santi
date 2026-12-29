@@ -1,0 +1,25 @@
+name: League standings
+
+# When it runs: when someone presses "Run workflow", and as a check on
+# pull requests that change the script. There is no schedule.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/standings.py
+      - .github/workflows/standings.yml
+
+# The script only needs to read this repository.
+permissions:
+  contents: read
+
+jobs:
+  standings:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the files from this repository
+        uses: actions/checkout@v7
+
+      - name: Print the standings
+        shell: bash  # stops the run if the script fails
+        run: python3 scripts/standings.py | tee "$GITHUB_STEP_SUMMARY"

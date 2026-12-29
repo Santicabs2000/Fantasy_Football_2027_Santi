@@ -2,6 +2,7 @@
 
 data/rosters.csv  one row per rostered player, for all 12 teams
 data/players.csv  every QB, RB, WR and TE who is on an NFL team or a roster
+data/roster_history/  a dated copy of rosters.csv for each day the script runs
 
 Run it with: python scripts/rosters.py
 """
@@ -16,6 +17,7 @@ from sleeper import LEAGUE_ID, fetch, team_and_manager
 DATA = Path(__file__).resolve().parent.parent / "data"
 PLAYERS_FILE = DATA / "players.csv"
 ROSTERS_FILE = DATA / "rosters.csv"
+HISTORY = DATA / "roster_history"
 POSITIONS = ("QB", "RB", "WR", "TE")
 
 PLAYER_COLUMNS = [
@@ -26,7 +28,7 @@ ROSTER_COLUMNS = ["roster_id", "team", "manager", "slot"] + PLAYER_COLUMNS
 
 
 def save(path, columns, rows):
-    path.parent.mkdir(exist_ok=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as file:
         writer = csv.DictWriter(file, columns, lineterminator="\n")
         writer.writeheader()
@@ -112,6 +114,8 @@ def main():
                 }
             )
     save(ROSTERS_FILE, ROSTER_COLUMNS, rows)
+    # A second run on the same day replaces that day's copy.
+    save(HISTORY / f"{today}.csv", ROSTER_COLUMNS, rows)
     print(f"Saved {len(rows)} rostered players on {len(rosters)} teams.")
     print(f"Player list has {len(players)} players.")
 

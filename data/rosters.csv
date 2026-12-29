@@ -138,7 +138,7 @@ roster_id,team,manager,slot,player_id,name,position,nfl_team,injury_status,injur
 10,Touch Me Down There,ecvierkant,IR,13417,De'Zhaun Stribling,WR,SF,IR,Ankle,2026-12-29
 11,ItsFutbolNerds,Santicabs,QB,7523,Trevor Lawrence,QB,JAX,,,2026-12-29
 11,ItsFutbolNerds,Santicabs,RB,5850,Josh Jacobs,RB,GB,,,2026-12-29
-11,ItsFutbolNerds,Santicabs,RB,3198,Derrick Henry,RB,BAL,,,2026-12-29
+11,ItsFutbolNerds,Santicabs,RB,13287,Jeremiyah Love,RB,ARI,,,2026-12-29
 11,ItsFutbolNerds,Santicabs,WR,6794,Justin Jefferson,WR,MIN,,,2026-12-29
 11,ItsFutbolNerds,Santicabs,WR,11632,Malik Nabers,WR,NYG,,,2026-12-29
 11,ItsFutbolNerds,Santicabs,TE,8130,Trey McBride,TE,ARI,,,2026-12-29
@@ -146,8 +146,8 @@ roster_id,team,manager,slot,player_id,name,position,nfl_team,injury_status,injur
 11,ItsFutbolNerds,Santicabs,FLEX,7611,Rhamondre Stevenson,RB,NE,,,2026-12-29
 11,ItsFutbolNerds,Santicabs,BENCH,11583,Jonathon Brooks,RB,CAR,,,2026-12-29
 11,ItsFutbolNerds,Santicabs,BENCH,12520,Xavier Restrepo,WR,TEN,,,2026-12-29
-11,ItsFutbolNerds,Santicabs,BENCH,13287,Jeremiyah Love,RB,ARI,,,2026-12-29
 11,ItsFutbolNerds,Santicabs,BENCH,13414,Kaelon Black,RB,SF,,,2026-12-29
+11,ItsFutbolNerds,Santicabs,BENCH,3198,Derrick Henry,RB,BAL,,,2026-12-29
 11,ItsFutbolNerds,Santicabs,BENCH,8154,Brian Robinson Jr.,RB,ATL,,,2026-12-29
 11,ItsFutbolNerds,Santicabs,IR,5859,A.J. Brown,WR,NE,IR,Hamstring,2026-12-29
 12,Fleming0311,Fleming0311,QB,421,Matthew Stafford,QB,LAR,,,2026-12-29

@@ -12,6 +12,7 @@ on:
       - scripts/rosters.py
       - scripts/stats.py
       - scripts/history.py
+      - scripts/weather.py
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
 
@@ -43,6 +44,12 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/history.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Only looks up games it hasn't saved yet.
+      - name: Save the weather for each game
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/weather.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Saves whatever worked. Pull request checks skip this step, so they
       # never change any files.

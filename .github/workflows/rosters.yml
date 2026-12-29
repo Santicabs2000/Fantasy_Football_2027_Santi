@@ -1,7 +1,7 @@
-name: Save rosters
+name: Update league data
 
 # When it runs: every day at 3:30 AM Eastern. It also runs when someone presses
-# "Run workflow", and as a check on pull requests that change the script.
+# "Run workflow", and as a check on pull requests that change the scripts.
 on:
   schedule:
     - cron: "30 3 * * *"
@@ -10,10 +10,11 @@ on:
   pull_request:
     paths:
       - scripts/rosters.py
+      - scripts/stats.py
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
 
-# The script saves files, so it needs to write to this repository.
+# The scripts save files, so they need to write to this repository.
 permissions:
   contents: write
 
@@ -21,23 +22,30 @@ permissions:
 concurrency: save-data-${{ github.ref }}
 
 jobs:
-  rosters:
+  update:
     runs-on: ubuntu-latest
     steps:
       - name: Get the files from this repository
         uses: actions/checkout@v7
 
       - name: Save the rosters
-        shell: bash  # stops the run if the script fails
+        shell: bash  # stops this step if the script fails
         run: python3 scripts/rosters.py | tee "$GITHUB_STEP_SUMMARY"
 
-      # Pull request checks skip this step, so they never change any files.
+      # Runs even if the rosters failed, so one problem doesn't block both.
+      - name: Save the stats and injury reports
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/stats.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Saves whatever worked. Pull request checks skip this step, so they
+      # never change any files.
       - name: Put the new files in the repository
-        if: github.event_name != 'pull_request'
+        if: ${{ !cancelled() && github.event_name != 'pull_request' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet && echo "Nothing changed." && exit 0
-          git commit -m "Update rosters"
+          git commit -m "Update league data"
           git push

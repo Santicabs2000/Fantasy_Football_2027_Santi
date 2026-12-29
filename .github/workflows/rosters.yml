@@ -11,6 +11,7 @@ on:
     paths:
       - scripts/rosters.py
       - scripts/stats.py
+      - scripts/history.py
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
 
@@ -32,11 +33,16 @@ jobs:
         shell: bash  # stops this step if the script fails
         run: python3 scripts/rosters.py | tee "$GITHUB_STEP_SUMMARY"
 
-      # Runs even if the rosters failed, so one problem doesn't block both.
+      # Runs even if the rosters failed, so one problem doesn't block the rest.
       - name: Save the stats and injury reports
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/stats.py | tee "$GITHUB_STEP_SUMMARY"
+
+      - name: Save the weekly rosters and every move
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/history.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Saves whatever worked. Pull request checks skip this step, so they
       # never change any files.

@@ -1,7 +1,8 @@
 """Save every team's roster, and the NFL player list, as CSV files.
 
 data/rosters.csv  one row per rostered player, for all 12 teams
-data/players.csv  every QB, RB, WR and TE who is on an NFL team or a roster
+data/players.csv  every QB, RB, WR and TE who is on an NFL team or a roster;
+                  a player who loses his team stays listed with a blank team
 data/roster_history/  a dated copy of rosters.csv for each day the script runs
 
 Run it with: python scripts/rosters.py
@@ -41,6 +42,7 @@ def load_players(rostered_ids, today):
     Sleeper asks for at most one pull a day, so today's saved copy is reused.
     The exception is a rostered player who is missing from that copy.
     """
+    saved = {}
     if PLAYERS_FILE.exists():
         with PLAYERS_FILE.open(newline="", encoding="utf-8") as file:
             saved = {row["player_id"]: row for row in csv.DictReader(file)}
@@ -51,10 +53,11 @@ def load_players(rostered_ids, today):
 
     players = {}
     for player_id, info in fetch("players/nfl").items():
-        rostered = player_id in rostered_ids
+        # Players already in the file stay, so older moves keep their names.
+        keep = player_id in rostered_ids or player_id in saved
         # fantasy_positions covers two-way players and fullbacks.
         positions = [p for p in info.get("fantasy_positions") or [] if p in POSITIONS]
-        if not rostered and not (positions and info.get("team")):
+        if not keep and not (positions and info.get("team")):
             continue
         name = info.get("full_name") or f"{info.get('first_name')} {info.get('last_name')}"
         players[player_id] = {

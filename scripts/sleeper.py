@@ -11,11 +11,11 @@ LEAGUE_ID = "1389360805828386816"  # 2026 season
 SLEEPER = "https://api.sleeper.app/v1"
 
 
-def fetch(path):
-    """Ask Sleeper for one page of data."""
+def fetch(path, allow_empty=False):
+    """Ask Sleeper for one page of data. An empty answer usually means a wrong ID."""
     with urllib.request.urlopen(f"{SLEEPER}/{path}", timeout=60) as response:
         data = json.load(response)
-    if not data:
+    if not data and not allow_empty:
         raise SystemExit(f"Sleeper returned nothing for {path}. Check LEAGUE_ID.")
     return data
 

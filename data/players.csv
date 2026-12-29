@@ -5,6 +5,7 @@ player_id,name,position,nfl_team,injury_status,injury_body_part,as_of
 12865,AJ Henning,WR,MIA,,,2026-12-29
 4683,Aaron Bailey,QB,BAL,,,2026-12-29
 4199,Aaron Jones Sr.,RB,MIN,,,2026-12-29
+96,Aaron Rodgers,QB,,,,2026-12-29
 8025,Adam Prentice,RB,DEN,,,2026-12-29
 13302,Adam Randall,RB,BAL,Out,Coach's Decision,2026-12-29
 6869,Adam Trautman,TE,DEN,,,2026-12-29
@@ -626,6 +627,7 @@ player_id,name,position,nfl_team,injury_status,injury_body_part,as_of
 13964,Myles Montgomery,RB,NE,IR,Undisclosed,2026-12-29
 13075,Myles Price,WR,MIN,,,2026-12-29
 3050,Myles White,WR,NYJ,,,2026-12-29
+7528,Najee Harris,RB,,,,2026-12-29
 11433,Nate Adkins,TE,DEN,,,2026-12-29
 13299,Nate Boerkircher,TE,JAX,,,2026-12-29
 12897,Nate Carter,RB,KC,,,2026-12-29
@@ -823,6 +825,7 @@ player_id,name,position,nfl_team,injury_status,injury_body_part,as_of
 12545,Tyler Shough,QB,NO,Out,Shoulder - AC Joint,2026-12-29
 12518,Tyler Warren,TE,IND,,,2026-12-29
 8188,Tyquan Thornton,WR,KC,IR,Ankle,2026-12-29
+3321,Tyreek Hill,WR,,Sus,Suspension,2026-12-29
 11377,Tyrell Shavers,WR,BUF,,,2026-12-29
 13600,Tyren Montgomery,WR,TEN,,,2026-12-29
 827,Tyrod Taylor,QB,GB,,,2026-12-29

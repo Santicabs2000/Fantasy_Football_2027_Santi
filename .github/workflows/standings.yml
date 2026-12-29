@@ -7,6 +7,7 @@ on:
   pull_request:
     paths:
       - scripts/standings.py
+      - scripts/sleeper.py
       - .github/workflows/standings.yml
 
 # The script only needs to read this repository.

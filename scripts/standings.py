@@ -1,24 +1,9 @@
 """Print the league's regular-season standings from Sleeper.
 
-Sleeper's API is free, read-only and needs no password.
 Run it with: python scripts/standings.py
 """
 
-import json
-import urllib.request
-
-# A new season gets a new league ID, so update this each year.
-LEAGUE_ID = "1389360805828386816"  # 2026 season
-SLEEPER = "https://api.sleeper.app/v1"
-
-
-def fetch(path):
-    """Ask Sleeper for one page of data."""
-    with urllib.request.urlopen(f"{SLEEPER}/{path}", timeout=30) as response:
-        data = json.load(response)
-    if not data:
-        raise SystemExit(f"Sleeper returned nothing for {path}. Check LEAGUE_ID.")
-    return data
+from sleeper import LEAGUE_ID, fetch, team_and_manager
 
 
 def points(settings, name):
@@ -31,14 +16,12 @@ def build_standings(users, rosters):
     managers = {user["user_id"]: user for user in users}
     rows = []
     for roster in rosters:
-        manager = managers.get(roster["owner_id"], {})
-        username = manager.get("display_name", "(no manager)")
-        team = (manager.get("metadata") or {}).get("team_name") or username
+        team, username = team_and_manager(roster, managers)
         settings = roster["settings"]
         rows.append(
             {
-                # Collapse stray spaces, and escape "|" because it splits table columns.
-                "team": " ".join(team.split()).replace("|", "\\|"),
+                # Escape "|" because it splits table columns.
+                "team": team.replace("|", "\\|"),
                 "manager": username,
                 "wins": settings.get("wins", 0),
                 "losses": settings.get("losses", 0),

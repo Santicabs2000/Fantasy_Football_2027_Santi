@@ -1,0 +1,28 @@
+"""Shared pieces that every script uses to talk to Sleeper.
+
+Sleeper's API is free, read-only and needs no password.
+"""
+
+import json
+import urllib.request
+
+# A new season gets a new league ID, so update this each year.
+LEAGUE_ID = "1389360805828386816"  # 2026 season
+SLEEPER = "https://api.sleeper.app/v1"
+
+
+def fetch(path):
+    """Ask Sleeper for one page of data."""
+    with urllib.request.urlopen(f"{SLEEPER}/{path}", timeout=60) as response:
+        data = json.load(response)
+    if not data:
+        raise SystemExit(f"Sleeper returned nothing for {path}. Check LEAGUE_ID.")
+    return data
+
+
+def team_and_manager(roster, managers):
+    """Return a roster's team name and its manager's username."""
+    manager = managers.get(roster["owner_id"], {})
+    username = manager.get("display_name", "(no manager)")
+    team = (manager.get("metadata") or {}).get("team_name") or username
+    return " ".join(team.split()), username  # also removes stray spaces

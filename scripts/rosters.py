@@ -36,6 +36,21 @@ def save(path, columns, rows):
         writer.writerows(rows)
 
 
+def save_season(path, columns, rows):
+    """Save a file that holds one season, without ever losing a week from it.
+
+    If a source sends back less than we already have, keep the old file and
+    stop with an error.
+    """
+    if path.exists():
+        with path.open(newline="", encoding="utf-8") as file:
+            old_weeks = {int(row["week"]) for row in csv.DictReader(file)}
+        lost = old_weeks - {int(row["week"]) for row in rows}
+        if lost:
+            raise SystemExit(f"Kept the old {path.name}: the new data is missing weeks {sorted(lost)}.")
+    save(path, columns, rows)
+
+
 def load_players(rostered_ids, today):
     """Return the player list by ID, pulling it from Sleeper only when needed.
 

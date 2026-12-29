@@ -3,7 +3,8 @@
 data/weekly_history/rosters_2026.csv  each team's players and points, by week
 data/weekly_history/moves_2026.csv    one row per player who changed hands
 
-Sleeper keeps past weeks, so each run rebuilds both files from Week 1.
+Each season has its own files. A run only touches the season LEAGUE_ID points
+to, and rebuilds that season from Week 1, since Sleeper keeps past weeks.
 
 Run it with: python scripts/history.py (after scripts/rosters.py)
 """
@@ -12,7 +13,7 @@ import csv
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from rosters import DATA, PLAYERS_FILE, save
+from rosters import DATA, PLAYERS_FILE, save_season
 from sleeper import LEAGUE_ID, fetch, team_and_manager
 
 FOLDER = DATA / "weekly_history"
@@ -119,8 +120,8 @@ def main():
     finished = range(1, (league["settings"].get("last_scored_leg") or 0) + 1)
     roster_rows = weekly_rosters(season, finished, starter_slots, teams, names)
     move_rows = moves(season, teams, names)
-    save(FOLDER / f"rosters_{season}.csv", ROSTER_COLUMNS, roster_rows)
-    save(FOLDER / f"moves_{season}.csv", MOVE_COLUMNS, move_rows)
+    save_season(FOLDER / f"rosters_{season}.csv", ROSTER_COLUMNS, roster_rows)
+    save_season(FOLDER / f"moves_{season}.csv", MOVE_COLUMNS, move_rows)
 
     print(f"Saved weekly rosters for {len(finished)} finished weeks ({len(roster_rows)} rows).")
     kinds = {}

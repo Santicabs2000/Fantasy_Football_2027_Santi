@@ -1,0 +1,236 @@
+"""Save this season's weekly player stats and injury reports as CSV files.
+
+data/player_games.csv    one row per QB, RB, WR and TE for each game he played
+data/injury_reports.csv  one row per QB, RB, WR and TE on each weekly report
+
+The numbers come from nflverse, a free public source. Fantasy points use the
+league's own scoring rules from Sleeper.
+
+Run it with: python scripts/stats.py (after scripts/rosters.py)
+"""
+
+import csv
+import io
+import urllib.error
+import urllib.request
+
+from rosters import DATA, PLAYERS_FILE, POSITIONS, save
+from sleeper import LEAGUE_ID, fetch
+
+NFLVERSE = "https://github.com/nflverse/nflverse-data/releases/download"
+
+# Each Sleeper scoring rule, and the nflverse column it applies to.
+SCORING = {
+    "rec": "receptions",
+    "rec_yd": "receiving_yards",
+    "rec_td": "receiving_tds",
+    "rec_2pt": "receiving_2pt_conversions",
+    "rush_yd": "rushing_yards",
+    "rush_td": "rushing_tds",
+    "rush_2pt": "rushing_2pt_conversions",
+    "pass_yd": "passing_yards",
+    "pass_td": "passing_tds",
+    "pass_int": "passing_interceptions",
+    "pass_2pt": "passing_2pt_conversions",
+    "fum_lost": "fumbles_lost_total",
+    "st_td": "special_teams_tds",
+    "fum_rec_td": "fumble_recovery_tds",
+}
+# Counting stats to save. These are 0 when a player did nothing.
+COUNTS = [
+    "targets", "receptions", "receiving_yards", "receiving_tds",
+    "receiving_air_yards", "receiving_yards_after_catch",
+    "carries", "rushing_yards", "rushing_tds",
+    "attempts", "completions", "passing_yards", "passing_tds",
+    "passing_interceptions", "sacks_suffered",
+    "passing_2pt_conversions", "rushing_2pt_conversions",
+    "receiving_2pt_conversions", "fumbles_lost_total",
+    "special_teams_tds", "fumble_recovery_tds",
+]
+SHARES = ["target_share", "air_yards_share"]
+GAME_COLUMNS = [
+    "season", "week", "game_id", "player_id", "gsis_id", "name", "position",
+    "nfl_team", "opponent", "offense_snaps", "offense_snap_pct",
+    "league_points",
+] + COUNTS + SHARES
+INJURY_COLUMNS = [
+    "season", "week", "player_id", "gsis_id", "name", "position", "nfl_team",
+    "game_status", "injury", "second_injury", "practice",
+]
+# nflverse calls the Rams LA. Use Sleeper's codes in every file.
+TEAM_CODES = {"LA": "LAR"}
+
+
+def nflverse(path):
+    """Download one nflverse table."""
+    try:
+        with urllib.request.urlopen(f"{NFLVERSE}/{path}", timeout=60) as response:
+            rows = list(csv.DictReader(io.TextIOWrapper(response, "utf-8")))
+    except urllib.error.HTTPError as error:
+        raise SystemExit(f"nflverse has no {path} ({error.code}).") from None
+    if not rows:
+        raise SystemExit(f"nflverse returned an empty {path}.")
+    return rows
+
+
+def number(value):
+    """Turn text into a number. Blank and NA count as 0."""
+    return 0.0 if value in ("", "NA", None) else float(value)
+
+
+def tidy(value):
+    """Write 7.0 as 7, and drop meaningless trailing decimals."""
+    return f"{value:.4f}".rstrip("0").rstrip(".")
+
+
+class PlayerIds:
+    """Links nflverse players to Sleeper players by ID, never by name."""
+
+    def __init__(self, weekly_rosters):
+        self.sleeper_id = {}
+        self.nflverse_position = {}
+        for row in weekly_rosters:
+            if row["gsis_id"]:
+                self.nflverse_position[row["gsis_id"]] = row["position"]
+                if row["sleeper_id"]:
+                    self.sleeper_id[row["gsis_id"]] = row["sleeper_id"]
+        with PLAYERS_FILE.open(newline="", encoding="utf-8") as file:
+            self.sleeper_position = {r["player_id"]: r["position"] for r in csv.DictReader(file)}
+
+    def position(self, gsis_id):
+        """Use Sleeper's position first, since it decides who can start where."""
+        position = self.sleeper_position.get(self.sleeper_id.get(gsis_id))
+        position = position or self.nflverse_position.get(gsis_id, "")
+        return "RB" if position in ("FB", "HB") else position
+
+    def is_fantasy_player(self, gsis_id):
+        return any(p in POSITIONS for p in self.position(gsis_id).split("/"))
+
+
+def build_games(stats, snaps, players, ids, scoring):
+    """Combine box-score stats with snap counts, one row per player per game."""
+    gsis_from_pfr = {p["pfr_id"]: p["gsis_id"] for p in players if p["pfr_id"]}
+    names = {p["gsis_id"]: p["display_name"] for p in players}
+    games = {}
+    for row in stats:
+        games[row["player_id"], row["game_id"]] = {
+            "stats": row, "team": row["team"], "opponent": row["opponent_team"], "week": row["week"],
+        }
+    # A player can be on the field and record nothing. Snap counts catch those
+    # games, so they stay in the file as zeros.
+    unlinked = set()
+    for row in snaps:
+        if number(row["offense_snaps"]) == 0 and number(row["st_snaps"]) == 0:
+            continue
+        gsis_id = gsis_from_pfr.get(row["pfr_player_id"])
+        if not gsis_id:
+            if row["position"] in POSITIONS + ("FB", "HB"):
+                unlinked.add(row["player"])
+            continue
+        key = gsis_id, row["game_id"]
+        if key not in games:
+            if number(row["offense_snaps"]) == 0:
+                continue  # special teams only
+            games[key] = {
+                "stats": {}, "team": row["team"], "opponent": row["opponent"], "week": row["week"],
+            }
+        games[key]["snaps"] = row
+    if unlinked:
+        print(f"Snap counts skipped, no ID link: {sorted(unlinked)}")
+
+    rows = []
+    for (gsis_id, game_id), game in games.items():
+        if not ids.is_fantasy_player(gsis_id):
+            continue
+        line, snap = game["stats"], game.get("snaps", {})
+        points = sum(scoring.get(rule, 0) * number(line.get(col)) for rule, col in SCORING.items())
+        rows.append(
+            {
+                "season": game_id[:4],
+                "week": int(game["week"]),
+                "game_id": game_id,
+                "player_id": ids.sleeper_id.get(gsis_id, ""),
+                "gsis_id": gsis_id,
+                "name": names.get(gsis_id) or line.get("player_display_name", ""),
+                "position": ids.position(gsis_id),
+                "nfl_team": TEAM_CODES.get(game["team"], game["team"]),
+                "opponent": TEAM_CODES.get(game["opponent"], game["opponent"]),
+                # Blank means the snap count isn't published yet.
+                "offense_snaps": snap.get("offense_snaps", ""),
+                "offense_snap_pct": snap.get("offense_pct", ""),
+                "league_points": f"{points:.2f}",
+                **{col: tidy(number(line.get(col))) for col in COUNTS},
+                **{col: tidy(number(line.get(col))) for col in SHARES},
+            }
+        )
+    rows.sort(key=lambda r: (r["week"], r["game_id"], r["nfl_team"], r["gsis_id"]))
+    return rows
+
+
+def build_injuries(reports, ids):
+    rows = [
+        {
+            "season": row["season"],
+            "week": int(row["week"]),
+            "player_id": ids.sleeper_id.get(row["gsis_id"], ""),
+            "gsis_id": row["gsis_id"],
+            "name": row["full_name"],
+            "position": ids.position(row["gsis_id"]),
+            "nfl_team": TEAM_CODES.get(row["team"], row["team"]),
+            # Blank means he was listed but expected to play.
+            "game_status": row["report_status"],
+            "injury": row["report_primary_injury"] or row["practice_primary_injury"],
+            "second_injury": row["report_secondary_injury"] or row["practice_secondary_injury"],
+            "practice": row["practice_status"],
+        }
+        for row in reports
+        if ids.is_fantasy_player(row["gsis_id"])
+    ]
+    rows.sort(key=lambda r: (r["week"], r["nfl_team"], r["gsis_id"]))
+    return rows
+
+
+def check_against_sleeper(games, weeks):
+    """Compare our points with Sleeper's for every player on a roster that week."""
+    ours = {(row["player_id"], row["week"]): float(row["league_points"]) for row in games}
+    checked, different = 0, []
+    for week in weeks:
+        for team in fetch(f"league/{LEAGUE_ID}/matchups/{week}"):
+            for player_id, points in (team.get("players_points") or {}).items():
+                checked += 1
+                mine = ours.get((player_id, week), 0)
+                if abs(mine - points) > 0.01:
+                    different.append(f"player {player_id}, week {week}: {mine} here, {points} on Sleeper")
+    print(f"Points check: {checked - len(different)} of {checked} match Sleeper.")
+    for line in different[:20]:
+        print(f"- {line}")
+
+
+def main():
+    league = fetch(f"league/{LEAGUE_ID}")
+    season = league["season"]
+    weekly_rosters = nflverse(f"weekly_rosters/roster_weekly_{season}.csv")
+    stats = nflverse(f"stats_player/stats_player_week_{season}.csv")
+    snaps = nflverse(f"snap_counts/snap_counts_{season}.csv")
+    injuries = nflverse(f"injuries/injuries_{season}.csv")
+    players = nflverse("players/players.csv")
+
+    ids = PlayerIds(weekly_rosters)
+    games = build_games(stats, snaps, players, ids, league["scoring_settings"])
+    reports = build_injuries(injuries, ids)
+    save(DATA / "player_games.csv", GAME_COLUMNS, games)
+    save(DATA / "injury_reports.csv", INJURY_COLUMNS, reports)
+
+    weeks = sorted({row["week"] for row in games})
+    print(f"Saved {len(games)} player games, weeks {weeks[0]} to {weeks[-1]}.")
+    print(f"Saved {len(reports)} injury report lines.")
+    pending = sorted({r["week"] for r in games} - {int(r["week"]) for r in snaps})
+    if pending:
+        print(f"Snap counts pending for weeks: {pending}")
+    no_link = sorted({row["name"] for row in games if not row["player_id"]})
+    print(f"Players without a Sleeper ID: {len(no_link)} {no_link[:20]}")
+    check_against_sleeper(games, weeks)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,337 @@
+season,week,game_id,player_id,gsis_id,name,position,nfl_team,reason,offense_snap_pct,usual_snap_pct,league_points,usual_points,injury_sign,remove
+2026,1,2026_01_ARI_LAC,6847,00-0036331,Devin Duvernay,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_ARI_LAC,11635,00-0039915,Ladd McConkey,WR,LAC,left hurt,0.49,0.78,19.20,10.20,"hurt in the play-by-play, didn't return",no
+2026,1,2026_01_ATL_PIT,13491,00-0041397,Kaden Wetjen,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_BAL_IND,9997,00-0039064,Zay Flowers,WR,BAL,left hurt,0.29,0.82,26.00,14.60,"on the injury report, missed the next game",no
+2026,1,2026_01_BAL_IND,11570,00-0039796,Rasheen Ali,RB,BAL,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_BUF_HOU,5970,00-0035500,Greg Dortch,WR,BUF,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_CHI_CAR,10235,00-0039021,Roschon Johnson,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_CLE_JAX,11617,00-0039920,Malachi Corley,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_CLE_JAX,12469,00-0040162,Dylan Sampson,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_CLE_JAX,13580,00-0041131,Carsen Ryan,TE,CLE,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_DEN_KC,11320,00-0038519,Nikko Remigio,WR,KC,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_DEN_KC,12505,00-0040646,Jalen Royals,WR,KC,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_GB_MIN,12504,00-0040142,Kaleb Johnson,RB,GB,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_GB_MIN,5849,00-0035228,Kyler Murray,QB,MIN,left hurt,0.17,1.00,0.62,13.90,"hurt in the play-by-play, didn't return",yes
+2026,1,2026_01_NE_SEA,5859,00-0035676,A.J. Brown,WR,NE,left hurt,0.44,0.76,5.60,5.70,"hurt in the play-by-play, didn't return",yes
+2026,1,2026_01_NE_SEA,4943,00-0034869,Sam Darnold,QB,SEA,left hurt,0.1,1.00,0.52,14.98,"hurt in the play-by-play, didn't return",yes
+2026,1,2026_01_NE_SEA,13199,00-0040621,Montorie Foster Jr,WR,SEA,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_NO_DET,6588,00-0035544,Tom Kennedy,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_NO_DET,8250,00-0037524,Tay Martin,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_NO_DET,11237,00-0038896,Jacob Saylors,RB,DET,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_NYJ_TEN,13276,00-0041511,Omar Cooper Jr.,WR,NYJ,left hurt,0.07,0.71,4.00,9.35,on injured reserve the next week,yes
+2026,1,2026_01_SF_LA,12718,00-0040590,Konata Mumpfield,WR,LAR,left hurt,0.26,0.66,0.00,5.15,"hurt in the play-by-play, came back briefly",yes
+2026,1,2026_01_TB_CIN,12787,00-0040429,Josh Williams,RB,TB,no offensive snaps,0,,0.00,,,yes
+2026,1,2026_01_WAS_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_CIN_HOU,12171,00-0039603,British Brooks,RB,HOU,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_CLE_TB,11617,00-0039920,Malachi Corley,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_CLE_TB,11994,00-0039589,Kameron Johnson,WR,TB,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_DET_BUF,4983,00-0034827,DJ Moore,WR,BUF,left hurt,0.31,0.67,-0.10,15.30,"hurt in the play-by-play, didn't return",yes
+2026,2,2026_02_DET_BUF,6588,00-0035544,Tom Kennedy,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_DET_BUF,8250,00-0037524,Tay Martin,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_DET_BUF,11237,00-0038896,Jacob Saylors,RB,DET,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_GB_NYJ,11571,00-0039798,Isaiah Davis,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_IND_KC,11762,00-0039816,Anthony Gould,WR,IND,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_IND_KC,11320,00-0038519,Nikko Remigio,WR,KC,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_IND_KC,12455,00-0040078,Brashard Smith,RB,KC,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_LV_LAC,4033,00-0033885,David Njoku,TE,LAC,left hurt,0.16,0.46,1.90,4.25,"hurt in the play-by-play, didn't return",yes
+2026,2,2026_02_NO_BAL,11570,00-0039796,Rasheen Ali,RB,BAL,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_PHI_TEN,5022,00-0034351,Dallas Goedert,TE,PHI,left hurt,0.25,0.81,1.40,9.80,new on the next injury report,yes
+2026,2,2026_02_PHI_TEN,5848,00-0035662,Marquise Brown,WR,PHI,left hurt,0.22,0.50,1.20,3.70,"on the injury report, missed the next game",yes
+2026,2,2026_02_PHI_TEN,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_PHI_TEN,8254,00-0037594,Julius Chestnut,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_PIT_NE,13421,00-0041395,Eli Raridon,TE,NE,left hurt,0.2,0.58,4.00,7.20,new on the next injury report,yes
+2026,2,2026_02_PIT_NE,13491,00-0041397,Kaden Wetjen,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_PIT_NE,13423,00-0041490,Eli Heidenreich,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_SEA_ARI,6847,00-0036331,Devin Duvernay,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,2,2026_02_WAS_DAL,11566,00-0039910,Jayden Daniels,QB,WAS,left hurt,0.55,1.00,14.74,15.38,"hurt in the play-by-play, didn't return",yes
+2026,3,2026_03_ARI_SF,6847,00-0036331,Devin Duvernay,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_ARI_SF,7812,00-0036646,Simi Fehoko,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_ARI_SF,2216,00-0031408,Mike Evans,WR,SF,left hurt,0.33,0.61,12.40,12.50,"hurt in the play-by-play, didn't return",yes
+2026,3,2026_03_BAL_DAL,11570,00-0039796,Rasheen Ali,RB,BAL,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_CAR_CLE,7531,00-0036825,Feleipe Franks,TE,CAR,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_CAR_CLE,11646,00-0039491,Jalen Coker,WR,CAR,left hurt,0.36,0.82,3.80,9.60,"on the injury report, missed the next game",yes
+2026,3,2026_03_CAR_CLE,12939,00-0040394,Anthony Tyus III,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_CAR_CLE,13580,00-0041131,Carsen Ryan,TE,CLE,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_CIN_PIT,12543,00-0040208,Tahj Brooks,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_CIN_PIT,12971,00-0040534,Ke'Shawn Williams,WR,CIN,no offensive snaps,0,,-2.00,,,yes
+2026,3,2026_03_CIN_PIT,13491,00-0041397,Kaden Wetjen,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_HOU_IND,11762,00-0039816,Anthony Gould,WR,IND,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_KC_MIA,11273,00-0038489,Ben VanSumeren,RB,KC,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_KC_MIA,11320,00-0038519,Nikko Remigio,WR,KC,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_KC_MIA,9226,00-0039040,De'Von Achane,RB,MIA,left hurt,0.05,0.81,1.70,11.45,"hurt in the play-by-play, didn't return",yes
+2026,3,2026_03_LA_DEN,13981,00-0041292,Kolbe Katsis,WR,DEN,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_LA_DEN,12487,00-0040737,Terrance Ferguson,TE,LAR,left hurt,0.26,0.54,1.90,8.70,"hurt in the play-by-play, came back briefly",yes
+2026,3,2026_03_LA_DEN,13315,00-0041415,Dean Connors,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_LV_NO,12483,00-0040729,Jack Bech,WR,LV,left hurt,0.16,0.40,0.00,3.00,on injured reserve the next week,yes
+2026,3,2026_03_LV_NO,11506,00-0038740,Jalen Cropper,WR,NO,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_MIN_TB,6794,00-0036322,Justin Jefferson,WR,MIN,left hurt,0.12,0.92,5.20,15.30,new on the next injury report,yes
+2026,3,2026_03_NYJ_DET,6588,00-0035544,Tom Kennedy,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_NYJ_DET,11571,00-0039798,Isaiah Davis,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_NYJ_DET,12925,00-0040405,Jamaal Pritchett,WR,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_PHI_CHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_PHI_CHI,13150,00-0040024,Darius Cooper,WR,PHI,left hurt,0.1,0.84,0.00,4.20,new on the next injury report,yes
+2026,3,2026_03_SEA_WAS,11650,00-0039355,Luke McCaffrey,WR,WAS,no offensive snaps,0,,0.00,,,yes
+2026,3,2026_03_TEN_NYG,8254,00-0037594,Julius Chestnut,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_ARI_NYG,6847,00-0036331,Devin Duvernay,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_ARI_NYG,7812,00-0036646,Simi Fehoko,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_DEN_SF,12492,00-0040134,Pat Bryant,WR,DEN,left hurt,0.36,0.67,7.70,15.00,"hurt in the play-by-play, didn't return",yes
+2026,4,2026_04_DET_CAR,7531,00-0036825,Feleipe Franks,TE,CAR,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_DET_CAR,8250,00-0037524,Tay Martin,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_DET_CAR,11237,00-0038896,Jacob Saylors,RB,DET,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_GB_TB,11370,00-0038685,Chris Brooks,RB,GB,left hurt,0.17,0.41,4.50,3.60,on injured reserve the next week,no
+2026,4,2026_04_IND_WAS,11762,00-0039816,Anthony Gould,WR,IND,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_IND_WAS,2307,00-0032268,Marcus Mariota,QB,WAS,left hurt,0.16,0.45,5.34,8.74,"hurt in the play-by-play, didn't return",yes
+2026,4,2026_04_JAX_CIN,7564,00-0036900,Ja'Marr Chase,WR,CIN,left hurt,0.2,0.89,5.70,22.25,"hurt in the play-by-play, didn't return",yes
+2026,4,2026_04_KC_LV,11320,00-0038519,Nikko Remigio,WR,KC,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_KC_LV,10229,00-0039067,Rashee Rice,WR,KC,left hurt,0.1,0.73,0.00,10.60,"on the injury report, missed the next game",yes
+2026,4,2026_04_KC_LV,8180,00-0037291,Jalen Nailor,WR,LV,left hurt,0.23,0.64,0.00,1.90,"hurt in the play-by-play, came back briefly",yes
+2026,4,2026_04_LAC_SEA,11635,00-0039915,Ladd McConkey,WR,LAC,left hurt,0.34,0.78,0.00,10.60,"on the injury report, missed the next game",yes
+2026,4,2026_04_LA_PHI,6386,00-0035602,Alex Bachman,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_LA_PHI,12718,00-0040590,Konata Mumpfield,WR,LAR,left hurt,0.27,0.66,1.70,5.15,"hurt in the play-by-play, came back briefly",yes
+2026,4,2026_04_LA_PHI,13315,00-0041415,Dean Connors,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_LA_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_NE_BUF,4177,00-0033555,Mack Hollins,WR,NE,left hurt,0.41,0.77,8.30,9.15,"hurt in the play-by-play, didn't return",yes
+2026,4,2026_04_NYJ_CHI,6323,00-0034959,Andrew Beck,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_NYJ_CHI,7720,00-0036842,Kene Nwangwu,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_PIT_CLE,9510,00-0038409,Lew Nichols III,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_PIT_CLE,13491,00-0041397,Kaden Wetjen,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2026,4,2026_04_TEN_BAL,4881,00-0034796,Lamar Jackson,QB,BAL,left hurt,0.52,1.00,18.88,18.12,"hurt in the play-by-play, didn't return",no
+2026,4,2026_04_TEN_BAL,5008,00-0034798,Durham Smythe,TE,BAL,left hurt,0.28,0.55,0.00,0.00,"hurt in the play-by-play, didn't return",no
+2026,4,2026_04_TEN_BAL,8254,00-0037594,Julius Chestnut,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_BAL_ATL,11570,00-0039796,Rasheen Ali,RB,BAL,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_BAL_ATL,12699,00-0040075,LaJohntay Wester,WR,BAL,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_BUF_LA,5970,00-0035500,Greg Dortch,WR,BUF,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_BUF_LA,6386,00-0035602,Alex Bachman,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_BUF_LA,13315,00-0041415,Dean Connors,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_CHI_GB,11299,00-0038440,Zavier Scott,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_CIN_MIA,12543,00-0040208,Tahj Brooks,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_CLE_NYJ,13298,00-0041547,KC Concepcion,WR,CLE,left hurt,0.16,0.81,1.50,9.75,"hurt in the play-by-play, didn't return",yes
+2026,5,2026_05_CLE_NYJ,7720,00-0036842,Kene Nwangwu,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_CLE_NYJ,13330,00-0041032,Kenyon Sadiq,TE,NYJ,left hurt,0.19,0.53,0.30,4.05,new on the next injury report,yes
+2026,5,2026_05_DET_ARI,6847,00-0036331,Devin Duvernay,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_DET_ARI,6588,00-0035544,Tom Kennedy,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_DET_ARI,11237,00-0038896,Jacob Saylors,RB,DET,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_HOU_TEN,5892,00-0035685,David Montgomery,RB,HOU,left hurt,0.14,0.56,1.10,6.90,new on the next injury report,yes
+2026,5,2026_05_IND_PIT,11762,00-0039816,Anthony Gould,WR,IND,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_IND_PIT,13491,00-0041397,Kaden Wetjen,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_MIN_NO,5844,00-0035229,T.J. Hockenson,TE,MIN,left hurt,0.03,0.76,1.70,11.50,"hurt in the play-by-play, didn't return",yes
+2026,5,2026_05_MIN_NO,13533,00-0041099,Barion Brown,WR,NO,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_NYG_WAS,10228,00-0038576,Charlie Jones,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_NYG_WAS,11650,00-0039355,Luke McCaffrey,WR,WAS,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_PHI_JAX,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_PHI_JAX,11582,00-0039325,Carson Steele,RB,PHI,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_PHI_JAX,11577,00-0039746,Will Shipley,RB,PHI,left hurt,0.21,0.48,8.30,2.20,on injured reserve the next week,no
+2026,5,2026_05_SF_SEA,8223,00-0037745,Velus Jones Jr.,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_SF_SEA,12467,00-0040177,Jordan James,RB,SF,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_ARI_LA,6847,00-0036331,Devin Duvernay,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_ARI_LA,6386,00-0035602,Alex Bachman,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_BAL_CLE,11570,00-0039796,Rasheen Ali,RB,BAL,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_BUF_LV,5970,00-0035500,Greg Dortch,WR,BUF,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_CAR_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_CHI_ATL,11299,00-0038440,Zavier Scott,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_DAL_GB,8917,00-0037801,KaVontae Turpin,WR,DAL,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_DAL_GB,12829,00-0040352,Coleman Owen,WR,GB,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_HOU_JAX,4718,00-0033854,Dare Ogunbowale,RB,HOU,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_HOU_JAX,2359,00-0032104,Ameer Abdullah,RB,JAX,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_NYJ_NE,8121,00-0037816,Romeo Doubs,WR,NE,left hurt,0.03,0.67,11.20,5.70,"hurt in the play-by-play, didn't return",no
+2026,6,2026_06_NYJ_NE,7720,00-0036842,Kene Nwangwu,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_PIT_TB,6012,00-0035594,Travis Homer,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_PIT_TB,9510,00-0038409,Lew Nichols III,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_PIT_TB,13491,00-0041397,Kaden Wetjen,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_PIT_TB,8484,00-0037311,Ko Kieft,TE,TB,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_PIT_TB,11994,00-0039589,Kameron Johnson,WR,TB,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_SEA_DEN,8861,00-0037156,Irvin Charles,WR,SEA,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_TEN_IND,11762,00-0039816,Anthony Gould,WR,IND,left hurt,0.01,0.58,0.00,6.80,new on the next injury report,yes
+2026,6,2026_06_TEN_IND,8254,00-0037594,Julius Chestnut,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_WAS_SF,2216,00-0031408,Mike Evans,WR,SF,left hurt,0.4,0.61,12.40,12.50,"hurt in the play-by-play, didn't return",yes
+2026,6,2026_06_WAS_SF,12467,00-0040177,Jordan James,RB,SF,no offensive snaps,0,,0.00,,,yes
+2026,6,2026_06_WAS_SF,5927,00-0035659,Terry McLaurin,WR,WAS,left hurt,0.1,0.72,3.70,9.60,"hurt in the play-by-play, didn't return",yes
+2026,7,2026_07_CLE_TEN,11439,00-0038794,Jaleel McLaughlin,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_CLE_TEN,8254,00-0037594,Julius Chestnut,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_DAL_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_DAL_PHI,8129,00-0037258,Dameon Pierce,RB,PHI,left hurt,0.64,0.86,11.80,9.10,"hurt in the play-by-play, didn't return",no
+2026,7,2026_07_DEN_ARI,6847,00-0036331,Devin Duvernay,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_GB_DET,2750,00-0031763,DeAndre Carter,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_GB_DET,11237,00-0038896,Jacob Saylors,RB,DET,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_GB_DET,12829,00-0040352,Coleman Owen,WR,GB,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_IND_MIN,4199,00-0033293,Aaron Jones,RB,MIN,left hurt,0.25,0.48,3.60,11.90,"hurt in the play-by-play, didn't return",yes
+2026,7,2026_07_KC_SEA,11320,00-0038519,Nikko Remigio,WR,KC,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_KC_SEA,8861,00-0037156,Irvin Charles,WR,SEA,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_LA_LV,11574,00-0039407,Dylan Laube,RB,LV,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_NE_CHI,11299,00-0038440,Zavier Scott,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_NYG_HOU,10228,00-0038576,Charlie Jones,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_PIT_NO,6012,00-0035594,Travis Homer,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2026,7,2026_07_PIT_NO,13491,00-0041397,Kaden Wetjen,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_ARI_DAL,7597,00-0036510,Kenny Yeboah,TE,ARI,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_ARI_DAL,13287,00-0041027,Jeremiyah Love,RB,ARI,left hurt,0.19,0.46,2.30,10.25,"hurt in the play-by-play, didn't return",yes
+2026,8,2026_08_ARI_DAL,8110,00-0038041,Jake Ferguson,TE,DAL,left hurt,0.05,0.65,0.00,4.50,new on the next injury report,yes
+2026,8,2026_08_ATL_TB,8484,00-0037311,Ko Kieft,TE,TB,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_ATL_TB,9506,00-0038951,Sean Tucker,RB,TB,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_BAL_BUF,4881,00-0034796,Lamar Jackson,QB,BAL,left hurt,0.02,1.00,0.00,19.66,"hurt in the play-by-play, didn't return",yes
+2026,8,2026_08_CAR_GB,4274,00-0033589,David Moore,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_CAR_GB,12939,00-0040394,Anthony Tyus III,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_CAR_GB,12829,00-0040352,Coleman Owen,WR,GB,no offensive snaps,0,,-2.00,,,yes
+2026,8,2026_08_CHI_SEA,11299,00-0038440,Zavier Scott,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_CHI_SEA,8861,00-0037156,Irvin Charles,WR,SEA,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_CLE_PIT,13491,00-0041397,Kaden Wetjen,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_IND_JAX,10220,00-0038394,Will Mallory,TE,IND,left hurt,0.15,0.43,0.00,2.00,new on the next injury report,yes
+2026,8,2026_08_KC_DEN,11320,00-0038519,Nikko Remigio,WR,KC,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_KC_DEN,13419,00-0040959,Jaydn Ott,RB,KC,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_LAC_LA,6386,00-0035602,Alex Bachman,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_MIN_DET,2750,00-0031763,DeAndre Carter,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_MIN_DET,11237,00-0038896,Jacob Saylors,RB,DET,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_NE_MIA,13405,00-0041096,Kaytron Allen,RB,MIA,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_NE_MIA,3214,00-0033090,Hunter Henry,TE,NE,left hurt,0.13,0.67,6.00,8.05,new on the next injury report,yes
+2026,8,2026_08_PHI_WAS,7587,00-0036626,Dyami Brown,WR,WAS,left hurt,0.25,0.51,0.00,1.40,on injured reserve the next week,yes
+2026,8,2026_08_TEN_CIN,12543,00-0040208,Tahj Brooks,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_TEN_CIN,12520,00-0040522,Xavier Restrepo,WR,TEN,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_CIN_ATL,12543,00-0040208,Tahj Brooks,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_CLE_NO,12503,00-0040782,Isaiah Bond,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_DAL_IND,8110,00-0038041,Jake Ferguson,TE,DAL,left hurt,0.34,0.65,10.10,3.70,"hurt in the play-by-play, didn't return",no
+2026,9,2026_09_DEN_CAR,4274,00-0033589,David Moore,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_DEN_CAR,12939,00-0040394,Anthony Tyus III,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_DEN_CAR,11644,00-0039703,Cody Schrader,RB,DEN,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_GB_NE,5850,00-0035700,Josh Jacobs,RB,GB,left hurt,0.15,0.62,0.50,17.80,new on the next injury report,yes
+2026,9,2026_09_JAX_BAL,11570,00-0039796,Rasheen Ali,RB,BAL,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_LA_WAS,8195,00-0037557,Ronnie Rivers,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_NYG_PHI,10228,00-0038576,Charlie Jones,WR,NYG,no offensive snaps,0,,-2.00,,,yes
+2026,9,2026_09_NYG_PHI,12457,00-0040586,Jaydon Blue,RB,PHI,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_NYJ_KC,11320,00-0038519,Nikko Remigio,WR,KC,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_NYJ_KC,7720,00-0036842,Kene Nwangwu,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_NYJ_KC,11571,00-0039798,Isaiah Davis,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_TB_CHI,10235,00-0039021,Roschon Johnson,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_TB_CHI,9506,00-0038951,Sean Tucker,RB,TB,no offensive snaps,0,,0.00,,,yes
+2026,9,2026_09_TB_CHI,11994,00-0039589,Kameron Johnson,WR,TB,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_BUF_NYJ,1373,00-0030565,Geno Smith,QB,NYJ,left hurt,0.48,1.00,5.92,13.39,"hurt in the play-by-play, came back briefly",yes
+2026,10,2026_10_BUF_NYJ,7720,00-0036842,Kene Nwangwu,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_BUF_NYJ,11571,00-0039798,Isaiah Davis,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_BUF_NYJ,13276,00-0041511,Omar Cooper Jr.,WR,NYJ,left hurt,0.01,0.71,0.00,9.35,"on the injury report, missed the next game",yes
+2026,10,2026_10_CAR_NO,12939,00-0040394,Anthony Tyus III,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_HOU_CLE,11320,00-0038519,Nikko Remigio,WR,HOU,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_HOU_CLE,11599,00-0039359,Cade Stover,TE,HOU,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_KC_ATL,1466,00-0030506,Travis Kelce,TE,KC,left hurt,0.31,0.80,5.00,11.45,"hurt in the play-by-play, came back briefly",yes
+2026,10,2026_10_KC_ATL,13904,00-0040967,Jacob De Jesus,WR,KC,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_MIN_GB,8204,00-0037091,Bo Melton,WR,GB,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_MIN_GB,8168,00-0038090,Skyy Moore,WR,GB,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_NE_DET,5859,00-0035676,A.J. Brown,WR,NE,left hurt,0.47,0.76,4.70,5.70,"hurt in the play-by-play, didn't return",yes
+2026,10,2026_10_NE_DET,11564,00-0039851,Drake Maye,QB,NE,left hurt,0.17,1.00,3.02,22.46,"hurt in the play-by-play, didn't return",yes
+2026,10,2026_10_PIT_CIN,13491,00-0041397,Kaden Wetjen,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_SEA_LV,11604,00-0039338,Brock Bowers,TE,LV,left hurt,0.19,0.83,3.80,20.30,"hurt in the play-by-play, came back briefly",yes
+2026,10,2026_10_SEA_LV,11574,00-0039407,Dylan Laube,RB,LV,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_SF_DAL,10224,00-0038643,Brayden Willis,TE,SF,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_SF_DAL,12467,00-0040177,Jordan James,RB,SF,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_WAS_NYG,10228,00-0038576,Charlie Jones,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2026,10,2026_10_WAS_NYG,,00-0041376,Gregory Desrosiers,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_BAL_CAR,12699,00-0040075,LaJohntay Wester,WR,BAL,no offensive snaps,0,,-2.00,,,yes
+2026,11,2026_11_BAL_CAR,7531,00-0036825,Feleipe Franks,TE,CAR,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_CIN_WAS,12543,00-0040208,Tahj Brooks,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_CIN_WAS,11942,00-0039686,Colson Yankoff,TE,WAS,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_IND_HOU,11320,00-0038519,Nikko Remigio,WR,HOU,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_JAX_NYG,2359,00-0032104,Ameer Abdullah,RB,JAX,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_LV_DEN,11574,00-0039407,Dylan Laube,RB,LV,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_LV_DEN,13122,00-0040488,Carter Runyon,TE,LV,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_MIA_BUF,13405,00-0041096,Kaytron Allen,RB,MIA,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_NYJ_LAC,7720,00-0036842,Kene Nwangwu,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_NYJ_LAC,11571,00-0039798,Isaiah Davis,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_PIT_PHI,12457,00-0040586,Jaydon Blue,RB,PHI,no offensive snaps,0,,-2.00,,,yes
+2026,11,2026_11_PIT_PHI,9510,00-0038409,Lew Nichols III,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_TB_DET,2750,00-0031763,DeAndre Carter,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_TB_DET,8484,00-0037311,Ko Kieft,TE,TB,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_TB_DET,11994,00-0039589,Kameron Johnson,WR,TB,no offensive snaps,0,,0.00,,,yes
+2026,11,2026_11_TEN_DAL,8254,00-0037594,Julius Chestnut,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_BAL_HOU,13101,00-0040259,Gage Larvadain,WR,BAL,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_BAL_HOU,11199,00-0038705,Emari Demercado,RB,HOU,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_BAL_HOU,11599,00-0039359,Cade Stover,TE,HOU,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_CAR_TB,11626,00-0039342,Xavier Legette,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_CAR_TB,12939,00-0040394,Anthony Tyus III,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_CHI_DET,12517,00-0040126,Colston Loveland,TE,CHI,left hurt,0.09,0.87,-0.50,9.40,new on the next injury report,yes
+2026,12,2026_12_CHI_DET,2750,00-0031763,DeAndre Carter,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_CHI_DET,11237,00-0038896,Jacob Saylors,RB,DET,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_DEN_PIT,9510,00-0038409,Lew Nichols III,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_DEN_PIT,13200,00-0040618,Max Hurleman,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_GB_LA,8167,00-0038124,Christian Watson,WR,GB,left hurt,0.57,0.81,16.50,17.05,"hurt in the play-by-play, didn't return",yes
+2026,12,2026_12_GB_LA,8195,00-0037557,Ronnie Rivers,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_GB_LA,10214,00-0039074,Davis Allen,TE,LAR,left hurt,0.21,0.51,3.40,2.55,on injured reserve the next week,no
+2026,12,2026_12_KC_BUF,12897,00-0040547,Nate Carter,RB,KC,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_LV_CLE,12472,00-0040466,Raheim Sanders,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_NO_CIN,12543,00-0040208,Tahj Brooks,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_NYG_IND,9497,00-0038938,Jalin Hyatt,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_NYG_IND,,00-0041376,Gregory Desrosiers,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_NYJ_MIA,11610,00-0039880,Malik Washington,WR,MIA,left hurt,0.07,0.83,3.30,9.90,on injured reserve the next week,yes
+2026,12,2026_12_NYJ_MIA,13405,00-0041096,Kaytron Allen,RB,MIA,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_PHI_DAL,5022,00-0034351,Dallas Goedert,TE,PHI,left hurt,0.15,0.81,1.90,9.80,"on the injury report, missed the next game",yes
+2026,12,2026_12_SEA_SF,8861,00-0037156,Irvin Charles,WR,SEA,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_SEA_SF,12467,00-0040177,Jordan James,RB,SF,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_TEN_JAX,9480,00-0038935,Brenton Strange,TE,JAX,left hurt,0.58,0.78,10.80,7.50,"hurt in the play-by-play, didn't return",no
+2026,12,2026_12_TEN_JAX,8254,00-0037594,Julius Chestnut,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_WAS_ARI,13670,00-0041368,Harrison Wallace III,WR,ARI,left hurt,0.33,0.69,5.90,9.35,new on the next injury report,yes
+2026,13,2026_13_BUF_NE,12969,00-0040568,Lan Larison,RB,NE,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_CAR_MIN,12939,00-0040394,Anthony Tyus III,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_CAR_MIN,12531,00-0040644,Trevor Etienne,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_DAL_SEA,11280,00-0038488,Brady Russell,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_DET_ATL,11559,00-0039917,Michael Penix Jr.,QB,ATL,left hurt,0.05,1.00,0.00,14.40,on injured reserve the next week,yes
+2026,13,2026_13_DET_ATL,2750,00-0031763,DeAndre Carter,WR,DET,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_GB_NO,13533,00-0041099,Barion Brown,WR,NO,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_HOU_PIT,7021,00-0036139,Rico Dowdle,RB,PIT,left hurt,0.11,0.44,0.30,6.40,"hurt in the play-by-play, didn't return",yes
+2026,13,2026_13_JAX_CHI,10235,00-0039021,Roschon Johnson,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_KC_LA,13011,00-0040597,Brennan Presley,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_LAC_TB,9506,00-0038951,Sean Tucker,RB,TB,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_MIA_DEN,12495,00-0040198,Ollie Gordon II,RB,MIA,left hurt,0.34,0.72,5.60,14.65,"on the injury report, missed the next game",yes
+2026,13,2026_13_PHI_ARI,12971,00-0040534,Ke'Shawn Williams,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_SF_NYG,12467,00-0040177,Jordan James,RB,SF,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_WAS_TEN,7066,00-0036345,K.J. Osborn,WR,TEN,no offensive snaps,0,,0.00,,,yes
+2026,13,2026_13_WAS_TEN,11566,00-0039910,Jayden Daniels,QB,WAS,left hurt,0.17,1.00,0.40,15.38,"hurt in the play-by-play, came back briefly",yes
+2026,14,2026_14_ATL_CLE,8799,00-0037340,Zaire Mitchell-Paden,TE,CLE,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_BUF_GB,9484,00-0038996,Tucker Kraft,TE,GB,left hurt,0.24,0.88,8.70,7.65,"hurt in the play-by-play, didn't return",no
+2026,14,2026_14_DEN_NYJ,7720,00-0036842,Kene Nwangwu,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_DEN_NYJ,11571,00-0039798,Isaiah Davis,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_HOU_WAS,11599,00-0039359,Cade Stover,TE,HOU,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_HOU_WAS,7587,00-0036626,Dyami Brown,WR,WAS,left hurt,0.02,0.51,0.00,1.40,"hurt in the play-by-play, didn't return",yes
+2026,14,2026_14_KC_CIN,12543,00-0040208,Tahj Brooks,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_KC_CIN,13419,00-0040959,Jaydn Ott,RB,KC,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_LAC_LV,12483,00-0040729,Jack Bech,WR,LV,left hurt,0.27,0.40,7.40,1.90,"hurt in the play-by-play, didn't return",no
+2026,14,2026_14_LA_SF,7946,00-0036741,Jack Stoll,TE,LAR,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_LA_SF,8195,00-0037557,Ronnie Rivers,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_LA_SF,12467,00-0040177,Jordan James,RB,SF,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_NO_CAR,12939,00-0040394,Anthony Tyus III,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_NO_CAR,12531,00-0040644,Trevor Etienne,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_NYG_SEA,8861,00-0037156,Irvin Charles,WR,SEA,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_PIT_JAX,9510,00-0038409,Lew Nichols III,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_TEN_DET,8250,00-0037524,Tay Martin,WR,DET,no offensive snaps,0,,2.00,,,yes
+2026,14,2026_14_TEN_DET,7602,00-0036876,Kylen Granson,TE,TEN,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_TEN_DET,8254,00-0037594,Julius Chestnut,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2026,14,2026_14_TEN_DET,12357,00-0039648,David Martin-Robinson,TE,TEN,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_ATL_WAS,8112,00-0037238,Drake London,WR,ATL,left hurt,0.28,0.93,0.00,16.80,new on the next injury report,yes
+2026,15,2026_15_BAL_PIT,6847,00-0036331,Devin Duvernay,WR,BAL,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_BAL_PIT,9510,00-0038409,Lew Nichols III,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_CHI_BUF,10235,00-0039021,Roschon Johnson,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_CIN_CAR,12939,00-0040394,Anthony Tyus III,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_CLE_NYG,6130,00-0035250,Devin Singletary,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_DAL_LA,8195,00-0037557,Ronnie Rivers,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_IND_TEN,13279,00-0041438,Carnell Tate,WR,TEN,left hurt,0.24,0.88,5.10,13.80,"hurt in the play-by-play, didn't return",yes
+2026,15,2026_15_JAX_HOU,11320,00-0038519,Nikko Remigio,WR,HOU,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_NE_KC,13419,00-0040959,Jaydn Ott,RB,KC,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_NO_TB,11994,00-0039589,Kameron Johnson,WR,TB,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_NYJ_ARI,12971,00-0040534,Ke'Shawn Williams,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_NYJ_ARI,7720,00-0036842,Kene Nwangwu,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_NYJ_ARI,11571,00-0039798,Isaiah Davis,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,15,2026_15_SF_LAC,5872,00-0035719,Deebo Samuel Sr.,WR,SF,left hurt,0.43,0.60,9.50,15.40,"hurt in the play-by-play, didn't return",yes
+2026,16,2026_16_ARI_NO,8122,00-0037157,Bam Knight,RB,ARI,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_ARI_NO,12971,00-0040534,Ke'Shawn Williams,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_ARI_NO,8139,00-0038040,Zamir White,RB,NO,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_ARI_NO,11506,00-0038740,Jalen Cropper,WR,NO,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_CLE_BAL,6847,00-0036331,Devin Duvernay,WR,BAL,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_CLE_BAL,11570,00-0039796,Rasheen Ali,RB,BAL,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_CLE_BAL,8799,00-0037340,Zaire Mitchell-Paden,TE,CLE,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_GB_CHI,10235,00-0039021,Roschon Johnson,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_HOU_PHI,11582,00-0039325,Carson Steele,RB,PHI,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_LA_SEA,8195,00-0037557,Ronnie Rivers,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_NE_NYJ,1373,00-0030565,Geno Smith,QB,NYJ,left hurt,0.12,1.00,5.40,13.39,"hurt in the play-by-play, didn't return",yes
+2026,16,2026_16_NE_NYJ,7720,00-0036842,Kene Nwangwu,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_SF_KC,13419,00-0040959,Jaydn Ott,RB,KC,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_SF_KC,10224,00-0038643,Brayden Willis,TE,SF,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_SF_KC,12467,00-0040177,Jordan James,RB,SF,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_TB_ATL,6659,00-0035567,Craig Reynolds,RB,TB,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_TEN_LV,12516,00-0040205,Kalel Mullings,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_WAS_MIN,13963,00-0041317,Nick DeGennaro,WR,WAS,no offensive snaps,0,,0.00,,,yes

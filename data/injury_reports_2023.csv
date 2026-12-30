@@ -11,8 +11,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2023,1,7559,00-0036635,Ihmir Smith-Marsette,WR,CAR,,Ankle,,Full Participation in Practice
 2023,1,7565,00-0036955,Terrace Marshall,WR,CAR,,Back,,Full Participation in Practice
 2023,1,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Full Participation in Practice
-2023,1,4602,00-0033757,Robert Tonyan,TE,CHI,Questionable,Back,,"
-    "
+2023,1,4602,00-0033757,Robert Tonyan,TE,CHI,Questionable,Back,,
 2023,1,3225,00-0033009,Tyler Boyd,WR,CIN,,Toe,,Full Participation in Practice
 2023,1,6770,00-0036442,Joe Burrow,QB,CIN,,Calf,,Full Participation in Practice
 2023,1,1346,00-0030068,Marquise Goodwin,WR,CLE,,Illness,,Limited Participation in Practice
@@ -85,8 +84,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2023,2,8147,00-0037614,John Metchie,WR,HOU,,Hamstring,,Full Participation in Practice
 2023,2,9758,00-0039163,C.J. Stroud,QB,HOU,Questionable,right Shoulder,,Limited Participation in Practice
 2023,2,6845,00-0036251,Zack Moss,RB,IND,,Forearm,,Full Participation in Practice
-2023,2,7602,00-0036876,Kylen Granson,TE,IND,Questionable,Hamstring,,"
-    "
+2023,2,7602,00-0036876,Kylen Granson,TE,IND,Questionable,Hamstring,,
 2023,2,8489,00-0037292,Andrew Ogletree,TE,IND,Questionable,Concussion,,Full Participation in Practice
 2023,2,1466,00-0030506,Travis Kelce,TE,KC,Questionable,Knee,,Limited Participation in Practice
 2023,2,5137,00-0034286,Richie James,WR,KC,,Knee,,Full Participation in Practice
@@ -215,8 +213,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2023,4,10228,00-0038576,Charlie Jones,WR,CIN,Out,Thumb,,Did Not Participate In Practice
 2023,4,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Did Not Participate In Practice
 2023,4,4017,00-0033537,Deshaun Watson,QB,CLE,Questionable,right Shoulder,,Limited Participation in Practice
-2023,4,4033,00-0033885,David Njoku,TE,CLE,Questionable,Face,Arm,"
-    "
+2023,4,4033,00-0033885,David Njoku,TE,CLE,Questionable,Face,Arm,
 2023,4,4098,00-0033923,Kareem Hunt,RB,CLE,,Ribs,Groin,Limited Participation in Practice
 2023,4,8143,00-0037267,Jerome Ford,RB,CLE,,Shoulder,,Full Participation in Practice
 2023,4,5967,00-0035261,Tony Pollard,RB,DAL,,Not injury related - resting player,,Limited Participation in Practice
@@ -336,8 +333,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2023,5,7529,00-0036569,Gary Brightwell,RB,NYG,,Ankle,,Limited Participation in Practice
 2023,5,8225,00-0038115,Daniel Bellinger,TE,NYG,Questionable,Knee,,Limited Participation in Practice
 2023,5,8126,00-0038117,Wan'Dale Robinson,WR,NYG,,Knee,,Limited Participation in Practice
-2023,5,4985,00-0034750,Rashaad Penny,RB,PHI,Doubtful,Illness,,"
-    "
+2023,5,4985,00-0034750,Rashaad Penny,RB,PHI,Doubtful,Illness,,
 2023,5,6927,00-0036271,Quez Watkins,WR,PHI,,Hamstring,,Full Participation in Practice
 2023,5,8414,00-0037132,Britain Covey,WR,PHI,Questionable,Concussion,,Full Participation in Practice
 2023,5,7528,00-0036893,Najee Harris,RB,PIT,,Hamstring,,Limited Participation in Practice
@@ -457,8 +453,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2023,7,6850,00-0036232,Harrison Bryant,TE,CLE,Questionable,Hip,,Limited Participation in Practice
 2023,7,10444,00-0038979,Cedric Tillman,WR,CLE,,Hip,,Full Participation in Practice
 2023,7,8172,00-0037252,Greg Dulcich,TE,DEN,Out,Hamstring,,Did Not Participate In Practice
-2023,7,1067,00-0029293,Marvin Jones,WR,DET,Out,Not injury related - personal matter,,"
-    "
+2023,7,1067,00-0029293,Marvin Jones,WR,DET,Out,Not injury related - personal matter,,
 2023,7,2152,00-0031237,Teddy Bridgewater,QB,DET,,Knee,,Full Participation in Practice
 2023,7,6659,00-0035567,Craig Reynolds,RB,DET,Questionable,Hamstring,Toe,Limited Participation in Practice
 2023,7,5892,00-0035685,David Montgomery,RB,DET,Out,Ribs,,Did Not Participate In Practice
@@ -540,8 +535,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2023,8,3391,00-0032450,Dwayne Washington,RB,DEN,,Knee,,Full Participation in Practice
 2023,8,8756,00-0037382,Brandon Johnson,WR,DEN,Questionable,Hamstring,,Did Not Participate In Practice
 2023,8,5892,00-0035685,David Montgomery,RB,DET,Out,Ribs,,Did Not Participate In Practice
-2023,8,7547,00-0036963,Amon-Ra St. Brown,WR,DET,Questionable,Illness,,"
-    "
+2023,8,7547,00-0036963,Amon-Ra St. Brown,WR,DET,Questionable,Illness,,
 2023,8,4199,00-0033293,Aaron Jones,RB,GB,,Hamstring,,Limited Participation in Practice
 2023,8,8167,00-0038124,Christian Watson,WR,GB,,Knee,,Full Participation in Practice
 2023,8,9481,00-0039144,Luke Musgrave,TE,GB,Questionable,Ankle,,Limited Participation in Practice
@@ -572,14 +566,12 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2023,8,6109,00-0035125,Alec Ingold,RB,MIA,Questionable,Foot,,Limited Participation in Practice
 2023,8,7526,00-0036613,Jaylen Waddle,WR,MIA,,Back,,Limited Participation in Practice
 2023,8,5844,00-0035229,T.J. Hockenson,TE,MIN,,Foot,,Full Participation in Practice
-2023,8,7720,00-0036842,Kene Nwangwu,RB,MIN,Out,Illness,,"
-    "
+2023,8,7720,00-0036842,Kene Nwangwu,RB,MIN,Out,Illness,,
 2023,8,8180,00-0037291,Jalen Nailor,WR,MIN,Questionable,Hamstring,,Limited Participation in Practice
 2023,8,2399,00-0032200,Ty Montgomery,WR,NE,,Not injury related - personal matter,,Full Participation in Practice
 2023,8,3214,00-0033090,Hunter Henry,TE,NE,,Ankle,,Full Participation in Practice
 2023,8,616,00-0027696,Jimmy Graham,TE,NO,Questionable,Illness,,Limited Participation in Practice
-2023,8,3199,00-0032765,Michael Thomas,WR,NO,Questionable,Illness,,"
-    "
+2023,8,3199,00-0032765,Michael Thomas,WR,NO,Questionable,Illness,,
 2023,8,4381,00-0033357,Taysom Hill,QB,NO,Questionable,Chest,,Limited Participation in Practice
 2023,8,4035,00-0033906,Alvin Kamara,RB,NO,,Illness,,Full Participation in Practice
 2023,8,7002,00-0036040,Juwan Johnson,TE,NO,Questionable,Calf,,Full Participation in Practice
@@ -1014,8 +1006,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2023,12,10867,00-0038752,Jake Bobo,WR,SEA,,Shoulder,,Full Participation in Practice
 2023,12,5096,00-0034407,Ray-Ray McCloud,WR,SF,,Rib,,Full Participation in Practice
 2023,12,4037,00-0033921,Chris Godwin,WR,TB,,Knee,Elbow,Limited Participation in Practice
-2023,12,8136,00-0037256,Rachaad White,RB,TB,Questionable,Knee,,"
-    "
+2023,12,8136,00-0037256,Rachaad White,RB,TB,Questionable,Knee,,
 2023,12,1049,00-0029701,Ryan Tannehill,QB,TEN,,Ankle,,Full Participation in Practice
 2023,12,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
 2023,12,3198,00-0032764,Derrick Henry,RB,TEN,,Ankle,,Full Participation in Practice
@@ -1253,8 +1244,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2023,15,4983,00-0034827,D.J. Moore,WR,CHI,Questionable,Ankle,,Full Participation in Practice
 2023,15,3225,00-0033009,Tyler Boyd,WR,CIN,,Foot,Ankle,Full Participation in Practice
 2023,15,6111,00-0035100,Jake Browning,QB,CIN,,right Forearm,,Full Participation in Practice
-2023,15,6001,00-0035631,Drew Sample,TE,CIN,Questionable,Illness,,"
-    "
+2023,15,6001,00-0035631,Drew Sample,TE,CIN,Questionable,Illness,,
 2023,15,6894,00-0035771,Mitchell Wilcox,TE,CIN,,Knee,,Full Participation in Practice
 2023,15,7564,00-0036900,Ja'Marr Chase,WR,CIN,,Ankle,,Full Participation in Practice
 2023,15,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Ribs,Full Participation in Practice
@@ -1312,8 +1302,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2023,15,8180,00-0037291,Jalen Nailor,WR,MIN,Out,Concussion,,Did Not Participate In Practice
 2023,15,312,00-0026293,Matt Slater,WR,NE,Questionable,Groin,,Limited Participation in Practice
 2023,15,2319,00-0031547,DeVante Parker,WR,NE,Questionable,Knee,,Limited Participation in Practice
-2023,15,4443,00-0033439,Pharaoh Brown,TE,NE,Questionable,Foot,,"
-    "
+2023,15,4443,00-0033439,Pharaoh Brown,TE,NE,Questionable,Foot,,
 2023,15,4040,00-0033857,JuJu Smith-Schuster,WR,NE,Questionable,Ankle,,Limited Participation in Practice
 2023,15,7611,00-0036875,Rhamondre Stevenson,RB,NE,Out,Ankle,,Did Not Participate In Practice
 2023,15,8188,00-0038104,Tyquan Thornton,WR,NE,Questionable,Hamstring,,Limited Participation in Practice
@@ -1711,8 +1700,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2023,18,2374,00-0032211,Tyler Lockett,WR,SEA,,Toe,,Full Participation in Practice
 2023,18,8151,00-0038134,Kenneth Walker,RB,SEA,,Shoulder,,Full Participation in Practice
 2023,18,10216,00-0038636,Kenny McIntosh,RB,SEA,Out,Thumb,,Did Not Participate In Practice
-2023,18,1379,00-0029892,Kyle Juszczyk,RB,SF,Questionable,Illness,,"
-    "
+2023,18,1379,00-0029892,Kyle Juszczyk,RB,SF,Questionable,Illness,,
 2023,18,4034,00-0033280,Christian McCaffrey,RB,SF,Out,Calf,,Did Not Participate In Practice
 2023,18,5285,00-0034073,Ross Dwelley,TE,SF,Out,Ankle,,Did Not Participate In Practice
 2023,18,5096,00-0034407,Ray-Ray McCloud,WR,SF,Questionable,Rib,,Full Participation in Practice

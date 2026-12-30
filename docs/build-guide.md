@@ -64,6 +64,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [15](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/15) | Dec 29, 2026 | Each player's age |
 | [16](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/16) | Dec 29, 2026 | Seasons 2020 to 2025 |
 | [17](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/17) | Dec 29, 2026 | Goal-line touches, 2020 to 2026 |
+| [18](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/18) | Dec 29, 2026 | Fixes from a full check of the data and these documents |
 
 Dates are US Central time.
 
@@ -116,17 +117,20 @@ The test results quoted below came from one-off analyses done while building. Th
 |---|---|---|---|
 | P1 | Points are calculated from the league's own scoring rules | Rankings should use the scoring he plays with. They matched Sleeper on 2,672 of 2,672 rostered player-weeks in Weeks 1 to 16. | Default |
 | P2 | The league's 1-point rules for special-teams forced fumbles and recoveries are left out | They rarely apply to these positions, and none has caused a mismatch so far | Default |
-| P3 | Players are matched by ID, never by name | Names repeat and get spelled differently. Nine little-used players have no Sleeper ID, and none was on a league roster. | Default |
+| P3 | Players are matched by ID, never by name | Names repeat and get spelled differently. Three little-used players in 2026 have no Sleeper ID, and none was on a league roster. | Default |
 | P4 | If he played on offense but recorded nothing, the game counts as a zero | Leaving it out would make his median look too high | Default |
 | P5 | A game he missed has no row | Missing a game isn't the same as playing badly | Default |
 | P6 | Sleeper's position wins over nflverse's, and fullbacks count as RBs | Sleeper decides who can start where | Default |
 | P7 | A blank stat is saved as 0 | Simpler to calculate with. The catch is that a stat the source is missing looks like a real 0. | Default |
-| P8 | A blank snap count stays blank | It isn't known to be 0. Usually it isn't published yet. | Default |
+| P8 | A blank snap count stays blank | It isn't known to be 0. Usually it isn't published yet. The one exception so far is Nyheim Hines in Weeks 6 and 7 of 2025, when he only returned kicks, so those two games still count as zeros. | Default |
 | P9 | Sleeper's team codes are used everywhere | nflverse calls the Rams LA, and Sleeper calls them LAR | Default |
 | P10 | If the game report lists no injury, the practice report's injury is used | It fills blanks for players who were expected to play | Default |
 | P11 | Only the NFL regular season is saved, not the playoffs | The fantasy league is over by then, and playoff games would shift players' medians | Default |
 | P12 | Age is saved for the rankings to use | Santi wants the rankings to consider it. How much it counts isn't decided. | Santi |
 | P13 | Age is measured on the day of each game | A test of an old season then sees how old he was at the time | Default |
+| P14 | If nflverse has no Sleeper ID for a player, RotoWire's ID links him | nflverse can be slow to add rookies. Both it and Sleeper list RotoWire's number, and it agreed with the direct link for more than 99% of players who have both. It linked six more players in 2026, such as Matt Hibner. | Default |
+| P15 | A player listed twice on one week's injury report keeps only his newest listing | It happens after a trade or a late change, such as Questionable becoming Out. It affected three rows from 2020 to 2026. | Default |
+| P16 | A game he played only on defense counts as 0 offensive snaps | Travis Hunter did this in Week 4 of 2026. The skip list then removes it (S6). | Default |
 
 **Does age matter?** Some, on top of the usual drop after a good stretch. These are changes in median points for players who were fantasy-relevant (a median of 14 for QBs, 8 for RBs and WRs, 6 for TEs), 2018 to 2026.
 
@@ -155,8 +159,9 @@ The next-season numbers leave out players who missed most of that season. The sa
 | W8 | The first reading used comes at least 30 minutes after kickoff | Each reading covers the hour before it | Default |
 | W9 | A blank rain amount means dry | The airports leave it blank when nothing fell | Default |
 | W10 | One hour under 1 mm settles it as "no", even if another hour is missing | Every hour has to qualify | Default |
-| W11 | London games use Heathrow; other overseas games stay blank and count normally | No hourly rain amounts were found for Rio or Mexico City | Default |
+| W11 | London games use Heathrow; other overseas games stay blank and count normally | No hourly rain amounts were found for Rio or Mexico City, and the other cities haven't been looked up | Default |
 | W12 | Once a game has an answer, it isn't looked up again | Past weather rarely changes. A later NOAA correction would be missed. | Default |
+| W13 | A neutral-site game counts as overseas unless it was at another NFL team's stadium | nflverse calls some open stadiums abroad domes, and lists every 2025 game abroad at the home team's own stadium. The three 2025 London games are named in the script for that reason. | Default |
 
 **Evidence:** average change in PPR points against a player's own median, compared with dry, calmer outdoor games, 2018 to 2026.
 
@@ -186,7 +191,7 @@ The next-season numbers leave out players who missed most of that season. The sa
 | S3 | "Bad" means below the median of his other games | Our reading of Santi's word "bad". He was told and didn't object. | Default |
 | S4 | A snap drop needs an injury sign beside it | On snaps alone, 170 games in 2026 would be flagged, and 110 had no injury sign. Most looked like role changes. | Agreed |
 | S5 | The cutoffs are 50% and 75% of his usual snaps | Players hurt between those marks scored about 2.5 points below their median. Above 75%, they scored about the same as usual. | Agreed |
-| S6 | Games with no offensive snaps never count | They're mostly kick returners, and would drag medians down | Santi |
+| S6 | Games with no offensive snaps never count | They're mostly kick returners, and would drag medians down | Agreed |
 | S7 | "Usual" is the median of his other games this season with an offensive snap | One odd game barely moves a median. Those other games can include ones that are also removed. | Default |
 | S8 | He needs at least two other games | With fewer, there's no "usual". This left out three injury games in 2026. | Default |
 | S9 | The left-hurt check skips players who usually play under 40% of snaps | Part-timers' snaps swing a lot without an injury | Default |
@@ -214,6 +219,7 @@ The next-season numbers leave out players who missed most of that season. The sa
 | E7 | A set belongs to the first week that isn't finished on its date | Friday's ranks are made for that weekend's games. The Thursday game may already be over. | Default |
 | E8 | Every weekly set is kept | Testing needs to know what experts thought at the time | Default |
 | E9 | Our gap will be measured in exact spots | A yes-or-no label hides whether it's two spots or ten | Santi |
+| E10 | A player the experts ranked at two positions keeps both rows | Both ranks are real. It only happened in 2021 and 2022, to Cordarrelle Patterson and Demetric Felton Jr., as RB and WR. | Default |
 
 **The score to beat:** how well each method's order matched players' later medians, on a scale where 1 is perfect and 0 is no better than guessing. Checked after Weeks 4, 7 and 10 of 2020 to 2026.
 
@@ -281,7 +287,7 @@ Runs from inside the 5 matched a separate count of the play-by-play in every sea
 | L4 | Deep needs at least 10 targets | With fewer, one long throw decides the average | Default |
 | L5 | A slot receiver stays slot even if his targets are deep | Each WR needs one role | Default |
 | L6 | Each week's role uses only the games up to then | A test of an old week shouldn't see the future | Default |
-| L7 | Games without a slot or outside tag are left out of the slot count | We don't know where he lined up. About one game in eight has neither tag, mostly little-used players. | Default |
+| L7 | Games without a slot or outside tag are left out of the slot count | We don't know where he lined up. In 2026, about one game in eight has neither tag, mostly little-used players. From 2020 to 2025 it was 3% to 4%. | Default |
 
 **Checked when built:** compared with the slot percentages ESPN printed for 96 WRs in its Week 17 matchup sheet, counting 45% or more as a slot receiver. ESPN's numbers were only used to check, and aren't saved here.
 

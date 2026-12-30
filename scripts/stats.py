@@ -17,6 +17,7 @@ import csv
 import io
 import urllib.error
 import urllib.request
+from collections import Counter
 from datetime import date
 
 from rosters import DATA, PLAYERS_FILE, POSITIONS, save_season
@@ -62,6 +63,7 @@ INJURY_COLUMNS = [
     "season", "week", "player_id", "gsis_id", "name", "position", "nfl_team",
     "game_status", "injury", "second_injury", "practice",
 ]
+GAME_STATUSES = ("Questionable", "Doubtful", "Out")
 # nflverse calls the Rams LA. Use Sleeper's codes in every file.
 TEAM_CODES = {"LA": "LAR"}
 
@@ -105,15 +107,26 @@ class PlayerIds:
     """Links nflverse players to Sleeper players by ID, never by name."""
 
     def __init__(self, weekly_rosters):
-        self.sleeper_id = {}
+        with PLAYERS_FILE.open(newline="", encoding="utf-8") as file:
+            sleeper_players = list(csv.DictReader(file))
+        self.sleeper_position = {r["player_id"]: r["position"] for r in sleeper_players}
+        shared = Counter(r["rotowire_id"] for r in sleeper_players)
+        by_rotowire = {
+            r["rotowire_id"]: r["player_id"] for r in sleeper_players
+            if r["rotowire_id"] and shared[r["rotowire_id"]] == 1
+        }
+        self.sleeper_id, backup = {}, {}
         self.nflverse_position = {}
         for row in weekly_rosters:
             if row["gsis_id"]:
                 self.nflverse_position[row["gsis_id"]] = row["position"]
                 if row["sleeper_id"]:
                     self.sleeper_id[row["gsis_id"]] = row["sleeper_id"]
-        with PLAYERS_FILE.open(newline="", encoding="utf-8") as file:
-            self.sleeper_position = {r["player_id"]: r["position"] for r in csv.DictReader(file)}
+                elif row["rotowire_id"] in by_rotowire:
+                    backup[row["gsis_id"]] = by_rotowire[row["rotowire_id"]]
+        # nflverse can be slow to add a rookie's Sleeper ID. Both sources also
+        # list RotoWire's ID, so use that when there's no direct link.
+        self.sleeper_id = {**backup, **self.sleeper_id}
 
     def position(self, gsis_id):
         """Use Sleeper's position first, since it decides who can start where."""
@@ -139,9 +152,12 @@ def build_games(stats, snaps, players, game_days, ids, scoring):
     # games, so they stay in the file as zeros.
     unlinked = set()
     for row in snaps:
-        if number(row["offense_snaps"]) == 0 and number(row["st_snaps"]) == 0:
-            continue
         gsis_id = gsis_from_pfr.get(row["pfr_player_id"])
+        # Someone who only played defense is kept if he has a row already, so
+        # his offensive snaps show as 0.
+        only_defense = number(row["offense_snaps"]) == 0 and number(row["st_snaps"]) == 0
+        if only_defense and (gsis_id, row["game_id"]) not in games:
+            continue
         if not gsis_id:
             if row["position"] in POSITIONS + ("FB", "HB"):
                 unlinked.add(row["player"])
@@ -187,7 +203,17 @@ def build_games(stats, snaps, players, game_days, ids, scoring):
     return rows
 
 
+def one_line(text):
+    """Remove stray line breaks and spaces."""
+    return " ".join(text.split())
+
+
 def build_injuries(reports, ids):
+    # A player can be listed twice in a week, after a trade or a late change.
+    # Keep the newest listing. Files from 2025 on have no time, so the last one counts.
+    newest = {}
+    for row in sorted(reports, key=lambda r: r.get("date_modified") or ""):
+        newest[row["gsis_id"], row["week"]] = row
     rows = [
         {
             "season": row["season"],
@@ -198,12 +224,12 @@ def build_injuries(reports, ids):
             "position": ids.position(row["gsis_id"]),
             "nfl_team": TEAM_CODES.get(row["team"], row["team"]),
             # Blank means he was listed but expected to play.
-            "game_status": row["report_status"],
-            "injury": row["report_primary_injury"] or row["practice_primary_injury"],
-            "second_injury": row["report_secondary_injury"] or row["practice_secondary_injury"],
-            "practice": row["practice_status"],
+            "game_status": row["report_status"] if row["report_status"] in GAME_STATUSES else "",
+            "injury": one_line(row["report_primary_injury"] or row["practice_primary_injury"]),
+            "second_injury": one_line(row["report_secondary_injury"] or row["practice_secondary_injury"]),
+            "practice": one_line(row["practice_status"]),
         }
-        for row in reports
+        for row in newest.values()
         if ids.is_fantasy_player(row["gsis_id"])
     ]
     rows.sort(key=lambda r: (r["week"], r["nfl_team"], r["gsis_id"]))

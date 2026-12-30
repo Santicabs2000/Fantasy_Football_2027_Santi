@@ -127,6 +127,7 @@ These mean the same thing wherever they appear. Each table below still lists all
 | `injury_status` | Sleeper's status that day; blank if none |
 | `injury_body_part` | Injured body part; blank if none |
 | `as_of` | Date the list was pulled |
+| `rotowire_id` | RotoWire's number for him, used to link players nflverse has no Sleeper number for; blank if none |
 
 **Good to know:** Sleeper's list includes some junk, such as retired players still shown on a team. Filter those out before suggesting waiver adds.
 
@@ -197,7 +198,7 @@ These mean the same thing wherever they appear. Each table below still lists all
 | `game_status` | Questionable, Doubtful or Out; blank means listed without one of those |
 | `injury` | Main injury, or a reason such as rest |
 | `second_injury` | Second injury; usually blank |
-| `practice` | How much he practiced: full, limited or not at all |
+| `practice` | How much he practiced: full, limited or not at all; blank if the report doesn't say |
 
 **Good to know:** this is the NFL's weekly report. The `injury_status` in the roster tables is Sleeper's own status for that day, so the two can differ.
 
@@ -261,7 +262,7 @@ These mean the same thing wherever they appear. Each table below still lists all
 | `game_id` | The game |
 | `home_team` | Home team |
 | `away_team` | Away team |
-| `setting` | outdoors, indoors (including a closed roof) or overseas |
+| `setting` | outdoors, indoors (including a closed roof) or overseas, which covers every game played abroad |
 | `temp_f` | Average temperature in Fahrenheit; for reference only |
 | `avg_wind_mph` | Average wind in miles per hour; for reference only |
 | `rain_mm_hour_1` | Millimeters of rain or melted snow in the first hour |
@@ -304,7 +305,7 @@ These mean the same thing wherever they appear. Each table below still lists all
 **Files:** `data/expert_ranks_<season>.csv`
 **Source:** FantasyPros expert consensus ranks, collected by DynastyProcess. **Script:** `scripts/expert_ranks.py`
 
-**One row is** one QB, RB, WR or TE in one weekly set of rest-of-season ranks, for full PPR. There is usually one set per week. The 2026 sets start on Sep 11.
+**One row is** one QB, RB, WR or TE in one weekly set of rest-of-season ranks, for full PPR. In 2021 and 2022, two players ranked as both RB and WR have a row for each. There is usually one set per week. The 2026 sets start on Sep 11.
 
 | Column | Meaning |
 |---|---|

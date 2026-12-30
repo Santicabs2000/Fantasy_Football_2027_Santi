@@ -5,7 +5,7 @@ season,week,game_id,home_team,away_team,setting,temp_f,avg_wind_mph,rain_mm_hour
 2021,1,2021_01_CLE_KC,KC,CLE,outdoors,82,13,0,0,0,no,USW00003947
 2021,1,2021_01_DAL_TB,TB,DAL,outdoors,81,5,0,0,0,no,USW00012842
 2021,1,2021_01_DEN_NYG,NYG,DEN,outdoors,83,13,0,0,0,no,USW00014734
-2021,1,2021_01_GB_NO,NO,GB,overseas,,,,,,,
+2021,1,2021_01_GB_NO,NO,GB,outdoors,83,10,0,0,0,no,USW00013889
 2021,1,2021_01_JAX_HOU,HOU,JAX,indoors,,,,,,no,
 2021,1,2021_01_LAC_WAS,WAS,LAC,outdoors,84,15,0,0,0,no,USW00013743
 2021,1,2021_01_MIA_NE,NE,MIA,outdoors,80,14,0,0,0,no,USW00014739

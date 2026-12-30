@@ -6,7 +6,7 @@ season,week,game_id,home_team,away_team,setting,temp_f,avg_wind_mph,rain_mm_hour
 2025,1,2025_01_DAL_PHI,PHI,DAL,outdoors,73,9,0,0,0,no,USW00013739
 2025,1,2025_01_DET_GB,GB,DET,outdoors,60,4,0,0,0,no,USW00014898
 2025,1,2025_01_HOU_LA,LAR,HOU,indoors,,,,,,no,
-2025,1,2025_01_KC_LAC,LAC,KC,indoors,,,,,,no,
+2025,1,2025_01_KC_LAC,LAC,KC,overseas,,,,,,,
 2025,1,2025_01_LV_NE,NE,LV,outdoors,62,8,0.5,0,0,no,USW00014739
 2025,1,2025_01_MIA_IND,IND,MIA,indoors,,,,,,no,
 2025,1,2025_01_MIN_CHI,CHI,MIN,outdoors,63,6,0,0,0,no,USW00094846
@@ -70,7 +70,7 @@ season,week,game_id,home_team,away_team,setting,temp_f,avg_wind_mph,rain_mm_hour
 2025,5,2025_05_KC_JAX,JAX,KC,outdoors,76,6,0,0,0,no,USW00013889
 2025,5,2025_05_LV_IND,IND,LV,indoors,,,,,,no,
 2025,5,2025_05_MIA_CAR,CAR,MIA,outdoors,77,6,0,0,0,no,USW00013881
-2025,5,2025_05_MIN_CLE,CLE,MIN,overseas,,,,,,,
+2025,5,2025_05_MIN_CLE,CLE,MIN,overseas,62,14,0,0,0,no,UKI0000EGLL
 2025,5,2025_05_NE_BUF,BUF,NE,outdoors,65,5,0,0,0,no,USW00014733
 2025,5,2025_05_NYG_NO,NO,NYG,indoors,,,,,,no,
 2025,5,2025_05_SF_LA,LAR,SF,indoors,,,,,,no,
@@ -83,7 +83,7 @@ season,week,game_id,home_team,away_team,setting,temp_f,avg_wind_mph,rain_mm_hour
 2025,6,2025_06_CIN_GB,GB,CIN,outdoors,60,12,0,0,0,no,USW00014898
 2025,6,2025_06_CLE_PIT,PIT,CLE,outdoors,65,11,0,0,0,no,USW00094823
 2025,6,2025_06_DAL_CAR,CAR,DAL,outdoors,72,17,0,0,0,no,USW00013881
-2025,6,2025_06_DEN_NYJ,NYJ,DEN,overseas,,,,,,,
+2025,6,2025_06_DEN_NYJ,NYJ,DEN,overseas,60,5,0,0,0,no,UKI0000EGLL
 2025,6,2025_06_DET_KC,KC,DET,outdoors,77,11,0,0,0,no,USW00003947
 2025,6,2025_06_LAC_MIA,MIA,LAC,outdoors,84,5,0,0,0,no,USW00012839
 2025,6,2025_06_LA_BAL,BAL,LAR,outdoors,65,18,0,0,0,no,USW00093721
@@ -97,7 +97,7 @@ season,week,game_id,home_team,away_team,setting,temp_f,avg_wind_mph,rain_mm_hour
 2025,7,2025_07_GB_ARI,ARI,GB,indoors,,,,,,no,
 2025,7,2025_07_HOU_SEA,SEA,HOU,outdoors,54,3,0,0,0,no,USW00024233
 2025,7,2025_07_IND_LAC,LAC,IND,indoors,,,,,,no,
-2025,7,2025_07_LA_JAX,JAX,LAR,overseas,,,,,,,
+2025,7,2025_07_LA_JAX,JAX,LAR,overseas,59,13,0,0,0,no,UKI0000EGLL
 2025,7,2025_07_LV_KC,KC,LV,outdoors,62,13,0,0,0,no,USW00003947
 2025,7,2025_07_MIA_CLE,CLE,MIA,outdoors,59,13,1.5,0,0.2,no,USW00014820
 2025,7,2025_07_NE_TEN,TEN,NE,outdoors,63,16,0,0,0,no,USW00013897
@@ -135,7 +135,7 @@ season,week,game_id,home_team,away_team,setting,temp_f,avg_wind_mph,rain_mm_hour
 2025,9,2025_09_SEA_WAS,WAS,SEA,outdoors,55,4,0,0,0,no,USW00013743
 2025,9,2025_09_SF_NYG,NYG,SF,outdoors,62,5,0,0,0,no,USW00014734
 2025,10,2025_10_ARI_SEA,SEA,ARI,outdoors,60,6,0,0,0,no,USW00024233
-2025,10,2025_10_ATL_IND,IND,ATL,indoors,,,,,,no,
+2025,10,2025_10_ATL_IND,IND,ATL,overseas,,,,,,,
 2025,10,2025_10_BAL_MIN,MIN,BAL,indoors,,,,,,no,
 2025,10,2025_10_BUF_MIA,MIA,BUF,outdoors,82,9,0,0,0,no,USW00012839
 2025,10,2025_10_CLE_NYJ,NYJ,CLE,outdoors,60,6,0,1.2,1.2,no,USW00014734

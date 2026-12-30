@@ -28,6 +28,8 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [Game weather](#game-weather) | One finished NFL game | Adds games it doesn't have yet | A few days after each game |
 | [Games to skip](#games-to-skip) | One game that may mislead a player's ranking | Rebuilds the season from Week 1 | After new stats, injury reports or weather |
 | [Expert ranks](#expert-ranks) | One player in one week's set of expert ranks | Adds the newest set, keeps the older ones | Fridays or Saturdays during the season |
+| [Advanced stats](#advanced-stats) | One player in one NFL game | Rebuilds the season from Week 1 | After games are played; some sources take a few days |
+| [Next Gen season averages](#next-gen-season-averages) | One player's season so far | Replaces the file | After games are played |
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
 
@@ -38,14 +40,21 @@ All of them are free and need no password.
 | Source | What we take from it | How often the source updates | Used by |
 |---|---|---|---|
 | [Sleeper](https://docs.sleeper.com) | Teams, rosters, lineups, weekly points, moves, scoring rules, player list, today's injury status | Live. Sleeper asks for the full player list to be pulled at most once a day. | `rosters.py`, `history.py`, `stats.py`, `standings.py` |
-| nflverse player stats | Box-score stats | After each group of games during the season. NFL corrections are usually in by Thursday. | `stats.py` |
+| nflverse player stats | Box-score stats | After each group of games during the season. NFL corrections are usually in by Thursday. | `stats.py`, `advanced_stats.py` |
 | nflverse snap counts | Plays each player was on the field for (originally from Pro Football Reference) | Several times a day during the season | `stats.py` |
 | nflverse injuries | The NFL's weekly injury reports | Daily during the season | `stats.py` |
 | nflverse weekly rosters and player IDs | Links between ID systems, jersey numbers, injured reserve | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py` |
 | nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `weather.py`, `expert_ranks.py` |
-| nflverse play-by-play | Notes such as "was injured during the play", and who touched the ball | After each group of games during the season | `skip_games.py` |
+| nflverse play-by-play | Notes such as "was injured during the play", who touched the ball, and how each play went | After each group of games during the season | `skip_games.py`, `advanced_stats.py` |
 | [NOAA hourly records](https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly) | Rain, wind and temperature at airports (US government) | We've seen it run 2 to 3 days behind | `weather.py` |
 | [DynastyProcess](https://github.com/dynastyprocess/data) | [FantasyPros](https://www.fantasypros.com) expert consensus ranks, and links between ID systems | Fridays during the season | `expert_ranks.py` |
+| [NFL Next Gen Stats](https://nextgenstats.nfl.com) | Player tracking, such as separation, through nflverse | Every night during the season | `advanced_stats.py` |
+| [Pro Football Reference](https://www.pro-football-reference.com) | Broken tackles, yards before and after contact, drops, bad throws and pressure, through nflverse | Several times a day, once the site has a game. On Dec 29 ten Week 16 games were missing. | `advanced_stats.py` |
+| [FTN](https://ftnfantasy.com) | Hand-charted plays, such as drops, through nflverse | Several times a day, once FTN has charted a game. On Dec 29 only Monday's game was missing. | `advanced_stats.py` |
+| ESPN | Quarterback rating (QBR), through nflverse | Not listed on nflverse's schedule page | `advanced_stats.py` |
+| [ffopportunity](https://github.com/ffverse/ffopportunity) | What an average player would do with the same chances | It had every 2026 game on Dec 29 | `advanced_stats.py` |
+
+**Credit:** `pfr_` stats are from Pro Football Reference, through nflverse. Charting is FTN Data via nflverse, and expected stats are from ffopportunity by ffverse. FTN and ffopportunity data are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and we changed them by adding plays up by player and rescoring points for this league. That license also covers the `ftn_` and `exp_` columns here.
 
 nflverse is a volunteer project that publishes NFL data [on GitHub](https://github.com/nflverse/nflverse-data). Its update times above come from [its own schedule page](https://github.com/nflverse/nflreadr/blob/main/vignettes/articles/nflverse_data_schedule.Rmd), read on Dec 30, 2026.
 
@@ -296,10 +305,213 @@ These mean the same thing wherever they appear. Each table below still lists all
 
 **Good to know:** these are the experts' ranks, not ours. The exact gap between the two gets added when our rankings exist. Players out for the season are often missing.
 
+### Advanced stats
+
+**Files:** `data/advanced_stats_<season>.csv`
+**Source:** nflverse box scores and play-by-play, Pro Football Reference, NFL Next Gen Stats, FTN, ESPN and ffopportunity. **Script:** `scripts/advanced_stats.py`
+
+**One row is** one player in one game, with exactly the same rows as [player games](#player-games). This is a wide net: 131 stats to choose from later, and being here doesn't mean a stat is useful.
+
+The start of a column's name says where it comes from: `pfr_` is Pro Football Reference, `ngs_` is the NFL's player tracking, `ftn_` is people charting every play, `qbr_` is ESPN and `exp_` is ffopportunity. The rest come from nflverse.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `week` | NFL week |
+| `game_id` | The game |
+| `player_id` | Sleeper's player number; blank for a few little-used players |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `position` | QB, RB, WR or TE |
+| `nfl_team` | His team in that game |
+| `opponent` | The other team |
+| `receiving_first_downs` | Catches that gained a first down |
+| `receiving_epa` | Expected points added (EPA) on his targets: how much those plays helped or hurt his team's chances of scoring |
+| `receiving_10` | Catches of 10 yards or more |
+| `receiving_16` | Catches of 16 yards or more |
+| `receiving_20` | Catches of 20 yards or more |
+| `receiving_40` | Catches of 40 yards or more |
+| `receiving_fumbles` | Fumbles after a catch, lost or not |
+| `rushing_first_downs` | Runs that gained a first down |
+| `rushing_epa` | EPA on his runs |
+| `rushing_10` | Runs of 10 yards or more |
+| `rushing_12` | Runs of 12 yards or more |
+| `rushing_20` | Runs of 20 yards or more |
+| `rushing_40` | Runs of 40 yards or more |
+| `rushing_fumbles` | Fumbles on runs, lost or not |
+| `passing_air_yards` | How far downfield his passes traveled in total, caught or not |
+| `passing_yards_after_catch` | Yards his receivers gained after the catch |
+| `passing_first_downs` | Passes that gained a first down |
+| `passing_epa` | EPA on his passes and sacks |
+| `passing_10` | Completions of 10 yards or more |
+| `passing_16` | Completions of 16 yards or more |
+| `passing_20` | Completions of 20 yards or more |
+| `passing_40` | Completions of 40 yards or more |
+| `sack_yards_lost` | Yards lost on sacks, as a negative number |
+| `sack_fumbles` | Fumbles on sacks, lost or not |
+| `fumbles_total` | All his fumbles, lost or not |
+| `penalties` | Penalties called on him |
+| `racr` | Receiving yards divided by his air yards |
+| `wopr` | Weighted opportunity: 1.5 times target share plus 0.7 times air yards share |
+| `passing_cpoe` | Completion rate above what was expected for his throws, in percentage points |
+| `pacr` | Passing yards divided by his air yards |
+| `deep_targets` | Targets 20 or more yards downfield |
+| `targets_behind_line` | Targets behind the line of scrimmage |
+| `successful_targets` | Targets that raised his team's expected points |
+| `yards_after_catch_over_expected` | Total yards after the catch above what was expected on those catches |
+| `successful_carries` | Runs that raised his team's expected points |
+| `stuffed_carries` | Runs for no gain or a loss |
+| `dropbacks` | Plays where he dropped back to pass: throws, sacks and scrambles |
+| `successful_dropbacks` | Dropbacks that raised his team's expected points |
+| `scrambles` | Dropbacks he turned into a run |
+| `deep_attempts` | Passes thrown 20 or more yards downfield |
+| `hits_taken` | Dropbacks where he was hit or sacked |
+| `pfr_drops` | Drops, by Pro Football Reference's count |
+| `pfr_drop_pct` | Share of his targets he dropped, where 0.05 is 5% |
+| `pfr_receiving_broken_tackles` | Tackles he broke after a catch |
+| `pfr_interceptions_when_targeted` | Interceptions on passes thrown to him |
+| `pfr_rating_when_targeted` | The quarterback's passer rating on passes thrown to him |
+| `pfr_rushing_broken_tackles` | Tackles he broke on runs |
+| `pfr_yards_before_contact` | Rushing yards before a defender touched him |
+| `pfr_yards_before_contact_avg` | The same, per run |
+| `pfr_yards_after_contact` | Rushing yards after a defender touched him |
+| `pfr_yards_after_contact_avg` | The same, per run |
+| `pfr_dropped_passes` | His passes that were dropped |
+| `pfr_dropped_pass_pct` | Share of his passes that were dropped |
+| `pfr_bad_throws` | Passes he threw badly |
+| `pfr_bad_throw_pct` | Share of his passes that were bad throws |
+| `pfr_times_blitzed` | Times he was blitzed |
+| `pfr_times_hurried` | Times he was hurried |
+| `pfr_times_hit` | Times he was hit |
+| `pfr_times_pressured` | Times he was pressured |
+| `pfr_times_pressured_pct` | Share of his dropbacks under pressure |
+| `ngs_separation` | Average yards to the nearest defender when the ball arrived |
+| `ngs_cushion` | Average yards the defender lined up off him |
+| `ngs_target_depth` | Average distance downfield of his targets |
+| `ngs_team_air_yards_pct` | Percent of his team's air yards |
+| `ngs_catch_pct` | Percent of targets caught |
+| `ngs_yac` | Average yards after the catch |
+| `ngs_expected_yac` | Average yards after the catch expected |
+| `ngs_yac_over_expected` | The difference between those two |
+| `ngs_rush_efficiency` | Yards he ran in total for each yard gained; lower means more direct |
+| `ngs_stacked_box_pct` | Percent of his runs against 8 or more defenders near the line |
+| `ngs_time_behind_line` | Average seconds before he crossed the line of scrimmage |
+| `ngs_expected_rush_yards` | Rushing yards an average back would have had |
+| `ngs_rush_yards_over_expected` | His rushing yards above that |
+| `ngs_rush_yards_over_expected_per_carry` | The same, per run |
+| `ngs_carries_over_expected_pct` | Share of runs that beat what was expected, where 0.40 is 40% |
+| `ngs_time_to_throw` | Average seconds from snap to throw |
+| `ngs_completed_air_yards` | Average distance downfield of his completions |
+| `ngs_intended_air_yards` | Average distance downfield of all his passes |
+| `ngs_air_yards_differential` | Completed minus intended air yards |
+| `ngs_tight_window_pct` | Percent of passes with a defender within a yard of the receiver |
+| `ngs_air_yards_to_sticks` | Average distance of his passes past the first-down marker; negative means short of it |
+| `ngs_passer_rating` | NFL passer rating |
+| `ngs_expected_completion_pct` | Completion percent expected for his throws |
+| `ngs_completion_pct_over_expected` | His completion percent above that |
+| `ftn_targets` | Targets FTN charted |
+| `ftn_catchable_targets` | Targets he could have caught |
+| `ftn_contested_targets` | Targets with a defender contesting the ball |
+| `ftn_drops` | Drops |
+| `ftn_created_catches` | Catches FTN credits to an exceptional play by the receiver |
+| `ftn_screen_targets` | Targets on screen passes |
+| `ftn_play_action_targets` | Targets after a fake handoff |
+| `ftn_motion_targets` | Targets on plays where someone moved before the snap |
+| `ftn_contested_catches` | Contested targets he caught |
+| `ftn_first_read_targets` | Targets when he was the quarterback's first read |
+| `ftn_carries` | Runs FTN charted, without scrambles or kneel-downs |
+| `ftn_motion_carries` | Runs on plays where someone moved before the snap |
+| `ftn_rpo_carries` | Runs on plays where the quarterback could run or pass (RPO) |
+| `ftn_no_huddle_carries` | Runs without a huddle |
+| `ftn_box_defenders_faced` | Defenders near the line, added up over his runs; divide by `ftn_carries` for the average |
+| `ftn_stacked_box_carries` | Runs against 8 or more defenders near the line |
+| `ftn_dropbacks` | Dropbacks FTN charted |
+| `ftn_catchable_passes` | Passes that could have been caught |
+| `ftn_dropped_passes` | His passes that were dropped |
+| `ftn_interception_worthy` | Passes that deserved to be intercepted |
+| `ftn_throwaways` | Passes thrown away on purpose |
+| `ftn_out_of_pocket` | Dropbacks where he left the pocket |
+| `ftn_play_action_dropbacks` | Dropbacks with a fake handoff |
+| `ftn_screen_dropbacks` | Screen passes |
+| `ftn_rpo_dropbacks` | Dropbacks on RPO plays |
+| `ftn_no_huddle_dropbacks` | Dropbacks without a huddle |
+| `ftn_sacks_his_fault` | Sacks FTN blames on him |
+| `ftn_first_read_passes` | Passes thrown to his first read |
+| `ftn_blitzed_dropbacks` | Dropbacks where the defense blitzed |
+| `qbr_total` | ESPN's quarterback rating, 0 to 100, where 50 is average |
+| `qbr_plays` | Plays ESPN counted |
+| `qbr_points_added` | Points he added compared with an average quarterback, by ESPN's count |
+| `exp_points` | Fantasy points an average player would have scored with the same chances, in this league's scoring |
+| `exp_receiving_points` | The receiving part of that |
+| `exp_rushing_points` | The rushing part |
+| `exp_passing_points` | The passing part |
+| `exp_receptions` | Catches expected |
+| `exp_receiving_yards` | Receiving yards expected |
+| `exp_receiving_tds` | Receiving touchdowns expected |
+| `exp_receiving_first_downs` | Receiving first downs expected |
+| `exp_rushing_yards` | Rushing yards expected |
+| `exp_rushing_tds` | Rushing touchdowns expected |
+| `exp_rushing_first_downs` | Rushing first downs expected |
+| `exp_completions` | Completions expected |
+| `exp_passing_yards` | Passing yards expected |
+| `exp_passing_tds` | Passing touchdowns expected |
+| `exp_interceptions` | Interceptions expected |
+
+**Good to know:**
+
+- **Blank and 0 are different here.** Blank means the source has nothing for that player and game. For the counts, 0 means there were none.
+- **Weekly Next Gen numbers have big gaps.** The NFL only publishes players with enough chances that week. That's 44% of games for WRs with a target, 29% for TEs, 44% for RBs with a run, and none of the receiving numbers for RBs. The season averages below fill some of that in.
+- **To get a rate, divide.** Drop rate is `ftn_drops` divided by `ftn_targets`. Fumble rate is `fumbles_total` divided by catches plus runs.
+
+### Next Gen season averages
+
+**Files:** `data/next_gen_season_<season>.csv`
+**Source:** NFL Next Gen Stats, through nflverse. **Script:** `scripts/advanced_stats.py`
+
+**One row is** one player's average for the season so far. Only players with enough chances are listed: 84 WRs, 36 TEs, 47 RBs and 41 QBs as of Dec 29, 2026. Columns for another role are blank, such as separation for a QB.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `player_id` | Sleeper's player number |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `position` | QB, RB, WR or TE |
+| `nfl_team` | NFL team Next Gen Stats lists for him |
+| `ngs_targets` | Targets this season |
+| `ngs_separation` | Average yards to the nearest defender when the ball arrived |
+| `ngs_cushion` | Average yards the defender lined up off him |
+| `ngs_target_depth` | Average distance downfield of his targets |
+| `ngs_team_air_yards_pct` | Percent of his team's air yards |
+| `ngs_catch_pct` | Percent of targets caught |
+| `ngs_yac` | Average yards after the catch |
+| `ngs_expected_yac` | Average yards after the catch expected |
+| `ngs_yac_over_expected` | The difference between those two |
+| `ngs_carries` | Runs this season |
+| `ngs_rush_efficiency` | Yards he ran in total for each yard gained; lower means more direct |
+| `ngs_stacked_box_pct` | Percent of his runs against 8 or more defenders near the line |
+| `ngs_time_behind_line` | Average seconds before he crossed the line of scrimmage |
+| `ngs_expected_rush_yards` | Rushing yards an average back would have had |
+| `ngs_rush_yards_over_expected` | His rushing yards above that |
+| `ngs_rush_yards_over_expected_per_carry` | The same, per run |
+| `ngs_carries_over_expected_pct` | Share of runs that beat what was expected, where 0.40 is 40% |
+| `ngs_attempts` | Passes thrown this season |
+| `ngs_time_to_throw` | Average seconds from snap to throw |
+| `ngs_completed_air_yards` | Average distance downfield of his completions |
+| `ngs_intended_air_yards` | Average distance downfield of all his passes |
+| `ngs_air_yards_differential` | Completed minus intended air yards |
+| `ngs_tight_window_pct` | Percent of passes with a defender within a yard of the receiver |
+| `ngs_air_yards_to_sticks` | Average distance of his passes past the first-down marker; negative means short of it |
+| `ngs_passer_rating` | NFL passer rating |
+| `ngs_expected_completion_pct` | Completion percent expected for his throws |
+| `ngs_completion_pct_over_expected` | His completion percent above that |
+
+**Good to know:** each run replaces this file, so it only shows the season so far, not how it looked after an earlier week.
+
 ## Printed, not saved
 
 The [League standings](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/actions/workflows/standings.yml) button runs `scripts/standings.py`, which prints the regular-season standings from Sleeper. It has no schedule and saves no table.
 
 ## Not in the data yet
 
-Receiver roles, seasons before 2026, advanced stats (such as drops and separation) and goal-line touches. Each one gets added here when it's built.
+Receiver roles, seasons before 2026 and goal-line touches. Each one gets added here when it's built.

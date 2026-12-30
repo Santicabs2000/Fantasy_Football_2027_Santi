@@ -219,8 +219,9 @@ The test results quoted below came from one-off analyses done while building. Th
 | V8 | A "stacked box" is 8 or more defenders near the line | The NFL's own Next Gen Stats uses 8 | Default |
 | V9 | Expected points use this league's scoring | So they compare directly with his real points | Default |
 | V10 | Next Gen season averages are saved beside the weekly numbers | Weekly separation is missing for over half of WR games | Default |
+| V11 | Pro Football Reference stats are saved here, in the public repository | It's the only free source we found for broken tackles and yards before or after contact. Its terms restrict using its data to build databases or tools, so this is a gray area Santi knows about. If it objects, take the `pfr_` columns out. | Santi |
 
-**Checked when built:** FTN's targets matched the box score for every player in every charted game. Average expected points came to 8.7 a game, against 8.6 actually scored. Drops were also compared with a second source, Pro Football Reference: 591 against 592 in the games both had.
+**Checked when built:** FTN's targets matched the box score for every player in every charted game. Average expected points came to 8.7 a game, against 8.6 actually scored. The two sources for drops, FTN and Pro Football Reference, counted 591 and 592 in the games both had. Yards before and after contact add up to total rushing yards.
 
 **Which ones say something about the player?** A stat that's similar from one year to the next is more likely skill or role, and one that jumps around is mostly luck. On this scale 1 is identical and 0 is no link, 2022 to 2026.
 
@@ -255,7 +256,6 @@ The test results quoted below came from one-off analyses done while building. Th
 - **First automatic run:** it was due Dec 30, 2026 at 3:30 AM Eastern, after this page was written. Saving files on the schedule hadn't been proven yet.
 - **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
 - **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
-- **Broken tackles and yards before or after contact:** left out until Santi decides. The only free source we found is Pro Football Reference, whose terms restrict using its data to build databases or tools. The snap counts we already use also come from there, through nflverse.
 - **Still to add:** receiver roles, earlier seasons and goal-line touches.
 
 ## Keeping these documents current

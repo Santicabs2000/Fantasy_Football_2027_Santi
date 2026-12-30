@@ -49,11 +49,12 @@ All of them are free and need no password.
 | [NOAA hourly records](https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly) | Rain, wind and temperature at airports (US government) | We've seen it run 2 to 3 days behind | `weather.py` |
 | [DynastyProcess](https://github.com/dynastyprocess/data) | [FantasyPros](https://www.fantasypros.com) expert consensus ranks, and links between ID systems | Fridays during the season | `expert_ranks.py` |
 | [NFL Next Gen Stats](https://nextgenstats.nfl.com) | Player tracking, such as separation, through nflverse | Every night during the season | `advanced_stats.py` |
+| [Pro Football Reference](https://www.pro-football-reference.com) | Broken tackles, yards before and after contact, drops, bad throws and pressure, through nflverse | Several times a day, once the site has a game. On Dec 29 ten Week 16 games were missing. | `advanced_stats.py` |
 | [FTN](https://ftnfantasy.com) | Hand-charted plays, such as drops, through nflverse | Several times a day, once FTN has charted a game. On Dec 29 only Monday's game was missing. | `advanced_stats.py` |
 | ESPN | Quarterback rating (QBR), through nflverse | Not listed on nflverse's schedule page | `advanced_stats.py` |
 | [ffopportunity](https://github.com/ffverse/ffopportunity) | What an average player would do with the same chances | It had every 2026 game on Dec 29 | `advanced_stats.py` |
 
-**Credit:** charting is FTN Data via nflverse, and expected stats are from ffopportunity by ffverse. Both are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and we changed them by adding plays up by player and rescoring points for this league. That license also covers the `ftn_` and `exp_` columns here.
+**Credit:** `pfr_` stats are from Pro Football Reference, through nflverse. Charting is FTN Data via nflverse, and expected stats are from ffopportunity by ffverse. FTN and ffopportunity data are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and we changed them by adding plays up by player and rescoring points for this league. That license also covers the `ftn_` and `exp_` columns here.
 
 nflverse is a volunteer project that publishes NFL data [on GitHub](https://github.com/nflverse/nflverse-data). Its update times above come from [its own schedule page](https://github.com/nflverse/nflreadr/blob/main/vignettes/articles/nflverse_data_schedule.Rmd), read on Dec 30, 2026.
 
@@ -307,11 +308,11 @@ These mean the same thing wherever they appear. Each table below still lists all
 ### Advanced stats
 
 **Files:** `data/advanced_stats_<season>.csv`
-**Source:** nflverse box scores and play-by-play, NFL Next Gen Stats, FTN, ESPN and ffopportunity. **Script:** `scripts/advanced_stats.py`
+**Source:** nflverse box scores and play-by-play, Pro Football Reference, NFL Next Gen Stats, FTN, ESPN and ffopportunity. **Script:** `scripts/advanced_stats.py`
 
-**One row is** one player in one game, with exactly the same rows as [player games](#player-games). This is a wide net: 112 stats to choose from later, and being here doesn't mean a stat is useful.
+**One row is** one player in one game, with exactly the same rows as [player games](#player-games). This is a wide net: 131 stats to choose from later, and being here doesn't mean a stat is useful.
 
-The start of a column's name says where it comes from: `ngs_` is the NFL's player tracking, `ftn_` is people charting every play, `qbr_` is ESPN and `exp_` is ffopportunity. The rest come from nflverse.
+The start of a column's name says where it comes from: `pfr_` is Pro Football Reference, `ngs_` is the NFL's player tracking, `ftn_` is people charting every play, `qbr_` is ESPN and `exp_` is ffopportunity. The rest come from nflverse.
 
 | Column | Meaning |
 |---|---|
@@ -365,6 +366,25 @@ The start of a column's name says where it comes from: `ngs_` is the NFL's playe
 | `scrambles` | Dropbacks he turned into a run |
 | `deep_attempts` | Passes thrown 20 or more yards downfield |
 | `hits_taken` | Dropbacks where he was hit or sacked |
+| `pfr_drops` | Drops, by Pro Football Reference's count |
+| `pfr_drop_pct` | Share of his targets he dropped, where 0.05 is 5% |
+| `pfr_receiving_broken_tackles` | Tackles he broke after a catch |
+| `pfr_interceptions_when_targeted` | Interceptions on passes thrown to him |
+| `pfr_rating_when_targeted` | The quarterback's passer rating on passes thrown to him |
+| `pfr_rushing_broken_tackles` | Tackles he broke on runs |
+| `pfr_yards_before_contact` | Rushing yards before a defender touched him |
+| `pfr_yards_before_contact_avg` | The same, per run |
+| `pfr_yards_after_contact` | Rushing yards after a defender touched him |
+| `pfr_yards_after_contact_avg` | The same, per run |
+| `pfr_dropped_passes` | His passes that were dropped |
+| `pfr_dropped_pass_pct` | Share of his passes that were dropped |
+| `pfr_bad_throws` | Passes he threw badly |
+| `pfr_bad_throw_pct` | Share of his passes that were bad throws |
+| `pfr_times_blitzed` | Times he was blitzed |
+| `pfr_times_hurried` | Times he was hurried |
+| `pfr_times_hit` | Times he was hit |
+| `pfr_times_pressured` | Times he was pressured |
+| `pfr_times_pressured_pct` | Share of his dropbacks under pressure |
 | `ngs_separation` | Average yards to the nearest defender when the ball arrived |
 | `ngs_cushion` | Average yards the defender lined up off him |
 | `ngs_target_depth` | Average distance downfield of his targets |
@@ -494,4 +514,4 @@ The [League standings](https://github.com/Santicabs2000/Fantasy_Football_2027_Sa
 
 ## Not in the data yet
 
-Receiver roles, seasons before 2026, goal-line touches, and broken tackles and yards after contact (see the [open question](build-guide.md#open-questions-and-known-gaps)). Each one gets added here when it's built.
+Receiver roles, seasons before 2026 and goal-line touches. Each one gets added here when it's built.

@@ -4,9 +4,8 @@ data/advanced_stats_2026.csv     one row per player per game, matching player_ga
 data/next_gen_season_2026.csv    one row per player, NFL tracking averages so far
 
 Column names start with where the number comes from:
-  ngs_  NFL Next Gen Stats (player tracking)
-  ftn_  FTN, people charting games
-  qbr_  ESPN
+  pfr_  Pro Football Reference      ngs_  NFL Next Gen Stats (player tracking)
+  ftn_  FTN, people charting games  qbr_  ESPN
   exp_  ffopportunity, what an average player would do with the same chances
 Columns without one of those come from nflverse's box scores and play-by-play.
 
@@ -78,6 +77,28 @@ FTN_COLUMNS = [
 ]
 STACKED_BOX = 8
 
+PFR = {  # file: {our column: their column}
+    "rec": {
+        "pfr_drops": "receiving_drop", "pfr_drop_pct": "receiving_drop_pct",
+        "pfr_receiving_broken_tackles": "receiving_broken_tackles",
+        "pfr_interceptions_when_targeted": "receiving_int",
+        "pfr_rating_when_targeted": "receiving_rat",
+    },
+    "rush": {
+        "pfr_rushing_broken_tackles": "rushing_broken_tackles",
+        "pfr_yards_before_contact": "rushing_yards_before_contact",
+        "pfr_yards_before_contact_avg": "rushing_yards_before_contact_avg",
+        "pfr_yards_after_contact": "rushing_yards_after_contact",
+        "pfr_yards_after_contact_avg": "rushing_yards_after_contact_avg",
+    },
+    "pass": {
+        "pfr_dropped_passes": "passing_drops", "pfr_dropped_pass_pct": "passing_drop_pct",
+        "pfr_bad_throws": "passing_bad_throws", "pfr_bad_throw_pct": "passing_bad_throw_pct",
+        "pfr_times_blitzed": "times_blitzed", "pfr_times_hurried": "times_hurried",
+        "pfr_times_hit": "times_hit", "pfr_times_pressured": "times_pressured",
+        "pfr_times_pressured_pct": "times_pressured_pct",
+    },
+}
 NEXT_GEN = {
     "receiving": {
         "ngs_separation": "avg_separation", "ngs_cushion": "avg_cushion",
@@ -141,7 +162,7 @@ def columns_of(groups):
 
 
 COLUMNS = [
-    *KEYS, *BOX_COUNTS, *BOX_RATES, *PLAY_COUNTS, *columns_of(NEXT_GEN),
+    *KEYS, *BOX_COUNTS, *BOX_RATES, *PLAY_COUNTS, *columns_of(PFR), *columns_of(NEXT_GEN),
     *FTN_COLUMNS, *ESPN, "exp_points", *EXPECTED_SCORING, *EXPECTED,
 ]
 SEASON_COLUMNS = [
@@ -255,6 +276,11 @@ def main():
     played = {game for game, _ in plays}
 
     extra = defaultdict(dict)  # everything that joins by game and player
+    gsis = {p["pfr_id"]: p["gsis_id"] for p in nflverse("players/players.csv") if p["pfr_id"]}
+    for kind, wanted in PFR.items():
+        for row in nflverse(f"pfr_advstats/advstats_week_{kind}_{season}.csv"):
+            if row["pfr_player_id"] in gsis:
+                extra[row["game_id"], gsis[row["pfr_player_id"]]].update(pick(row, wanted))
     for row in nflverse("espn_data/qbr_week_level.csv"):
         if row["season"] == season and row["season_type"] == "Regular":
             extra[row["nflverse_game_id"], row["gsis_id"]].update(pick(row, ESPN))
@@ -308,7 +334,7 @@ def main():
     print(f"Saved Next Gen season averages for {len(season_rows)} players.")
     everyone = {g["game_id"] for g in games}
     for source, column in (
-        ("FTN", "ftn_targets"), ("Next Gen Stats", "ngs_separation"),
+        ("FTN", "ftn_targets"), ("Pro Football Reference", "pfr_drops"), ("Next Gen Stats", "ngs_separation"),
         ("ESPN", "qbr_total"), ("Expected points", "exp_points"),
     ):
         missing = sorted(everyone - {r["game_id"] for r in rows if r.get(column, "") != ""})

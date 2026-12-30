@@ -237,7 +237,7 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 These are for later. Nothing is built, and none of them changes a back's score. They're Santi's ideas unless it says otherwise.
 
 - **Fill-in label:** mark a back whose lead back is out, with the lead back's expected return date. Return dates aren't in our data yet, so they need a source.
-- **Workload trend:** compare his workload in his last 2 healthy games with the 3 before. Show it when it's up 40% or more, or down 30% or more. Santi asked for 30% or 40%, because 25% flagged too many players. Claude suggested the split, because drops have tended to last longer than jumps.
+- **Workload trend:** compare his workload in his last 2 healthy games with the 3 before. Show it when it's up or down 40% or more. Santi picked 40%, because 25% flagged too many players.
 - **Rows with a call:** give them a different color.
 - **Players who are out:** mark them, or list them separately. Before Week 17, the saved ranking keeps backs who are out in their usual place.
 - **Moving a player by eye:** let Santi move a back up or down without changing his score, so the data stays clean.
@@ -257,7 +257,8 @@ These are for later. Nothing is built, and none of them changes a back's score. 
 | Count his share of carries inside the 5 as half of his ownership | Claude suggested it; replaced by F15 |
 | Team quality as a third part | Dropped by F20 |
 | A flag in the web app for backs scoring more or fewer touchdowns than expected | Dropped by Santi; the gap with the experts does that job |
-| A workload trend shown at 25% | Raised by Santi, because it flagged too many players |
+| A workload trend shown at 25% | Raised to 40% by Santi, because it flagged too many players |
+| A lower trend cutoff for drops than for jumps | Claude suggested it; Santi chose 40% both ways |
 | An adjustment only when the quarterback or line changes | Claude suggested it as a way to keep team environment; dropped by F20 |
 
 ## Keeping this document current

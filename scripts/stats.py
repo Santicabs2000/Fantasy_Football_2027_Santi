@@ -16,6 +16,7 @@ import csv
 import io
 import urllib.error
 import urllib.request
+from datetime import date
 
 from rosters import DATA, PLAYERS_FILE, POSITIONS, save_season
 from sleeper import LEAGUE_ID, fetch
@@ -53,7 +54,7 @@ COUNTS = [
 SHARES = ["target_share", "air_yards_share"]
 GAME_COLUMNS = [
     "season", "week", "game_id", "player_id", "gsis_id", "name", "position",
-    "nfl_team", "opponent", "offense_snaps", "offense_snap_pct",
+    "age", "nfl_team", "opponent", "offense_snaps", "offense_snap_pct",
     "league_points",
 ] + COUNTS + SHARES
 INJURY_COLUMNS = [
@@ -91,6 +92,14 @@ def tidy(value):
     return f"{value:.4f}".rstrip("0").rstrip(".")
 
 
+def age_on(day, birth_date):
+    """Return an age in years, such as 26.4. Blank if either date is missing."""
+    if not day or not birth_date:
+        return ""
+    days = (date.fromisoformat(day) - date.fromisoformat(birth_date)).days
+    return f"{days / 365.25:.1f}"
+
+
 class PlayerIds:
     """Links nflverse players to Sleeper players by ID, never by name."""
 
@@ -115,10 +124,11 @@ class PlayerIds:
         return any(p in POSITIONS for p in self.position(gsis_id).split("/"))
 
 
-def build_games(stats, snaps, players, ids, scoring):
+def build_games(stats, snaps, players, game_days, ids, scoring):
     """Combine box-score stats with snap counts, one row per player per game."""
     gsis_from_pfr = {p["pfr_id"]: p["gsis_id"] for p in players if p["pfr_id"]}
     names = {p["gsis_id"]: p["display_name"] for p in players}
+    birth_dates = {p["gsis_id"]: p["birth_date"] for p in players}
     games = {}
     for row in stats:
         games[row["player_id"], row["game_id"]] = {
@@ -161,6 +171,7 @@ def build_games(stats, snaps, players, ids, scoring):
                 "gsis_id": gsis_id,
                 "name": names.get(gsis_id) or line.get("player_display_name", ""),
                 "position": ids.position(gsis_id),
+                "age": age_on(game_days.get(game_id), birth_dates.get(gsis_id)),
                 "nfl_team": TEAM_CODES.get(game["team"], game["team"]),
                 "opponent": TEAM_CODES.get(game["opponent"], game["opponent"]),
                 # Blank means the snap count isn't published yet.
@@ -222,9 +233,10 @@ def main():
     snaps = regular_season(nflverse(f"snap_counts/snap_counts_{season}.csv"), "game_type")
     injuries = regular_season(nflverse(f"injuries/injuries_{season}.csv"), "game_type")
     players = nflverse("players/players.csv")
+    game_days = {g["game_id"]: g["gameday"] for g in nflverse("schedules/games.csv")}
 
     ids = PlayerIds(weekly_rosters)
-    games = build_games(stats, snaps, players, ids, league["scoring_settings"])
+    games = build_games(stats, snaps, players, game_days, ids, league["scoring_settings"])
     reports = build_injuries(injuries, ids)
     save_season(DATA / f"player_games_{season}.csv", GAME_COLUMNS, games)
     save_season(DATA / f"injury_reports_{season}.csv", INJURY_COLUMNS, reports)

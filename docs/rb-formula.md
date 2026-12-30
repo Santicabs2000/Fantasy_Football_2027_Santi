@@ -15,7 +15,7 @@ A back's **median weekly score for the rest of the season**, in this league's sc
 | Part | What it covers | Status |
 |---|---|---|
 | 1. Workload | How much the back is used | Settled |
-| 2. TD adjustor | His touchdown chances | Not started |
+| 2. TD adjustor | How many touchdowns we should expect from him | Settled |
 | 3. Team quality | Blocking and quarterback play around him | Not started |
 
 How much each part counts in the final score isn't decided.
@@ -78,6 +78,33 @@ This test also included backs in the top 48 over their last 5 games, so new star
 
 A case is one back in one season. A job he won tended to last, which supports the choice. A job he borrowed often didn't, so the last 5 games will rate some fill-ins too high.
 
+## Part 2: TD adjustor
+
+> **Expected TDs per game = team rushing TDs per game × his share of the carries + team passing TDs per game × his share of the targets**
+
+This is how many touchdowns a back *should* score, given how often his team scores and how much of the work is his. The touchdowns he has actually scored aren't an ingredient.
+
+**Example:** Detroit averaged 1.53 rushing and 1.67 passing TDs a game through Week 16 of 2026. Over his last 5 healthy games, Jahmyr Gibbs had 74% of the carries and 17% of the targets. That's 1.53 × 0.74 + 1.67 × 0.17 = about 1.4 expected TDs a game.
+
+**Where the numbers come from:** everything is in `data/player_games_<season>.csv`. Team totals add up `rushing_tds`, `receiving_tds`, `carries` and `targets` for all QBs, RBs, WRs and TEs on the team, so a quarterback's runs count.
+
+### Does it predict later touchdowns?
+
+Each number shows how well the order matched backs' TDs per game for the rest of the season:
+
+| | After Weeks 4, 7 and 10 | After Weeks 5, 7, 9, 11 and 13 |
+|---|---|---|
+| TDs he already scored, per game | 0.36 | 0.38 |
+| **Expected TDs** | **0.44** | **0.42** |
+| Expected TDs, using an average team's scoring | 0.42 | 0.38 |
+| Expected TDs, with goal-line share as half of his share of the carries | 0.44 | 0.44 |
+
+Expected TDs beat past TDs in 5 of the 7 seasons.
+
+### Does it improve the order of backs?
+
+A little, but it isn't proven. Counting each expected TD as its 6 points moved the ranking score from 0.572 for workload alone to 0.588, and it helped in 5 of 7 seasons. A gain that size could be chance. Adding past TDs instead did about as well: up to 0.584 here, and slightly better after Weeks 5 to 13 (0.579 against 0.570). So the case for expected TDs is that they predict touchdowns better and show who has been lucky, not that they clearly improve the order.
+
 ## Assumptions
 
 **Who** shows whose call it was:
@@ -92,7 +119,7 @@ A case is one back in one season. A job he won tended to last, which supports th
 | F2 | The formula has three parts: workload, TD adjustor and team quality | The earlier version counted some things twice, such as targets | Santi |
 | F3 | Talent stays out of the formula and is judged by eye | In a test of backups who took over for a starter, no talent measure clearly helped once volume was counted. That test didn't cover regular starters. | Santi |
 | F4 | Handcuffs get a separate ranking | There aren't many, so they can be looked at one by one | Santi |
-| F5 | All carries count, including those near the goal line | It's simpler, and leaving out goal-line carries didn't rank backs better. The overlap with the TD adjustor gets tested when that part is built. | Santi |
+| F5 | All carries count, including those near the goal line | It's simpler, and leaving out goal-line carries didn't rank backs better. The overlap with the TD adjustor was tested too: with it added, counting all carries or leaving out those inside the 5 or 10 gave almost the same ranking score. | Santi |
 | F6 | A target counts as 1.9 carries | See [why](#why-a-target-counts-19) | Agreed |
 | F7 | The weight stays the same every season | The best weight for a single season jumped between 1 and 4, which is mostly noise | Default |
 | F8 | Workload counts touches, not his share of the team's touches | The two ranked backs equally well, and touches are easier to follow | Default |
@@ -100,6 +127,13 @@ A case is one back in one season. A job he won tended to last, which supports th
 | F10 | Games without the team's usual quarterback count in full for now | Leaving them out didn't rank backs better on workload (0.561 against 0.562). Counting them less, which Santi prefers, hasn't been tested. | Default |
 | F11 | Workload uses his last 5 healthy games | It notices a new starter sooner. See [why](#why-the-last-5-healthy-games). | Santi |
 | F12 | A back with fewer than 5 healthy games uses the ones he has | Leaving him out would hide rookies and backs returning from injury. With so few games, his number is less reliable. | Default |
+| F13 | The TD part uses the touchdowns we'd expect, not the ones he has scored | Past TDs are partly luck. Two goal-line plunges can go to one back while the other gets most of the work. | Santi |
+| F14 | It's built from his workload, his team's scoring and his ownership of it | Each one tells us something different about his chances | Santi |
+| F15 | Ownership is his share of the team's carries and targets, anywhere on the field | Adding his share of goal-line carries made little difference, so the simpler version won | Agreed |
+| F16 | Rushing and passing TDs are handled separately | A back owns far more of his team's runs than its passes | Agreed |
+| F17 | His share comes from his last 5 healthy games | It matches workload (F11). A full-season share did about as well. | Default |
+| F18 | Team scoring uses the full season, for the team he plays for now | Touchdowns are rare. The team's last 5 games predicted later TDs worse (0.41 against 0.44). | Default |
+| F19 | Team scoring includes his own touchdowns | Taking them out made predictions worse. It does mean some of his past TDs still count. | Default |
 
 ## How we test
 
@@ -115,10 +149,19 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 
 ## Still open
 
-- How the TD adjustor and team quality work, and how much each part counts.
+- How team quality works.
+- How much each part counts. This waits until all three exist.
+- Whether team quality should leave out team scoring, since the TD adjustor already counts it. Claude suggested leaving it out.
 - What to do early in a season, before a back has 5 games: use only the new season, or reach back into the last one.
-- Whether to add a "filling in" label for a back whose lead back is out. It wouldn't change his score. This is an idea Santi hasn't approved.
 - Whether the formula misses something for regular starters. Points per game without touchdowns scored 0.59 over the full season, a little better than workload.
+
+## Ideas for the web app
+
+These are Santi's ideas for later. Nothing is built, and none of them changes a back's score.
+
+- **TD regression flag:** mark backs we expect to score more, or fewer, touchdowns than they have been. In past seasons, backs who had scored at least 0.25 TDs a game *more* than expected dropped from 1.05 to 0.60 (111 cases). Those at least 0.25 *below* rose from 0.27 to 0.49 (188 cases), though not all the way to the 0.68 we expected. A case is one back at one point in a season. The cutoff for the flag isn't decided.
+- **Fill-in label:** mark a back whose lead back is out, with the lead back's expected return date. Return dates aren't in our data yet, so they need a source.
+- **Workload trend:** show how his workload has moved over his last 3 games.
 
 ## Changed or dropped
 
@@ -130,6 +173,7 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 | A target counts as 2 carries, or 2.24 before that | Replaced by F6 |
 | Average over the full season | Replaced by F11 |
 | Half full season, half last 5 games | Claude suggested it; Santi chose F11 |
+| Count his share of carries inside the 5 as half of his ownership | Claude suggested it; replaced by F15 |
 
 ## Keeping this document current
 

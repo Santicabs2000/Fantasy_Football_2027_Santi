@@ -30,6 +30,7 @@ The daily run uses the first nine, in this order, because later ones read what e
 | `advanced_stats.py` | Saves every advanced stat we could get for free, and Next Gen season averages |
 | `receiver_roles.py` | Sorts each WR into slot, deep or outside |
 | `bailout_points.py` | Splits each player's points into touchdowns, 4th quarter and overtime |
+| `rb_ranking.py` | Ranks running backs, applies Santi's calls and suggests backs worth a look; not part of the daily run |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
 | `check_docs.py` | Checks that these two documents match the data and scripts |
@@ -70,6 +71,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [20](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/20) | Dec 30, 2026 | The RB formula document |
 | [21](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/21) | Dec 30, 2026 | The TD adjustor in the RB formula document |
 | [22](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/22) | Dec 30, 2026 | Team environment and coaching left out of the RB formula |
+| [23](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/23) | Dec 30, 2026 | The RB ranking, and Santi's calls on which games count |
 
 Dates are US Central time.
 
@@ -351,6 +353,12 @@ The gap between short and long touchdowns could be chance.
 
 - **Slot receivers were tagged more often in older seasons.** The NFL tagged a WR as slot in 29% of games in 2020 and 17% in 2026. The 25% cutoff was only checked on 2026.
 - **Before 2024, some left-hurt games may be wrong.** Without a note saying a player returned, one who came back but never touched the ball looks like he stayed out.
+
+### RB ranking
+
+The formula and its assumptions are in the [RB formula](rb-formula.md). Santi's calls live in `data/game_calls.csv`, which is typed in rather than downloaded, so no script changes it.
+
+**Checked when built:** without the call, the scores match the separate code used for testing, back by back.
 
 ## Changed or dropped
 

@@ -4,7 +4,7 @@ How the running back rankings work: each part, and every assumption behind it, w
 
 Its companions are the [data guide](data-guide.md), which explains the columns used here, and the [build guide](build-guide.md), which covers how the data was built.
 
-**Status on Dec 30, 2026:** both parts are settled. How much each one counts isn't. Nothing here is built into a script yet.
+**Status on Dec 30, 2026:** both parts are settled. How much each one counts isn't, so the ranking uses a provisional weight. `scripts/rb_ranking.py` builds the ranking and saves it in `data/rb_ranking_<season>.csv`.
 
 ## What it predicts
 
@@ -17,7 +17,9 @@ A back's **median weekly score for the rest of the season**, in this league's sc
 | 1. Workload | How much the back is used | Settled |
 | 2. TD adjustor | How many touchdowns we should expect from him | Settled |
 
-How much each part counts in the final score isn't decided.
+> **Score = workload + 10 × expected TDs per game**
+
+The 10 is **provisional**. Santi hasn't decided it.
 
 **Kept out on purpose:**
 
@@ -82,6 +84,31 @@ This test also included backs in the top 48 over their last 5 games, so new star
 | The lead back was mostly out | 49 | 8.6 | 19.3 | 14.7 |
 
 A case is one back in one season. A job he won tended to last, which supports the choice. A job he borrowed often didn't, so the last 5 games will rate some fill-ins too high.
+
+### When something big changes
+
+**This is Santi's decision.** Everyone uses the last 5 healthy games. When a back's role changes in a major way, Santi can call which of his games count instead, one back at a time.
+
+- Each call is one row in `data/game_calls.csv`: the back, the games that count, the reason and the date. It covers either every game from a week onward, or specific weeks.
+- Both parts of the formula use those games for his workload and his share of the team's work. Team scoring still uses the full season.
+- The ranking marks him with "yes" in `your_call`, and shows his score and rank without the call.
+- **A call ends by itself** once he has 5 healthy games since the change, because the normal rule has caught up by then. A call for specific weeks ends after 5 more healthy games. To end one sooner, delete its row.
+
+**Example:** Sean Tucker had 4 carries or fewer in Weeks 12 and 14, then became Tampa Bay's lead back in Week 15 while Bucky Irving and Kenny Gainwell were out. Counting only his games from Week 15 on takes his workload from 15.1 to 31.2.
+
+**The script suggests, Santi decides.** It lists backs in our top 50 or the experts' top 50 when:
+
+- his workload in his last 2 games is at least 8 above or below the 3 games before, or
+- a teammate with a real role is now out, and the back's workload without that teammate differs by 4 or more from his last 5 games.
+
+**A big jump isn't enough of a reason by itself.** This is what happened after changes of 8 or more, 2020 to 2026:
+
+| Change | Times | 3 games before | Last 2 | Last 5 | Rest of season |
+|---|---|---|---|---|---|
+| Up | 318 | 12.2 | 23.8 | 16.8 | 16.9 |
+| Down | 248 | 22.5 | 11.5 | 18.1 | 15.5 |
+
+After a jump, the last 5 games were the better guide. After a drop, the truth was in between. So a call needs a known cause, such as a new role, and it's riskiest when the back is only filling in.
 
 ## Part 2: TD adjustor
 
@@ -160,6 +187,10 @@ The likely reason is that a team's quality already shows up in the other two par
 | F19 | Team scoring includes his own touchdowns | Taking them out made predictions worse. It does mean some of his past TDs still count. | Default |
 | F20 | Team environment stays out of the score | It didn't rank backs better. See [what we tested](#why-team-environment-is-out). | Santi |
 | F21 | Coaching stays out of the score | Santi sees it as more relevant to the draft. In a test, how well a play-caller's teams ran the ball didn't follow him to a new team (169 moves since 1999). | Santi |
+| F22 | Santi can call which games count for one back after a major change | A new role or scheme can make the older games misleading. The normal rule stays for everyone else. | Santi |
+| F23 | A call ends after 5 healthy games since the change, or 5 more for a call on specific weeks | The last 5 games have caught up by then | Default |
+| F24 | The script suggests backs using the cutoffs [above](#when-something-big-changes) | They keep the list short. Other cutoffs would work too. | Default |
+| F25 | The ranking lists backs who are on an active roster and in the newest expert ranks, and leaves out injured reserve | A gap needs both ranks. Backs who are only out this week stay in, with their status shown. | Default |
 
 ## How we test
 
@@ -175,7 +206,8 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 
 ## Still open
 
-- How much each part counts.
+- How much each part counts. The ranking uses 10 per expected TD for now, because a TD is worth 6 points and an average carry 0.62.
+- Whether the ranking joins the daily run. For now it only updates when someone runs the script.
 - What to do early in a season, before a back has 5 games: use only the new season, or reach back into the last one.
 - Whether the formula misses something for regular starters. Points per game without touchdowns scored 0.59 over the full season, a little better than workload.
 
@@ -197,6 +229,7 @@ These are for later. Nothing is built, and none of them changes a back's score. 
 | Leave out carries from inside the 5-yard line | Replaced by F5 |
 | A target counts as 2 carries, or 2.24 before that | Replaced by F6 |
 | Average over the full season | Replaced by F11 |
+| The last 5 healthy games for every back, with no exceptions | F22 adds exceptions |
 | Half full season, half last 5 games | Claude suggested it; Santi chose F11 |
 | Count his share of carries inside the 5 as half of his ownership | Claude suggested it; replaced by F15 |
 | Team quality as a third part | Dropped by F20 |

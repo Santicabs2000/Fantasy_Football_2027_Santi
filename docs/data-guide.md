@@ -32,12 +32,14 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [Next Gen season averages](#next-gen-season-averages) | One player's season so far | Replaces the file | After games are played |
 | [Receiver roles](#receiver-roles) | One WR in one NFL game | Rebuilds the season from Week 1 | After games are played |
 | [Bailout points](#bailout-points) | One player in one NFL game | Rebuilds the season from Week 1 | After games are played |
+| [Game calls](#game-calls) | One of Santi's calls on which games count | Nothing; it's typed in | When Santi makes or ends a call |
+| [RB ranking](#rb-ranking) | One running back | Nothing; the script is run by hand | When someone runs it |
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
 
 ### Which seasons we have
 
-Current rosters, daily copies, the player list, weekly rosters and moves cover this league in 2026 only. The other tables have a file for **each season from 2020 to 2026**.
+Current rosters, daily copies, the player list, weekly rosters, moves, game calls and the RB ranking cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
 
 The daily run only updates the current season. 2020 to 2025 were loaded once, on Dec 29, 2026, and don't change. Some things are missing in those older files:
 
@@ -63,7 +65,7 @@ All of them are free and need no password.
 | nflverse player stats | Box-score stats | After each group of games during the season. NFL corrections are usually in by Thursday. | `stats.py`, `advanced_stats.py` |
 | nflverse snap counts | Plays each player was on the field for (originally from Pro Football Reference) | Several times a day during the season | `stats.py` |
 | nflverse injuries | The NFL's weekly injury reports | Daily during the season | `stats.py` |
-| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py` |
+| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py`, `rb_ranking.py` |
 | nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `stats.py`, `weather.py`, `expert_ranks.py` |
 | nflverse play-by-play | Notes such as "was injured during the play", who touched the ball, and how each play went | After each group of games during the season | `skip_games.py`, `advanced_stats.py`, `bailout_points.py` |
 | [NOAA hourly records](https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly) | Rain, wind and temperature at airports (US government) | We've seen it run 2 to 3 days behind | `weather.py` |
@@ -325,7 +327,7 @@ These mean the same thing wherever they appear. Each table below still lists all
 | `worst_rank` | The lowest any expert ranked him at his position |
 | `rank_spread` | How much the experts disagree (standard deviation); 0 means they all agree |
 
-**Good to know:** these are the experts' ranks, not ours. The exact gap between the two gets added when our rankings exist. Players out for the season are often missing.
+**Good to know:** these are the experts' ranks, not ours. The exact gap for running backs is in the [RB ranking](#rb-ranking). Players out for the season are often missing.
 
 ### Advanced stats
 
@@ -606,7 +608,60 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 
 **Good to know:** the columns overlap, so don't add them up. A touchdown in overtime counts in both `td_points` and `overtime_points`. The 4th quarter and overtime columns can be negative, because of interceptions and lost fumbles. No game is marked as a bailout here.
 
+### Game calls
+
+**Files:** `data/game_calls.csv`
+**Source:** Santi's decisions, typed in by hand. **Script:** none; `scripts/rb_ranking.py` reads it
+
+**One row is** one call on which of a back's games count, made for a compelling reason. It replaces his last 5 healthy games. See [the rule](rb-formula.md#when-something-big-changes).
+
+| Column | Meaning |
+|---|---|
+| `season` | Season the call is for |
+| `player_id` | Sleeper's player number |
+| `name` | Player name |
+| `from_week` | Count his games from this week onward |
+| `earlier_weeks` | Earlier weeks that count too, split by spaces, such as `5 6 7`; blank if none |
+| `while_out` | Sleeper's number for the teammate whose return ends the call; blank if it doesn't depend on one |
+| `kind` | `situation change` or `eyeball test` |
+| `reason` | Why the call was made; required |
+| `made_on` | Date of the call |
+
+### RB ranking
+
+**Files:** `data/rb_ranking_<season>.csv`
+**Source:** our own tables, plus nflverse weekly rosters for who is active. **Script:** `scripts/rb_ranking.py`
+
+**One row is** one running back, ranked for the rest of the season. The [RB formula](rb-formula.md) explains the score. The expert ranks are FantasyPros', through DynastyProcess.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `through_week` | The last week of games included |
+| `rank` | Our rank, where 1 is best |
+| `player_id` | Sleeper's player number |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `nfl_team` | The team he plays for now |
+| `injury_status` | Sleeper's status when the script ran; blank if none |
+| `healthy_games` | His healthy games this season; at least 3 unless Santi made a call on him, and under 5 means the score is less reliable |
+| `weeks_used` | The weeks that counted |
+| `workload` | Carries plus 1.9 times targets, per game |
+| `expected_tds` | Touchdowns we'd expect per game |
+| `score` | Workload plus 10 times expected touchdowns |
+| `expert_rank` | The experts' rank at running back |
+| `expert_date` | Date of those expert ranks |
+| `gap` | Expert rank minus ours; a plus means we're higher on him |
+| `your_call` | "yes" if one of Santi's calls is in force |
+| `call_kind` | The kind of reason, from the call; blank without one |
+| `call_reason` | Why, from the call; blank without one |
+| `score_without_call` | His score on his last 5 healthy games; blank without a call |
+| `rank_without_call` | His rank if no back had a call; blank without a call |
+
 ## Printed, not saved
+
+`scripts/rb_ranking.py` also prints the backs who may be worth a call.
+
 
 The [League standings](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/actions/workflows/standings.yml) button runs `scripts/standings.py`, which prints the regular-season standings from Sleeper. It has no schedule and saves no table.
 

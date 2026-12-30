@@ -225,7 +225,7 @@ These mean the same thing wherever they appear. Each table below still lists all
 | `name` | Player name |
 | `position` | QB, RB, WR or TE |
 | `nfl_team` | NFL team that week |
-| `roster_status` | Active, reserve list (injured reserve and similar) or practice squad |
+| `roster_status` | Active, reserve list or practice squad. The reserve list is mostly injured reserve, but also covers other time away, such as the NFL's exempt list. |
 | `practice_1` | First practice day: full, limited, none, not listed or no record |
 | `practice_2` | Second practice day, with the same answers |
 | `practice_3` | Last practice day, with the same answers |

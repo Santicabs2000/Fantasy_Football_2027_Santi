@@ -73,6 +73,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [22](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/22) | Dec 30, 2026 | Team environment and coaching left out of the RB formula |
 | [23](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/23) | Dec 30, 2026 | The RB ranking, and Santi's calls on which games count |
 | [24](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/24) | Dec 30, 2026 | The RB ranking in the daily run |
+| [25](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/25) | Dec 30, 2026 | Calls that use last season's games, and players who can't return left out |
 
 Dates are US Central time.
 

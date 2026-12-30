@@ -4,7 +4,7 @@ data/rb_ranking_2026.csv    one row per back
 
 Score = workload + 10 x expected touchdowns, per game. docs/rb-formula.md
 explains every part. A back needs 3 healthy games to be ranked, unless Santi
-made a call on him.
+made a call on him. Backs who can't return before the season ends are left out.
 
 Every back is judged on his last 5 healthy games, unless Santi made a call in
 data/game_calls.csv for a compelling reason. The script also prints backs who may
@@ -24,6 +24,7 @@ from sleeper import current_season
 from stats import nflverse
 
 GAMES = 5  # healthy games that count
+LAST_WEEK = 17  # the league's championship
 MIN_GAMES = 3  # healthy games needed to be ranked
 TARGET = 1.9  # carries that one target is worth
 TOUCHDOWN = 10  # carries that one expected touchdown is worth
@@ -77,7 +78,8 @@ def read_calls(season, statuses):
         if mate and mate not in statuses:
             raise SystemExit(f"{who}'s call waits on player {mate}, who isn't on the player list.")
         row["from_week"] = int(row["from_week"])
-        row["earlier"] = {int(week) for week in row["earlier_weeks"].split()}
+        row["earlier"] = {(season, int(week)) for week in row["earlier_weeks"].split()}
+        row["earlier"] |= {(str(int(season) - 1), int(week)) for week in row["last_season_weeks"].split()}
         # A teammate who was released or traded isn't coming back.
         row["over"] = (
             bool(mate) and row["player_id"] in statuses
@@ -92,7 +94,11 @@ def is_out(status):
     return status == "Out" or status in LONG_OUT
 
 
-def games_for(healthy, call):
+def when(game):
+    return game["season"], int(game["week"])
+
+
+def games_for(healthy, call, last_season=()):
     """The games that count, and whether the call is still in force."""
     usual = healthy[-GAMES:]
     if not call or call["over"]:
@@ -100,28 +106,30 @@ def games_for(healthy, call):
     since = [game for game in healthy if int(game["week"]) >= call["from_week"]]
     if len(since) >= GAMES:
         return usual, False
-    earlier = [game for game in healthy if int(game["week"]) in call["earlier"]]
-    chosen = sorted(earlier + since, key=lambda game: int(game["week"]))[-GAMES:]
+    earlier = [game for game in [*last_season, *healthy] if when(game) in call["earlier"]]
+    chosen = sorted(earlier + since, key=when)[-GAMES:]
     return (chosen, True) if chosen else (usual, False)
 
 
 class Teams:
     """What each team did, from every QB, RB, WR and TE."""
 
-    def __init__(self, games):
-        self.by_week = defaultdict(lambda: defaultdict(float))
+    def __init__(self, season, games):
+        self.season = season  # team scoring only looks at this one
+        self.by_game = defaultdict(lambda: defaultdict(float))
         self.weeks = defaultdict(set)
         for game in games:
-            team, week = game["nfl_team"], int(game["week"])
-            self.weeks[team].add(week)
+            team = game["nfl_team"]
+            if game["season"] == season:
+                self.weeks[team].add(when(game))
             for column in ("carries", "targets", "rushing_tds", "receiving_tds"):
-                self.by_week[team, week][column] += number(game[column])
+                self.by_game[team, when(game)][column] += number(game[column])
 
     def per_game(self, team, column):
-        return average(self.by_week[team, week][column] for week in self.weeks[team])
+        return average(self.by_game[team, week][column] for week in self.weeks[team])
 
     def share(self, games, column):
-        whole = sum(self.by_week[game["nfl_team"], int(game["week"])][column] for game in games)
+        whole = sum(self.by_game[game["nfl_team"], when(game)][column] for game in games)
         return sum(number(game[column]) for game in games) / whole if whole else 0
 
 
@@ -164,15 +172,26 @@ def worth_a_look(backs, teams):
     return notes
 
 
-def main():
-    season = current_season()
-    games = read(f"player_games_{season}.csv")
-    latest = max(int(game["week"]) for game in games)
+def healthy_games(season, games):
+    """Each running back's healthy games in one season, oldest first."""
     skipped = {
         (row["week"], row["gsis_id"]) for row in read(f"skip_games_{season}.csv")
         if row["remove"] == "yes"
     }
-    teams = Teams(games)
+    backs = defaultdict(list)
+    for game in sorted(games, key=when):
+        if game["position"] == "RB" and game["player_id"] and (game["week"], game["gsis_id"]) not in skipped:
+            backs[game["player_id"]].append(game)
+    return backs
+
+
+def main():
+    season = current_season()
+    before = str(int(season) - 1)
+    games, old_games = read(f"player_games_{season}.csv"), read(f"player_games_{before}.csv")
+    latest = max(int(game["week"]) for game in games)
+    by_back, last_season = healthy_games(season, games), healthy_games(before, old_games)
+    teams = Teams(season, games + old_games)
     statuses = {row["player_id"]: row for row in read("players.csv")}
     calls = read_calls(season, statuses)
     ranks = [row for row in read(f"expert_ranks_{season}.csv") if row["position"] == "RB"]
@@ -184,14 +203,8 @@ def main():
     active = {row["gsis_id"] for row in rosters
               if int(row["week"]) == last and row["status"] in ("ACT", "INA")}
 
-    by_back = defaultdict(list)
-    for game in games:
-        if game["position"] == "RB" and game["player_id"] and (game["week"], game["gsis_id"]) not in skipped:
-            by_back[game["player_id"]].append(game)
-
     everyone = []
     for player_id, healthy in by_back.items():
-        healthy.sort(key=lambda game: int(game["week"]))
         now = statuses.get(player_id)
         if not now or not now["nfl_team"]:
             continue
@@ -199,12 +212,16 @@ def main():
             "player_id": player_id, "gsis_id": healthy[-1]["gsis_id"], "name": now["name"],
             "team": now["nfl_team"], "status": now["injury_status"], "healthy": healthy,
         })
-    backs, too_few = [], []
+    backs, too_few, done = [], [], []
     for back in everyone:
         if back["status"] in LONG_OUT or back["gsis_id"] not in active or back["player_id"] not in experts:
             continue
+        # Once only the championship week is left, "Out" means out for the season.
+        if back["status"] == "Out" and latest + 1 >= LAST_WEEK:
+            done.append(back["name"])
+            continue
         call = calls.get(back["player_id"])
-        used, back["called"] = games_for(back["healthy"], call)
+        used, back["called"] = games_for(back["healthy"], call, last_season[back["player_id"]])
         if len(back["healthy"]) < MIN_GAMES and not back["called"]:
             too_few.append(back["name"])
             continue
@@ -232,7 +249,10 @@ def main():
             "player_id": back["player_id"], "gsis_id": back["gsis_id"], "name": back["name"],
             "nfl_team": back["team"], "injury_status": back["status"],
             "healthy_games": len(back["healthy"]),
-            "weeks_used": " ".join(game["week"] for game in back["used"]),
+            "weeks_used": " ".join(
+                game["week"] if game["season"] == season else f"{game['season']}-{game['week']}"
+                for game in back["used"]
+            ),
             "workload": f"{back['workload']:.1f}", "expected_tds": f"{back['tds']:.2f}",
             "score": f"{back['score']:.1f}", "expert_rank": expert, "expert_date": newest,
             "gap": expert - rank, "your_call": "yes" if back["called"] else "",
@@ -247,6 +267,8 @@ def main():
         if back["called"]:
             print(f"- Your call on {back['name']}: {back['plain']:.1f} (rank {back['plain_rank']}) "
                   f"becomes {back['score']:.1f} (rank {back['rank']}).")
+    if done:
+        print(f"- Left out because they can't return this season: {', '.join(sorted(done))}.")
     if too_few:
         print(f"- Left out with fewer than {MIN_GAMES} healthy games: {', '.join(sorted(too_few))}.")
     in_force = {back["player_id"] for back in backs if back["called"]}

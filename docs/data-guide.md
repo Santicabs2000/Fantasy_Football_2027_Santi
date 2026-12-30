@@ -23,6 +23,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [Player list](#player-list) | One NFL player | Replaces the file | Every day |
 | [Player games](#player-games) | One player in one NFL game | Rebuilds the season from Week 1 | After games are played, and when a stat is corrected |
 | [Injury reports](#injury-reports) | One player on one week's injury report | Rebuilds the season from Week 1 | During game weeks |
+| [Practice reports](#practice-reports) | One player in one week, with his three practice days | Rebuilds the season from Week 1 | Thursday to Sunday mornings during the season |
 | [Weekly rosters](#weekly-rosters) | One player on one fantasy team in one week | Rebuilds the season from Week 1 | Once a week, after Sleeper finishes scoring it |
 | [Moves](#moves) | One player changing hands | Rebuilds the season from Week 1 | The morning after an add, drop or trade goes through |
 | [Game weather](#game-weather) | One finished NFL game | Adds games it doesn't have yet | A few days after each game |
@@ -40,7 +41,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 
 ### Which seasons we have
 
-Current rosters, daily copies, the player list, weekly rosters, moves, game calls, the RB ranking and the RB handcuffs cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
+Current rosters, daily copies, the player list, weekly rosters, moves, practice reports, game calls, the RB ranking and the RB handcuffs cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
 
 The daily run only updates the current season. 2020 to 2025 were loaded once, on Dec 29, 2026, and don't change. Some things are missing in those older files:
 
@@ -66,9 +67,10 @@ All of them are free and need no password.
 | nflverse player stats | Box-score stats | After each group of games during the season. NFL corrections are usually in by Thursday. | `stats.py`, `advanced_stats.py` |
 | nflverse snap counts | Plays each player was on the field for (originally from Pro Football Reference) | Several times a day during the season | `stats.py` |
 | nflverse injuries | The NFL's weekly injury reports | Daily during the season | `stats.py` |
-| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py`, `rb_ranking.py`, `rb_handcuffs.py` |
-| nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `stats.py`, `weather.py`, `expert_ranks.py` |
+| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py`, `rb_ranking.py`, `rb_handcuffs.py`, `practice_reports.py` |
+| nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `stats.py`, `weather.py`, `expert_ranks.py`, `practice_reports.py` |
 | nflverse play-by-play | Notes such as "was injured during the play", who touched the ball, and how each play went | After each group of games during the season | `skip_games.py`, `advanced_stats.py`, `bailout_points.py`, `rb_handcuffs.py` |
+| [practice-report-archive](https://github.com/russellkt/practice-report-archive) | Who practiced on each day, copied from the NFL's injury page | Evenings, Wednesday to Saturday, during the season. Some days are missing. | `practice_reports.py` |
 | [NOAA hourly records](https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly) | Rain, wind and temperature at airports (US government) | We've seen it run 2 to 3 days behind | `weather.py` |
 | [DynastyProcess](https://github.com/dynastyprocess/data) | [FantasyPros](https://www.fantasypros.com) expert consensus ranks, and links between ID systems | Fridays during the season | `expert_ranks.py` |
 | [NFL Next Gen Stats](https://nextgenstats.nfl.com) | Player tracking, such as separation, through nflverse | Every night during the season | `advanced_stats.py` |
@@ -205,6 +207,37 @@ These mean the same thing wherever they appear. Each table below still lists all
 | `practice` | How much he practiced: full, limited or not at all; blank if the report doesn't say |
 
 **Good to know:** this is the NFL's weekly report. The `injury_status` in the roster tables is Sleeper's own status for that day, so the two can differ.
+
+### Practice reports
+
+**Files:** `data/practice_reports_<season>.csv`
+**Source:** [practice-report-archive](https://github.com/russellkt/practice-report-archive) by russellkt, shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), which copies the NFL's injury page. We rearranged it by player and week. Rosters and game dates are from nflverse. **Script:** `scripts/practice_reports.py`
+
+**One row is** one QB, RB, WR or TE on an NFL roster for one week his team played. Bye weeks have no row.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `week` | NFL week |
+| `game_date` | The day of his team's game |
+| `player_id` | Sleeper's player number; blank for a few little-used players |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `position` | QB, RB, WR or TE |
+| `nfl_team` | NFL team that week |
+| `roster_status` | Active, reserve list (injured reserve and similar) or practice squad |
+| `practice_1` | First practice day: full, limited, none, not listed or no record |
+| `practice_2` | Second practice day, with the same answers |
+| `practice_3` | Last practice day, with the same answers |
+
+**What the answers mean:**
+
+- **Full, limited, none:** what his team reported that day.
+- **Not listed:** his team sent in a report and he wasn't on it. That usually means healthy, but not for players on the reserve list, who are left off it.
+- **No record:** the archive has no copy of his team's report for that day, so we don't know.
+- **Blank:** that practice hasn't happened yet, or its report hasn't arrived.
+
+**Good to know:** the first two days before a Thursday game always say no record, because the archive doesn't cover Mondays and Tuesdays. The three days are explained in P20.
 
 ### Weekly rosters
 

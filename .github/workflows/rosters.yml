@@ -20,6 +20,7 @@ on:
       - scripts/bailout_points.py
       - scripts/rb_ranking.py
       - scripts/rb_handcuffs.py
+      - scripts/practice_reports.py
       - data/game_calls.csv
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
@@ -101,6 +102,14 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/rb_handcuffs.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Comes from one person's archive, so it goes last and gets five minutes at
+      # most. If the archive is gone, only this step fails.
+      - name: Save the practice reports
+        if: ${{ !cancelled() }}
+        timeout-minutes: 5
+        shell: bash
+        run: python3 scripts/practice_reports.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Saves whatever worked. Pull request checks skip this step, so they
       # never change any files.

@@ -14,6 +14,7 @@ on:
       - scripts/history.py
       - scripts/weather.py
       - scripts/skip_games.py
+      - scripts/expert_ranks.py
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
 
@@ -57,6 +58,12 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/skip_games.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # The experts update on Fridays, so most days this changes nothing.
+      - name: Save the expert ranks
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/expert_ranks.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Saves whatever worked. Pull request checks skip this step, so they
       # never change any files.

@@ -21,4 +21,4 @@ The check only compares names. It can't tell whether an explanation or a cutoff 
 
 ## This repository is public
 
-Never add private project notes, trade plans, comments about leaguemates, or data whose terms forbid sharing.
+Never add private project notes, trade plans, comments about leaguemates, or data whose terms forbid sharing. The one exception is the FantasyPros expert ranks: Santi was told their terms are a gray area and chose to keep them here (E1 in the build guide). Always credit FantasyPros and DynastyProcess beside them.

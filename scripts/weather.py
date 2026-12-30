@@ -2,9 +2,9 @@
 
 data/game_weather_2026.csv    one row per finished game
 
-The rule Santi chose: a game is thrown out of the rankings only if at least
-1 mm of rain or melted snow fell in each of its first three hours. A short
-downpour, wind and cold don't count.
+Steady rain means at least 1 mm of rain or melted snow fell in each of the first
+three hours. A short downpour, wind and cold don't count. scripts/skip_games.py
+decides which players' games to skip because of it.
 
 Readings come from NOAA, the US government's weather records, at the airport
 near each stadium. Schedules come from nflverse. Games indoors can't be rained

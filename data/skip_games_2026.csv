@@ -106,9 +106,31 @@ season,week,game_id,player_id,gsis_id,name,position,nfl_team,reason,offense_snap
 2026,5,2026_05_BUF_LA,13315,00-0041415,Dean Connors,RB,LAR,no offensive snaps,0,,0.00,,,yes
 2026,5,2026_05_CHI_GB,11299,00-0038440,Zavier Scott,RB,CHI,no offensive snaps,0,,0.00,,,yes
 2026,5,2026_05_CIN_MIA,12543,00-0040208,Tahj Brooks,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_CLE_NYJ,2471,00-0031595,Michael Burton,RB,CLE,steady rain,0.01,0.15,0.00,0.00,,no
+2026,5,2026_05_CLE_NYJ,4017,00-0033537,Deshaun Watson,QB,CLE,steady rain,1,1.00,12.20,17.40,,yes
+2026,5,2026_05_CLE_NYJ,6783,00-0036407,Jerry Jeudy,WR,CLE,steady rain,0.81,0.60,4.90,5.15,,yes
+2026,5,2026_05_CLE_NYJ,11201,00-0038710,Blake Whiteheart,TE,CLE,steady rain,0.19,0.39,0.00,0.00,,no
+2026,5,2026_05_CLE_NYJ,11439,00-0038794,Jaleel McLaughlin,RB,CLE,steady rain,0.21,0.04,0.00,0.15,,yes
+2026,5,2026_05_CLE_NYJ,11617,00-0039920,Malachi Corley,WR,CLE,steady rain,0.24,0.15,0.00,0.00,,no
+2026,5,2026_05_CLE_NYJ,12472,00-0040466,Raheim Sanders,RB,CLE,steady rain,0.29,0.34,2.30,4.60,,yes
+2026,5,2026_05_CLE_NYJ,12506,00-0040663,Harold Fannin Jr.,TE,CLE,steady rain,0.93,0.85,1.40,11.95,,yes
+2026,5,2026_05_CLE_NYJ,12503,00-0040782,Isaiah Bond,WR,CLE,steady rain,0.72,0.11,10.40,0.00,,no
+2026,5,2026_05_CLE_NYJ,12512,00-0040784,Quinshon Judkins,RB,CLE,steady rain,0.53,0.51,8.00,9.80,,yes
+2026,5,2026_05_CLE_NYJ,13346,00-0041037,Denzel Boston,WR,CLE,steady rain,0.91,0.88,13.60,8.10,,no
 2026,5,2026_05_CLE_NYJ,13298,00-0041547,KC Concepcion,WR,CLE,left hurt,0.16,0.81,1.50,9.75,"hurt in the play-by-play, didn't return",yes
+2026,5,2026_05_CLE_NYJ,1373,00-0030565,Geno Smith,QB,NYJ,steady rain,1,1.00,9.98,13.39,,yes
+2026,5,2026_05_CLE_NYJ,4351,00-0033375,Tim Patrick,WR,NYJ,steady rain,0.93,0.30,4.60,0.75,,no
+2026,5,2026_05_CLE_NYJ,6323,00-0034959,Andrew Beck,RB,NYJ,steady rain,0.04,0.06,0.00,0.00,,no
 2026,5,2026_05_CLE_NYJ,7720,00-0036842,Kene Nwangwu,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2026,5,2026_05_CLE_NYJ,8146,00-0037740,Garrett Wilson,WR,NYJ,steady rain,0.93,0.88,23.40,13.90,,no
+2026,5,2026_05_CLE_NYJ,8219,00-0037755,Jelani Woods,TE,NYJ,steady rain,0.36,0.26,0.00,0.45,,yes
+2026,5,2026_05_CLE_NYJ,8145,00-0037805,Jeremy Ruckert,TE,NYJ,steady rain,0.33,0.36,0.00,0.00,,no
+2026,5,2026_05_CLE_NYJ,11608,00-0039451,Isaiah Williams,WR,NYJ,steady rain,0.61,0.41,2.90,1.70,,no
+2026,5,2026_05_CLE_NYJ,11576,00-0039794,Braelon Allen,RB,NYJ,steady rain,0.86,0.57,18.60,8.60,,no
+2026,5,2026_05_CLE_NYJ,11571,00-0039798,Isaiah Davis,RB,NYJ,steady rain,0.14,0.13,2.70,1.50,,no
+2026,5,2026_05_CLE_NYJ,12498,00-0040736,Mason Taylor,TE,NYJ,steady rain,0.59,0.66,5.40,5.45,,yes
 2026,5,2026_05_CLE_NYJ,13330,00-0041032,Kenyon Sadiq,TE,NYJ,left hurt,0.19,0.53,0.30,4.05,new on the next injury report,yes
+2026,5,2026_05_CLE_NYJ,13825,00-0041267,Malik McClain,WR,NYJ,steady rain,0.03,0.04,0.00,0.00,,no
 2026,5,2026_05_DET_ARI,6847,00-0036331,Devin Duvernay,WR,ARI,no offensive snaps,0,,0.00,,,yes
 2026,5,2026_05_DET_ARI,6588,00-0035544,Tom Kennedy,WR,DET,no offensive snaps,0,,0.00,,,yes
 2026,5,2026_05_DET_ARI,11237,00-0038896,Jacob Saylors,RB,DET,no offensive snaps,0,,0.00,,,yes
@@ -166,8 +188,31 @@ season,week,game_id,player_id,gsis_id,name,position,nfl_team,reason,offense_snap
 2026,8,2026_08_ARI_DAL,7597,00-0036510,Kenny Yeboah,TE,ARI,no offensive snaps,0,,0.00,,,yes
 2026,8,2026_08_ARI_DAL,13287,00-0041027,Jeremiyah Love,RB,ARI,left hurt,0.19,0.46,2.30,10.25,"hurt in the play-by-play, didn't return",yes
 2026,8,2026_08_ARI_DAL,8110,00-0038041,Jake Ferguson,TE,DAL,left hurt,0.05,0.65,0.00,4.50,new on the next injury report,yes
+2026,8,2026_08_ATL_TB,3202,00-0032392,Austin Hooper,TE,ATL,steady rain,0.13,0.17,1.90,1.60,,no
+2026,8,2026_08_ATL_TB,6271,00-0035208,Olamide Zaccheaus,WR,ATL,steady rain,0.47,0.34,1.40,0.65,,no
+2026,8,2026_08_ATL_TB,7075,00-0036429,Charlie Woerner,TE,ATL,steady rain,0.55,0.55,0.00,0.00,,no
+2026,8,2026_08_ATL_TB,7521,00-0036463,Chris Blair,WR,ATL,steady rain,0.17,0.26,0.00,0.00,,no
+2026,8,2026_08_ATL_TB,7608,00-0036906,Khalil Herbert,RB,ATL,steady rain,0.19,0.18,2.50,3.05,,yes
+2026,8,2026_08_ATL_TB,7553,00-0036970,Kyle Pitts,TE,ATL,steady rain,0.55,0.68,2.60,6.90,,yes
+2026,8,2026_08_ATL_TB,8112,00-0037238,Drake London,WR,ATL,steady rain,0.96,0.89,1.80,16.80,,yes
+2026,8,2026_08_ATL_TB,8523,00-0037317,Nick Muse,TE,ATL,steady rain,0.19,0.14,0.00,0.00,,no
+2026,8,2026_08_ATL_TB,8119,00-0037741,Jahan Dotson,WR,ATL,steady rain,0.72,0.73,11.50,5.50,,no
+2026,8,2026_08_ATL_TB,9509,00-0038542,Bijan Robinson,RB,ATL,steady rain,0.81,0.77,7.60,17.20,,yes
+2026,8,2026_08_ATL_TB,11559,00-0039917,Michael Penix Jr.,QB,ATL,steady rain,1,1.00,2.10,14.40,,yes
+2026,8,2026_08_ATL_TB,13320,00-0041044,Zachariah Branch,WR,ATL,steady rain,0.09,0.34,0.00,3.40,,yes
+2026,8,2026_08_ATL_TB,4037,00-0033921,Chris Godwin Jr.,WR,TB,steady rain,0.82,0.86,0.00,7.00,,yes
+2026,8,2026_08_ATL_TB,4892,00-0034855,Baker Mayfield,QB,TB,steady rain,1,1.00,1.40,13.18,,yes
+2026,8,2026_08_ATL_TB,6154,00-0035359,David Sills,WR,TB,steady rain,0.37,0.17,0.00,0.00,,no
+2026,8,2026_08_ATL_TB,7567,00-0036919,Kenny Gainwell,RB,TB,steady rain,0.5,0.37,14.00,6.05,,no
 2026,8,2026_08_ATL_TB,8484,00-0037311,Ko Kieft,TE,TB,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_ATL_TB,8111,00-0038129,Cade Otton,TE,TB,steady rain,0.95,0.94,0.00,6.05,,yes
 2026,8,2026_08_ATL_TB,9506,00-0038951,Sean Tucker,RB,TB,no offensive snaps,0,,0.00,,,yes
+2026,8,2026_08_ATL_TB,10227,00-0039050,Payne Durham,TE,TB,steady rain,0.7,0.27,0.00,0.00,,no
+2026,8,2026_08_ATL_TB,11584,00-0039361,Bucky Irving,RB,TB,steady rain,0.5,0.69,21.00,19.65,,no
+2026,8,2026_08_ATL_TB,11994,00-0039589,Kameron Johnson,WR,TB,steady rain,0.02,0.03,0.00,0.00,,no
+2026,8,2026_08_ATL_TB,12485,00-0040237,Tez Johnson,WR,TB,steady rain,0.42,0.32,0.00,3.00,,yes
+2026,8,2026_08_ATL_TB,13317,00-0041048,Ted Hurst III,WR,TB,steady rain,0.42,0.65,0.00,6.15,,yes
+2026,8,2026_08_ATL_TB,13308,00-0041094,Bauer Sharp,TE,TB,steady rain,0.32,0.12,0.00,0.00,,no
 2026,8,2026_08_BAL_BUF,4881,00-0034796,Lamar Jackson,QB,BAL,left hurt,0.02,1.00,0.00,19.66,"hurt in the play-by-play, didn't return",yes
 2026,8,2026_08_CAR_GB,4274,00-0033589,David Moore,WR,CAR,no offensive snaps,0,,0.00,,,yes
 2026,8,2026_08_CAR_GB,12939,00-0040394,Anthony Tyus III,RB,CAR,no offensive snaps,0,,0.00,,,yes
@@ -253,7 +298,32 @@ season,week,game_id,player_id,gsis_id,name,position,nfl_team,reason,offense_snap
 2026,12,2026_12_GB_LA,8167,00-0038124,Christian Watson,WR,GB,left hurt,0.57,0.81,16.50,17.05,"hurt in the play-by-play, didn't return",yes
 2026,12,2026_12_GB_LA,8195,00-0037557,Ronnie Rivers,RB,LAR,no offensive snaps,0,,0.00,,,yes
 2026,12,2026_12_GB_LA,10214,00-0039074,Davis Allen,TE,LAR,left hurt,0.21,0.51,3.40,2.55,on injured reserve the next week,no
+2026,12,2026_12_KC_BUF,4983,00-0034827,DJ Moore,WR,BUF,steady rain,0.7,0.65,3.50,15.30,,yes
+2026,12,2026_12_KC_BUF,4984,00-0034857,Josh Allen,QB,BUF,steady rain,1,1.00,5.54,24.74,,yes
+2026,12,2026_12_KC_BUF,5970,00-0035500,Greg Dortch,WR,BUF,steady rain,0.12,0.06,0.00,0.00,,no
+2026,12,2026_12_KC_BUF,6039,00-0035537,Ty Johnson,RB,BUF,steady rain,0.28,0.26,3.20,5.00,,yes
+2026,12,2026_12_KC_BUF,5906,00-0035689,Dawson Knox,TE,BUF,steady rain,0.71,0.68,0.00,1.70,,yes
+2026,12,2026_12_KC_BUF,8138,00-0037248,James Cook,RB,BUF,steady rain,0.62,0.63,19.50,17.65,,no
+2026,12,2026_12_KC_BUF,8134,00-0037261,Khalil Shakir,WR,BUF,steady rain,0.64,0.67,6.30,12.30,,yes
+2026,12,2026_12_KC_BUF,11377,00-0038679,Tyrell Shavers,WR,BUF,steady rain,0.39,0.28,0.00,0.00,,no
+2026,12,2026_12_KC_BUF,10236,00-0038933,Dalton Kincaid,TE,BUF,steady rain,0.38,0.61,3.30,7.80,,yes
+2026,12,2026_12_KC_BUF,11575,00-0039875,Ray Davis,RB,BUF,steady rain,0.1,0.10,0.60,0.45,,no
+2026,12,2026_12_KC_BUF,11637,00-0039901,Keon Coleman,WR,BUF,steady rain,0.49,0.74,0.00,4.70,,yes
+2026,12,2026_12_KC_BUF,12658,00-0040194,Jackson Hawes,TE,BUF,steady rain,0.43,0.39,0.00,0.00,,no
+2026,12,2026_12_KC_BUF,12765,00-0040363,Keleki Latu,TE,BUF,steady rain,0.1,0.08,0.00,0.00,,no
+2026,12,2026_12_KC_BUF,1466,00-0030506,Travis Kelce,TE,KC,steady rain,0.79,0.80,11.10,11.45,,yes
+2026,12,2026_12_KC_BUF,4046,00-0033873,Patrick Mahomes,QB,KC,steady rain,1,1.00,7.16,16.71,,yes
+2026,12,2026_12_KC_BUF,7828,00-0036637,Noah Gray,TE,KC,steady rain,0.58,0.61,5.30,3.90,,no
+2026,12,2026_12_KC_BUF,9500,00-0038997,Josh Downs,WR,KC,steady rain,0.3,0.75,2.30,7.70,,yes
+2026,12,2026_12_KC_BUF,10229,00-0039067,Rashee Rice,WR,KC,steady rain,0.72,0.70,3.90,10.60,,yes
+2026,12,2026_12_KC_BUF,11624,00-0039894,Xavier Worthy,WR,KC,steady rain,0.79,0.76,0.00,4.55,,yes
+2026,12,2026_12_KC_BUF,12817,00-0040081,Jake Briningstool,TE,KC,steady rain,0.13,0.17,0.00,0.00,,no
+2026,12,2026_12_KC_BUF,12863,00-0040298,Andrew Armstrong,WR,KC,steady rain,0.09,0.27,0.00,0.00,,no
 2026,12,2026_12_KC_BUF,12897,00-0040547,Nate Carter,RB,KC,no offensive snaps,0,,0.00,,,yes
+2026,12,2026_12_KC_BUF,12505,00-0040646,Jalen Royals,WR,KC,steady rain,0.09,0.32,1.50,1.40,,no
+2026,12,2026_12_KC_BUF,13413,00-0040890,Cyrus Allen,WR,KC,steady rain,0.43,0.29,2.90,2.90,,no
+2026,12,2026_12_KC_BUF,13419,00-0040959,Jaydn Ott,RB,KC,steady rain,0.04,0.12,0.00,1.55,,yes
+2026,12,2026_12_KC_BUF,13337,00-0041013,Emmett Johnson,RB,KC,steady rain,0.96,0.29,19.60,5.40,,no
 2026,12,2026_12_LV_CLE,12472,00-0040466,Raheim Sanders,RB,CLE,no offensive snaps,0,,0.00,,,yes
 2026,12,2026_12_NO_CIN,12543,00-0040208,Tahj Brooks,RB,CIN,no offensive snaps,0,,0.00,,,yes
 2026,12,2026_12_NYG_IND,9497,00-0038938,Jalin Hyatt,WR,NYG,no offensive snaps,0,,0.00,,,yes
@@ -325,7 +395,30 @@ season,week,game_id,player_id,gsis_id,name,position,nfl_team,reason,offense_snap
 2026,16,2026_16_CLE_BAL,11570,00-0039796,Rasheen Ali,RB,BAL,no offensive snaps,0,,0.00,,,yes
 2026,16,2026_16_CLE_BAL,8799,00-0037340,Zaire Mitchell-Paden,TE,CLE,no offensive snaps,0,,0.00,,,yes
 2026,16,2026_16_GB_CHI,10235,00-0039021,Roschon Johnson,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_HOU_PHI,5001,00-0034383,Dalton Schultz,TE,HOU,steady rain,0.62,0.58,0.00,6.75,,yes
+2026,16,2026_16_HOU_PHI,5985,00-0034981,Foster Moreau,TE,HOU,steady rain,0.49,0.34,8.60,0.55,,no
+2026,16,2026_16_HOU_PHI,7569,00-0036554,Nico Collins,WR,HOU,steady rain,0.94,0.77,4.30,15.05,,yes
+2026,16,2026_16_HOU_PHI,7568,00-0036556,Brevin Jordan,TE,HOU,steady rain,0.12,0.08,0.00,0.00,,no
+2026,16,2026_16_HOU_PHI,11320,00-0038519,Nikko Remigio,WR,HOU,steady rain,0.01,0.01,0.00,0.00,,no
+2026,16,2026_16_HOU_PHI,9504,00-0038608,Kayshon Boutte,WR,HOU,steady rain,0.31,0.55,0.00,5.35,,yes
+2026,16,2026_16_HOU_PHI,10218,00-0038618,Xavier Hutchinson,WR,HOU,steady rain,0.6,0.69,3.50,8.05,,yes
+2026,16,2026_16_HOU_PHI,11199,00-0038705,Emari Demercado,RB,HOU,steady rain,0.49,0.20,7.20,1.65,,no
+2026,16,2026_16_HOU_PHI,9758,00-0039163,C.J. Stroud,QB,HOU,steady rain,1,1.00,14.06,18.98,,yes
+2026,16,2026_16_HOU_PHI,11599,00-0039359,Cade Stover,TE,HOU,steady rain,0.18,0.21,0.00,0.00,,no
+2026,16,2026_16_HOU_PHI,11628,00-0039849,Marvin Harrison Jr.,WR,HOU,steady rain,0.72,0.65,18.60,7.60,,no
+2026,16,2026_16_HOU_PHI,12474,00-0040583,Woody Marks,RB,HOU,steady rain,0.51,0.51,9.90,8.50,,no
+2026,16,2026_16_HOU_PHI,1339,00-0030061,Zach Ertz,TE,PHI,steady rain,0.07,0.19,0.00,0.95,,yes
+2026,16,2026_16_HOU_PHI,4314,00-0033246,Johnny Mundt,TE,PHI,steady rain,0.05,0.29,0.00,0.00,,no
+2026,16,2026_16_HOU_PHI,5022,00-0034351,Dallas Goedert,TE,PHI,steady rain,0.85,0.80,6.90,9.80,,yes
+2026,16,2026_16_HOU_PHI,6828,00-0036265,AJ Dillon,RB,PHI,steady rain,0.63,0.15,7.80,2.40,,no
+2026,16,2026_16_HOU_PHI,7525,00-0036912,DeVonta Smith,WR,PHI,steady rain,0.97,0.87,7.40,16.00,,yes
+2026,16,2026_16_HOU_PHI,7596,00-0036980,Elijah Moore,WR,PHI,steady rain,0.47,0.23,-0.20,0.00,,yes
+2026,16,2026_16_HOU_PHI,8414,00-0037132,Britain Covey,WR,PHI,steady rain,0.05,0.04,-2.00,1.10,,yes
+2026,16,2026_16_HOU_PHI,9230,00-0038400,Tanner McKee,QB,PHI,steady rain,1,1.00,5.26,7.98,,yes
+2026,16,2026_16_HOU_PHI,9225,00-0038555,Tank Bigsby,RB,PHI,steady rain,0.34,0.24,13.70,0.90,,no
 2026,16,2026_16_HOU_PHI,11582,00-0039325,Carson Steele,RB,PHI,no offensive snaps,0,,0.00,,,yes
+2026,16,2026_16_HOU_PHI,13294,00-0040867,Makai Lemon,WR,PHI,steady rain,0.93,0.85,7.40,7.30,,no
+2026,16,2026_16_HOU_PHI,13349,00-0041483,Eli Stowers,TE,PHI,steady rain,0.46,0.23,0.00,0.00,,no
 2026,16,2026_16_LA_SEA,8195,00-0037557,Ronnie Rivers,RB,LAR,no offensive snaps,0,,0.00,,,yes
 2026,16,2026_16_NE_NYJ,1373,00-0030565,Geno Smith,QB,NYJ,left hurt,0.12,1.00,5.40,13.39,"hurt in the play-by-play, didn't return",yes
 2026,16,2026_16_NE_NYJ,7720,00-0036842,Kene Nwangwu,RB,NYJ,no offensive snaps,0,,0.00,,,yes

@@ -18,7 +18,7 @@ roster_id,team,manager,slot,player_id,name,position,nfl_team,injury_status,injur
 2,FIREGOD92,FIREGOD92,RB,7594,Chuba Hubbard,RB,CAR,,,2026-12-29
 2,FIREGOD92,FIREGOD92,RB,5995,Justice Hill,RB,BAL,,,2026-12-29
 2,FIREGOD92,FIREGOD92,WR,7525,DeVonta Smith,WR,PHI,,,2026-12-29
-2,FIREGOD92,FIREGOD92,WR,2449,Stefon Diggs,WR,WAS,,,2026-12-29
+2,FIREGOD92,FIREGOD92,WR,2449,Stefon Diggs,WR,WAS,Questionable,Illness,2026-12-29
 2,FIREGOD92,FIREGOD92,TE,1466,Travis Kelce,TE,KC,,,2026-12-29
 2,FIREGOD92,FIREGOD92,FLEX,4177,Mack Hollins,WR,NE,,,2026-12-29
 2,FIREGOD92,FIREGOD92,FLEX,1479,Keenan Allen,WR,SF,,,2026-12-29
@@ -54,7 +54,7 @@ roster_id,team,manager,slot,player_id,name,position,nfl_team,injury_status,injur
 4,CoolDaddySwagg,CoolUnderFire10,BENCH,5872,Deebo Samuel Sr.,WR,SF,Out,Shoulder,2026-12-29
 4,CoolDaddySwagg,CoolUnderFire10,BENCH,7600,Pat Freiermuth,TE,PIT,Out,Knee,2026-12-29
 5,9020,9020,QB,6770,Joe Burrow,QB,CIN,,,2026-12-29
-5,9020,9020,RB,10219,Chris Rodriguez Jr.,RB,JAX,,,2026-12-29
+5,9020,9020,RB,10219,Chris Rodriguez Jr.,RB,JAX,Questionable,Neck,2026-12-29
 5,9020,9020,RB,8228,Jaylen Warren,RB,PIT,,,2026-12-29
 5,9020,9020,WR,12501,Matthew Golden,WR,GB,,,2026-12-29
 5,9020,9020,WR,12526,Tetairoa McMillan,WR,CAR,,,2026-12-29

@@ -214,6 +214,7 @@ The likely reason is that a team's quality already shows up in the other two par
 | F29 | Backs who can't return this season are left out | They can't help anyone | Santi |
 | F30 | A back listed as Out stays in until only the championship week, Week 17, is left | Before that he could still return. Sleeper gives his status but not a return date, so a back ruled out for the season stays in until his team puts him on injured reserve. | Default |
 | F31 | A call that uses last season's games still uses this season's team scoring | It should reflect the offense he plays in now | Default |
+| F32 | No back on injured reserve shows for the rest of 2026 | Too little of the season is left. The rule changes for 2027; see "Still open". | Agreed |
 
 ## How we test
 
@@ -229,6 +230,7 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 
 ## Still open
 
+- **Decided, not built yet:** from the 2027 season, backs on injured reserve who may return appear in the ranking with an IR tag. The script has to change before that season starts. How it will know who may return isn't settled, because Sleeper gives no return date.
 - What to do early in a season, before a back has 5 games: use only the new season, or reach back into the last one.
 - Whether the formula misses something for regular starters. Points per game without touchdowns scored 0.59 over the full season, a little better than workload.
 
@@ -237,7 +239,7 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 These are for later. Nothing is built, and none of them changes a back's score. They're Santi's ideas unless it says otherwise.
 
 - **Fill-in label:** mark a back whose lead back is out, with the lead back's expected return date. Return dates aren't in our data yet, so they need a source.
-- **Workload trend:** compare his workload in his last 2 healthy games with the 3 before. Show it when it's up or down 40% or more. Santi picked 40%, because 25% flagged too many players.
+- **Workload trend:** compare his workload in his last 2 healthy games with the 3 before. Show it when it's up or down 30% or more. Santi picked 30% after seeing 40% in the mock-up.
 - **Rows with a call:** give them a different color.
 - **Players who are out:** mark them, or list them separately. Before Week 17, the saved ranking keeps backs who are out in their usual place.
 - **Moving a player by eye:** let Santi move a back up or down without changing his score, so the data stays clean.
@@ -257,8 +259,9 @@ These are for later. Nothing is built, and none of them changes a back's score. 
 | Count his share of carries inside the 5 as half of his ownership | Claude suggested it; replaced by F15 |
 | Team quality as a third part | Dropped by F20 |
 | A flag in the web app for backs scoring more or fewer touchdowns than expected | Dropped by Santi; the gap with the experts does that job |
-| A workload trend shown at 25% | Raised to 40% by Santi, because it flagged too many players |
-| A lower trend cutoff for drops than for jumps | Claude suggested it; Santi chose 40% both ways |
+| A workload trend shown at 25% | Raised by Santi, because it flagged too many players |
+| A workload trend shown at 40% | Lowered to 30% by Santi after he saw the mock-up |
+| A lower trend cutoff for drops than for jumps | Claude suggested it; Santi chose the same cutoff both ways |
 | An adjustment only when the quarterback or line changes | Claude suggested it as a way to keep team environment; dropped by F20 |
 
 ## Keeping this document current

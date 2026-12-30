@@ -1,2 +1,5 @@
-season,player_id,name,from_week,only_weeks,made_after_week,reason,made_on
-2026,9506,Sean Tucker,15,,16,Became the lead back in Week 15 with Bucky Irving and Kenny Gainwell out,2026-12-30
+season,player_id,name,from_week,earlier_weeks,while_out,reason,made_on
+2026,9506,Sean Tucker,15,,11584,Became the lead back in Week 15 with Bucky Irving and Kenny Gainwell out,2026-12-30
+2026,6806,J.K. Dobbins,15,,,Joined Jacksonville during the season and has been worked in as the second back behind Bhayshul Tuten,2026-12-30
+2026,9225,Tank Bigsby,16,,4866,Has a bigger role with Saquon Barkley on injured reserve,2026-12-30
+2026,6790,D'Andre Swift,17,5 6 7 8 9,12534,Kyle Monangai is out; Weeks 5 to 9 are the games he missed earlier,2026-12-30

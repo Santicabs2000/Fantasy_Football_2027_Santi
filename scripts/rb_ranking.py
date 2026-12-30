@@ -6,7 +6,7 @@ Score = workload + 10 x expected touchdowns, per game. docs/rb-formula.md
 explains every part. The 10 is provisional until Santi settles it.
 
 Every back is judged on his last 5 healthy games, unless Santi made a call in
-data/game_calls.csv after a major change. The script also prints backs who may
+data/game_calls.csv for a compelling reason. The script also prints backs who may
 be worth a call. It never makes one itself.
 
 It isn't part of the daily run. It only ranks the current season, because the
@@ -56,32 +56,42 @@ def average(values):
     return sum(values) / len(values) if values else 0
 
 
-def read_calls(season):
+def read_calls(season, statuses):
     """Santi's calls for this season, by player. Stops if a row doesn't make sense."""
     calls = {}
     for row in read("game_calls.csv"):
         if row["season"] != season:
             continue
-        who = row["name"]
-        if bool(row["from_week"]) == bool(row["only_weeks"]):
-            raise SystemExit(f"{who}'s call needs either from_week or only_weeks, not both.")
+        who, mate = row["name"], row["while_out"]
+        if not row["reason"].strip():
+            raise SystemExit(f"{who}'s call needs a reason: what changed in his situation?")
+        if not row["from_week"]:
+            raise SystemExit(f"{who}'s call needs a from_week.")
         if row["player_id"] in calls:
             raise SystemExit(f"{who} has two calls. Keep one.")
-        row["weeks"] = (
-            {int(week) for week in row["only_weeks"].split()} if row["only_weeks"]
-            else set(range(int(row["from_week"]), 19))
-        )
-        row["after"] = int(row["from_week"] or int(row["made_after_week"]) + 1)
+        if mate and mate not in statuses:
+            raise SystemExit(f"{who}'s call waits on player {mate}, who isn't on the player list.")
+        row["from_week"] = int(row["from_week"])
+        row["earlier"] = {int(week) for week in row["earlier_weeks"].split()}
+        row["over"] = bool(mate) and not is_out(statuses[mate]["injury_status"])
         calls[row["player_id"]] = row
     return calls
+
+
+def is_out(status):
+    return status == "Out" or status in LONG_OUT
 
 
 def games_for(healthy, call):
     """The games that count, and whether the call is still in force."""
     usual = healthy[-GAMES:]
-    if not call or sum(int(game["week"]) >= call["after"] for game in healthy) >= GAMES:
+    if not call or call["over"]:
         return usual, False
-    chosen = [game for game in healthy if int(game["week"]) in call["weeks"]][-GAMES:]
+    since = [game for game in healthy if int(game["week"]) >= call["from_week"]]
+    if len(since) >= GAMES:
+        return usual, False
+    earlier = [game for game in healthy if int(game["week"]) in call["earlier"]]
+    chosen = sorted(earlier + since, key=lambda game: int(game["week"]))[-GAMES:]
     return (chosen, True) if chosen else (usual, False)
 
 
@@ -152,9 +162,9 @@ def main():
         (row["week"], row["gsis_id"]) for row in read(f"skip_games_{season}.csv")
         if row["remove"] == "yes"
     }
-    calls = read_calls(season)
     teams = Teams(games)
     statuses = {row["player_id"]: row for row in read("players.csv")}
+    calls = read_calls(season, statuses)
     ranks = [row for row in read(f"expert_ranks_{season}.csv") if row["position"] == "RB"]
     newest = max(row["rank_date"] for row in ranks)
     experts = {row["player_id"]: int(row["position_rank"]) for row in ranks
@@ -196,7 +206,7 @@ def main():
         back["mates_out"] = [
             mate for mate in everyone
             if mate["team"] == back["team"] and mate is not back
-            and (mate["status"] in LONG_OUT or mate["status"] == "Out")
+            and is_out(mate["status"])
         ]
         backs.append(back)
 
@@ -227,7 +237,10 @@ def main():
         if back["called"]:
             print(f"- Your call on {back['name']}: {back['plain']:.1f} (rank {back['plain_rank']}) "
                   f"becomes {back['score']:.1f} (rank {back['rank']}).")
-    print("\n### Worth a look\n")
+    in_force = {back["player_id"] for back in backs if back["called"]}
+    for player_id in calls.keys() - in_force:
+        print(f"- The call on {calls[player_id]['name']} has ended or isn't used. Its row can be deleted.")
+    print("\n### Worth a look\n\nA call needs a compelling reason. These numbers alone aren't one.\n")
     for back, text in worth_a_look(backs, teams):
         print(f"- {back['name']} (rank {back['rank']}, experts {back['expert']}): {text}")
 

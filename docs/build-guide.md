@@ -17,7 +17,7 @@ Its companions are the [data guide](data-guide.md), which lists every source, ta
 
 ### Scripts
 
-The daily run uses the first nine, in this order, because later ones read what earlier ones saved.
+The daily run uses the first ten, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -30,7 +30,7 @@ The daily run uses the first nine, in this order, because later ones read what e
 | `advanced_stats.py` | Saves every advanced stat we could get for free, and Next Gen season averages |
 | `receiver_roles.py` | Sorts each WR into slot, deep or outside |
 | `bailout_points.py` | Splits each player's points into touchdowns, 4th quarter and overtime |
-| `rb_ranking.py` | Ranks running backs, applies Santi's calls and suggests backs worth a look; not part of the daily run |
+| `rb_ranking.py` | Ranks running backs, applies Santi's calls and suggests backs worth a look |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
 | `check_docs.py` | Checks that these two documents match the data and scripts |
@@ -72,6 +72,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [21](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/21) | Dec 30, 2026 | The TD adjustor in the RB formula document |
 | [22](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/22) | Dec 30, 2026 | Team environment and coaching left out of the RB formula |
 | [23](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/23) | Dec 30, 2026 | The RB ranking, and Santi's calls on which games count |
+| [24](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/24) | Dec 30, 2026 | The RB ranking in the daily run |
 
 Dates are US Central time.
 
@@ -93,7 +94,7 @@ The test results quoted below came from one-off analyses done while building. Th
 |---|---|---|---|
 | A1 | The repository is public | GitHub's free web hosting for the app needs it. The tradeoff is that anyone can see the league's team names, usernames and moves. | Santi |
 | A2 | Everything runs online | Nothing to install, and the laptop can be off | Agreed |
-| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
+| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later and the RB ranking | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
 | A4 | One run does everything, one at a time | Two runs saving at the same moment could block each other | Default |
 | A5 | If one part fails, the rest still saves | One broken source shouldn't cost us the others | Default |
 | A6 | Each season has its own files | Santi asked that 2027 never erase 2026. Tested with a pretend 2027 season: all 2026 files stayed the same. | Agreed |

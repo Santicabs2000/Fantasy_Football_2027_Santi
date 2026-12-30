@@ -330,7 +330,7 @@ These mean the same thing wherever they appear. Each table below still lists all
 **Files:** `data/advanced_stats_<season>.csv`
 **Source:** nflverse box scores and play-by-play, Pro Football Reference, NFL Next Gen Stats, FTN, ESPN and ffopportunity. **Script:** `scripts/advanced_stats.py`
 
-**One row is** one player in one game, with exactly the same rows as [player games](#player-games). This is a wide net: 148 stats to choose from later, and being here doesn't mean a stat is useful.
+**One row is** one player in one game, with exactly the same rows as [player games](#player-games). This is a wide net: 154 stats to choose from later, and being here doesn't mean a stat is useful.
 
 The start of a column's name says where it comes from: `pfr_` is Pro Football Reference, `ngs_` is the NFL's player tracking, `ftn_` is people charting every play, `qbr_` is ESPN and `exp_` is ffopportunity. The rest come from nflverse.
 
@@ -396,6 +396,12 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `inside_10_attempts` | Passes he threw that started 10 yards or less from the end zone |
 | `inside_5_attempts` | Passes he threw that started 5 yards or less from the end zone |
 | `end_zone_targets` | Targets where the ball reached the end zone |
+| `inside_20_rushing_tds` | Rushing touchdowns on plays that started 20 yards or less from the end zone |
+| `inside_10_rushing_tds` | Rushing touchdowns on plays that started 10 yards or less from the end zone |
+| `inside_5_rushing_tds` | Rushing touchdowns on plays that started 5 yards or less from the end zone |
+| `inside_20_receiving_tds` | Receiving touchdowns on plays that started 20 yards or less from the end zone |
+| `inside_10_receiving_tds` | Receiving touchdowns on plays that started 10 yards or less from the end zone |
+| `inside_5_receiving_tds` | Receiving touchdowns on plays that started 5 yards or less from the end zone |
 | `team_inside_20_carries` | His whole team's `inside_20_carries` in that game |
 | `team_inside_10_carries` | His whole team's `inside_10_carries` in that game |
 | `team_inside_5_carries` | His whole team's `inside_5_carries` in that game |

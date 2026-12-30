@@ -214,6 +214,7 @@ The likely reason is that a team's quality already shows up in the other two par
 | F29 | Backs who can't return this season are left out | They can't help anyone | Santi |
 | F30 | A back listed as Out stays in until only the championship week, Week 17, is left | Before that he could still return. Sleeper gives his status but not a return date, so a back ruled out for the season stays in until his team puts him on injured reserve. | Default |
 | F31 | A call that uses last season's games still uses this season's team scoring | It should reflect the offense he plays in now | Default |
+| F32 | No back on injured reserve shows for the rest of 2026 | Too little of the season is left. The rule changes for 2027; see "Still open". | Agreed |
 
 ## How we test
 
@@ -229,6 +230,7 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 
 ## Still open
 
+- **Decided, not built yet:** from the 2027 season, backs on injured reserve who may return appear in the ranking with an IR tag. The script has to change before that season starts. How it will know who may return isn't settled, because Sleeper gives no return date.
 - What to do early in a season, before a back has 5 games: use only the new season, or reach back into the last one.
 - Whether the formula misses something for regular starters. Points per game without touchdowns scored 0.59 over the full season, a little better than workload.
 

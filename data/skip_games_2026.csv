@@ -83,6 +83,7 @@ season,week,game_id,player_id,gsis_id,name,position,nfl_team,reason,offense_snap
 2026,4,2026_04_IND_WAS,11762,00-0039816,Anthony Gould,WR,IND,no offensive snaps,0,,0.00,,,yes
 2026,4,2026_04_IND_WAS,2307,00-0032268,Marcus Mariota,QB,WAS,left hurt,0.16,0.45,5.34,8.74,"hurt in the play-by-play, didn't return",yes
 2026,4,2026_04_JAX_CIN,7564,00-0036900,Ja'Marr Chase,WR,CIN,left hurt,0.2,0.89,5.70,22.25,"hurt in the play-by-play, didn't return",yes
+2026,4,2026_04_JAX_CIN,12530,00-0040718,Travis Hunter,WR,JAX,no offensive snaps,0,,0.00,,,yes
 2026,4,2026_04_KC_LV,11320,00-0038519,Nikko Remigio,WR,KC,no offensive snaps,0,,0.00,,,yes
 2026,4,2026_04_KC_LV,10229,00-0039067,Rashee Rice,WR,KC,left hurt,0.1,0.73,0.00,10.60,"on the injury report, missed the next game",yes
 2026,4,2026_04_KC_LV,8180,00-0037291,Jalen Nailor,WR,LV,left hurt,0.23,0.64,0.00,1.90,"hurt in the play-by-play, came back briefly",yes

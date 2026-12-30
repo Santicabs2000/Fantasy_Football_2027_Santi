@@ -2616,7 +2616,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2025,18,2025_18_NYJ_BUF,8147,00-0037614,John Metchie III,NYJ,outside,15,3,48,5.6,outside
 2025,18,2025_18_NYJ_BUF,11608,00-0039451,Isaiah Williams,NYJ,slot,11,6,36,3.4,slot
 2025,18,2025_18_NYJ_BUF,11625,00-0039890,Adonai Mitchell,NYJ,outside,16,1,74,14.9,deep
-2025,18,2025_18_NYJ_BUF,,00-0040406,Quentin Skinner,NYJ,outside,1,0,1,4.0,outside
+2025,18,2025_18_NYJ_BUF,12907,00-0040406,Quentin Skinner,NYJ,outside,1,0,1,4.0,outside
 2025,18,2025_18_NYJ_BUF,12539,00-0040582,Arian Smith,NYJ,outside,16,0,16,13.5,deep
 2025,18,2025_18_SEA_SF,4039,00-0033908,Cooper Kupp,SEA,outside,16,7,70,7.6,slot
 2025,18,2025_18_SEA_SF,8527,00-0037093,Dareke Young,SEA,outside,8,0,3,19.0,outside

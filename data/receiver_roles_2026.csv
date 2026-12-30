@@ -961,7 +961,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,7,2026_07_LA_LV,9493,00-0039075,Puka Nacua,LAR,outside,5,0,62,8.9,outside
 2026,7,2026_07_LA_LV,11623,00-0039751,Jordan Whittington,LAR,outside,5,4,3,4.7,slot
 2026,7,2026_07_LA_LV,12718,00-0040590,Konata Mumpfield,LAR,outside,7,4,19,14.3,slot
-2026,7,2026_07_LA_LV,,00-0041399,CJ Daniels,LAR,,0,0,0,,
+2026,7,2026_07_LA_LV,13270,00-0041399,CJ Daniels,LAR,,0,0,0,,
 2026,7,2026_07_LA_LV,7039,00-0035891,Cody White,LV,outside,7,1,19,9.5,outside
 2026,7,2026_07_LA_LV,8527,00-0037093,Dareke Young,LV,,3,0,3,8.3,outside
 2026,7,2026_07_LA_LV,8180,00-0037291,Jalen Nailor,LV,outside,6,0,20,12.3,outside
@@ -1110,7 +1110,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,8,2026_08_LAC_LA,9493,00-0039075,Puka Nacua,LAR,outside,6,0,74,7.7,outside
 2026,8,2026_08_LAC_LA,11623,00-0039751,Jordan Whittington,LAR,,5,4,4,4.5,slot
 2026,8,2026_08_LAC_LA,12718,00-0040590,Konata Mumpfield,LAR,outside,8,4,21,13.7,slot
-2026,8,2026_08_LAC_LA,,00-0041399,CJ Daniels,LAR,,0,0,0,,
+2026,8,2026_08_LAC_LA,13270,00-0041399,CJ Daniels,LAR,,0,0,0,,
 2026,8,2026_08_LV_NYJ,7039,00-0035891,Cody White,LV,slot,8,2,19,9.5,slot
 2026,8,2026_08_LV_NYJ,8527,00-0037093,Dareke Young,LV,,3,0,3,8.3,outside
 2026,8,2026_08_LV_NYJ,8180,00-0037291,Jalen Nailor,LV,outside,7,0,24,11.7,outside
@@ -1258,7 +1258,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,9,2026_09_LA_WAS,9493,00-0039075,Puka Nacua,LAR,outside,7,0,93,8.0,outside
 2026,9,2026_09_LA_WAS,11623,00-0039751,Jordan Whittington,LAR,,5,4,4,4.5,slot
 2026,9,2026_09_LA_WAS,12718,00-0040590,Konata Mumpfield,LAR,slot,9,5,23,13.1,slot
-2026,9,2026_09_LA_WAS,,00-0041399,CJ Daniels,LAR,slot,1,1,0,,slot
+2026,9,2026_09_LA_WAS,13270,00-0041399,CJ Daniels,LAR,slot,1,1,0,,slot
 2026,9,2026_09_LA_WAS,2449,00-0031588,Stefon Diggs,WAS,slot,7,7,49,8.9,slot
 2026,9,2026_09_LA_WAS,6853,00-0036415,Van Jefferson,WAS,outside,2,0,8,11.6,outside
 2026,9,2026_09_LA_WAS,11650,00-0039355,Luke McCaffrey,WAS,slot,2,1,2,16.0,slot
@@ -1372,7 +1372,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,10,2026_10_LA_ARI,11168,00-0038359,Xavier Smith,LAR,slot,4,4,3,4.7,slot
 2026,10,2026_10_LA_ARI,12718,00-0040590,Konata Mumpfield,LAR,outside,10,5,27,13.5,slot
 2026,10,2026_10_LA_ARI,13011,00-0040597,Brennan Presley,LAR,,0,0,0,,
-2026,10,2026_10_LA_ARI,,00-0041399,CJ Daniels,LAR,outside,2,1,2,10.0,slot
+2026,10,2026_10_LA_ARI,13270,00-0041399,CJ Daniels,LAR,outside,2,1,2,10.0,slot
 2026,10,2026_10_MIA_IND,3155,00-0032951,Laquon Treadwell,IND,outside,10,0,32,11.4,outside
 2026,10,2026_10_MIA_IND,6427,00-0035021,Ashton Dulin,IND,outside,5,0,11,11.0,outside
 2026,10,2026_10_MIA_IND,7496,00-0036182,Nick Westbrook-Ikhine,IND,outside,3,0,2,26.0,outside
@@ -1619,7 +1619,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,12,2026_12_GB_LA,7562,00-0036849,Tutu Atwell,LAR,slot,8,5,15,15.4,slot
 2026,12,2026_12_GB_LA,11168,00-0038359,Xavier Smith,LAR,outside,5,4,4,4.5,slot
 2026,12,2026_12_GB_LA,12718,00-0040590,Konata Mumpfield,LAR,outside,11,5,32,13.7,slot
-2026,12,2026_12_GB_LA,,00-0041399,CJ Daniels,LAR,outside,3,1,2,10.0,slot
+2026,12,2026_12_GB_LA,13270,00-0041399,CJ Daniels,LAR,outside,3,1,2,10.0,slot
 2026,12,2026_12_KC_BUF,4983,00-0034827,DJ Moore,BUF,outside,9,0,54,14.4,deep
 2026,12,2026_12_KC_BUF,5970,00-0035500,Greg Dortch,BUF,outside,2,0,1,45.0,outside
 2026,12,2026_12_KC_BUF,8134,00-0037261,Khalil Shakir,BUF,outside,11,7,60,6.2,slot
@@ -1806,7 +1806,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,13,2026_13_KC_LA,7562,00-0036849,Tutu Atwell,LAR,slot,9,6,16,15.1,slot
 2026,13,2026_13_KC_LA,11168,00-0038359,Xavier Smith,LAR,outside,6,4,5,3.6,slot
 2026,13,2026_13_KC_LA,12718,00-0040590,Konata Mumpfield,LAR,outside,12,5,36,13.5,slot
-2026,13,2026_13_KC_LA,,00-0041399,CJ Daniels,LAR,outside,4,1,4,8.2,slot
+2026,13,2026_13_KC_LA,13270,00-0041399,CJ Daniels,LAR,outside,4,1,4,8.2,slot
 2026,13,2026_13_LAC_TB,9754,00-0038544,Quentin Johnston,LAC,outside,11,0,40,13.6,deep
 2026,13,2026_13_LAC_TB,11635,00-0039915,Ladd McConkey,LAC,outside,9,1,47,11.6,outside
 2026,13,2026_13_LAC_TB,12670,00-0040184,KeAndre Lambert-Smith,LAC,,3,0,16,11.5,outside
@@ -1939,7 +1939,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,14,2026_14_LA_SF,7562,00-0036849,Tutu Atwell,LAR,outside,10,6,21,16.9,slot
 2026,14,2026_14_LA_SF,11168,00-0038359,Xavier Smith,LAR,slot,7,5,7,3.1,slot
 2026,14,2026_14_LA_SF,12718,00-0040590,Konata Mumpfield,LAR,outside,13,5,43,13.0,slot
-2026,14,2026_14_LA_SF,,00-0041399,CJ Daniels,LAR,outside,5,1,7,9.4,outside
+2026,14,2026_14_LA_SF,13270,00-0041399,CJ Daniels,LAR,outside,5,1,7,9.4,outside
 2026,14,2026_14_LA_SF,1479,00-0030279,Keenan Allen,SF,outside,13,0,82,8.4,outside
 2026,14,2026_14_LA_SF,2216,00-0031408,Mike Evans,SF,outside,10,0,63,13.8,deep
 2026,14,2026_14_LA_SF,3286,00-0032775,Demarcus Robinson,SF,outside,7,0,11,11.1,outside
@@ -2058,7 +2058,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,15,2026_15_DAL_LA,7562,00-0036849,Tutu Atwell,LAR,outside,11,6,22,17.7,slot
 2026,15,2026_15_DAL_LA,11168,00-0038359,Xavier Smith,LAR,,7,5,8,2.0,slot
 2026,15,2026_15_DAL_LA,12718,00-0040590,Konata Mumpfield,LAR,outside,14,5,49,12.1,slot
-2026,15,2026_15_DAL_LA,,00-0041399,CJ Daniels,LAR,outside,6,1,8,9.8,outside
+2026,15,2026_15_DAL_LA,13270,00-0041399,CJ Daniels,LAR,outside,6,1,8,9.8,outside
 2026,15,2026_15_DEN_LV,5045,00-0034348,Courtland Sutton,DEN,outside,14,0,63,11.5,outside
 2026,15,2026_15_DEN_LV,7526,00-0036613,Jaylen Waddle,DEN,outside,14,1,83,11.0,outside
 2026,15,2026_15_DEN_LV,9494,00-0038976,Marvin Mims Jr.,DEN,,10,2,21,4.7,outside
@@ -2249,7 +2249,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,16,2026_16_LA_SEA,7562,00-0036849,Tutu Atwell,LAR,outside,12,6,23,17.4,slot
 2026,16,2026_16_LA_SEA,11168,00-0038359,Xavier Smith,LAR,slot,8,6,9,2.3,slot
 2026,16,2026_16_LA_SEA,12718,00-0040590,Konata Mumpfield,LAR,outside,15,5,61,11.7,slot
-2026,16,2026_16_LA_SEA,,00-0041399,CJ Daniels,LAR,outside,7,1,9,8.9,outside
+2026,16,2026_16_LA_SEA,13270,00-0041399,CJ Daniels,LAR,outside,7,1,9,8.9,outside
 2026,16,2026_16_LA_SEA,4039,00-0033908,Cooper Kupp,SEA,outside,15,4,52,8.5,slot
 2026,16,2026_16_LA_SEA,8676,00-0037545,Rashid Shaheed,SEA,outside,13,0,40,9.9,outside
 2026,16,2026_16_LA_SEA,9488,00-0038543,Jaxon Smith-Njigba,SEA,outside,15,0,148,10.8,outside

@@ -104,8 +104,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,2,6996,00-0035806,Jamycal Hasty,RB,NE,Questionable,Knee,,Limited Participation in Practice
 2024,2,6945,00-0036328,Antonio Gibson,RB,NE,,Hip,,Limited Participation in Practice
 2024,2,7611,00-0036875,Rhamondre Stevenson,RB,NE,,Not injury related - resting player,,Limited Participation in Practice
-2024,2,2028,00-0031280,Derek Carr,QB,NO,Note,Player was ill this morning. Fully expected to play. No game status. ,,"
-    "
+2024,2,2028,00-0031280,Derek Carr,QB,NO,,Player was ill this morning. Fully expected to play. No game status.,,
 2024,2,4149,00-0033948,Jamaal Williams,RB,NO,,Shoulder,,Full Participation in Practice
 2024,2,5985,00-0034981,Foster Moreau,TE,NO,,Concussion,,Full Participation in Practice
 2024,2,8676,00-0037545,Rashid Shaheed,WR,NO,,Finger,Hip,Limited Participation in Practice
@@ -268,8 +267,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,4,6109,00-0035125,Alec Ingold,RB,MIA,,Knee,Shoulder,Full Participation in Practice
 2024,4,8206,00-0037327,Skylar Thompson,QB,MIA,Questionable,Ribs,,Limited Participation in Practice
 2024,4,11610,00-0039880,Malik Washington,WR,MIA,Questionable,Quadricep,,Limited Participation in Practice
-2024,4,5154,00-0034487,Trent Sherfield,WR,MIN,Note,Trent Sherfield Sr. did not travel with the team today for personal reasons. He is traveling separately and is expected to be available for Sunday’s game.,,"
-    "
+2024,4,5154,00-0034487,Trent Sherfield,WR,MIN,,Trent Sherfield Sr. did not travel with the team today for personal reasons. He is traveling separately and is expected to be available for Sunday’s game.,,
 2024,4,4943,00-0034869,Sam Darnold,QB,MIN,,Knee,,Full Participation in Practice
 2024,4,5973,00-0035249,Josh Oliver,TE,MIN,,Wrist,,Full Participation in Practice
 2024,4,9756,00-0038994,Jordan Addison,WR,MIN,,Ankle,,Full Participation in Practice
@@ -304,8 +302,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,4,11616,00-0039365,Jacob Cowing,WR,SF,,Illness,,Full Participation in Practice
 2024,4,2216,00-0031408,Mike Evans,WR,TB,,Knee,Not injury related - resting p,Did Not Participate In Practice
 2024,4,4037,00-0033921,Chris Godwin,WR,TB,,Neck,,Limited Participation in Practice
-2024,4,8136,00-0037256,Rachaad White,RB,TB,Questionable,Illness,,"
-    "
+2024,4,8136,00-0037256,Rachaad White,RB,TB,Questionable,Illness,,
 2024,4,8484,00-0037311,Ko Kieft,TE,TB,Questionable,Ankle,,Limited Participation in Practice
 2024,4,11584,00-0039361,Bucky Irving,RB,TB,Questionable,Hamstring,,Limited Participation in Practice
 2024,4,11994,00-0039589,Kameron Johnson,WR,TB,Questionable,Ankle,,Limited Participation in Practice
@@ -617,8 +614,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,7,11630,00-0039739,Roman Wilson,WR,PIT,Questionable,Hamstring,,Limited Participation in Practice
 2024,7,2374,00-0032211,Tyler Lockett,WR,SEA,,Knee,,Full Participation in Practice
 2024,7,6814,00-0036268,Laviska Shenault,WR,SEA,,Back,,Full Participation in Practice
-2024,7,8151,00-0038134,Kenneth Walker,RB,SEA,Questionable,Illness,,"
-    "
+2024,7,8151,00-0038134,Kenneth Walker,RB,SEA,Questionable,Illness,,
 2024,7,10216,00-0038636,Kenny McIntosh,RB,SEA,,Foot,,Full Participation in Practice
 2024,7,5872,00-0035719,Deebo Samuel,WR,SF,,Wrist,,Full Participation in Practice
 2024,7,7049,00-0036259,Jauan Jennings,WR,SF,Out,Hip,,Did Not Participate In Practice
@@ -726,8 +722,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,8,1535,00-0030578,Cordarrelle Patterson,RB,PIT,Doubtful,Ankle,,Limited Participation in Practice
 2024,8,2446,00-0031585,MyCole Pruitt,TE,PIT,,kidney,,Did Not Participate In Practice
 2024,8,7528,00-0036893,Najee Harris,RB,PIT,,Not injury related - resting player,,Did Not Participate In Practice
-2024,8,7591,00-0036945,Justin Fields,QB,PIT,Questionable,Hamstring,,"
-    "
+2024,8,7591,00-0036945,Justin Fields,QB,PIT,Questionable,Hamstring,,
 2024,8,11630,00-0039739,Roman Wilson,WR,PIT,Out,Hamstring,,Did Not Participate In Practice
 2024,8,5846,00-0035640,DK Metcalf,WR,SEA,Doubtful,Knee,,Did Not Participate In Practice
 2024,8,8151,00-0038134,Kenneth Walker,RB,SEA,,Illness,,Full Participation in Practice
@@ -1042,8 +1037,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,11,4034,00-0033280,Christian McCaffrey,RB,SF,,Achilles,,Full Participation in Practice
 2024,11,4217,00-0033288,George Kittle,TE,SF,Questionable,Hamstring,,Limited Participation in Practice
 2024,11,7049,00-0036259,Jauan Jennings,WR,SF,,Ankle,,Full Participation in Practice
-2024,11,3225,00-0033009,Tyler Boyd,WR,TEN,Questionable,Back,,"
-    "
+2024,11,3225,00-0033009,Tyler Boyd,WR,TEN,Questionable,Back,,
 2024,11,5967,00-0035261,Tony Pollard,RB,TEN,,Foot,,Full Participation in Practice
 2024,11,8154,00-0037746,Brian Robinson,RB,WAS,,Hamstring,,Full Participation in Practice
 2024,12,11199,00-0038705,Emari Demercado,RB,ARI,,Shoulder,,Full Participation in Practice
@@ -1177,7 +1171,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,13,8139,00-0038040,Zamir White,RB,LV,Out,Quadricep,,Did Not Participate In Practice
 2024,13,10213,00-0038563,Tre Tucker,WR,LV,,Hip,,Limited Participation in Practice
 2024,13,10866,00-0038579,Aidan O'Connell,QB,LV,,Right Thumb,,Full Participation in Practice
-2024,13,3321,00-0033040,Tyreek Hill,WR,MIA,,Wrist,Not injury related - personal ,Full Participation in Practice
+2024,13,3321,00-0033040,Tyreek Hill,WR,MIA,,Wrist,Not injury related - personal,Full Participation in Practice
 2024,13,6109,00-0035125,Alec Ingold,RB,MIA,,Calf,,Full Participation in Practice
 2024,13,11371,00-0038720,Julian Hill,TE,MIA,,Shoulder,,Full Participation in Practice
 2024,13,5695,00-0034646,Brandon Powell,WR,MIN,,Ankle,,Full Participation in Practice
@@ -1212,8 +1206,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,14,7090,00-0036309,Darnell Mooney,WR,ATL,,Achilles,,Limited Participation in Practice
 2024,14,8112,00-0037238,Drake London,WR,ATL,,Not injury related - resting player,,Limited Participation in Practice
 2024,14,11590,00-0039393,Jase McClellan,RB,ATL,Out,Knee,,Did Not Participate In Practice
-2024,14,11806,00-0039394,Casey Washington,WR,ATL,Out,Concussion,,"
-    "
+2024,14,11806,00-0039394,Casey Washington,WR,ATL,Out,Concussion,,
 2024,14,2309,00-0031544,Amari Cooper,WR,BUF,,Wrist,,Full Participation in Practice
 2024,14,4082,00-0033282,Curtis Samuel,WR,BUF,,Foot,,Full Participation in Practice
 2024,14,7204,00-0036187,Reggie Gilliam,RB,BUF,,Hip,,Full Participation in Practice
@@ -1329,10 +1322,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,15,4018,00-0033897,Joe Mixon,RB,HOU,,Not injury related - resting player,,Limited Participation in Practice
 2024,15,7569,00-0036554,Nico Collins,WR,HOU,,Not injury related - resting player,,Limited Participation in Practice
 2024,15,10218,00-0038618,Xavier Hutchinson,WR,HOU,,Shoulder,,Full Participation in Practice
-2024,15,11599,00-0039359,Cade Stover,TE,HOU,Out,Illness,,"
-    "
-2024,15,11599,00-0039359,Cade Stover,TE,HOU,Questionable,Illness,,"
-    "
+2024,15,11599,00-0039359,Cade Stover,TE,HOU,Out,Illness,,
 2024,15,4054,00-0033217,Mo Alie-Cox,TE,IND,Questionable,Hip,,Did Not Participate In Practice
 2024,15,6427,00-0035021,Ashton Dulin,WR,IND,Out,Ankle,,Did Not Participate In Practice
 2024,15,6819,00-0036252,Michael Pittman,WR,IND,,Back,,Full Participation in Practice
@@ -1371,10 +1361,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,15,9499,00-0038477,Bryce Ford-Wheaton,WR,NYG,,Shoulder,,Limited Participation in Practice
 2024,15,11632,00-0039337,Malik Nabers,WR,NYG,,Hip,,Limited Participation in Practice
 2024,15,2133,00-0031381,Davante Adams,WR,NYJ,,Not injury related - resting player,,Full Participation in Practice
-2024,15,5133,00-0034270,Tyler Conklin,TE,NYJ,Out,Not injury related - personal matter,,"
-    "
-2024,15,5133,00-0034270,Tyler Conklin,TE,NYJ,Questionable,Not injury related - personal matter,,"
-    "
+2024,15,5133,00-0034270,Tyler Conklin,TE,NYJ,Out,Not injury related - personal matter,,
 2024,15,7720,00-0036842,Kene Nwangwu,RB,NYJ,Out,Hand,,Did Not Participate In Practice
 2024,15,8155,00-0038120,Breece Hall,RB,NYJ,Questionable,Knee,,Full Participation in Practice
 2024,15,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Full Participation in Practice
@@ -1653,8 +1640,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,18,6770,00-0036442,Joe Burrow,QB,CIN,,Right Wrist,Knee,Full Participation in Practice
 2024,18,10228,00-0038576,Charlie Jones,WR,CIN,Questionable,Groin,,Limited Participation in Practice
 2024,18,9224,00-0038597,Chase Brown,RB,CIN,Questionable,Ankle,,Did Not Participate In Practice
-2024,18,11640,00-0039810,Jermaine Burton,WR,CIN,Out,Not injury related - other,,"
-    "
+2024,18,11640,00-0039810,Jermaine Burton,WR,CIN,Out,Not injury related - other,,
 2024,18,2306,00-0031503,Jameis Winston,QB,CLE,Questionable,Right Shoulder,,Limited Participation in Practice
 2024,18,4033,00-0033885,David Njoku,TE,CLE,Out,Knee,,Did Not Participate In Practice
 2024,18,6783,00-0036407,Jerry Jeudy,WR,CLE,,Knee,,Full Participation in Practice
@@ -1671,8 +1657,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,18,6659,00-0035567,Craig Reynolds,RB,DET,Questionable,Back,,Did Not Participate In Practice
 2024,18,5892,00-0035685,David Montgomery,RB,DET,Out,Knee,,Did Not Participate In Practice
 2024,18,5850,00-0035700,Josh Jacobs,RB,GB,,Wrist,,Full Participation in Practice
-2024,18,8121,00-0037816,Romeo Doubs,WR,GB,Questionable,Illness,,"
-    "
+2024,18,8121,00-0037816,Romeo Doubs,WR,GB,Questionable,Illness,,
 2024,18,8167,00-0038124,Christian Watson,WR,GB,Questionable,Knee,,Limited Participation in Practice
 2024,18,,00-0038685,Christopher Brooks,RB,GB,,Ankle,,Full Participation in Practice
 2024,18,9484,00-0038996,Tucker Kraft,TE,GB,,Not injury related - resting player,,Full Participation in Practice
@@ -1681,9 +1666,9 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2024,18,6819,00-0036252,Michael Pittman,WR,IND,,Back,,Full Participation in Practice
 2024,18,9500,00-0038997,Josh Downs,WR,IND,,Ankle,,Full Participation in Practice
 2024,18,9229,00-0039164,Anthony Richardson,QB,IND,Out,Back,,Did Not Participate In Practice
-2024,18,1466,00-0030506,Travis Kelce,TE,KC,Doubtful,Coaching Decision ,,Full Participation in Practice
+2024,18,1466,00-0030506,Travis Kelce,TE,KC,Doubtful,Coaching Decision,,Full Participation in Practice
 2024,18,4046,00-0033873,Patrick Mahomes,QB,KC,Doubtful,Ankle,Coaching Decision,Limited Participation in Practice
-2024,18,4098,00-0033923,Kareem Hunt,RB,KC,Doubtful,Coaching Decision ,,Full Participation in Practice
+2024,18,4098,00-0033923,Kareem Hunt,RB,KC,Doubtful,Coaching Decision,,Full Participation in Practice
 2024,18,5917,00-0035140,Mecole Hardman,WR,KC,Out,Knee,,Limited Participation in Practice
 2024,18,8205,00-0037197,Isiah Pacheco,RB,KC,Out,Rib,,Did Not Participate In Practice
 2024,18,11320,00-0038519,Nikko Remigio,WR,KC,,Wrist,,Full Participation in Practice

@@ -424,7 +424,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2026,6,7571,00-0036550,Rashod Bateman,WR,BAL,,Shoulder,,Full Participation in Practice
 2026,6,9997,00-0039064,Zay Flowers,WR,BAL,,Toe,,Limited Participation in Practice
 2026,6,13293,00-0040870,Ja'Kobi Lane,WR,BAL,Questionable,Wrist,,Full Participation in Practice
-2026,6,,00-0040879,Matthew Hibner,TE,BAL,Out,Hand,,Did Not Participate In Practice
+2026,6,13324,00-0040879,Matthew Hibner,TE,BAL,Out,Hand,,Did Not Participate In Practice
 2026,6,4983,00-0034827,DJ Moore,WR,BUF,Questionable,Shoulder,,Limited Participation in Practice
 2026,6,6039,00-0035537,Ty Johnson,RB,BUF,,Hamstring,,Full Participation in Practice
 2026,6,7670,00-0036988,Josh Palmer,WR,BUF,Questionable,Shoulder,,Limited Participation in Practice
@@ -547,7 +547,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2026,7,5012,00-0034753,Mark Andrews,TE,BAL,,Hand,,Full Participation in Practice
 2026,7,4881,00-0034796,Lamar Jackson,QB,BAL,Out,Ankle,,Limited Participation in Practice
 2026,7,7571,00-0036550,Rashod Bateman,WR,BAL,,Shoulder,,Full Participation in Practice
-2026,7,,00-0040879,Matthew Hibner,TE,BAL,,Hand,,Full Participation in Practice
+2026,7,13324,00-0040879,Matthew Hibner,TE,BAL,,Hand,,Full Participation in Practice
 2026,7,2505,00-0031610,Darren Waller,TE,CAR,,Not injury related - resting player,,Full Participation in Practice
 2026,7,6828,00-0036265,AJ Dillon,RB,CAR,,Ankle,,Full Participation in Practice
 2026,7,7594,00-0036555,Chuba Hubbard,RB,CAR,,Not injury related - resting player,,Full Participation in Practice
@@ -648,7 +648,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2026,8,12889,00-0040432,Beaux Collins,WR,ATL,Questionable,Hip,,Full Participation in Practice
 2026,8,5012,00-0034753,Mark Andrews,TE,BAL,,Hand,,Full Participation in Practice
 2026,8,4881,00-0034796,Lamar Jackson,QB,BAL,,Ankle,,Full Participation in Practice
-2026,8,,00-0040879,Matthew Hibner,TE,BAL,,Hand,,Full Participation in Practice
+2026,8,13324,00-0040879,Matthew Hibner,TE,BAL,,Hand,,Full Participation in Practice
 2026,8,13302,00-0040888,Adam Randall,RB,BAL,Questionable,Neck,,Full Participation in Practice
 2026,8,4983,00-0034827,DJ Moore,WR,BUF,Questionable,Shoulder,,Limited Participation in Practice
 2026,8,11377,00-0038679,Tyrell Shavers,WR,BUF,Out,Knee,,Limited Participation in Practice
@@ -743,7 +743,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2026,9,4881,00-0034796,Lamar Jackson,QB,BAL,Out,Thumb,,Did Not Participate In Practice
 2026,9,5995,00-0034975,Justice Hill,RB,BAL,,Groin,,Full Participation in Practice
 2026,9,7083,00-0035993,Tyler Huntley,QB,BAL,Out,Toe,,Did Not Participate In Practice
-2026,9,,00-0040879,Matthew Hibner,TE,BAL,,Hand,,Full Participation in Practice
+2026,9,13324,00-0040879,Matthew Hibner,TE,BAL,,Hand,,Full Participation in Practice
 2026,9,13302,00-0040888,Adam Randall,RB,BAL,Questionable,Neck,,Full Participation in Practice
 2026,9,13350,00-0040981,Joe Fagnano,QB,BAL,,Ankle,,Full Participation in Practice
 2026,9,4983,00-0034827,DJ Moore,WR,BUF,,Shoulder,,Limited Participation in Practice
@@ -856,7 +856,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2026,10,13320,00-0041044,Zachariah Branch,WR,ATL,Out,Hamstring,,Did Not Participate In Practice
 2026,10,7571,00-0036550,Rashod Bateman,WR,BAL,,Calf,,Full Participation in Practice
 2026,10,11570,00-0039796,Rasheen Ali,RB,BAL,,Ankle,,Full Participation in Practice
-2026,10,,00-0040879,Matthew Hibner,TE,BAL,,Hand,,Full Participation in Practice
+2026,10,13324,00-0040879,Matthew Hibner,TE,BAL,,Hand,,Full Participation in Practice
 2026,10,13302,00-0040888,Adam Randall,RB,BAL,Questionable,Neck,Hamstring,Full Participation in Practice
 2026,10,11377,00-0038679,Tyrell Shavers,WR,BUF,Questionable,Knee,,Full Participation in Practice
 2026,10,10236,00-0038933,Dalton Kincaid,TE,BUF,,Ankle,,Full Participation in Practice
@@ -966,7 +966,7 @@ season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_i
 2026,10,11942,00-0039686,Colson Yankoff,TE,WAS,Out,Knee,,Did Not Participate In Practice
 2026,10,11566,00-0039910,Jayden Daniels,QB,WAS,,Elbow,,Full Participation in Practice
 2026,11,13272,00-0041561,Carson Beck,QB,ARI,Questionable,Back,,Did Not Participate In Practice
-2026,11,,00-0040879,Matthew Hibner,TE,BAL,,Hand,,Full Participation in Practice
+2026,11,13324,00-0040879,Matthew Hibner,TE,BAL,,Hand,,Full Participation in Practice
 2026,11,13302,00-0040888,Adam Randall,RB,BAL,,Neck,Hamstring,Full Participation in Practice
 2026,11,6039,00-0035537,Ty Johnson,RB,BUF,,Knee,,Full Participation in Practice
 2026,11,11377,00-0038679,Tyrell Shavers,WR,BUF,,Knee,,Full Participation in Practice

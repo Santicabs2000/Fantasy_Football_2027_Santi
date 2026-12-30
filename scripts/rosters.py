@@ -21,11 +21,13 @@ ROSTERS_FILE = DATA / "rosters.csv"
 HISTORY = DATA / "roster_history"
 POSITIONS = ("QB", "RB", "WR", "TE")
 
-PLAYER_COLUMNS = [
+DETAILS = [
     "player_id", "name", "position", "nfl_team",
     "injury_status", "injury_body_part", "as_of",
 ]
-ROSTER_COLUMNS = ["roster_id", "team", "manager", "slot"] + PLAYER_COLUMNS
+# RotoWire's number links players nflverse hasn't matched to Sleeper yet.
+PLAYER_COLUMNS = DETAILS + ["rotowire_id"]
+ROSTER_COLUMNS = ["roster_id", "team", "manager", "slot"] + DETAILS
 
 
 def save(path, columns, rows):
@@ -61,7 +63,10 @@ def load_players(rostered_ids, today):
     if PLAYERS_FILE.exists():
         with PLAYERS_FILE.open(newline="", encoding="utf-8") as file:
             saved = {row["player_id"]: row for row in csv.DictReader(file)}
-        is_from_today = all(row["as_of"] == today for row in saved.values())
+        # A copy saved before a column was added doesn't count.
+        is_from_today = all(
+            row["as_of"] == today and row.keys() == set(PLAYER_COLUMNS) for row in saved.values()
+        )
         if saved and is_from_today and rostered_ids <= saved.keys():
             print("Player list: reused today's saved copy.")
             return saved
@@ -83,6 +88,7 @@ def load_players(rostered_ids, today):
             "injury_status": info.get("injury_status") or "",
             "injury_body_part": info.get("injury_body_part") or "",
             "as_of": today,
+            "rotowire_id": str(info.get("rotowire_id") or ""),
         }
     missing = rostered_ids - players.keys()
     if missing:
@@ -128,7 +134,7 @@ def main():
                     "team": team,
                     "manager": manager,
                     "slot": slot,
-                    **players[player_id],
+                    **{column: players[player_id][column] for column in DETAILS},
                 }
             )
     save(ROSTERS_FILE, ROSTER_COLUMNS, rows)

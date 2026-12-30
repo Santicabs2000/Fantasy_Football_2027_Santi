@@ -29,11 +29,12 @@ BIG_CHANGE = 8  # workload change worth a look
 REAL_ROLE = 8  # workload that makes a teammate's absence matter
 MATE_CHANGE = 4  # workload gap, with and without that teammate, worth a look
 LOOK_AT = 50  # only suggest backs we or the experts rank this high
+KINDS = {"situation change", "eyeball test"}  # the reasons a call can have
 LONG_OUT = {"IR", "PUP", "NFI", "Sus", "SUS"}  # left out of the ranking
 COLUMNS = [
     "season", "through_week", "rank", "player_id", "gsis_id", "name", "nfl_team",
     "injury_status", "healthy_games", "weeks_used", "workload", "expected_tds", "score",
-    "expert_rank", "expert_date", "gap", "your_call", "call_reason", "score_without_call",
+    "expert_rank", "expert_date", "gap", "your_call", "call_kind", "call_reason", "score_without_call",
     "rank_without_call",
 ]
 
@@ -63,8 +64,10 @@ def read_calls(season, statuses):
         if row["season"] != season:
             continue
         who, mate = row["name"], row["while_out"]
+        if row["kind"] not in KINDS:
+            raise SystemExit(f"{who}'s call needs a kind: {' or '.join(sorted(KINDS))}.")
         if not row["reason"].strip():
-            raise SystemExit(f"{who}'s call needs a reason: what changed in his situation?")
+            raise SystemExit(f"{who}'s call needs a reason.")
         if not row["from_week"]:
             raise SystemExit(f"{who}'s call needs a from_week.")
         if row["player_id"] in calls:
@@ -200,6 +203,7 @@ def main():
         call = calls.get(back["player_id"])
         used, back["called"] = games_for(back["healthy"], call)
         back["used"] = used
+        back["kind"] = call["kind"] if back["called"] else ""
         back["reason"] = call["reason"] if back["called"] else ""
         back["workload"], back["tds"], back["score"] = score(used, back["team"], teams)
         back["plain"] = score(back["healthy"][-GAMES:], back["team"], teams)[2]
@@ -226,7 +230,7 @@ def main():
             "workload": f"{back['workload']:.1f}", "expected_tds": f"{back['tds']:.2f}",
             "score": f"{back['score']:.1f}", "expert_rank": expert, "expert_date": newest,
             "gap": expert - rank, "your_call": "yes" if back["called"] else "",
-            "call_reason": back["reason"],
+            "call_kind": back["kind"], "call_reason": back["reason"],
             "score_without_call": f"{back['plain']:.1f}" if back["called"] else "",
             "rank_without_call": back["plain_rank"] if back["called"] else "",
         })

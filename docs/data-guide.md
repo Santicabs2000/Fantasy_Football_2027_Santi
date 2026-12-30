@@ -623,7 +623,8 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `from_week` | Count his games from this week onward |
 | `earlier_weeks` | Earlier weeks that count too, split by spaces, such as `5 6 7`; blank if none |
 | `while_out` | Sleeper's number for the teammate whose return ends the call; blank if it doesn't depend on one |
-| `reason` | What changed in his situation; required |
+| `kind` | `situation change` or `eyeball test` |
+| `reason` | Why the call was made; required |
 | `made_on` | Date of the call |
 
 ### RB ranking
@@ -652,7 +653,8 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `expert_date` | Date of those expert ranks |
 | `gap` | Expert rank minus ours; a plus means we're higher on him |
 | `your_call` | "yes" if one of Santi's calls is in force |
-| `call_reason` | What changed, from the call |
+| `call_kind` | The kind of reason, from the call; blank without one |
+| `call_reason` | Why, from the call; blank without one |
 | `score_without_call` | His score on his last 5 healthy games; blank without a call |
 | `rank_without_call` | His rank if no back had a call; blank without a call |
 

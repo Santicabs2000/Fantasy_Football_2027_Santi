@@ -17,7 +17,7 @@ Its companions are the [data guide](data-guide.md), which lists every source, ta
 
 ### Scripts
 
-The daily run uses the first eleven, in this order, because later ones read what earlier ones saved.
+The daily run uses the first twelve, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -32,6 +32,7 @@ The daily run uses the first eleven, in this order, because later ones read what
 | `bailout_points.py` | Splits each player's points into touchdowns, 4th quarter and overtime |
 | `rb_ranking.py` | Ranks running backs, applies Santi's calls and suggests backs worth a look |
 | `rb_handcuffs.py` | Ranks the backups who would do best if their starter went down |
+| `practice_reports.py` | Saves how much each player practiced on each day before a game |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
 | `check_docs.py` | Checks that these two documents match the data and scripts |
@@ -78,6 +79,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [26](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/26) | Dec 30, 2026 | The workload trend for the web app, shown at 30% |
 | [27](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/27) | Dec 30, 2026 | The handcuff ranking |
 | [28](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/28) | Dec 30, 2026 | The starter's missed games in the handcuff ranking |
+| [29](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/29) | Dec 30, 2026 | Day-by-day practice reports |
 
 Dates are US Central time.
 
@@ -130,7 +132,7 @@ The test results quoted below came from one-off analyses done while building. Th
 |---|---|---|---|
 | P1 | Points are calculated from the league's own scoring rules | Rankings should use the scoring he plays with. They matched Sleeper on 2,672 of 2,672 rostered player-weeks in Weeks 1 to 16. | Default |
 | P2 | The league's 1-point rules for special-teams forced fumbles and recoveries are left out | They rarely apply to these positions, and none has caused a mismatch so far | Default |
-| P3 | Players are matched by ID, never by name | Names repeat and get spelled differently. Three little-used players in 2026 have no Sleeper ID, and none was on a league roster. | Default |
+| P3 | Players are matched by ID, never by name, except in the practice reports (P18) | Names repeat and get spelled differently. Three little-used players in 2026 have no Sleeper ID, and none was on a league roster. | Default |
 | P4 | If he played on offense but recorded nothing, the game counts as a zero | Leaving it out would make his median look too high | Default |
 | P5 | A game he missed has no row | Missing a game isn't the same as playing badly | Default |
 | P6 | Sleeper's position wins over nflverse's, and fullbacks count as RBs | Sleeper decides who can start where | Default |
@@ -144,6 +146,14 @@ The test results quoted below came from one-off analyses done while building. Th
 | P14 | If nflverse has no Sleeper ID for a player, RotoWire's ID links him | nflverse can be slow to add rookies. Both it and Sleeper list RotoWire's number, and it agreed with the direct link for more than 99% of players who have both. It linked six more players in 2026, such as Matt Hibner. | Default |
 | P15 | A player listed twice on one week's injury report keeps only his newest listing | It happens after a trade or a late change, such as Questionable becoming Out. It affected three rows from 2020 to 2026. | Default |
 | P16 | A game he played only on defense counts as 0 offensive snaps | Travis Hunter did this in Week 4 of 2026. The skip list then removes it (S6). | Default |
+| P17 | Day-by-day practice comes from russellkt's free archive | nflverse only keeps the last practice day of each week, and Santi wants to see all three. The archive allows reuse with credit. One person runs it, so it could stop. If it does, only this table stops updating. | Agreed |
+| P18 | Practice reports are matched by name, within one team and one week | The archive has no player numbers. Every QB, RB, WR and TE it listed in Weeks 1 to 16 of 2026 was found on his team's roster. | Default |
+| P19 | "Not listed" is saved separately from a full practice, and from "no record" | Not being listed usually means healthy, but doesn't prove he practiced. "No record" means the archive missed that day, so nothing is known. | Default |
+| P20 | The three days are the 4th, 3rd and 2nd before a Saturday, Sunday or Monday game, and the last three before any other | Those are the days teams usually report. A Thursday game's first two fall on Monday and Tuesday, which the archive doesn't cover, so they always say "no record". | Default |
+| P21 | A copy made before 15:00 UTC (10 or 11 AM Eastern) counts for the day before | The page still shows the previous day's practice overnight. Copies for Sunday to Tuesday are ignored, because the page still shows the week before. | Default |
+| P22 | An answer already saved is kept if the archive later loses that day | The archive is outside our control | Default |
+
+**Practice reports, checked when built:** the last practice day matched nflverse for all 1,576 listed players in Weeks 1 to 16 where both had an answer. Across all three days, 97% of 3,563 answers in Weeks 1 to 14 matched a second daily list, which was only used to check and isn't saved here. About 11% of active players' practice days have no record.
 
 **Does age matter?** Some, on top of the usual drop after a good stretch. These are changes in median points for players who were fantasy-relevant (a median of 14 for QBs, 8 for RBs and WRs, 6 for TEs), 2018 to 2026.
 

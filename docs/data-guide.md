@@ -34,12 +34,13 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [Bailout points](#bailout-points) | One player in one NFL game | Rebuilds the season from Week 1 | After games are played |
 | [Game calls](#game-calls) | One of Santi's calls on which games count | Nothing; it's typed in | When Santi makes or ends a call |
 | [RB ranking](#rb-ranking) | One running back | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
+| [RB handcuffs](#rb-handcuffs) | One backup running back | Replaces the season's file | After new stats, injury statuses, roster moves or calls |
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
 
 ### Which seasons we have
 
-Current rosters, daily copies, the player list, weekly rosters, moves, game calls and the RB ranking cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
+Current rosters, daily copies, the player list, weekly rosters, moves, game calls, the RB ranking and the RB handcuffs cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
 
 The daily run only updates the current season. 2020 to 2025 were loaded once, on Dec 29, 2026, and don't change. Some things are missing in those older files:
 
@@ -65,9 +66,9 @@ All of them are free and need no password.
 | nflverse player stats | Box-score stats | After each group of games during the season. NFL corrections are usually in by Thursday. | `stats.py`, `advanced_stats.py` |
 | nflverse snap counts | Plays each player was on the field for (originally from Pro Football Reference) | Several times a day during the season | `stats.py` |
 | nflverse injuries | The NFL's weekly injury reports | Daily during the season | `stats.py` |
-| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py`, `rb_ranking.py` |
+| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py`, `rb_ranking.py`, `rb_handcuffs.py` |
 | nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `stats.py`, `weather.py`, `expert_ranks.py` |
-| nflverse play-by-play | Notes such as "was injured during the play", who touched the ball, and how each play went | After each group of games during the season | `skip_games.py`, `advanced_stats.py`, `bailout_points.py` |
+| nflverse play-by-play | Notes such as "was injured during the play", who touched the ball, and how each play went | After each group of games during the season | `skip_games.py`, `advanced_stats.py`, `bailout_points.py`, `rb_handcuffs.py` |
 | [NOAA hourly records](https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly) | Rain, wind and temperature at airports (US government) | We've seen it run 2 to 3 days behind | `weather.py` |
 | [DynastyProcess](https://github.com/dynastyprocess/data) | [FantasyPros](https://www.fantasypros.com) expert consensus ranks, and links between ID systems | Fridays during the season | `expert_ranks.py` |
 | [NFL Next Gen Stats](https://nextgenstats.nfl.com) | Player tracking, such as separation, through nflverse | Every night during the season | `advanced_stats.py` |
@@ -658,6 +659,40 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `call_reason` | Why, from the call; blank without one |
 | `score_without_call` | His score on his last 5 healthy games; blank without a call |
 | `rank_without_call` | His rank if no back had a call; blank without a call |
+
+### RB handcuffs
+
+**Files:** `data/rb_handcuffs_<season>.csv`
+**Source:** our own tables, plus nflverse weekly rosters and play-by-play. **Script:** `scripts/rb_handcuffs.py`
+
+**One row is** the next back up on one NFL team, ranked by how he should do if the starter goes down. The [RB formula](rb-formula.md#handcuff-ranking) explains the estimate. A team has no row if its next back already does too much beside the starter.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `through_week` | The last week of games included |
+| `rank` | Our rank among handcuffs, where 1 is best |
+| `player_id` | Sleeper's player number |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `nfl_team` | The team he plays for now |
+| `injury_status` | Sleeper's status when the script ran; blank if none |
+| `starter_id` | Sleeper's player number for the starter |
+| `starter` | The starter he'd replace |
+| `starter_status` | The starter's status on Sleeper; blank if none |
+| `starter_workload` | The starter's workload in his last 5 healthy games |
+| `workload_with_starter` | The handcuff's workload in the last 5 healthy games they both played |
+| `shares_work` | "yes" if that is 10 or more |
+| `games_without_starter` | His healthy games this season without the starter, leaving out any he left hurt |
+| `workload_without_starter` | His workload in the last 5 of those; blank if none |
+| `backup_share` | His share of the backups' work, where 0.60 is 60% |
+| `takeover_workload` | Workload we'd expect if he takes over |
+| `takeover_tds` | Touchdowns per game we'd expect if he takes over |
+| `takeover_score` | Workload plus 10 times expected touchdowns |
+| `expected_points` | Points in a typical game if he takes over |
+| `from_main_ranking` | "yes" if the starter is out now, so the workload, touchdowns and score come from the RB ranking |
+| `next_back` | The back we'd expect to get the next most work; blank if none |
+| `next_back_workload` | The workload we'd expect that back to get |
 
 ## Printed, not saved
 

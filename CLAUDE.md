@@ -4,12 +4,13 @@ Santi is new to coding. Explain things in plain English.
 
 ## Keep the documents current
 
-Two documents describe this project, and they must match the code on `main`:
+Three documents describe this project, and they must match the code on `main`:
 
 - `docs/data-guide.md`: every source, table, refresh time, row and column.
 - `docs/build-guide.md`: how it was built, and every assumption and why.
+- `docs/rb-formula.md`: how running backs are ranked, and every assumption and why.
 
-Any pull request that adds or changes a source, table, column, script, workflow, schedule, cutoff or rule updates both in that same pull request:
+Any pull request that adds or changes a source, table, column, script, workflow, schedule, cutoff or rule updates the first two in that same pull request. One that changes how running backs are ranked updates the third. The same steps apply to all three:
 
 1. Describe the current rule only. Move a replaced one to "Changed or dropped".
 2. Give each new assumption the next free code in its section. Never reuse or renumber codes.

@@ -2,7 +2,7 @@
 
 How this project's GitHub setup works, how it was built, and every assumption behind the data, with the reason for each.
 
-Its companion is the [data guide](data-guide.md), which lists every source, table and column.
+Its companions are the [data guide](data-guide.md), which lists every source, table and column, and the [RB formula](rb-formula.md), which explains how running backs get ranked.
 
 **When a rule changes, this page shows the current rule.** Older versions that matter are under [Changed or dropped](#changed-or-dropped).
 
@@ -67,6 +67,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [17](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/17) | Dec 29, 2026 | Goal-line touches, 2020 to 2026 |
 | [18](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/18) | Dec 29, 2026 | Fixes from a full check of the data and these documents |
 | [19](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/19) | Dec 29, 2026 | Bailout points, 2020 to 2026 |
+| [20](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/20) | Dec 30, 2026 | The RB formula document |
 
 Dates are US Central time.
 
@@ -88,7 +89,7 @@ The test results quoted below came from one-off analyses done while building. Th
 |---|---|---|---|
 | A1 | The repository is public | GitHub's free web hosting for the app needs it. The tradeoff is that anyone can see the league's team names, usernames and moves. | Santi |
 | A2 | Everything runs online | Nothing to install, and the laptop can be off | Agreed |
-| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later | Moves from the day before show up by morning | Santi |
+| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
 | A4 | One run does everything, one at a time | Two runs saving at the same moment could block each other | Default |
 | A5 | If one part fails, the rest still saves | One broken source shouldn't cost us the others | Default |
 | A6 | Each season has its own files | Santi asked that 2027 never erase 2026. Tested with a pretend 2027 season: all 2026 files stayed the same. | Agreed |
@@ -364,7 +365,6 @@ The gap between short and long touchdowns could be chance.
 ## Open questions and known gaps
 
 - **Week 18:** it's after the league's championship, and many starters rest. For now it counts like any other week.
-- **First automatic run:** it was due Dec 30, 2026 at 3:30 AM Eastern, after this page was written. Saving files on the schedule hadn't been proven yet.
 - **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
 - **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
 

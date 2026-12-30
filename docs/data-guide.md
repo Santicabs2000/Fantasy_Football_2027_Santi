@@ -6,7 +6,7 @@ Its companion is the [build guide](build-guide.md), which covers how the project
 
 ## How refreshing works
 
-Everything refreshes in one run, **every day at 3:30 AM Eastern**. GitHub starts one of its own computers, runs the scripts, and saves whatever changed. It can start a few minutes late.
+Everything refreshes in one run, **every day at 3:30 AM Eastern**. GitHub starts one of its own computers, runs the scripts, and saves whatever changed. It can start late, sometimes by most of an hour.
 
 - **To update sooner,** open [Update league data](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/actions/workflows/rosters.yml) and press **Run workflow**.
 - **If part of a run fails,** that page shows a red X. The table that failed keeps its last good version, and the others still save.

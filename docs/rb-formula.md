@@ -236,9 +236,9 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 
 These are for later. Nothing is built, and none of them changes a back's score. They're Santi's ideas unless it says otherwise.
 
-- **TD regression flag:** mark backs we expect to score more, or fewer, touchdowns than they have been. In past seasons, backs who had scored at least 0.25 TDs a game *more* than expected dropped from 1.05 to 0.60 (111 cases). Those at least 0.25 *below* rose from 0.27 to 0.49 (188 cases), though not all the way to the 0.68 we expected. A case is one back at one point in a season. The cutoff for the flag isn't decided.
 - **Fill-in label:** mark a back whose lead back is out, with the lead back's expected return date. Return dates aren't in our data yet, so they need a source.
-- **Workload trend:** show how his workload has moved over his last 3 games.
+- **Workload trend:** compare his workload in his last 2 healthy games with the 3 before. Show it when it's up 40% or more, or down 30% or more. Santi asked for 30% or 40%, because 25% flagged too many players. Claude suggested the split, because drops have tended to last longer than jumps.
+- **Rows with a call:** give them a different color.
 - **Players who are out:** mark them, or list them separately. Before Week 17, the saved ranking keeps backs who are out in their usual place.
 - **Moving a player by eye:** let Santi move a back up or down without changing his score, so the data stays clean.
 - **Change label:** mark a back whose quarterback or line has just changed. Claude suggested it, and Santi agreed.
@@ -256,6 +256,8 @@ These are for later. Nothing is built, and none of them changes a back's score. 
 | Half full season, half last 5 games | Claude suggested it; Santi chose F11 |
 | Count his share of carries inside the 5 as half of his ownership | Claude suggested it; replaced by F15 |
 | Team quality as a third part | Dropped by F20 |
+| A flag in the web app for backs scoring more or fewer touchdowns than expected | Dropped by Santi; the gap with the experts does that job |
+| A workload trend shown at 25% | Raised by Santi, because it flagged too many players |
 | An adjustment only when the quarterback or line changes | Claude suggested it as a way to keep team environment; dropped by F20 |
 
 ## Keeping this document current

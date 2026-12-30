@@ -5,3 +5,4 @@ This is just an AI learning project and using fantasy football as a vehicle
 
 - [Data guide](docs/data-guide.md): every data source and table, how often it refreshes, and what the rows and columns mean.
 - [Build guide](docs/build-guide.md): how this was built, and every assumption with the reason for it.
+- [RB formula](docs/rb-formula.md): how running backs get ranked, and every assumption with the reason for it.

@@ -1,0 +1,136 @@
+# RB formula
+
+How the running back rankings work: each part, and every assumption behind it, with the reason and whose call it was.
+
+Its companions are the [data guide](data-guide.md), which explains the columns used here, and the [build guide](build-guide.md), which covers how the data was built.
+
+**Status on Dec 30, 2026:** the formula is being agreed one part at a time. Nothing here is built into a script yet.
+
+## What it predicts
+
+A back's **median weekly score for the rest of the season**, in this league's scoring. A median is the middle score, so one huge game barely moves it.
+
+## The parts
+
+| Part | What it covers | Status |
+|---|---|---|
+| 1. Workload | How much the back is used | Settled |
+| 2. TD adjustor | His touchdown chances | Not started |
+| 3. Team quality | Blocking and quarterback play around him | Not started |
+
+How much each part counts in the final score isn't decided.
+
+**Kept out on purpose:** individual talent. Santi judges it by eye, one back at a time. Handcuffs, the backups who take over if a starter gets hurt, will get their own ranking.
+
+## Part 1: Workload
+
+> **Workload = carries per game + 1.9 × targets per game, over his last 5 healthy games**
+
+**Example:** a back who averaged 15 carries and 4 targets over those games has a workload of 15 + 1.9 × 4 = 22.6.
+
+**Where the numbers come from:** `carries` and `targets` in `data/player_games_<season>.csv`. A healthy game is one he played that isn't marked yes in the `remove` column of `data/skip_games_<season>.csv`. Games he missed have no row, so they're passed over.
+
+### Why a target counts 1.9
+
+The league gives 1 point per catch, and a target also brings yards and touchdowns. These are averages for all RBs, 2020 to 2026:
+
+| | Catch | Yards | Touchdowns | Total points |
+|---|---|---|---|---|
+| One carry | none | 0.43 | 0.19 | 0.62 |
+| One target | 0.78 | 0.57 | 0.18 | 1.54 |
+
+In points, a target is worth about 2.5 carries, and that barely changed from season to season (2.35 to 2.57). Fitting carries and targets to what backs scored *later* gave 1.9. The likely range is 1.3 to 2.7, so the exact number is less certain than it looks.
+
+| Carries per target | Ranking score |
+|---|---|
+| 1 | 0.556 |
+| 1.5 | 0.567 |
+| 2 | 0.569 |
+| 2.5 | 0.567 |
+| 3 | 0.557 |
+
+Those scores use full-season averages. With the last 5 games the answer is the same: 1.9 and 2 tie for the best score.
+
+[How ranking scores work](#how-we-test) is explained below.
+
+### Why the last 5 healthy games
+
+**This is Santi's judgment call.** A full-season average is slow to notice that a back has won or lost a job. His example is Blake Corum, who took over as the Rams' lead back during 2026: his workload ranks 34th over the full season and 12th over his last 5.
+
+The tests didn't favor it, but the gaps are small enough to be chance:
+
+| Games used | After Weeks 4, 7 and 10 | After Weeks 7 to 13 |
+|---|---|---|
+| Full season | 0.586 | 0.565 |
+| Last 3 | 0.546 | 0.526 |
+| **Last 5** | **0.572** | **0.548** |
+| Half full season, half last 5 | 0.585 | 0.568 |
+| Last 5 only if his workload changed by 25% or more, otherwise full season | 0.571 | 0.543 |
+
+This test also included backs in the top 48 over their last 5 games, so new starters weren't missed. That's why its scores are a little higher than the ones above.
+
+**The main risk is a back who is only filling in.** When a workload jumped by 5 or more, what happened next depended on why:
+
+| Why it jumped | Cases | Before | Last 5 | Rest of season |
+|---|---|---|---|---|
+| He passed a lead back who was still playing | 26 | 11.5 | 19.8 | 19.4 |
+| The lead back was mostly out | 49 | 8.6 | 19.3 | 14.7 |
+
+A case is one back in one season. A job he won tended to last, which supports the choice. A job he borrowed often didn't, so the last 5 games will rate some fill-ins too high.
+
+## Assumptions
+
+**Who** shows whose call it was:
+
+- **Santi:** he decided it.
+- **Agreed:** Claude suggested it and Santi said yes.
+- **Default:** Claude picked it. Santi hasn't been asked about it directly, so these are the ones most worth questioning.
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| F1 | The target is the median weekly score for the rest of the season | Totals reward one big game and punish missed ones | Santi |
+| F2 | The formula has three parts: workload, TD adjustor and team quality | The earlier version counted some things twice, such as targets | Santi |
+| F3 | Talent stays out of the formula and is judged by eye | In a test of backups who took over for a starter, no talent measure clearly helped once volume was counted. That test didn't cover regular starters. | Santi |
+| F4 | Handcuffs get a separate ranking | There aren't many, so they can be looked at one by one | Santi |
+| F5 | All carries count, including those near the goal line | It's simpler, and leaving out goal-line carries didn't rank backs better. The overlap with the TD adjustor gets tested when that part is built. | Santi |
+| F6 | A target counts as 1.9 carries | See [why](#why-a-target-counts-19) | Agreed |
+| F7 | The weight stays the same every season | The best weight for a single season jumped between 1 and 4, which is mostly noise | Default |
+| F8 | Workload counts touches, not his share of the team's touches | The two ranked backs equally well, and touches are easier to follow | Default |
+| F9 | A game is skipped only if the games-to-skip list says to remove it | It keeps one rule across the project. He can have left hurt and still have the game count, if he scored at or above his usual. | Default |
+| F10 | Games without the team's usual quarterback count in full for now | Leaving them out didn't rank backs better on workload (0.561 against 0.562). Counting them less, which Santi prefers, hasn't been tested. | Default |
+| F11 | Workload uses his last 5 healthy games | It notices a new starter sooner. See [why](#why-the-last-5-healthy-games). | Santi |
+| F12 | A back with fewer than 5 healthy games uses the ones he has | Leaving him out would hide rookies and backs returning from injury. With so few games, his number is less reliable. | Default |
+
+## How we test
+
+1. Go back to a past week, using only what was known then.
+2. Rank the top 48 backs by points per game.
+3. Compare that order with each back's median for the rest of that season.
+
+The **ranking score** is 1 for a perfect order and 0 for a guess. Unless a table says otherwise, it's the average after Weeks 4, 7 and 10 of 2020 to 2026. Backs need at least 3 games before that week and 3 after it.
+
+**Scores to compare with:** points per game gets 0.57 and the experts get 0.63.
+
+Differences of about 0.01 are too small to trust. The tests are one-off analyses, and their code isn't saved in this repository.
+
+## Still open
+
+- How the TD adjustor and team quality work, and how much each part counts.
+- What to do early in a season, before a back has 5 games: use only the new season, or reach back into the last one.
+- Whether to add a "filling in" label for a back whose lead back is out. It wouldn't change his score. This is an idea Santi hasn't approved.
+- Whether the formula misses something for regular starters. Points per game without touchdowns scored 0.59 over the full season, a little better than workload.
+
+## Changed or dropped
+
+| Earlier idea | What happened |
+|---|---|
+| Five parts: workload, team environment, efficiency, blocking and quarterback effect | Replaced by F2. On past seasons it scored 0.43, below its own workload part (0.56). |
+| Efficiency as a talent part | Replaced by F3 |
+| Leave out carries from inside the 5-yard line | Replaced by F5 |
+| A target counts as 2 carries, or 2.24 before that | Replaced by F6 |
+| Average over the full season | Replaced by F11 |
+| Half full season, half last 5 games | Claude suggested it; Santi chose F11 |
+
+## Keeping this document current
+
+Any pull request that changes the formula updates this page too. It describes the current rule, and a replaced one moves to "Changed or dropped".

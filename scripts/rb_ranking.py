@@ -3,7 +3,8 @@
 data/rb_ranking_2026.csv    one row per back
 
 Score = workload + 10 x expected touchdowns, per game. docs/rb-formula.md
-explains every part. The 10 is provisional until Santi settles it.
+explains every part. A back needs 3 healthy games to be ranked, unless Santi
+made a call on him.
 
 Every back is judged on his last 5 healthy games, unless Santi made a call in
 data/game_calls.csv for a compelling reason. The script also prints backs who may
@@ -23,8 +24,9 @@ from sleeper import current_season
 from stats import nflverse
 
 GAMES = 5  # healthy games that count
+MIN_GAMES = 3  # healthy games needed to be ranked
 TARGET = 1.9  # carries that one target is worth
-TOUCHDOWN = 10  # carries that one expected touchdown is worth; provisional
+TOUCHDOWN = 10  # carries that one expected touchdown is worth
 BIG_CHANGE = 8  # workload change worth a look
 REAL_ROLE = 8  # workload that makes a teammate's absence matter
 MATE_CHANGE = 4  # workload gap, with and without that teammate, worth a look
@@ -196,12 +198,15 @@ def main():
     if unknown:
         raise SystemExit(f"No games found for these calls: {sorted(unknown)}.")
 
-    backs = []
+    backs, too_few = [], []
     for back in everyone:
         if back["status"] in LONG_OUT or back["gsis_id"] not in active or back["player_id"] not in experts:
             continue
         call = calls.get(back["player_id"])
         used, back["called"] = games_for(back["healthy"], call)
+        if len(back["healthy"]) < MIN_GAMES and not back["called"]:
+            too_few.append(back["name"])
+            continue
         back["used"] = used
         back["kind"] = call["kind"] if back["called"] else ""
         back["reason"] = call["reason"] if back["called"] else ""
@@ -241,6 +246,8 @@ def main():
         if back["called"]:
             print(f"- Your call on {back['name']}: {back['plain']:.1f} (rank {back['plain_rank']}) "
                   f"becomes {back['score']:.1f} (rank {back['rank']}).")
+    if too_few:
+        print(f"- Left out with fewer than {MIN_GAMES} healthy games: {', '.join(sorted(too_few))}.")
     in_force = {back["player_id"] for back in backs if back["called"]}
     for player_id in calls.keys() - in_force:
         print(f"- The call on {calls[player_id]['name']} has ended or isn't used. Its row can be deleted.")

@@ -644,11 +644,11 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `name` | Player name |
 | `nfl_team` | The team he plays for now |
 | `injury_status` | Sleeper's status when the script ran; blank if none |
-| `healthy_games` | His healthy games this season; under 5 means the score is less reliable |
+| `healthy_games` | His healthy games this season; at least 3 unless Santi made a call on him, and under 5 means the score is less reliable |
 | `weeks_used` | The weeks that counted |
 | `workload` | Carries plus 1.9 times targets, per game |
 | `expected_tds` | Touchdowns we'd expect per game |
-| `score` | Workload plus 10 times expected touchdowns; the 10 is provisional |
+| `score` | Workload plus 10 times expected touchdowns |
 | `expert_rank` | The experts' rank at running back |
 | `expert_date` | Date of those expert ranks |
 | `gap` | Expert rank minus ours; a plus means we're higher on him |

@@ -4,7 +4,7 @@ How the running back rankings work: each part, and every assumption behind it, w
 
 Its companions are the [data guide](data-guide.md), which explains the columns used here, and the [build guide](build-guide.md), which covers how the data was built.
 
-**Status on Dec 30, 2026:** both parts are settled. How much each one counts isn't, so the ranking uses a provisional weight. `scripts/rb_ranking.py` builds the ranking and saves it in `data/rb_ranking_<season>.csv`.
+**Status on Dec 30, 2026:** both parts are settled, and so is how much each one counts. `scripts/rb_ranking.py` builds the ranking and saves it in `data/rb_ranking_<season>.csv`.
 
 ## What it predicts
 
@@ -19,7 +19,17 @@ A back's **median weekly score for the rest of the season**, in this league's sc
 
 > **Score = workload + 10 × expected TDs per game**
 
-The 10 is **provisional**. Santi hasn't decided it.
+An expected TD counts as 10 carries, because a TD is worth 6 points and an average carry 0.62. The tests agree, but they can't separate anything from 5 to 15:
+
+| Carries per expected TD | After Weeks 4, 7 and 10 | After Weeks 5, 7, 9, 11 and 13 |
+|---|---|---|
+| 0 (workload only) | 0.572 | 0.558 |
+| 5 | 0.584 | 0.566 |
+| **10** | **0.588** | **0.569** |
+| 15 | 0.586 | 0.567 |
+| 20 | 0.578 | 0.560 |
+
+On the same backs, the experts score 0.644 and 0.632, so they're still ahead.
 
 **Kept out on purpose:**
 
@@ -184,7 +194,7 @@ The likely reason is that a team's quality already shows up in the other two par
 | F9 | A game is skipped only if the games-to-skip list says to remove it | It keeps one rule across the project. He can have left hurt and still have the game count, if he scored at or above his usual. | Default |
 | F10 | Games without the team's usual quarterback count in full for now | Leaving them out didn't rank backs better on workload (0.561 against 0.562). Counting them less, which Santi prefers, hasn't been tested. | Default |
 | F11 | Workload uses his last 5 healthy games | It notices a new starter sooner. See [why](#why-the-last-5-healthy-games). | Santi |
-| F12 | A back with fewer than 5 healthy games uses the ones he has | Leaving him out would hide rookies and backs returning from injury. With so few games, his number is less reliable. | Default |
+| F12 | A back with 3 or 4 healthy games uses the ones he has | Leaving him out would hide rookies and backs returning from injury. With so few games, his number is less reliable. | Default |
 | F13 | The TD part uses the touchdowns we'd expect, not the ones he has scored | Past TDs are partly luck. Two goal-line plunges can go to one back while the other gets most of the work. | Santi |
 | F14 | It's built from his workload, his team's scoring and his ownership of it | Each one tells us something different about his chances | Santi |
 | F15 | Ownership is his share of the team's carries and targets, anywhere on the field | Adding his share of goal-line carries made little difference, so the simpler version won | Agreed |
@@ -199,6 +209,8 @@ The likely reason is that a team's quality already shows up in the other two par
 | F24 | The script suggests backs using the cutoffs [above](#when-something-big-changes) | They keep the list short. Other cutoffs would work too. | Default |
 | F25 | The ranking lists backs who are on an active roster and in the newest expert ranks, and leaves out injured reserve | A gap needs both ranks. Backs who are only out this week stay in, with their status shown. | Default |
 | F26 | If a call is about how two teammates split the work, both are judged on the same games | Otherwise the comparison mixes different weeks | Default |
+| F27 | An expected TD counts as 10 carries | A TD is worth 6 points and an average carry 0.62. See [the test](#the-parts). | Agreed |
+| F28 | A back needs at least 3 healthy games to be ranked, unless Santi has made a call on him | One game can mislead. Isiah Pacheco's only healthy game came while Jahmyr Gibbs was out. Leaving Pacheco out was Santi's call; Claude picked the cutoff of 3. | Default |
 
 ## How we test
 
@@ -214,7 +226,6 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 
 ## Still open
 
-- How much each part counts. The ranking uses 10 per expected TD for now, because a TD is worth 6 points and an average carry 0.62.
 - Whether the ranking joins the daily run. For now it only updates when someone runs the script.
 - What to do early in a season, before a back has 5 games: use only the new season, or reach back into the last one.
 - Whether the formula misses something for regular starters. Points per game without touchdowns scored 0.59 over the full season, a little better than workload.
@@ -226,6 +237,8 @@ These are for later. Nothing is built, and none of them changes a back's score. 
 - **TD regression flag:** mark backs we expect to score more, or fewer, touchdowns than they have been. In past seasons, backs who had scored at least 0.25 TDs a game *more* than expected dropped from 1.05 to 0.60 (111 cases). Those at least 0.25 *below* rose from 0.27 to 0.49 (188 cases), though not all the way to the 0.68 we expected. A case is one back at one point in a season. The cutoff for the flag isn't decided.
 - **Fill-in label:** mark a back whose lead back is out, with the lead back's expected return date. Return dates aren't in our data yet, so they need a source.
 - **Workload trend:** show how his workload has moved over his last 3 games.
+- **Players who are out:** mark them, or list them separately. The saved ranking keeps backs who are out this week in their usual place.
+- **Moving a player by eye:** let Santi move a back up or down without changing his score, so the data stays clean.
 - **Change label:** mark a back whose quarterback or line has just changed. Claude suggested it, and Santi agreed.
 
 ## Changed or dropped

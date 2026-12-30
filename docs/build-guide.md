@@ -77,6 +77,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [25](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/25) | Dec 30, 2026 | Calls that use last season's games, and players who can't return left out |
 | [26](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/26) | Dec 30, 2026 | The workload trend for the web app, shown at 30% |
 | [27](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/27) | Dec 30, 2026 | The handcuff ranking |
+| [28](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/28) | Dec 30, 2026 | The starter's missed games in the handcuff ranking |
 
 Dates are US Central time.
 

@@ -671,7 +671,7 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 |---|---|
 | `season` | Season year |
 | `through_week` | The last week of games included |
-| `rank` | Our rank among handcuffs, where 1 is best |
+| `rank` | Our rank among handcuffs, where 1 is best; [close calls](rb-formula.md#handcuff-ranking) can put a back above one with slightly more points |
 | `player_id` | Sleeper's player number |
 | `gsis_id` | The NFL's player number |
 | `name` | Player name |
@@ -680,6 +680,9 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `starter_id` | Sleeper's player number for the starter |
 | `starter` | The starter he'd replace |
 | `starter_status` | The starter's status on Sleeper; blank if none |
+| `starter_games` | His team's games since the starter's first season, going back to 2020 |
+| `starter_missed` | How many of those he played no offensive snap in, for any reason |
+| `starter_missed_share` | The share he missed, where 0.16 is 16% |
 | `starter_workload` | The starter's workload in his last 5 healthy games |
 | `workload_with_starter` | The handcuff's workload in the last 5 healthy games they both played |
 | `shares_work` | "yes" if that is 10 or more |

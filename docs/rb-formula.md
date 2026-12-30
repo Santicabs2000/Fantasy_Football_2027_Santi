@@ -188,6 +188,14 @@ This is a separate list, saved in `data/rb_handcuffs_<season>.csv` by `scripts/r
 
 If the starter is already out, the backup's row in the main ranking is used instead, so Santi's calls count here too.
 
+**Close calls:** some starters miss more games than others, which matters when picking a backup to stash. The list goes from most to fewest points, with one exception:
+
+1. Take the best handcuff left, and everyone within 1 point of him.
+2. In that group, the ones whose starter has missed 10% or more of his games go first. After that, it's by points.
+3. Repeat with whoever is left.
+
+This never changes the expected points. It stays small because past injuries say little about future ones. For lead backs from 2020 to 2026, the link between games missed in one season and the next was only 0.16, where 0 is none and 1 is perfect.
+
 ### How well does it work?
 
 We tested it on 171 past takeovers from 2020 to 2026, using only what was known before each one.
@@ -255,6 +263,10 @@ So read it as tiers, not an exact order. In 71% of the takeovers, the back it pi
 | F39 | If the starter is out now, the main ranking's number is used | Both lists then agree, and Santi's calls count | Default |
 | F40 | Fullbacks don't count | They mostly block and don't take over the job | Default |
 | F41 | Only backs on an active roster count, and not ones who are out | They're the ones who could take over now | Default |
+| F42 | Games the starter has missed can change the order of handcuffs within 1 point of each other, but not their points | A backup is worth more if his starter is hurt more often, but past injuries are a weak guide. | Agreed |
+| F43 | "Within 1 point" is measured from the best handcuff left | Otherwise a chain of close calls could move someone a long way | Default |
+| F44 | Only missing 10% or more of his games puts a starter's handcuff ahead | A gap like 18% against 16% is too small to mean anything | Default |
+| F45 | A missed game is any team game without an offensive snap since the starter's first season, going back to 2020 | It's what our data shows. It also counts rest days, suspensions and games he was held out of. | Default |
 
 ## How we test
 

@@ -330,7 +330,7 @@ These mean the same thing wherever they appear. Each table below still lists all
 **Files:** `data/advanced_stats_<season>.csv`
 **Source:** nflverse box scores and play-by-play, Pro Football Reference, NFL Next Gen Stats, FTN, ESPN and ffopportunity. **Script:** `scripts/advanced_stats.py`
 
-**One row is** one player in one game, with exactly the same rows as [player games](#player-games). This is a wide net: 131 stats to choose from later, and being here doesn't mean a stat is useful.
+**One row is** one player in one game, with exactly the same rows as [player games](#player-games). This is a wide net: 148 stats to choose from later, and being here doesn't mean a stat is useful.
 
 The start of a column's name says where it comes from: `pfr_` is Pro Football Reference, `ngs_` is the NFL's player tracking, `ftn_` is people charting every play, `qbr_` is ESPN and `exp_` is ffopportunity. The rest come from nflverse.
 
@@ -386,6 +386,23 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `scrambles` | Dropbacks he turned into a run |
 | `deep_attempts` | Passes thrown 20 or more yards downfield |
 | `hits_taken` | Dropbacks where he was hit or sacked |
+| `inside_20_carries` | Runs that started 20 yards or less from the end zone |
+| `inside_10_carries` | Runs that started 10 yards or less from the end zone |
+| `inside_5_carries` | Runs that started 5 yards or less from the end zone |
+| `inside_20_targets` | Targets that started 20 yards or less from the end zone |
+| `inside_10_targets` | Targets that started 10 yards or less from the end zone |
+| `inside_5_targets` | Targets that started 5 yards or less from the end zone |
+| `inside_20_attempts` | Passes he threw that started 20 yards or less from the end zone |
+| `inside_10_attempts` | Passes he threw that started 10 yards or less from the end zone |
+| `inside_5_attempts` | Passes he threw that started 5 yards or less from the end zone |
+| `end_zone_targets` | Targets where the ball reached the end zone |
+| `team_inside_20_carries` | His whole team's `inside_20_carries` in that game |
+| `team_inside_10_carries` | His whole team's `inside_10_carries` in that game |
+| `team_inside_5_carries` | His whole team's `inside_5_carries` in that game |
+| `team_inside_20_targets` | His whole team's `inside_20_targets` in that game |
+| `team_inside_10_targets` | His whole team's `inside_10_targets` in that game |
+| `team_inside_5_targets` | His whole team's `inside_5_targets` in that game |
+| `team_end_zone_targets` | His whole team's `end_zone_targets` in that game |
 | `pfr_drops` | Drops, by Pro Football Reference's count |
 | `pfr_drop_pct` | Share of his targets he dropped, where 0.05 is 5% |
 | `pfr_receiving_broken_tackles` | Tackles he broke after a catch |
@@ -481,6 +498,7 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 
 - **Blank and 0 are different here.** Blank means the source has nothing for that player and game. For the counts, 0 means there were none.
 - **Weekly Next Gen numbers have big gaps.** The NFL only publishes players with enough chances that week. That's 44% of games for WRs with a target, 29% for TEs, 44% for RBs with a run, and none of the receiving numbers for RBs. The season averages below fill some of that in.
+- **For his share of the goal-line work, divide by the team's count.** For example, `inside_5_carries` divided by `team_inside_5_carries`. Add up both over several games first, because one game has very few.
 - **To get a rate, divide.** Drop rate is `ftn_drops` divided by `ftn_targets`. Fumble rate is `fumbles_total` divided by catches plus runs.
 
 ### Next Gen season averages
@@ -559,4 +577,4 @@ The [League standings](https://github.com/Santicabs2000/Fantasy_Football_2027_Sa
 
 ## Not in the data yet
 
-Goal-line touches. They get added here when they're built.
+Nothing is waiting. Every item on Santi's list of missing data has been added.

@@ -4,7 +4,7 @@ How the running back rankings work: each part, and every assumption behind it, w
 
 Its companions are the [data guide](data-guide.md), which explains the columns used here, and the [build guide](build-guide.md), which covers how the data was built.
 
-**Status on Dec 30, 2026:** the formula is being agreed one part at a time. Nothing here is built into a script yet.
+**Status on Dec 30, 2026:** both parts are settled. How much each one counts isn't. Nothing here is built into a script yet.
 
 ## What it predicts
 
@@ -16,11 +16,16 @@ A back's **median weekly score for the rest of the season**, in this league's sc
 |---|---|---|
 | 1. Workload | How much the back is used | Settled |
 | 2. TD adjustor | How many touchdowns we should expect from him | Settled |
-| 3. Team quality | Blocking and quarterback play around him | Not started |
 
 How much each part counts in the final score isn't decided.
 
-**Kept out on purpose:** individual talent. Santi judges it by eye, one back at a time. Handcuffs, the backups who take over if a starter gets hurt, will get their own ranking.
+**Kept out on purpose:**
+
+- **Individual talent.** Santi judges it by eye, one back at a time.
+- **Team environment**, meaning the blocking and quarterback play around him. The logic is sound, but it didn't rank backs better. See [what we tested](#why-team-environment-is-out).
+- **Coaching.**
+
+Handcuffs, the backups who take over if a starter gets hurt, will get their own ranking.
 
 ## Part 1: Workload
 
@@ -105,6 +110,25 @@ Expected TDs beat past TDs in 5 of the 7 seasons.
 
 A little, but it isn't proven. Counting each expected TD as its 6 points moved the ranking score from 0.572 for workload alone to 0.588, and it helped in 5 of 7 seasons. A gain that size could be chance. Adding past TDs instead did about as well: up to 0.584 here, and slightly better after Weeks 5 to 13 (0.579 against 0.570). So the case for expected TDs is that they predict touchdowns better and show who has been lucky, not that they clearly improve the order.
 
+## Why team environment is out
+
+**This is Santi's call.** A good line and a good quarterback should help a back, so it was planned as a third part. We tested it two ways, on 2020 to 2026.
+
+**1. How good the line and quarterback have been.** We tried 21 measures, such as yards before contact, sacks and quarterback efficiency, over the full season and the last 5 games. None moved the ranking score by more than 0.004, which is too small to trust.
+
+**2. What happens right after a change.** These are lead backs' points in the next game, compared with similar backs whose team didn't change:
+
+| Change | Points | Back-games |
+|---|---|---|
+| A much worse quarterback started | -1.2 | 164 |
+| One of the usual five linemen was out | -0.7 | 1,427 |
+| Two or more were out | -1.1 | 488 |
+| Linemen came back | no clear gain | 81 |
+
+So changes do matter a little, but most of the effect was gone after about three games. Adding them left the ranking score for the rest of the season where it was (0.558 with and without).
+
+The likely reason is that a team's quality already shows up in the other two parts, through how often a back is used and how often his team scores.
+
 ## Assumptions
 
 **Who** shows whose call it was:
@@ -116,7 +140,7 @@ A little, but it isn't proven. Counting each expected TD as its 6 points moved t
 | # | Assumption | Why | Who |
 |---|---|---|---|
 | F1 | The target is the median weekly score for the rest of the season | Totals reward one big game and punish missed ones | Santi |
-| F2 | The formula has three parts: workload, TD adjustor and team quality | The earlier version counted some things twice, such as targets | Santi |
+| F2 | The formula has two parts: workload and TD adjustor | The earlier version counted some things twice, such as targets | Santi |
 | F3 | Talent stays out of the formula and is judged by eye | In a test of backups who took over for a starter, no talent measure clearly helped once volume was counted. That test didn't cover regular starters. | Santi |
 | F4 | Handcuffs get a separate ranking | There aren't many, so they can be looked at one by one | Santi |
 | F5 | All carries count, including those near the goal line | It's simpler, and leaving out goal-line carries didn't rank backs better. The overlap with the TD adjustor was tested too: with it added, counting all carries or leaving out those inside the 5 or 10 gave almost the same ranking score. | Santi |
@@ -134,6 +158,8 @@ A little, but it isn't proven. Counting each expected TD as its 6 points moved t
 | F17 | His share comes from his last 5 healthy games | It matches workload (F11). A full-season share did about as well. | Default |
 | F18 | Team scoring uses the full season, for the team he plays for now | Touchdowns are rare. The team's last 5 games predicted later TDs worse (0.41 against 0.44). | Default |
 | F19 | Team scoring includes his own touchdowns | Taking them out made predictions worse. It does mean some of his past TDs still count. | Default |
+| F20 | Team environment stays out of the score | It didn't rank backs better. See [what we tested](#why-team-environment-is-out). | Santi |
+| F21 | Coaching stays out of the score | Santi sees it as more relevant to the draft. In a test, how well a play-caller's teams ran the ball didn't follow him to a new team (169 moves since 1999). | Santi |
 
 ## How we test
 
@@ -149,19 +175,18 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 
 ## Still open
 
-- How team quality works.
-- How much each part counts. This waits until all three exist.
-- Whether team quality should leave out team scoring, since the TD adjustor already counts it. Claude suggested leaving it out.
+- How much each part counts.
 - What to do early in a season, before a back has 5 games: use only the new season, or reach back into the last one.
 - Whether the formula misses something for regular starters. Points per game without touchdowns scored 0.59 over the full season, a little better than workload.
 
 ## Ideas for the web app
 
-These are Santi's ideas for later. Nothing is built, and none of them changes a back's score.
+These are for later. Nothing is built, and none of them changes a back's score. They're Santi's ideas unless it says otherwise.
 
 - **TD regression flag:** mark backs we expect to score more, or fewer, touchdowns than they have been. In past seasons, backs who had scored at least 0.25 TDs a game *more* than expected dropped from 1.05 to 0.60 (111 cases). Those at least 0.25 *below* rose from 0.27 to 0.49 (188 cases), though not all the way to the 0.68 we expected. A case is one back at one point in a season. The cutoff for the flag isn't decided.
 - **Fill-in label:** mark a back whose lead back is out, with the lead back's expected return date. Return dates aren't in our data yet, so they need a source.
 - **Workload trend:** show how his workload has moved over his last 3 games.
+- **Change label:** mark a back whose quarterback or line has just changed. Claude suggested it, and Santi agreed.
 
 ## Changed or dropped
 
@@ -174,6 +199,8 @@ These are Santi's ideas for later. Nothing is built, and none of them changes a 
 | Average over the full season | Replaced by F11 |
 | Half full season, half last 5 games | Claude suggested it; Santi chose F11 |
 | Count his share of carries inside the 5 as half of his ownership | Claude suggested it; replaced by F15 |
+| Team quality as a third part | Dropped by F20 |
+| An adjustment only when the quarterback or line changes | Claude suggested it as a way to keep team environment; dropped by F20 |
 
 ## Keeping this document current
 

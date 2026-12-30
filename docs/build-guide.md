@@ -69,6 +69,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [19](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/19) | Dec 29, 2026 | Bailout points, 2020 to 2026 |
 | [20](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/20) | Dec 30, 2026 | The RB formula document |
 | [21](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/21) | Dec 30, 2026 | The TD adjustor in the RB formula document |
+| [22](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/22) | Dec 30, 2026 | Team environment and coaching left out of the RB formula |
 
 Dates are US Central time.
 

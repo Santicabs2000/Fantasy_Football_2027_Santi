@@ -16,6 +16,7 @@ on:
       - scripts/skip_games.py
       - scripts/expert_ranks.py
       - scripts/advanced_stats.py
+      - scripts/receiver_roles.py
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
 
@@ -71,6 +72,12 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/advanced_stats.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Uses the player games saved above.
+      - name: Save the receiver roles
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/receiver_roles.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Saves whatever worked. Pull request checks skip this step, so they
       # never change any files.

@@ -17,7 +17,7 @@ Its companion is the [data guide](data-guide.md), which lists every source, tabl
 
 ### Scripts
 
-The daily run uses the first seven, in this order, because later ones read what earlier ones saved.
+The daily run uses the first eight, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -28,6 +28,7 @@ The daily run uses the first seven, in this order, because later ones read what 
 | `skip_games.py` | Lists the games the rankings should skip |
 | `expert_ranks.py` | Saves the experts' newest rest-of-season ranks |
 | `advanced_stats.py` | Saves every advanced stat we could get for free, and Next Gen season averages |
+| `receiver_roles.py` | Sorts each WR into slot, deep or outside |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
 | `check_docs.py` | Checks that these two documents match the data and scripts |
@@ -59,6 +60,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [11](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/11) | Dec 29, 2026 | NFL playoff games left out of player games and injury reports |
 | [12](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/12) | Dec 29, 2026 | Expert ranks for 2026 |
 | [13](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/13) | Dec 29, 2026 | Advanced stats for 2026 |
+| [14](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/14) | Dec 29, 2026 | Receiver roles for 2026 |
 
 Dates are US Central time.
 
@@ -238,6 +240,35 @@ The test results quoted below came from one-off analyses done while building. Th
 | RB yards after contact | 0.05 |
 | RB rushing yards over expected | 0.05 |
 
+### Receiver roles
+
+**The rule,** checked in this order:
+
+1. **Slot:** the NFL tagged him as a slot receiver in at least a quarter of his games.
+2. **Deep:** his targets average 13 or more yards downfield.
+3. **Outside:** everyone else.
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| L1 | WRs are sorted into slot, deep and outside | Closest to the X, slot and deep threat split Santi described | Santi |
+| L2 | Slot means tagged slot in 25% of his games | Santi picked the roles with a 50% cutoff. The check below showed it missed many slot receivers, so Claude lowered it and told him. | Default |
+| L3 | Deep means an average target 13+ yards downfield | It picks out about a quarter of the regular WRs, such as Rome Odunze and Christian Watson | Agreed |
+| L4 | Deep needs at least 10 targets | With fewer, one long throw decides the average | Default |
+| L5 | A slot receiver stays slot even if his targets are deep | Each WR needs one role | Default |
+| L6 | Each week's role uses only the games up to then | A test of an old week shouldn't see the future | Default |
+| L7 | Games without a slot or outside tag are left out of the slot count | We don't know where he lined up. About one game in eight has neither tag, mostly little-used players. | Default |
+
+**Checked when built:** compared with the slot percentages ESPN printed for 96 WRs in its Week 17 matchup sheet, counting 45% or more as a slot receiver. ESPN's numbers were only used to check, and aren't saved here.
+
+| Slot cutoff | Same answer as ESPN | Slot receivers found, of 30 |
+|---|---|---|
+| 50% of games | 86% | 17 |
+| 25% of games | 92% | 26 |
+
+The 25% was picked using this same list, so it may do a little worse on other seasons. It still misses Ladd McConkey, Parker Washington, Luther Burden III and Deebo Samuel.
+
+**What isn't proven:** a separate formula for each role didn't predict players' later medians better. It missed by 3.46 points, against 3.43 for one formula (2018 to 2026). Which to use gets decided when the rankings are built.
+
 ## Changed or dropped
 
 | Earlier idea | What happened |
@@ -256,7 +287,7 @@ The test results quoted below came from one-off analyses done while building. Th
 - **First automatic run:** it was due Dec 30, 2026 at 3:30 AM Eastern, after this page was written. Saving files on the schedule hadn't been proven yet.
 - **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
 - **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
-- **Still to add:** receiver roles, earlier seasons and goal-line touches.
+- **Still to add:** earlier seasons and goal-line touches.
 
 ## Keeping these documents current
 

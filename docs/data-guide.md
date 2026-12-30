@@ -30,6 +30,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [Expert ranks](#expert-ranks) | One player in one week's set of expert ranks | Adds the newest set, keeps the older ones | Fridays or Saturdays during the season |
 | [Advanced stats](#advanced-stats) | One player in one NFL game | Rebuilds the season from Week 1 | After games are played; some sources take a few days |
 | [Next Gen season averages](#next-gen-season-averages) | One player's season so far | Replaces the file | After games are played |
+| [Receiver roles](#receiver-roles) | One WR in one NFL game | Rebuilds the season from Week 1 | After games are played |
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
 
@@ -43,7 +44,7 @@ All of them are free and need no password.
 | nflverse player stats | Box-score stats | After each group of games during the season. NFL corrections are usually in by Thursday. | `stats.py`, `advanced_stats.py` |
 | nflverse snap counts | Plays each player was on the field for (originally from Pro Football Reference) | Several times a day during the season | `stats.py` |
 | nflverse injuries | The NFL's weekly injury reports | Daily during the season | `stats.py` |
-| nflverse weekly rosters and player IDs | Links between ID systems, jersey numbers, injured reserve | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py` |
+| nflverse weekly rosters and player IDs | Links between ID systems, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py` |
 | nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `weather.py`, `expert_ranks.py` |
 | nflverse play-by-play | Notes such as "was injured during the play", who touched the ball, and how each play went | After each group of games during the season | `skip_games.py`, `advanced_stats.py` |
 | [NOAA hourly records](https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly) | Rain, wind and temperature at airports (US government) | We've seen it run 2 to 3 days behind | `weather.py` |
@@ -508,10 +509,35 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 
 **Good to know:** each run replaces this file, so it only shows the season so far, not how it looked after an earlier week.
 
+### Receiver roles
+
+**Files:** `data/receiver_roles_<season>.csv`
+**Source:** the NFL's weekly lineup tag, from nflverse weekly rosters, plus our player games. **Script:** `scripts/receiver_roles.py`
+
+**One row is** one WR in one regular-season game he played on offense. The role on each row uses only the games up to that week, so his newest row is his current role.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `week` | NFL week |
+| `game_id` | The game |
+| `player_id` | Sleeper's player number; blank for a few little-used players |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `nfl_team` | His team in that game |
+| `lined_up` | The NFL's tag for him that week: slot or outside; blank if it gave neither |
+| `games_tagged` | Games so far with a slot or outside tag |
+| `slot_games` | Games so far tagged slot |
+| `targets` | Targets so far |
+| `target_depth` | Average yards downfield of those targets; blank if he has none |
+| `role` | slot, deep or outside; blank if the NFL hasn't tagged him yet |
+
+**Good to know:** this is a sorting by role, not an exact slot percentage, which no free source we can save here provides. Receivers who split their time, such as Ladd McConkey, can land in outside. Early in the season, roles rest on very few games.
+
 ## Printed, not saved
 
 The [League standings](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/actions/workflows/standings.yml) button runs `scripts/standings.py`, which prints the regular-season standings from Sleeper. It has no schedule and saves no table.
 
 ## Not in the data yet
 
-Receiver roles, seasons before 2026 and goal-line touches. Each one gets added here when it's built.
+Seasons before 2026 and goal-line touches. Each one gets added here when it's built.

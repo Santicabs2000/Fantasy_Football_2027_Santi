@@ -1,0 +1,24 @@
+# Notes for Claude
+
+Santi is new to coding. Explain things in plain English.
+
+## Keep the documents current
+
+Two documents describe this project, and they must match the code on `main`:
+
+- `docs/data-guide.md`: every source, table, refresh time, row and column.
+- `docs/build-guide.md`: how it was built, and every assumption and why.
+
+Any pull request that adds or changes a source, table, column, script, workflow, schedule, cutoff or rule updates both in that same pull request:
+
+1. Describe the current rule only. Move a replaced one to "Changed or dropped".
+2. Give each new assumption the next free code in its section. Never reuse or renumber codes.
+3. Mark whose call it was honestly: Santi, Agreed or Default. A choice he wasn't asked about is a Default.
+4. Add the pull request to "How it was built", and clear any open question it settles.
+5. Commit the new or changed CSV files too, then run `python3 scripts/check_docs.py`.
+
+The check only compares names. It can't tell whether an explanation or a cutoff is out of date, so read the affected section.
+
+## This repository is public
+
+Never add private project notes, trade plans, comments about leaguemates, or data whose terms forbid sharing.

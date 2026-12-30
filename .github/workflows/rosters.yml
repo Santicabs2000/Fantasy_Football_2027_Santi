@@ -19,6 +19,7 @@ on:
       - scripts/receiver_roles.py
       - scripts/bailout_points.py
       - scripts/rb_ranking.py
+      - scripts/rb_handcuffs.py
       - data/game_calls.csv
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
@@ -94,6 +95,12 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/rb_ranking.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Uses the RB ranking saved above.
+      - name: Rank the handcuffs
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/rb_handcuffs.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Saves whatever worked. Pull request checks skip this step, so they
       # never change any files.

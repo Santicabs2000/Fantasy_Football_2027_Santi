@@ -37,7 +37,7 @@ On the same backs, the experts score 0.644 and 0.632, so they're still ahead.
 - **Team environment**, meaning the blocking and quarterback play around him. The logic is sound, but it didn't rank backs better. See [what we tested](#why-team-environment-is-out).
 - **Coaching.**
 
-Handcuffs, the backups who take over if a starter gets hurt, will get their own ranking.
+Handcuffs, the backups who take over if a starter gets hurt, have [their own ranking](#handcuff-ranking).
 
 ## Part 1: Workload
 
@@ -173,6 +173,37 @@ So changes do matter a little, but most of the effect was gone after about three
 
 The likely reason is that a team's quality already shows up in the other two parts, through how often a back is used and how often his team scores.
 
+## Handcuff ranking
+
+This is a separate list, saved in `data/rb_handcuffs_<season>.csv` by `scripts/rb_handcuffs.py`. It asks one question: **if the starter goes down, which backup should do best?** It never changes the main ranking.
+
+**Who counts:** the next back up on each team, as long as his workload stays under 15 a game while the starter plays. A back at 10 or more is marked as already sharing the work.
+
+**How the estimate works**
+
+1. **Work he'd take over** = 5.4 + 0.35 × his own workload + 0.64 × the starter's workload × his share of the backups' work.
+2. **Games he has played without the starter this season** are mixed in. Each one counts once, and the estimate counts as four games.
+3. **Expected touchdowns** come from that work and his team's scoring, as in Part 2.
+4. **Points in a typical game** = 1.33 + 0.416 × (workload + 10 × expected touchdowns).
+
+If the starter is already out, the backup's row in the main ranking is used instead, so Santi's calls count here too.
+
+### How well does it work?
+
+We tested it on 171 past takeovers from 2020 to 2026, using only what was known before each one.
+
+| Test | Result |
+|---|---|
+| Order of the backups (1 is perfect, 0 is a guess) | 0.27 |
+| Average miss | 5.4 points |
+| Average miss if every backup got the same guess | 5.7 points |
+| Points per game, top third of the list | 14.7 |
+| Points per game, everyone else | 10.5 |
+
+So read it as tiers, not an exact order. In 71% of the takeovers, the back it picked got the most work on his team.
+
+**A smaller share for backs who rarely play** didn't help. We tried counting the games a third back missed as zeros. The match got worse in the two versions that looked at the last 5 or 8 games, and the average miss grew in all three. When those backs did play in a takeover, they got about as much work as the simpler rule expected (13.5 against 13.4).
+
 ## Assumptions
 
 **Who** shows whose call it was:
@@ -186,7 +217,7 @@ The likely reason is that a team's quality already shows up in the other two par
 | F1 | The target is the median weekly score for the rest of the season | Totals reward one big game and punish missed ones | Santi |
 | F2 | The formula has two parts: workload and TD adjustor | The earlier version counted some things twice, such as targets | Santi |
 | F3 | Talent stays out of the formula and is judged by eye | In a test of backups who took over for a starter, no talent measure clearly helped once volume was counted. That test didn't cover regular starters. | Santi |
-| F4 | Handcuffs get a separate ranking | There aren't many, so they can be looked at one by one | Santi |
+| F4 | Handcuffs get a [separate ranking](#handcuff-ranking) | There aren't many, so they can be looked at one by one | Santi |
 | F5 | All carries count, including those near the goal line | It's simpler, and leaving out goal-line carries didn't rank backs better. The overlap with the TD adjustor was tested too: with it added, counting all carries or leaving out those inside the 5 or 10 gave almost the same ranking score. | Santi |
 | F6 | A target counts as 1.9 carries | See [why](#why-a-target-counts-19) | Agreed |
 | F7 | The weight stays the same every season | The best weight for a single season jumped between 1 and 4, which is mostly noise | Default |
@@ -215,6 +246,15 @@ The likely reason is that a team's quality already shows up in the other two par
 | F30 | A back listed as Out stays in until only the championship week, Week 17, is left | Before that he could still return. Sleeper gives his status but not a return date, so a back ruled out for the season stays in until his team puts him on injured reserve. | Default |
 | F31 | A call that uses last season's games still uses this season's team scoring | It should reflect the offense he plays in now | Default |
 | F32 | No back on injured reserve shows for the rest of 2026 | Too little of the season is left. The rule changes for 2027; see "Still open". | Agreed |
+| F33 | A handcuff's workload is under 15 a game while the starter plays, and one at 10 or more is marked as sharing the work | A back who does more than that can be judged by the main ranking. A cutoff of 10 would also drop some real handcuffs. | Agreed |
+| F34 | Each team has one handcuff, the back we expect to get the most work | He got the most work in 71% of past takeovers | Default |
+| F35 | The starter is the back with the most workload in his last 5 healthy games. One who is out and has missed 3 or more games has been replaced. | By then the backup is the starter | Default |
+| F36 | The work a handcuff takes over is estimated as [above](#handcuff-ranking) | The numbers fit what backups got in 2020 to 2025 | Default |
+| F37 | His games without the starter count next to an estimate worth 4 games | One or two games can mislead. Weights from 2 to 8 did about the same. | Default |
+| F38 | A game without the starter doesn't count if the backup got hurt in it and didn't come back | It doesn't show his full role. Santi spotted this with Sione Vaki in Week 14. The left-hurt rule skips part-timers, so it missed that game. The change made no real difference in the test. | Default |
+| F39 | If the starter is out now, the main ranking's number is used | Both lists then agree, and Santi's calls count | Default |
+| F40 | Fullbacks don't count | They mostly block and don't take over the job | Default |
+| F41 | Only backs on an active roster count, and not ones who are out | They're the ones who could take over now | Default |
 
 ## How we test
 

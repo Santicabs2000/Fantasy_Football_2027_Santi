@@ -17,7 +17,7 @@ Its companions are the [data guide](data-guide.md), which lists every source, ta
 
 ### Scripts
 
-The daily run uses the first ten, in this order, because later ones read what earlier ones saved.
+The daily run uses the first eleven, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -31,6 +31,7 @@ The daily run uses the first ten, in this order, because later ones read what ea
 | `receiver_roles.py` | Sorts each WR into slot, deep or outside |
 | `bailout_points.py` | Splits each player's points into touchdowns, 4th quarter and overtime |
 | `rb_ranking.py` | Ranks running backs, applies Santi's calls and suggests backs worth a look |
+| `rb_handcuffs.py` | Ranks the backups who would do best if their starter went down |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
 | `check_docs.py` | Checks that these two documents match the data and scripts |
@@ -75,6 +76,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [24](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/24) | Dec 30, 2026 | The RB ranking in the daily run |
 | [25](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/25) | Dec 30, 2026 | Calls that use last season's games, and players who can't return left out |
 | [26](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/26) | Dec 30, 2026 | The workload trend for the web app, shown at 30% |
+| [27](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/27) | Dec 30, 2026 | The handcuff ranking |
 
 Dates are US Central time.
 
@@ -96,7 +98,7 @@ The test results quoted below came from one-off analyses done while building. Th
 |---|---|---|---|
 | A1 | The repository is public | GitHub's free web hosting for the app needs it. The tradeoff is that anyone can see the league's team names, usernames and moves. | Santi |
 | A2 | Everything runs online | Nothing to install, and the laptop can be off | Agreed |
-| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later and the RB ranking | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
+| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later, the RB ranking and the handcuff ranking | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
 | A4 | One run does everything, one at a time | Two runs saving at the same moment could block each other | Default |
 | A5 | If one part fails, the rest still saves | One broken source shouldn't cost us the others | Default |
 | A6 | Each season has its own files | Santi asked that 2027 never erase 2026. Tested with a pretend 2027 season: all 2026 files stayed the same. | Agreed |
@@ -362,6 +364,8 @@ The gap between short and long touchdowns could be chance.
 The formula and its assumptions are in the [RB formula](rb-formula.md). Santi's calls live in `data/game_calls.csv`, which is typed in rather than downloaded, so no script changes it.
 
 **Checked when built:** without the call, the scores match the separate code used for testing, back by back.
+
+The handcuff ranking is a second list, built after the RB ranking because it uses it. Its rules and test are in the [same document](rb-formula.md#handcuff-ranking).
 
 ## Changed or dropped
 

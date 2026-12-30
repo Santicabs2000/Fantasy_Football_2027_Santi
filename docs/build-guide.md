@@ -1,0 +1,201 @@
+# Build guide and assumptions
+
+How this project's GitHub setup works, how it was built, and every assumption behind the data, with the reason for each.
+
+Its companion is the [data guide](data-guide.md), which lists every source, table and column.
+
+**When a rule changes, this page shows the current rule.** Older versions that matter are under [Changed or dropped](#changed-or-dropped).
+
+## How it works
+
+1. **The repository** is this online folder. It holds the scripts, the data and these documents, and GitHub keeps every past version of each file.
+2. **Scripts** are text files of instructions, written in Python. Each one downloads something, tidies it and saves a table.
+3. **A workflow** tells GitHub when to run the scripts. GitHub uses its own computers, so nothing runs on a laptop.
+4. **The tables** are CSV files in the `data` folder, which open like a simple spreadsheet.
+
+**How a change gets made:** Claude makes it on a separate copy called a *branch* and opens a *pull request*, a page showing exactly what would change. GitHub tests it. Nothing reaches the main copy until Santi presses **Merge**. The one exception is the daily run, which saves fresh data by itself.
+
+### Scripts
+
+The daily run uses the first five, in this order, because later ones read what earlier ones saved.
+
+| Script | What it does |
+|---|---|
+| `rosters.py` | Saves current rosters, a dated copy, and the player list |
+| `stats.py` | Saves player games and injury reports, and checks our points against Sleeper's |
+| `history.py` | Saves weekly rosters and every add, drop and trade |
+| `weather.py` | Saves each game's weather and marks steady rain |
+| `skip_games.py` | Lists the games the rankings should skip |
+| `standings.py` | Prints the standings; not part of the daily run |
+| `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
+| `check_docs.py` | Checks that these two documents match the data and scripts |
+
+### Workflows
+
+| Workflow | File | When it runs |
+|---|---|---|
+| Update league data | `rosters.yml` | Daily at 3:30 AM Eastern, or from its button |
+| League standings | `standings.yml` | Only from its button |
+| Check the documents | `docs.yml` | On every pull request |
+
+The first two also run as a test on pull requests that change their scripts. A test never saves data.
+
+### How it was built
+
+| Pull request | Date | What it added |
+|---|---|---|
+| [1](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/1) | Dec 29, 2026 | League standings, to prove the Sleeper connection worked |
+| [2](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/2) | Dec 29, 2026 | Rosters and the player list |
+| [3](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/3) | Dec 29, 2026 | Player games, injury reports and the daily schedule for rosters |
+| [4](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/4) | Dec 29, 2026 | One daily run for everything |
+| [5](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/5) | Dec 29, 2026 | Daily roster copies, weekly rosters and moves |
+| [6](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/6) | Dec 29, 2026 | Separate files for each season |
+| [7](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/7) | Dec 29, 2026 | Game weather and the steady-rain rule |
+| [8](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/8) | Dec 29, 2026 | Games a player left hurt or never played on offense |
+| [9](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/9) | Dec 29, 2026 | Rain games judged like left-hurt games, in one list |
+| [10](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/10) | Dec 29, 2026 | These two documents and the check that keeps them current |
+
+Dates are US Central time.
+
+## Assumptions
+
+**Who** shows whose call it was:
+
+- **Santi:** he decided it.
+- **Agreed:** Claude suggested it and Santi said yes.
+- **Default:** Claude picked it while building. Santi hasn't been asked about it directly, so these are the ones most worth questioning.
+
+Any of them can be changed. To discuss one, use its code, such as W3.
+
+The test results quoted below came from one-off analyses done while building. Their code isn't saved in this repository, so they can't be re-run from here.
+
+### Setup
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| A1 | The repository is public | GitHub's free web hosting for the app needs it. The tradeoff is that anyone can see the league's team names, usernames and moves. | Santi |
+| A2 | Everything runs online | Nothing to install, and the laptop can be off | Agreed |
+| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later | Moves from the day before show up by morning | Santi |
+| A4 | One run does everything, one at a time | Two runs saving at the same moment could block each other | Default |
+| A5 | If one part fails, the rest still saves | One broken source shouldn't cost us the others | Default |
+| A6 | Each season has its own files | Santi asked that 2027 never erase 2026. Tested with a pretend 2027 season: all 2026 files stayed the same. | Agreed |
+| A7 | A download that's missing saved weeks is rejected | A source having a bad day shouldn't erase good data. It only catches whole missing weeks, not missing players. | Default |
+| A8 | Tables are CSV files, and scripts use only what comes with Python | GitHub can display them, and there are no add-ons to break | Default |
+| A9 | Missing data gets added one item at a time, each merged before the next | Easier to follow and check | Santi |
+
+### Rosters and moves
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| R1 | Only QBs, RBs, WRs and TEs are saved | The league has no kickers or defenses | Default |
+| R2 | History sits in two folders: dated daily copies, and the season by week | They answer different questions: what a day looked like, and what happened each week | Santi |
+| R3 | The player list is pulled once a day | Sleeper asks for that. A second run the same day reuses the morning's injury statuses, unless a newly rostered player is missing from the list. | Default |
+| R4 | "Today" means the date in US Central time | That's Santi's time zone | Default |
+| R5 | A second run on the same day replaces that day's copy | One clean copy per day | Default |
+| R6 | A player who loses his NFL team stays on the player list | Old moves keep showing his name | Default |
+| R7 | Weekly rosters cover finished weeks only | Lineups can still change in the current week | Default |
+| R8 | Past weeks show today's team names, and players' current positions | One name per team is easier to follow | Default |
+| R9 | Bench and IR are combined for past weeks | Sleeper doesn't record past IR. Santi was told and is fine with it, since the daily copies show IR from now on. | Agreed |
+| R10 | Only completed moves are saved | A losing waiver claim didn't change a roster | Default |
+
+**Checked when built:** starters' points added up to Sleeper's team score for all 192 team-weeks, and all 190 players who changed hands ended up where the rosters said (PR 5).
+
+### Player games and injury reports
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| P1 | Points are calculated from the league's own scoring rules | Rankings should use the scoring he plays with. They matched Sleeper on 2,672 of 2,672 rostered player-weeks in Weeks 1 to 16. | Default |
+| P2 | The league's 1-point rules for special-teams forced fumbles and recoveries are left out | They rarely apply to these positions, and none has caused a mismatch so far | Default |
+| P3 | Players are matched by ID, never by name | Names repeat and get spelled differently. Nine little-used players have no Sleeper ID, and none was on a league roster. | Default |
+| P4 | If he played on offense but recorded nothing, the game counts as a zero | Leaving it out would make his median look too high | Default |
+| P5 | A game he missed has no row | Missing a game isn't the same as playing badly | Default |
+| P6 | Sleeper's position wins over nflverse's, and fullbacks count as RBs | Sleeper decides who can start where | Default |
+| P7 | A blank stat is saved as 0 | Simpler to calculate with. The catch is that a stat the source is missing looks like a real 0. | Default |
+| P8 | A blank snap count stays blank | It isn't known to be 0. Usually it isn't published yet. | Default |
+| P9 | Sleeper's team codes are used everywhere | nflverse calls the Rams LA, and Sleeper calls them LAR | Default |
+| P10 | If the game report lists no injury, the practice report's injury is used | It fills blanks for players who were expected to play | Default |
+
+### Weather
+
+**The rule:** a game counts as steady rain if at least 1 mm (0.04 inches) fell in **each** of its first three hours. Four 2026 games qualified as of Dec 29: Browns at Jets, Falcons at Bucs, Chiefs at Bills and Texans at Eagles.
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| W1 | Only lasting bad weather matters, not a short burst | Santi's idea, and the test backed it (below) | Santi |
+| W2 | The cutoff is 1 mm in each of the first three hours | That group had the clearest drop in scoring | Agreed |
+| W3 | Wind doesn't count | The drop in dry 20+ mph wind was small and unclear | Santi |
+| W4 | Snow counts the same as rain, measured as melted water | Both are steady precipitation. Santi was told he could object. | Default |
+| W5 | Cold doesn't count | By itself it showed no clear effect | Default |
+| W6 | "The game" means its first three hours | About the length of a game. Rain only at the very end is missed. | Default |
+| W7 | An airport near the stadium stands in for the stadium | That's where the hourly gauges are. Rain at the stadium can differ. | Default |
+| W8 | The first reading used comes at least 30 minutes after kickoff | Each reading covers the hour before it | Default |
+| W9 | A blank rain amount means dry | The airports leave it blank when nothing fell | Default |
+| W10 | One hour under 1 mm settles it as "no", even if another hour is missing | Every hour has to qualify | Default |
+| W11 | London games use Heathrow; other overseas games stay blank and count normally | No hourly rain amounts were found for Rio or Mexico City | Default |
+| W12 | Once a game has an answer, it isn't looked up again | Past weather rarely changes. A later NOAA correction would be missed. | Default |
+
+**Evidence:** average change in PPR points against a player's own median, compared with dry, calmer outdoor games, 2018 to 2026.
+
+| Weather in the first three hours | QB, WR, TE | RB |
+|---|---|---|
+| Any rain in only one hour | -1.0 | no clear change |
+| Any rain in all three hours | -2.3 | -1.3 |
+| At least 1 mm in all three hours | **-3.4** | **-2.1** |
+| Dry, wind averaging 20+ mph | -0.7 (unclear) | no clear change |
+
+**What isn't proven:** rain lowers scores, but in an earlier test, leaving out a wider group of bad-weather games didn't make predictions better. They missed by 4.2 points without those games and 4.1 with them.
+
+### Games to skip
+
+**The rules:**
+
+1. **Left hurt** means either of these:
+   - He played **half his usual snaps or less**, and there's a sign of injury: a play-by-play note, a new listing on the next injury report or injured reserve, or a repeat listing and a missed next game.
+   - He played **50% to 75%** of his usual snaps, the play-by-play says he was injured, and he didn't return.
+2. **Left-hurt and steady-rain games** are removed only if he scored **below his usual**. Good games count.
+3. **Games with no offensive snaps** are always removed.
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| S1 | Only bad left-hurt games are removed | A good score in a shortened game still says something real; a low one says little | Santi |
+| S2 | Rain works the same way as left hurt | One consistent rule | Santi |
+| S3 | "Bad" means below the median of his other games | Our reading of Santi's word "bad". He was told and didn't object. | Default |
+| S4 | A snap drop needs an injury sign beside it | On snaps alone, 170 games in 2026 would be flagged, and 110 had no injury sign. Most looked like role changes. | Agreed |
+| S5 | The cutoffs are 50% and 75% of his usual snaps | Players hurt between those marks scored about 2.5 points below their median. Above 75%, they scored about the same as usual. | Agreed |
+| S6 | Games with no offensive snaps never count | They're mostly kick returners, and would drag medians down | Santi |
+| S7 | "Usual" is the median of his other games this season with an offensive snap | One odd game barely moves a median. Those other games can include ones that are also removed. | Default |
+| S8 | He needs at least two other games | With fewer, there's no "usual". This left out three injury games in 2026. | Default |
+| S9 | The left-hurt check skips players who usually play under 40% of snaps | Part-timers' snaps swing a lot without an injury | Default |
+| S10 | A quarterback is checked for left hurt only if he started | Backups finishing a game would be flagged by mistake | Default |
+| S11 | Rest, personal and illness listings aren't injuries | They don't show he was hurt in the game | Default |
+| S12 | A later pass, run or target means he came back | The play-by-play doesn't always note a return | Default |
+| S13 | A player hurt in a rain game is listed once, as left hurt | Both reasons lead to the same test | Default |
+| S14 | The latest week can still change | Some signs only appear in the next injury report | Default |
+
+**What isn't proven:** removing left-hurt games didn't clearly improve predictions, and the samples were small. The case for it is fairness. Keeping the good ones raised medians by less than 0.1 points (2022 to 2026).
+
+## Changed or dropped
+
+| Earlier idea | What happened |
+|---|---|
+| Bad-weather games don't count at all | Replaced by W1, then by S2 |
+| Bad weather means any rain or snow, or 15+ mph wind | Replaced by steady rain, since lasting rain is what hurt scoring |
+| Remove games with 20+ mph average wind | Dropped by Santi; the evidence was weak |
+| Remove QB games with under 20 passes | Dropped by Santi. In QB games since 2018 with at least 90% of the snaps, 111 of 4,212 fit. Removing them didn't help predictions. |
+| Remove every left-hurt game | Replaced by S1 |
+| Remove every steady-rain game | Replaced by S2 |
+
+## Open questions and known gaps
+
+- **NFL playoff games:** `stats.py` has no filter for them. When the NFL playoffs start, those games will enter player games and could shift a player's "usual". The weather table covers the regular season only.
+- **Week 18:** it's after the league's championship, and many starters rest. For now it counts like any other week.
+- **First automatic run:** it was due Dec 30, 2026 at 3:30 AM Eastern, after this page was written. Saving files on the schedule hadn't been proven yet.
+- **Expert ranks:** how to use them isn't decided.
+- **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
+- **Still to add:** receiver roles, earlier seasons, advanced stats and goal-line touches.
+
+## Keeping these documents current
+
+- Any pull request that changes the data or a rule updates both documents in the same pull request.
+- The **Check the documents** workflow fails if a table, column, script or workflow is missing from them, or if they list a table or column that no longer exists.
+- The check can't read meaning. If a cutoff or a reason changes, someone still has to update the words here. `CLAUDE.md` tells Claude to do that every time.

@@ -61,6 +61,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [12](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/12) | Dec 29, 2026 | Expert ranks for 2026 |
 | [13](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/13) | Dec 29, 2026 | Advanced stats for 2026 |
 | [14](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/14) | Dec 29, 2026 | Receiver roles for 2026 |
+| [15](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/15) | Dec 29, 2026 | Each player's age |
 
 Dates are US Central time.
 
@@ -122,6 +123,19 @@ The test results quoted below came from one-off analyses done while building. Th
 | P9 | Sleeper's team codes are used everywhere | nflverse calls the Rams LA, and Sleeper calls them LAR | Default |
 | P10 | If the game report lists no injury, the practice report's injury is used | It fills blanks for players who were expected to play | Default |
 | P11 | Only the NFL regular season is saved, not the playoffs | The fantasy league is over by then, and playoff games would shift players' medians | Default |
+| P12 | Age is saved for the rankings to use | Santi wants the rankings to consider it. How much it counts isn't decided. | Santi |
+| P13 | Age is measured on the day of each game | A test of an old season then sees how old he was at the time | Default |
+
+**Does age matter?** Some, on top of the usual drop after a good stretch. These are changes in median points for players who were fantasy-relevant (a median of 14 for QBs, 8 for RBs and WRs, 6 for TEs), 2018 to 2026.
+
+| | Next season, under 26 | Next season, 28 and older | Later the same season, under 28 | Later the same season, 28 and older |
+|---|---|---|---|---|
+| QB | -0.9 | -2.3 | -1.5 | -2.5 |
+| RB | -1.3 | -2.8 | -1.5 | -2.3 |
+| WR | -1.1 | -2.9 | -1.8 | -2.6 |
+| TE | -1.5 | -1.6 | -1.1 | -0.9 |
+
+The next-season numbers leave out players who missed most of that season. The same-season gaps between younger and older players are small enough to be chance.
 
 ### Weather
 
@@ -287,6 +301,7 @@ The 25% was picked using this same list, so it may do a little worse on other se
 - **First automatic run:** it was due Dec 30, 2026 at 3:30 AM Eastern, after this page was written. Saving files on the schedule hadn't been proven yet.
 - **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
 - **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
+- **How many earlier seasons to load:** Santi wants the rankings to use only 2025 and 2026. Whether to also load older seasons, only for testing the formulas, isn't decided.
 - **Still to add:** earlier seasons and goal-line touches.
 
 ## Keeping these documents current

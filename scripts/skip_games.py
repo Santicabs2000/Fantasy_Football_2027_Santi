@@ -1,6 +1,7 @@
-"""List the games that shouldn't count for a player, and why.
+"""List the games the rankings should skip for a player, and why.
 
-data/left_hurt_2026.csv    one row per game a player left hurt or never played on offense
+data/skip_games_2026.csv    one row per game a player left hurt, played in steady
+                            rain, or never played on offense
 
 Santi's rules:
 1. He left hurt if he played half his usual snaps or less and there is a sign of
@@ -8,13 +9,15 @@ Santi's rules:
    injury report or injured reserve, or a repeat listing and a missed next game.
 2. He also left hurt if he played 50% to 75% of his usual snaps, the
    play-by-play says he was injured, and he didn't come back.
-3. A game he left hurt is removed only if he scored below his usual.
-4. A game with no snaps on offense is always removed.
+3. Steady rain is marked by scripts/weather.py.
+4. A game he left hurt or played in steady rain is removed only if he scored
+   below his usual.
+5. A game with no snaps on offense is always removed.
 
 "Usual" is the median of his other games. The latest week can still change when
 the next injury report comes out.
 
-Run it with: python scripts/left_hurt.py (after scripts/stats.py)
+Run it with: python scripts/skip_games.py (after scripts/stats.py and scripts/weather.py)
 """
 
 import csv
@@ -96,6 +99,9 @@ def main():
         (r["gsis_id"], int(r["week"])) for r in read_saved(f"injury_reports_{season}.csv")
         if r["injury"] and not NOT_INJURIES.search(r["injury"])
     }
+    rainy = {
+        r["game_id"] for r in read_saved(f"game_weather_{season}.csv") if r["steady_rain"] == "yes"
+    }
     hurt, stayed_out, starters = read_notes(season, jerseys)
 
     team_weeks, by_player = defaultdict(set), defaultdict(list)
@@ -114,7 +120,33 @@ def main():
         if game["offense_snaps"] == "0":
             add(game, reason="no offensive snaps", remove="yes")
 
-    for player, played in by_player.items():
+    def injury_sign(game, usual_snaps, weeks_played):
+        """Say how we know he left hurt, or return None."""
+        player, week = game["gsis_id"], game["week"]
+        key, share = (game["game_id"], player), float(game["offense_snap_pct"])
+        if usual_snaps < REGULAR or share > MOST * usual_snaps:
+            return None
+        if game["position"] == "QB" and key not in starters:
+            return None  # a backup in cleanup duty
+        if key in stayed_out:
+            return "hurt in the play-by-play, didn't return"
+        if share > HALF * usual_snaps:
+            return None
+        if key in hurt:
+            return "hurt in the play-by-play, came back briefly"
+
+        played_weeks = team_weeks[game["nfl_team"]]
+        next_week = min((w for w in played_weeks if w > week), default=week + 1)
+        if (player, next_week) in on_ir:
+            return "on injured reserve the next week"
+        if (player, next_week) in listed:
+            if (player, week) not in listed:
+                return "new on the next injury report"
+            if next_week in played_weeks and next_week not in weeks_played:
+                return "on the injury report, missed the next game"
+        return None
+
+    for played in by_player.values():
         weeks_played = {g["week"] for g in played}
         for game in played:
             others = [g for g in played if g is not game]
@@ -122,43 +154,22 @@ def main():
                 continue
             usual_snaps = median(float(g["offense_snap_pct"]) for g in others)
             usual_points = median(float(g["league_points"]) for g in others)
-            share, week, key = float(game["offense_snap_pct"]), game["week"], (game["game_id"], player)
-            if usual_snaps < REGULAR or share > MOST * usual_snaps:
-                continue
-            if game["position"] == "QB" and key not in starters:
-                continue  # a backup in cleanup duty
-
-            next_week = min((w for w in team_weeks[game["nfl_team"]] if w > week), default=week + 1)
-            is_listed = (player, next_week) in listed
-            next_was_played = next_week in team_weeks[game["nfl_team"]]
-            missed_next = next_was_played and next_week not in weeks_played
-            if key in stayed_out:
-                sign = "hurt in the play-by-play, didn't return"
-            elif share > HALF * usual_snaps:
-                continue
-            elif key in hurt:
-                sign = "hurt in the play-by-play, came back briefly"
-            elif (player, next_week) in on_ir:
-                sign = "on injured reserve the next week"
-            elif is_listed and (player, week) not in listed:
-                sign = "new on the next injury report"
-            elif is_listed and missed_next:
-                sign = "on the injury report, missed the next game"
-            else:
+            sign = injury_sign(game, usual_snaps, weeks_played)
+            if not sign and game["game_id"] not in rainy:
                 continue
             add(
-                game, reason="left hurt", injury_sign=sign,
+                game, reason="left hurt" if sign else "steady rain", injury_sign=sign or "",
                 usual_snap_pct=f"{usual_snaps:.2f}", usual_points=f"{usual_points:.2f}",
                 remove="yes" if float(game["league_points"]) < usual_points else "no",
             )
 
     rows.sort(key=lambda r: (r["week"], r["game_id"], r["nfl_team"], r["gsis_id"]))
-    save_season(DATA / f"left_hurt_{season}.csv", COLUMNS, rows)
-    left = [r for r in rows if r["reason"] == "left hurt"]
-    print(f"Left hurt: {len(left)} games, {sum(r['remove'] == 'yes' for r in left)} removed for a low score.")
-    print(f"No offensive snaps: {len(rows) - len(left)} games removed.")
+    save_season(DATA / f"skip_games_{season}.csv", COLUMNS, rows)
+    for reason in ("left hurt", "steady rain", "no offensive snaps"):
+        found = [r for r in rows if r["reason"] == reason]
+        print(f"{reason.capitalize()}: {len(found)} games, {sum(r['remove'] == 'yes' for r in found)} removed.")
     latest = max(g["week"] for g in games)
-    print(f"Week {latest} left hurt so far: {[r['name'] for r in left if r['week'] == latest]}")
+    print(f"Week {latest} left hurt so far: {[r['name'] for r in rows if r['reason'] == 'left hurt' and r['week'] == latest]}")
 
 
 if __name__ == "__main__":

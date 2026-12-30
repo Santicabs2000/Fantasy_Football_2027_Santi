@@ -17,7 +17,7 @@ Its companion is the [data guide](data-guide.md), which lists every source, tabl
 
 ### Scripts
 
-The daily run uses the first eight, in this order, because later ones read what earlier ones saved.
+The daily run uses the first nine, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -29,6 +29,7 @@ The daily run uses the first eight, in this order, because later ones read what 
 | `expert_ranks.py` | Saves the experts' newest rest-of-season ranks |
 | `advanced_stats.py` | Saves every advanced stat we could get for free, and Next Gen season averages |
 | `receiver_roles.py` | Sorts each WR into slot, deep or outside |
+| `bailout_points.py` | Splits each player's points into touchdowns, 4th quarter and overtime |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
 | `check_docs.py` | Checks that these two documents match the data and scripts |
@@ -65,6 +66,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [16](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/16) | Dec 29, 2026 | Seasons 2020 to 2025 |
 | [17](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/17) | Dec 29, 2026 | Goal-line touches, 2020 to 2026 |
 | [18](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/18) | Dec 29, 2026 | Fixes from a full check of the data and these documents |
+| [19](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/19) | Dec 29, 2026 | Bailout points, 2020 to 2026 |
 
 Dates are US Central time.
 
@@ -300,6 +302,33 @@ The 25% was picked using this same list, so it may do a little worse on other se
 
 **What isn't proven:** a separate formula for each role didn't predict players' later medians better. It missed by 3.46 points, against 3.43 for one formula (2018 to 2026). Which to use gets decided when the rankings are built.
 
+### Bailout points
+
+**What they're for:** Santi sees a game saved by touchdowns, overtime or a late comeback as a reason to sell a player, not to expect more.
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| B1 | Points from touchdowns, the 4th quarter and overtime are saved for every game | Santi wants to spot bailout games | Santi |
+| B2 | Only the points are saved, with no cutoff or label | Santi suggested 40% of points from touchdowns for WRs and RBs. The final cutoffs aren't settled. | Default |
+| B3 | Touchdown points leave out the yards and the catch on the same play | Those are earned like any others | Default |
+| B4 | A "comeback" play starts with his team 9 or more behind in the 4th quarter | Nine points takes more than one score | Default |
+| B5 | A short touchdown starts 5 yards or less from the end zone | It matches the goal-line touches | Default |
+
+**Checked when built:** adding up every play gave the player's real points in 46,886 of 46,916 games. The other 30 are off by 2 points or less, mostly from fumbles and plays with several laterals.
+
+**Do bailout games come before a drop?** This compares WR and RB games of 15 or more points with other games of about the same score, by players with a similar median before it. It shows the difference in points per game over his next four games, 2020 to 2026.
+
+| In that game | Games | Next four games |
+|---|---|---|
+| Touchdowns were over 40% of his points | 496 | **-1.2** |
+| The same, with most of those points from inside the 5 | 312 | -1.5 |
+| The same, with most of them from farther out | 184 | -0.7 |
+| Overtime was over 25% | 32 | **-2.3** (few games) |
+| 4th quarter was over 40% | 780 | no difference |
+| Comeback points were over 25% | 419 | -0.4 (unclear) |
+
+The gap between short and long touchdowns could be chance.
+
 ### Earlier seasons
 
 | # | Assumption | Why | Who |
@@ -311,7 +340,7 @@ The 25% was picked using this same list, so it may do a little worse on other se
 | H5 | They were loaded once and aren't in the daily run | Finished seasons rarely change. A later correction would be missed. | Default |
 | H6 | A player's position is his current one on Sleeper, if he's on its list | The same rule as 2026 (P6). A player who changed positions shows his new one in old seasons. | Default |
 
-**To load one again,** run each script with the year after it, such as `python3 scripts/stats.py 2025`, in this order: `stats.py`, `weather.py`, `skip_games.py`, `advanced_stats.py`, `receiver_roles.py`. Expert ranks are the exception: the older ones came from DynastyProcess's archive with a one-off script that isn't saved here.
+**To load one again,** run each script with the year after it, such as `python3 scripts/stats.py 2025`, in this order: `stats.py`, `weather.py`, `skip_games.py`, `advanced_stats.py`, `receiver_roles.py`, `bailout_points.py`. Expert ranks are the exception: the older ones came from DynastyProcess's archive with a one-off script that isn't saved here.
 
 **Checked when built:** every season has all its games and no duplicates. FTN's targets add up to the box score's in every season it covers. Changing the scripts left every 2026 table the same.
 

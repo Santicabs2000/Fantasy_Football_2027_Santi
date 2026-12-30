@@ -87,14 +87,14 @@ A case is one back in one season. A job he won tended to last, which supports th
 
 ### When something big changes
 
-**This is Santi's decision.** Everyone uses the last 5 healthy games. When a back's role changes in a major way, Santi can call which of his games count instead, one back at a time.
+**This is Santi's decision.** Everyone uses the last 5 healthy games. When there's a **compelling reason**, Santi can call which of a back's games count instead, one back at a time. A compelling reason is a known change in his situation, such as a new team or a lead back getting hurt. A jump or drop in his numbers isn't enough by itself.
 
-- Each call is one row in `data/game_calls.csv`: the back, the games that count, the reason and the date. It covers either every game from a week onward, or specific weeks.
+- Each call is one row in `data/game_calls.csv`: the back, the games that count, the reason and the date. The script stops if the reason is missing. A call covers every game from one week onward, and can add earlier weeks that fit too.
 - Both parts of the formula use those games for his workload and his share of the team's work. Team scoring still uses the full season.
 - The ranking marks him with "yes" in `your_call`, and shows his score and rank without the call.
-- **A call ends by itself** once he has 5 healthy games since the change, because the normal rule has caught up by then. A call for specific weeks ends after 5 more healthy games. To end one sooner, delete its row.
+- **A call ends by itself** once he has 5 healthy games since the change, because the normal rule has caught up by then. A call that depends on a teammate being out also ends when that teammate is no longer listed as out or on injured reserve. To end one sooner, delete its row.
 
-**Example:** Sean Tucker had 4 carries or fewer in Weeks 12 and 14, then became Tampa Bay's lead back in Week 15 while Bucky Irving and Kenny Gainwell were out. Counting only his games from Week 15 on takes his workload from 15.1 to 31.2.
+**Example:** Sean Tucker had 4 carries or fewer in Weeks 12 and 14, then became Tampa Bay's lead back in Week 15 while Bucky Irving and Kenny Gainwell were out. Counting only his games from Week 15 on takes his workload from 15.1 to 31.2. The call ends when Irving is back.
 
 **The script suggests, Santi decides.** It lists backs in our top 50 or the experts' top 50 when:
 
@@ -108,7 +108,7 @@ A case is one back in one season. A job he won tended to last, which supports th
 | Up | 318 | 12.2 | 23.8 | 16.8 | 16.9 |
 | Down | 248 | 22.5 | 11.5 | 18.1 | 15.5 |
 
-After a jump, the last 5 games were the better guide. After a drop, the truth was in between. So a call needs a known cause, such as a new role, and it's riskiest when the back is only filling in.
+After a jump, the last 5 games were the better guide. After a drop, the truth was in between. That's why a call needs a compelling reason. It's riskiest when the back is only filling in.
 
 ## Part 2: TD adjustor
 
@@ -187,8 +187,8 @@ The likely reason is that a team's quality already shows up in the other two par
 | F19 | Team scoring includes his own touchdowns | Taking them out made predictions worse. It does mean some of his past TDs still count. | Default |
 | F20 | Team environment stays out of the score | It didn't rank backs better. See [what we tested](#why-team-environment-is-out). | Santi |
 | F21 | Coaching stays out of the score | Santi sees it as more relevant to the draft. In a test, how well a play-caller's teams ran the ball didn't follow him to a new team (169 moves since 1999). | Santi |
-| F22 | Santi can call which games count for one back after a major change | A new role or scheme can make the older games misleading. The normal rule stays for everyone else. | Santi |
-| F23 | A call ends after 5 healthy games since the change, or 5 more for a call on specific weeks | The last 5 games have caught up by then | Default |
+| F22 | Santi can call which games count for one back, if there's a compelling reason | A new role can make the older games misleading. A change in the numbers isn't a reason by itself. The normal rule stays for everyone else. | Santi |
+| F23 | A call ends after 5 healthy games since the change, or when the teammate it depends on is back | The last 5 games have caught up by then, and a fill-in role ends when the starter returns | Default |
 | F24 | The script suggests backs using the cutoffs [above](#when-something-big-changes) | They keep the list short. Other cutoffs would work too. | Default |
 | F25 | The ranking lists backs who are on an active roster and in the newest expert ranks, and leaves out injured reserve | A gap needs both ranks. Backs who are only out this week stay in, with their status shown. | Default |
 

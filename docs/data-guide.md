@@ -613,17 +613,17 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 **Files:** `data/game_calls.csv`
 **Source:** Santi's decisions, typed in by hand. **Script:** none; `scripts/rb_ranking.py` reads it
 
-**One row is** one call on which of a back's games count after a major change. It replaces his last 5 healthy games. See [the rule](rb-formula.md#when-something-big-changes).
+**One row is** one call on which of a back's games count, made for a compelling reason. It replaces his last 5 healthy games. See [the rule](rb-formula.md#when-something-big-changes).
 
 | Column | Meaning |
 |---|---|
 | `season` | Season the call is for |
 | `player_id` | Sleeper's player number |
 | `name` | Player name |
-| `from_week` | Count his games from this week onward; blank if the call is for specific weeks |
-| `only_weeks` | Count only these weeks, split by spaces, such as `5 6 7`; blank if `from_week` is filled |
-| `made_after_week` | The last finished week when the call was made |
-| `reason` | What changed |
+| `from_week` | Count his games from this week onward |
+| `earlier_weeks` | Earlier weeks that count too, split by spaces, such as `5 6 7`; blank if none |
+| `while_out` | Sleeper's number for the teammate whose return ends the call; blank if it doesn't depend on one |
+| `reason` | What changed in his situation; required |
 | `made_on` | Date of the call |
 
 ### RB ranking

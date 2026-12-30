@@ -27,6 +27,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [Moves](#moves) | One player changing hands | Rebuilds the season from Week 1 | The morning after an add, drop or trade goes through |
 | [Game weather](#game-weather) | One finished NFL game | Adds games it doesn't have yet | A few days after each game |
 | [Games to skip](#games-to-skip) | One game that may mislead a player's ranking | Rebuilds the season from Week 1 | After new stats, injury reports or weather |
+| [Expert ranks](#expert-ranks) | One player in one week's set of expert ranks | Adds the newest set, keeps the older ones | Fridays or Saturdays during the season |
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
 
@@ -41,9 +42,10 @@ All of them are free and need no password.
 | nflverse snap counts | Plays each player was on the field for (originally from Pro Football Reference) | Several times a day during the season | `stats.py` |
 | nflverse injuries | The NFL's weekly injury reports | Daily during the season | `stats.py` |
 | nflverse weekly rosters and player IDs | Links between ID systems, jersey numbers, injured reserve | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py` |
-| nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `weather.py` |
+| nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `weather.py`, `expert_ranks.py` |
 | nflverse play-by-play | Notes such as "was injured during the play", and who touched the ball | After each group of games during the season | `skip_games.py` |
 | [NOAA hourly records](https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly) | Rain, wind and temperature at airports (US government) | We've seen it run 2 to 3 days behind | `weather.py` |
+| [DynastyProcess](https://github.com/dynastyprocess/data) | [FantasyPros](https://www.fantasypros.com) expert consensus ranks, and links between ID systems | Fridays during the season | `expert_ranks.py` |
 
 nflverse is a volunteer project that publishes NFL data [on GitHub](https://github.com/nflverse/nflverse-data). Its update times above come from [its own schedule page](https://github.com/nflverse/nflreadr/blob/main/vignettes/articles/nflverse_data_schedule.Rmd), read on Dec 30, 2026.
 
@@ -268,10 +270,36 @@ These mean the same thing wherever they appear. Each table below still lists all
 
 **Good to know:** nothing is deleted from player games. The rankings aren't built yet; they will read this list and skip the rows marked yes.
 
+### Expert ranks
+
+**Files:** `data/expert_ranks_<season>.csv`
+**Source:** FantasyPros expert consensus ranks, collected by DynastyProcess. **Script:** `scripts/expert_ranks.py`
+
+**One row is** one QB, RB, WR or TE in one weekly set of rest-of-season ranks, for full PPR. There is one set per week, starting Sep 11, 2026.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `week` | The NFL week the ranks lead into |
+| `rank_date` | Date the ranks were collected |
+| `player_id` | Sleeper's player number; blank for a few little-used players |
+| `gsis_id` | The NFL's player number; blank for a few players |
+| `name` | Player name, as FantasyPros writes it |
+| `position` | QB, RB, WR or TE |
+| `nfl_team` | NFL team; blank if he has none |
+| `position_rank` | His place at his position, where 1 is best |
+| `overall_rank` | His place among all QBs, RBs, WRs and TEs; blank if he isn't on the overall list |
+| `average_rank` | Average of the experts' ranks at his position |
+| `best_rank` | The highest any expert ranked him at his position |
+| `worst_rank` | The lowest any expert ranked him at his position |
+| `rank_spread` | How much the experts disagree (standard deviation); 0 means they all agree |
+
+**Good to know:** these are the experts' ranks, not ours. The exact gap between the two gets added when our rankings exist. Players out for the season are often missing.
+
 ## Printed, not saved
 
 The [League standings](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/actions/workflows/standings.yml) button runs `scripts/standings.py`, which prints the regular-season standings from Sleeper. It has no schedule and saves no table.
 
 ## Not in the data yet
 
-Expert ranks, receiver roles, seasons before 2026, advanced stats (such as drops and separation) and goal-line touches. Each one gets added here when it's built.
+Receiver roles, seasons before 2026, advanced stats (such as drops and separation) and goal-line touches. Each one gets added here when it's built.

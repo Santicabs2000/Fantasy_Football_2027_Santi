@@ -17,7 +17,7 @@ Its companion is the [data guide](data-guide.md), which lists every source, tabl
 
 ### Scripts
 
-The daily run uses the first five, in this order, because later ones read what earlier ones saved.
+The daily run uses the first six, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -26,6 +26,7 @@ The daily run uses the first five, in this order, because later ones read what e
 | `history.py` | Saves weekly rosters and every add, drop and trade |
 | `weather.py` | Saves each game's weather and marks steady rain |
 | `skip_games.py` | Lists the games the rankings should skip |
+| `expert_ranks.py` | Saves the experts' newest rest-of-season ranks |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
 | `check_docs.py` | Checks that these two documents match the data and scripts |
@@ -55,6 +56,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [9](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/9) | Dec 29, 2026 | Rain games judged like left-hurt games, in one list |
 | [10](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/10) | Dec 29, 2026 | These two documents and the check that keeps them current |
 | [11](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/11) | Dec 29, 2026 | NFL playoff games left out of player games and injury reports |
+| [12](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/12) | Dec 29, 2026 | Expert ranks for 2026 |
 
 Dates are US Central time.
 
@@ -176,6 +178,31 @@ The test results quoted below came from one-off analyses done while building. Th
 
 **What isn't proven:** removing left-hurt games didn't clearly improve predictions, and the samples were small. The case for it is fairness. Keeping the good ones raised medians by less than 0.1 points (2022 to 2026).
 
+### Expert ranks
+
+**What they're for:** showing exactly how far our rank for a player is from the experts'. Two spots is little; ten is a lot.
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| E1 | The ranks are saved here, in the public repository | The project is personal and non-commercial, and the ranks are already public. FantasyPros' terms allow personal use but require a commercial plan to redistribute, so this is a gray area Santi knows about. If FantasyPros or DynastyProcess objects, take the file down. | Santi |
+| E2 | The source is DynastyProcess's free copy of FantasyPros' consensus | It's free, has history back to 2020, and matched 159 of the 164 players on league rosters. The other five were on IR. | Agreed |
+| E3 | We use rest-of-season ranks, not weekly ones | Our rankings predict the rest of the season | Default |
+| E4 | The full PPR lists are used | The league gives 1 point per catch | Default |
+| E5 | Kickers and defenses are taken out before numbering the overall list | The league has neither | Default |
+| E6 | Players are numbered by the experts' average rank | That's what "consensus" means here | Default |
+| E7 | A set belongs to the first week that isn't finished on its date | Friday's ranks are made for that weekend's games. The Thursday game may already be over. | Default |
+| E8 | Every weekly set is kept | Testing needs to know what experts thought at the time | Default |
+| E9 | Our gap will be measured in exact spots | A yes-or-no label hides whether it's two spots or ten | Santi |
+
+**The score to beat:** how well each method's order matched players' later medians, on a scale where 1 is perfect and 0 is no better than guessing. Checked after Weeks 4, 7 and 10 of 2020 to 2026.
+
+| | Experts | A player's median so far |
+|---|---|---|
+| QB | 0.48 | 0.42 |
+| RB | 0.58 | 0.48 |
+| WR | 0.52 | 0.38 |
+| TE | 0.43 | 0.31 |
+
 ## Changed or dropped
 
 | Earlier idea | What happened |
@@ -186,12 +213,13 @@ The test results quoted below came from one-off analyses done while building. Th
 | Remove QB games with under 20 passes | Dropped by Santi. In QB games since 2018 with at least 90% of the snaps, 111 of 4,212 fit. Removing them didn't help predictions. |
 | Remove every left-hurt game | Replaced by S1 |
 | Remove every steady-rain game | Replaced by S2 |
+| Use the expert ranks without saving them, or save them in a private repository | Replaced by E1 |
 
 ## Open questions and known gaps
 
 - **Week 18:** it's after the league's championship, and many starters rest. For now it counts like any other week.
 - **First automatic run:** it was due Dec 30, 2026 at 3:30 AM Eastern, after this page was written. Saving files on the schedule hadn't been proven yet.
-- **Expert ranks:** how to use them isn't decided.
+- **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
 - **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
 - **Still to add:** receiver roles, earlier seasons, advanced stats and goal-line touches.
 

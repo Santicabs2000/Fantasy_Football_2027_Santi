@@ -1,0 +1,405 @@
+season,week,game_id,player_id,gsis_id,name,position,nfl_team,reason,offense_snap_pct,usual_snap_pct,league_points,usual_points,injury_sign,remove
+2023,1,2023_01_ARI_WAS,5970,00-0035500,Greg Dortch,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_ARI_WAS,2410,00-0031941,Jamison Crowder,WR,WAS,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_CIN_CLE,10228,00-0038576,Charlie Jones,WR,CIN,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_CIN_CLE,8116,00-0038098,Pierre Strong,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_DAL_NYG,10223,00-0038396,Eric Gray,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_GB_CHI,6012,00-0035594,Travis Homer,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_LA_SEA,8195,00-0037557,Ronnie Rivers,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_LV_DEN,1034,00-0029239,Brandon Bolden,RB,LV,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_LV_DEN,6075,00-0035562,Jesper Horsted,TE,LV,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_PHI_NE,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_SF_PIT,5937,00-0035216,Diontae Johnson,WR,PIT,left hurt,0.43,0.72,7.80,13.10,"hurt in the play-by-play, didn't return",yes
+2023,1,2023_01_TB_MIN,5695,00-0034646,Brandon Powell,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_TB_MIN,8180,00-0037291,Jalen Nailor,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2023,1,2023_01_TEN_NO,11099,00-0038969,Kearis Jackson,WR,TEN,no offensive snaps,0,,0.00,,,yes
+2023,2,2023_02_BAL_CIN,10228,00-0038576,Charlie Jones,WR,CIN,no offensive snaps,0,,6.00,,,yes
+2023,2,2023_02_CHI_TB,7090,00-0036309,Darnell Mooney,WR,CHI,left hurt,0.28,0.80,0.00,4.40,new on the next injury report,yes
+2023,2,2023_02_IND_HOU,9229,00-0039164,Anthony Richardson,QB,IND,left hurt,0.32,0.96,17.74,21.92,new on the next injury report,yes
+2023,2,2023_02_LAC_TEN,11099,00-0038969,Kearis Jackson,WR,TEN,no offensive snaps,0,,0.00,,,yes
+2023,2,2023_02_MIN_PHI,5695,00-0034646,Brandon Powell,WR,MIN,no offensive snaps,0,,-2.00,,,yes
+2023,2,2023_02_MIN_PHI,6927,00-0036271,Quez Watkins,WR,PHI,left hurt,0.14,0.58,0.00,1.20,new on the next injury report,yes
+2023,2,2023_02_MIN_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2023,2,2023_02_NO_CAR,7559,00-0036635,Ihmir Smith-Marsette,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2023,2,2023_02_NYG_ARI,5970,00-0035500,Greg Dortch,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2023,2,2023_02_NYG_ARI,10223,00-0038396,Eric Gray,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2023,2,2023_02_NYJ_DAL,11306,00-0038496,Xavier Gipson,WR,NYJ,no offensive snaps,0,,0.00,,,yes
+2023,2,2023_02_SF_LA,8408,00-0037525,Jordan Mason,RB,SF,no offensive snaps,0,,0.00,,,yes
+2023,2,2023_02_WAS_DEN,2251,00-0031260,Logan Thomas,TE,WAS,left hurt,0.4,0.73,10.20,7.30,"hurt in the play-by-play, didn't return",no
+2023,2,2023_02_WAS_DEN,2410,00-0031941,Jamison Crowder,WR,WAS,no offensive snaps,0,,0.00,,,yes
+2023,3,2023_03_ATL_DET,8500,00-0037306,John FitzPatrick,TE,ATL,no offensive snaps,0,,0.00,,,yes
+2023,3,2023_03_CAR_SEA,10225,00-0039062,Jonathan Mingo,WR,CAR,left hurt,0.33,0.94,5.10,4.60,new on the next injury report,no
+2023,3,2023_03_CHI_KC,8223,00-0037745,Velus Jones Jr.,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2023,3,2023_03_CHI_KC,8475,00-0037272,Montrell Washington,WR,KC,no offensive snaps,0,,0.00,,,yes
+2023,3,2023_03_DAL_ARI,5970,00-0035500,Greg Dortch,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2023,3,2023_03_DEN_MIA,5008,00-0034798,Durham Smythe,TE,MIA,left hurt,0.36,0.78,2.50,5.30,new on the next injury report,yes
+2023,3,2023_03_LA_CIN,5046,00-0034838,Royce Freeman,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2023,3,2023_03_LA_CIN,8195,00-0037557,Ronnie Rivers,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2023,3,2023_03_NE_NYJ,2319,00-0031547,DeVante Parker,WR,NE,steady rain,0.76,0.78,3.90,4.65,,yes
+2023,3,2023_03_NE_NYJ,2399,00-0032200,Ty Montgomery,WR,NE,no offensive snaps,0,,0.00,,,yes
+2023,3,2023_03_NE_NYJ,3164,00-0033045,Ezekiel Elliott,RB,NE,steady rain,0.38,0.41,9.70,9.35,,no
+2023,3,2023_03_NE_NYJ,3214,00-0033090,Hunter Henry,TE,NE,steady rain,0.86,0.73,3.70,5.80,,yes
+2023,3,2023_03_NE_NYJ,4454,00-0033307,Kendrick Bourne,WR,NE,steady rain,0.56,0.87,8.60,12.60,,yes
+2023,3,2023_03_NE_NYJ,4443,00-0033439,Pharaoh Brown,TE,NE,steady rain,0.35,0.43,15.10,0.00,,no
+2023,3,2023_03_NE_NYJ,4040,00-0033857,JuJu Smith-Schuster,WR,NE,steady rain,0.74,0.56,1.50,5.45,,yes
+2023,3,2023_03_NE_NYJ,4993,00-0034829,Mike Gesicki,TE,NE,steady rain,0.47,0.55,2.80,3.40,,yes
+2023,3,2023_03_NE_NYJ,7611,00-0036875,Rhamondre Stevenson,RB,NE,steady rain,0.65,0.65,7.20,14.50,,yes
+2023,3,2023_03_NE_NYJ,7527,00-0036972,Mac Jones,QB,NE,steady rain,1,0.97,13.34,10.20,,no
+2023,3,2023_03_NE_NYJ,9501,00-0038621,DeMario Douglas,WR,NE,steady rain,0.24,0.72,3.00,7.90,,yes
+2023,3,2023_03_NE_NYJ,928,00-0028002,Randall Cobb,WR,NYJ,steady rain,0.73,0.27,2.20,0.00,,no
+2023,3,2023_03_NE_NYJ,2460,00-0032134,C.J. Uzomah,TE,NYJ,steady rain,0.44,0.35,1.90,0.00,,no
+2023,3,2023_03_NE_NYJ,4029,00-0033893,Dalvin Cook,RB,NYJ,steady rain,0.25,0.21,5.90,2.15,,no
+2023,3,2023_03_NE_NYJ,5094,00-0034270,Tyler Conklin,TE,NYJ,steady rain,0.76,0.69,5.60,7.45,,yes
+2023,3,2023_03_NE_NYJ,5116,00-0034433,Nick Bawden,RB,NYJ,steady rain,0.08,0.10,6.10,0.00,,no
+2023,3,2023_03_NE_NYJ,5185,00-0034521,Allen Lazard,WR,NYJ,steady rain,0.97,0.81,6.90,3.80,,no
+2023,3,2023_03_NE_NYJ,5917,00-0035140,Mecole Hardman,WR,NYJ,steady rain,0.03,0.20,0.00,1.60,,yes
+2023,3,2023_03_NE_NYJ,7607,00-0036924,Michael Carter,RB,NYJ,steady rain,0.24,0.23,1.30,3.35,,yes
+2023,3,2023_03_NE_NYJ,7538,00-0037013,Zach Wilson,QB,NYJ,steady rain,1,1.00,6.38,10.94,,yes
+2023,3,2023_03_NE_NYJ,8146,00-0037740,Garrett Wilson,WR,NYJ,steady rain,0.97,0.94,9.80,14.70,,yes
+2023,3,2023_03_NE_NYJ,8145,00-0037805,Jeremy Ruckert,TE,NYJ,steady rain,0.02,0.36,0.00,1.75,,yes
+2023,3,2023_03_NE_NYJ,8155,00-0038120,Breece Hall,RB,NYJ,steady rain,0.49,0.64,3.70,17.00,,yes
+2023,3,2023_03_NE_NYJ,11306,00-0038496,Xavier Gipson,WR,NYJ,no offensive snaps,0,,0.00,,,yes
+2023,3,2023_03_NO_GB,2028,00-0031280,Derek Carr,QB,NO,left hurt,0.54,0.89,8.12,15.66,"hurt in the play-by-play, didn't return",yes
+2023,3,2023_03_NYG_SF,10223,00-0038396,Eric Gray,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2023,3,2023_03_PHI_TB,8411,00-0037039,Devon Allen,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2023,4,2023_04_ATL_JAX,9487,00-0038606,Parker Washington,WR,JAX,left hurt,0.02,0.52,0.00,3.00,"hurt in the play-by-play, didn't return",yes
+2023,4,2023_04_BAL_CLE,10444,00-0038979,Cedric Tillman,WR,CLE,left hurt,0.2,0.73,1.50,2.00,new on the next injury report,yes
+2023,4,2023_04_DEN_CHI,4218,00-0033292,Trent Taylor,WR,CHI,no offensive snaps,0,,0.00,,,yes
+2023,4,2023_04_DEN_CHI,6012,00-0035594,Travis Homer,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2023,4,2023_04_DEN_CHI,7588,00-0036997,Javonte Williams,RB,DEN,left hurt,0.17,0.48,3.90,10.00,new on the next injury report,yes
+2023,4,2023_04_DET_GB,9481,00-0039144,Luke Musgrave,TE,GB,left hurt,0.25,0.73,1.10,7.50,new on the next injury report,yes
+2023,4,2023_04_KC_NYJ,8475,00-0037272,Montrell Washington,WR,KC,no offensive snaps,0,,0.00,,,yes
+2023,4,2023_04_LA_IND,5046,00-0034838,Royce Freeman,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2023,4,2023_04_LA_IND,7746,00-0036841,Austin Trammell,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2023,4,2023_04_LV_LAC,6074,00-0035329,Donald Parham,TE,LAC,left hurt,0.23,0.50,0.00,3.80,new on the next injury report,yes
+2023,4,2023_04_LV_LAC,7812,00-0036646,Simi Fehoko,WR,LAC,no offensive snaps,0,,0.00,,,yes
+2023,4,2023_04_MIN_CAR,8230,00-0037276,Ty Chandler,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2023,4,2023_04_NE_DAL,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2023,4,2023_04_PIT_HOU,10218,00-0038618,Xavier Hutchinson,WR,HOU,no offensive snaps,0,,0.00,,,yes
+2023,4,2023_04_SEA_NYG,10223,00-0038396,Eric Gray,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2023,4,2023_04_TB_NO,2216,00-0031408,Mike Evans,WR,TB,left hurt,0.37,0.82,7.00,16.35,new on the next injury report,yes
+2023,4,2023_04_WAS_PHI,2410,00-0031941,Jamison Crowder,WR,WAS,no offensive snaps,0,,0.00,,,yes
+2023,5,2023_05_BAL_PIT,3155,00-0032951,Laquon Treadwell,WR,BAL,no offensive snaps,0,,0.00,,,yes
+2023,5,2023_05_CAR_DET,7559,00-0036635,Ihmir Smith-Marsette,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2023,5,2023_05_CHI_WAS,4218,00-0033292,Trent Taylor,WR,CHI,no offensive snaps,0,,0.00,,,yes
+2023,5,2023_05_CHI_WAS,10235,00-0039021,Roschon Johnson,RB,CHI,left hurt,0.09,0.42,1.90,6.55,new on the next injury report,yes
+2023,5,2023_05_CIN_ARI,4137,00-0033553,James Conner,RB,ARI,left hurt,0.21,0.65,4.60,17.25,on injured reserve the next week,yes
+2023,5,2023_05_HOU_ATL,9502,00-0038977,Tank Dell,WR,HOU,left hurt,0.36,0.77,8.30,18.05,"hurt in the play-by-play, didn't return",yes
+2023,5,2023_05_KC_MIN,8475,00-0037272,Montrell Washington,WR,KC,no offensive snaps,0,,0.00,,,yes
+2023,5,2023_05_KC_MIN,8230,00-0037276,Ty Chandler,RB,MIN,no offensive snaps,0,,1.50,,,yes
+2023,5,2023_05_NO_NE,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2023,5,2023_05_NO_NE,9501,00-0038621,DeMario Douglas,WR,NE,left hurt,0.13,0.72,3.40,7.90,new on the next injury report,yes
+2023,5,2023_05_NYG_MIA,5870,00-0035710,Daniel Jones,QB,NYG,left hurt,0.68,0.96,7.16,6.46,"hurt in the play-by-play, didn't return",no
+2023,5,2023_05_PHI_LA,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2023,5,2023_05_TEN_IND,9229,00-0039164,Anthony Richardson,QB,IND,left hurt,0.33,0.96,4.42,21.92,"hurt in the play-by-play, didn't return",yes
+2023,6,2023_06_BAL_TEN,3269,00-0032398,Chris Moore,WR,TEN,left hurt,0.36,0.63,1.60,4.15,"hurt in the play-by-play, didn't return",yes
+2023,6,2023_06_DEN_KC,5374,00-0034386,Justin Watson,WR,KC,left hurt,0.39,0.55,0.00,6.20,"hurt in the play-by-play, didn't return",yes
+2023,6,2023_06_DEN_KC,8475,00-0037272,Montrell Washington,WR,KC,no offensive snaps,0,,0.00,,,yes
+2023,6,2023_06_DET_TB,5892,00-0035685,David Montgomery,RB,DET,left hurt,0.26,0.45,4.30,13.40,"hurt in the play-by-play, didn't return",yes
+2023,6,2023_06_MIN_CHI,7591,00-0036945,Justin Fields,QB,CHI,left hurt,0.53,1.00,5.92,18.95,"hurt in the play-by-play, didn't return",yes
+2023,6,2023_06_MIN_CHI,8230,00-0037276,Ty Chandler,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2023,6,2023_06_NO_HOU,11378,00-0038678,Jordan Mims,RB,NO,no offensive snaps,0,,0.00,,,yes
+2023,6,2023_06_NYG_BUF,5880,00-0035639,Parris Campbell,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2023,6,2023_06_SEA_CIN,9753,00-0039165,Zach Charbonnet,RB,SEA,left hurt,0.24,0.52,3.90,5.80,new on the next injury report,yes
+2023,6,2023_06_SF_CLE,7713,00-0036877,Jaelon Darden,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2023,6,2023_06_SF_CLE,5872,00-0035719,Deebo Samuel Sr.,WR,SF,left hurt,0.15,0.83,1.10,17.05,new on the next injury report,yes
+2023,6,2023_06_WAS_ATL,2410,00-0031941,Jamison Crowder,WR,WAS,no offensive snaps,0,,0.00,,,yes
+2023,7,2023_07_ARI_SEA,5970,00-0035500,Greg Dortch,WR,ARI,left hurt,0.06,0.66,0.00,3.15,new on the next injury report,yes
+2023,7,2023_07_ARI_SEA,10217,00-0038582,Clayton Tune,QB,ARI,no offensive snaps,0,,0.16,,,yes
+2023,7,2023_07_CLE_IND,4017,00-0033537,Deshaun Watson,QB,CLE,left hurt,0.16,0.99,-0.80,18.96,"hurt in the play-by-play, didn't return",yes
+2023,7,2023_07_DET_BAL,10651,00-0038656,Mohamed Ibrahim,RB,DET,no offensive snaps,0,,0.00,,,yes
+2023,7,2023_07_GB_DEN,3391,00-0032450,Dwayne Washington,RB,DEN,no offensive snaps,0,,0.00,,,yes
+2023,7,2023_07_MIA_PHI,5122,00-0034414,Boston Scott,RB,PHI,no offensive snaps,0,,0.00,,,yes
+2023,7,2023_07_PIT_LA,5220,00-0034614,Godwin Igwebuike,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2023,7,2023_07_SF_MIN,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2023,7,2023_07_SF_MIN,8408,00-0037525,Jordan Mason,RB,SF,no offensive snaps,0,,0.00,,,yes
+2023,7,2023_07_WAS_NYG,10223,00-0038396,Eric Gray,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2023,7,2023_07_WAS_NYG,2410,00-0031941,Jamison Crowder,WR,WAS,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_ATL_TEN,8112,00-0037238,Drake London,WR,ATL,left hurt,0.54,0.84,10.50,9.60,"hurt in the play-by-play, didn't return",no
+2023,8,2023_08_ATL_TEN,8500,00-0037306,John FitzPatrick,TE,ATL,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_ATL_TEN,8159,00-0038122,Desmond Ridder,QB,ATL,left hurt,0.46,1.00,3.44,10.31,new on the next injury report,yes
+2023,8,2023_08_CIN_SF,8408,00-0037525,Jordan Mason,RB,SF,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_CLE_SEA,6931,00-0036425,DeeJay Dallas,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_HOU_CAR,7559,00-0036635,Ihmir Smith-Marsette,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_JAX_PIT,5220,00-0034614,Godwin Igwebuike,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_JAX_PIT,8160,00-0038102,Kenny Pickett,QB,PIT,left hurt,0.42,1.00,3.92,11.28,"hurt in the play-by-play, didn't return",yes
+2023,8,2023_08_LV_DET,7989,00-0036527,DJ Turner,WR,LV,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_NE_MIA,2319,00-0031547,DeVante Parker,WR,NE,left hurt,0.43,0.79,2.40,4.65,"hurt in the play-by-play, didn't return",yes
+2023,8,2023_08_NE_MIA,2399,00-0032200,Ty Montgomery,WR,NE,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_NE_MIA,4454,00-0033307,Kendrick Bourne,WR,NE,left hurt,0.6,0.87,12.60,8.60,"hurt in the play-by-play, didn't return",no
+2023,8,2023_08_NYJ_NYG,827,00-0028118,Tyrod Taylor,QB,NYG,steady rain,0.33,0.41,3.62,7.62,,yes
+2023,8,2023_08_NYJ_NYG,2505,00-0031610,Darren Waller,TE,NYG,left hurt,0.23,0.82,1.40,9.30,on injured reserve the next week,yes
+2023,8,2023_08_NYJ_NYG,4455,00-0033308,Matt Breida,RB,NYG,steady rain,0.11,0.21,2.70,1.60,,no
+2023,8,2023_08_NYJ_NYG,4866,00-0034844,Saquon Barkley,RB,NYG,steady rain,0.89,0.81,15.80,14.30,,no
+2023,8,2023_08_NYJ_NYG,6149,00-0035535,Darius Slayton,WR,NYG,steady rain,0.99,0.83,0.90,7.70,,yes
+2023,8,2023_08_NYJ_NYG,5880,00-0035639,Parris Campbell,WR,NYG,steady rain,0.04,0.26,0.00,2.55,,yes
+2023,8,2023_08_NYJ_NYG,6699,00-0035645,Gunner Olszewski,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_NYJ_NYG,6920,00-0036165,Isaiah Hodgins,WR,NYG,steady rain,0.64,0.41,0.00,3.05,,yes
+2023,8,2023_08_NYJ_NYG,8194,00-0037410,Jashaun Corbin,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_NYJ_NYG,8225,00-0038115,Daniel Bellinger,TE,NYG,steady rain,0.89,0.61,0.00,1.80,,yes
+2023,8,2023_08_NYJ_NYG,8126,00-0038117,Wan'Dale Robinson,WR,NYG,steady rain,0.8,0.67,1.70,6.80,,yes
+2023,8,2023_08_NYJ_NYG,11292,00-0038476,Tommy DeVito,QB,NYG,steady rain,0.67,0.97,7.16,10.69,,yes
+2023,8,2023_08_NYJ_NYG,9497,00-0038938,Jalin Hyatt,WR,NYG,steady rain,0.33,0.57,0.00,2.35,,yes
+2023,8,2023_08_NYJ_NYG,2460,00-0032134,C.J. Uzomah,TE,NYJ,steady rain,0.47,0.35,2.90,0.00,,no
+2023,8,2023_08_NYJ_NYG,4029,00-0033893,Dalvin Cook,RB,NYJ,steady rain,0.13,0.24,0.50,2.35,,yes
+2023,8,2023_08_NYJ_NYG,5094,00-0034270,Tyler Conklin,TE,NYJ,steady rain,0.69,0.70,0.00,7.45,,yes
+2023,8,2023_08_NYJ_NYG,5116,00-0034433,Nick Bawden,RB,NYJ,steady rain,0.08,0.10,0.00,0.00,,no
+2023,8,2023_08_NYJ_NYG,5185,00-0034521,Allen Lazard,WR,NYJ,steady rain,0.81,0.86,7.50,3.80,,no
+2023,8,2023_08_NYJ_NYG,6239,00-0035480,Malik Taylor,WR,NYJ,steady rain,0.36,0.18,0.00,1.65,,yes
+2023,8,2023_08_NYJ_NYG,7607,00-0036924,Michael Carter,RB,NYJ,steady rain,0.23,0.23,0.20,3.35,,yes
+2023,8,2023_08_NYJ_NYG,7538,00-0037013,Zach Wilson,QB,NYJ,steady rain,1,1.00,12.10,9.56,,no
+2023,8,2023_08_NYJ_NYG,8146,00-0037740,Garrett Wilson,WR,NYJ,steady rain,0.89,0.94,17.60,13.70,,no
+2023,8,2023_08_NYJ_NYG,8145,00-0037805,Jeremy Ruckert,TE,NYJ,steady rain,0.42,0.34,0.00,1.75,,yes
+2023,8,2023_08_NYJ_NYG,8155,00-0038120,Breece Hall,RB,NYJ,steady rain,0.64,0.62,21.30,13.80,,no
+2023,8,2023_08_NYJ_NYG,11311,00-0038492,Jason Brownlee,WR,NYJ,steady rain,0.03,0.82,0.00,2.00,,yes
+2023,8,2023_08_NYJ_NYG,11306,00-0038496,Xavier Gipson,WR,NYJ,left hurt,0.25,0.60,0.30,3.45,"hurt in the play-by-play, didn't return",yes
+2023,8,2023_08_PHI_WAS,8177,00-0037086,Grant Calcaterra,TE,PHI,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_PHI_WAS,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2023,8,2023_08_PHI_WAS,4082,00-0033282,Curtis Samuel,WR,WAS,left hurt,0.19,0.62,6.20,7.40,"on the injury report, missed the next game",yes
+2023,9,2023_09_BUF_CIN,6039,00-0035537,Ty Johnson,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2023,9,2023_09_BUF_CIN,6069,00-0035399,Stanley Morgan,WR,CIN,no offensive snaps,0,,0.00,,,yes
+2023,9,2023_09_DAL_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2023,9,2023_09_IND_CAR,7559,00-0036635,Ihmir Smith-Marsette,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2023,9,2023_09_MIN_ATL,7066,00-0036345,K.J. Osborn,WR,MIN,left hurt,0.27,0.86,3.70,6.40,"hurt in the play-by-play, didn't return",yes
+2023,9,2023_09_NYG_LV,6699,00-0035645,Gunner Olszewski,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2023,9,2023_09_NYG_LV,5870,00-0035710,Daniel Jones,QB,NYG,left hurt,0.33,0.96,1.90,7.16,"hurt in the play-by-play, didn't return",yes
+2023,9,2023_09_SEA_BAL,6931,00-0036425,DeeJay Dallas,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2023,9,2023_09_SEA_BAL,7612,00-0036620,Dee Eskridge,WR,SEA,no offensive snaps,0,,0.00,,,yes
+2023,9,2023_09_TB_HOU,4718,00-0033854,Dare Ogunbowale,RB,HOU,no offensive snaps,0,,0.00,,,yes
+2023,9,2023_09_TEN_PIT,5220,00-0034614,Godwin Igwebuike,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2023,9,2023_09_TEN_PIT,8135,00-0037742,Treylon Burks,WR,TEN,left hurt,0.51,0.71,4.80,2.35,"hurt in the play-by-play, didn't return",no
+2023,9,2023_09_WAS_NE,2399,00-0032200,Ty Montgomery,WR,NE,no offensive snaps,0,,0.00,,,yes
+2023,9,2023_09_WAS_NE,10219,00-0038611,Chris Rodriguez Jr.,RB,WAS,no offensive snaps,0,,0.00,,,yes
+2023,10,2023_10_ATL_ARI,2711,00-0031800,Taylor Heinicke,QB,ATL,left hurt,0.69,0.94,9.60,14.94,"hurt in the play-by-play, didn't return",yes
+2023,10,2023_10_CLE_BAL,8116,00-0038098,Pierre Strong,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2023,10,2023_10_DEN_BUF,3391,00-0032450,Dwayne Washington,RB,DEN,no offensive snaps,0,,0.00,,,yes
+2023,10,2023_10_HOU_CIN,11257,00-0038891,Shedrick Jackson,WR,CIN,no offensive snaps,0,,0.00,,,yes
+2023,10,2023_10_HOU_CIN,4718,00-0033854,Dare Ogunbowale,RB,HOU,no offensive snaps,0,,0.00,,,yes
+2023,10,2023_10_NO_MIN,2028,00-0031280,Derek Carr,QB,NO,left hurt,0.49,0.89,5.40,15.66,"hurt in the play-by-play, didn't return",yes
+2023,10,2023_10_NO_MIN,3199,00-0032765,Michael Thomas,WR,NO,left hurt,0.03,0.78,1.90,10.80,on injured reserve the next week,yes
+2023,10,2023_10_NYG_DAL,6699,00-0035645,Gunner Olszewski,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2023,10,2023_10_SF_JAX,5096,00-0034407,Ray-Ray McCloud,WR,SF,no offensive snaps,0,,0.00,,,yes
+2023,10,2023_10_WAS_SEA,6931,00-0036425,DeeJay Dallas,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2023,10,2023_10_WAS_SEA,11280,00-0038488,Brady Russell,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2023,11,2023_11_CHI_DET,4111,00-0033925,D'Onta Foreman,RB,CHI,left hurt,0.24,0.49,7.40,8.00,"hurt in the play-by-play, didn't return",yes
+2023,11,2023_11_CIN_BAL,5012,00-0034753,Mark Andrews,TE,BAL,left hurt,0.11,0.75,4.30,14.00,"hurt in the play-by-play, didn't return",yes
+2023,11,2023_11_CIN_BAL,6847,00-0036331,Devin Duvernay,WR,BAL,no offensive snaps,0,,0.00,,,yes
+2023,11,2023_11_CIN_BAL,6770,00-0036442,Joe Burrow,QB,CIN,left hurt,0.44,1.00,8.74,16.38,on injured reserve the next week,yes
+2023,11,2023_11_LAC_GB,4199,00-0033293,Aaron Jones,RB,GB,left hurt,0.21,0.52,2.70,12.45,"hurt in the play-by-play, didn't return",yes
+2023,11,2023_11_LV_MIA,7989,00-0036527,DJ Turner,WR,LV,no offensive snaps,0,,0.00,,,yes
+2023,11,2023_11_LV_MIA,9226,00-0039040,De'Von Achane,RB,MIA,left hurt,0.04,0.48,1.50,17.30,"on the injury report, missed the next game",yes
+2023,11,2023_11_NYG_WAS,6699,00-0035645,Gunner Olszewski,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2023,11,2023_11_NYJ_BUF,8861,00-0037156,Irvin Charles,WR,NYJ,no offensive snaps,0,,0.00,,,yes
+2023,11,2023_11_PIT_CLE,6957,00-0036133,James Proche,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2023,11,2023_11_PIT_CLE,6878,00-0036336,Anthony McFarland,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2023,11,2023_11_PIT_CLE,,00-0037451,Rod Williams,TE,PIT,no offensive snaps,0,,0.00,,,yes
+2023,11,2023_11_SEA_LA,4039,00-0033908,Cooper Kupp,WR,LAR,left hurt,0.27,0.98,2.10,12.70,new on the next injury report,yes
+2023,11,2023_11_SEA_LA,8151,00-0038134,Kenneth Walker III,RB,SEA,left hurt,0.11,0.56,2.60,13.50,new on the next injury report,yes
+2023,12,2023_12_BAL_LAC,9754,00-0038544,Quentin Johnston,WR,LAC,left hurt,0.44,0.80,1.70,4.20,"hurt in the play-by-play, didn't return",yes
+2023,12,2023_12_BUF_PHI,1476,00-0030513,Latavius Murray,RB,BUF,steady rain,0.44,0.32,7.80,4.00,,no
+2023,12,2023_12_BUF_PHI,2449,00-0031588,Stefon Diggs,WR,BUF,steady rain,0.92,0.85,19.40,15.85,,no
+2023,12,2023_12_BUF_PHI,5154,00-0034487,Trent Sherfield,WR,BUF,steady rain,0.2,0.34,0.00,0.00,,no
+2023,12,2023_12_BUF_PHI,4984,00-0034857,Josh Allen,QB,BUF,steady rain,1,1.00,40.66,23.58,,no
+2023,12,2023_12_BUF_PHI,6039,00-0035537,Ty Johnson,RB,BUF,steady rain,0.12,0.19,1.90,2.40,,yes
+2023,12,2023_12_BUF_PHI,7204,00-0036187,Reggie Gilliam,RB,BUF,steady rain,0.06,0.08,0.00,0.00,,no
+2023,12,2023_12_BUF_PHI,6943,00-0036196,Gabe Davis,WR,BUF,steady rain,0.96,0.89,22.50,4.65,,no
+2023,12,2023_12_BUF_PHI,7536,00-0036590,Quintin Morris,TE,BUF,steady rain,0.26,0.15,0.00,0.00,,no
+2023,12,2023_12_BUF_PHI,8138,00-0037248,James Cook,RB,BUF,steady rain,0.43,0.56,16.00,11.15,,no
+2023,12,2023_12_BUF_PHI,8134,00-0037261,Khalil Shakir,WR,BUF,steady rain,0.8,0.53,7.70,5.45,,no
+2023,12,2023_12_BUF_PHI,10236,00-0038933,Dalton Kincaid,TE,BUF,steady rain,0.61,0.60,8.80,9.30,,yes
+2023,12,2023_12_BUF_PHI,947,00-0027944,Julio Jones,WR,PHI,steady rain,0.71,0.27,1.00,1.55,,yes
+2023,12,2023_12_BUF_PHI,5122,00-0034414,Boston Scott,RB,PHI,steady rain,0.08,0.08,1.40,1.15,,no
+2023,12,2023_12_BUF_PHI,6271,00-0035208,Olamide Zaccheaus,WR,PHI,steady rain,0.27,0.41,9.90,0.00,,no
+2023,12,2023_12_BUF_PHI,5859,00-0035676,A.J. Brown,WR,PHI,steady rain,0.94,0.95,14.70,17.55,,yes
+2023,12,2023_12_BUF_PHI,6927,00-0036271,Quez Watkins,WR,PHI,steady rain,0.24,0.58,0.00,1.20,,yes
+2023,12,2023_12_BUF_PHI,6790,00-0036275,D'Andre Swift,RB,PHI,steady rain,0.64,0.59,9.40,14.40,,yes
+2023,12,2023_12_BUF_PHI,6904,00-0036389,Jalen Hurts,QB,PHI,steady rain,1,1.00,35.50,23.92,,no
+2023,12,2023_12_BUF_PHI,6843,00-0036423,Albert Okwuegbunam,TE,PHI,steady rain,0.14,0.18,0.00,0.00,,no
+2023,12,2023_12_BUF_PHI,7946,00-0036741,Jack Stoll,TE,PHI,steady rain,0.55,0.35,2.40,0.00,,no
+2023,12,2023_12_BUF_PHI,7525,00-0036912,DeVonta Smith,WR,PHI,steady rain,0.98,0.96,23.60,14.10,,no
+2023,12,2023_12_BUF_PHI,7567,00-0036919,Kenny Gainwell,RB,PHI,steady rain,0.35,0.40,5.60,6.10,,yes
+2023,12,2023_12_BUF_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2023,12,2023_12_CHI_MIN,6012,00-0035594,Travis Homer,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2023,12,2023_12_CHI_MIN,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2023,12,2023_12_CLE_DEN,6957,00-0036133,James Proche,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2023,12,2023_12_NE_NYG,9501,00-0038621,DeMario Douglas,WR,NE,left hurt,0.49,0.72,10.90,7.30,"hurt in the play-by-play, didn't return",no
+2023,12,2023_12_NE_NYG,6699,00-0035645,Gunner Olszewski,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2023,12,2023_12_NO_ATL,8144,00-0037239,Chris Olave,WR,NO,left hurt,0.47,0.78,18.40,14.60,"hurt in the play-by-play, didn't return",no
+2023,12,2023_12_NO_ATL,8676,00-0037545,Rashid Shaheed,WR,NO,left hurt,0.26,0.58,2.90,7.30,"hurt in the play-by-play, didn't return",yes
+2023,12,2023_12_PIT_CIN,9224,00-0038597,Chase Brown,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2023,12,2023_12_SF_SEA,8408,00-0037525,Jordan Mason,RB,SF,no offensive snaps,0,,0.00,,,yes
+2023,13,2023_13_ARI_PIT,5220,00-0034614,Godwin Igwebuike,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2023,13,2023_13_ARI_PIT,8160,00-0038102,Kenny Pickett,QB,PIT,left hurt,0.49,1.00,3.10,11.28,"hurt in the play-by-play, didn't return",yes
+2023,13,2023_13_ATL_NYJ,11311,00-0038492,Jason Brownlee,WR,NYJ,left hurt,0.5,0.82,0.00,2.00,"hurt in the play-by-play, didn't return",yes
+2023,13,2023_13_CIN_JAX,4950,00-0034775,Christian Kirk,WR,JAX,left hurt,0.01,0.79,3.60,14.40,"hurt in the play-by-play, didn't return",yes
+2023,13,2023_13_CLE_LA,2309,00-0031544,Amari Cooper,WR,CLE,left hurt,0.32,0.81,6.40,14.85,new on the next injury report,yes
+2023,13,2023_13_CLE_LA,6957,00-0036133,James Proche,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2023,13,2023_13_CLE_LA,3271,00-0033110,Tyler Higbee,TE,LAR,left hurt,0.67,0.91,5.50,6.80,"hurt in the play-by-play, didn't return",yes
+2023,13,2023_13_DEN_HOU,3391,00-0032450,Dwayne Washington,RB,DEN,no offensive snaps,0,,0.00,,,yes
+2023,13,2023_13_DEN_HOU,9502,00-0038977,Tank Dell,WR,HOU,left hurt,0.13,0.77,0.00,18.05,"hurt in the play-by-play, didn't return",yes
+2023,13,2023_13_DET_NO,2028,00-0031280,Derek Carr,QB,NO,left hurt,0.63,0.89,9.94,15.66,"hurt in the play-by-play, didn't return",yes
+2023,13,2023_13_IND_TEN,3198,00-0032764,Derrick Henry,RB,TEN,left hurt,0.4,0.54,25.00,17.15,"hurt in the play-by-play, didn't return",no
+2023,13,2023_13_LAC_NE,1479,00-0030279,Keenan Allen,WR,LAC,steady rain,0.89,0.93,10.80,18.60,,yes
+2023,13,2023_13_LAC_NE,3433,00-0032543,Alex Erickson,WR,LAC,steady rain,0.13,0.66,3.30,4.90,,yes
+2023,13,2023_13_LAC_NE,4663,00-0033699,Austin Ekeler,RB,LAC,steady rain,0.57,0.68,4.70,11.60,,yes
+2023,13,2023_13_LAC_NE,4089,00-0033895,Gerald Everett,TE,LAC,steady rain,0.64,0.64,8.40,8.30,,no
+2023,13,2023_13_LAC_NE,6074,00-0035329,Donald Parham,TE,LAC,steady rain,0.62,0.49,3.20,3.80,,yes
+2023,13,2023_13_LAC_NE,6421,00-0035414,Jalen Guyton,WR,LAC,steady rain,0.62,0.49,1.50,1.80,,yes
+2023,13,2023_13_LAC_NE,6797,00-0036355,Justin Herbert,QB,LAC,steady rain,1,1.00,7.98,21.53,,yes
+2023,13,2023_13_LAC_NE,7045,00-0036370,Joshua Kelley,RB,LAC,steady rain,0.43,0.28,4.50,1.95,,no
+2023,13,2023_13_LAC_NE,8583,00-0037475,Stone Smartt,TE,LAC,steady rain,0.13,0.31,0.00,0.00,,no
+2023,13,2023_13_LAC_NE,9754,00-0038544,Quentin Johnston,WR,LAC,steady rain,0.77,0.76,10.20,3.85,,no
+2023,13,2023_13_LAC_NE,10234,00-0038573,Derius Davis,WR,LAC,steady rain,0.11,0.14,0.00,1.50,,yes
+2023,13,2023_13_LAC_NE,2319,00-0031547,DeVante Parker,WR,NE,steady rain,0.86,0.76,10.40,3.95,,no
+2023,13,2023_13_LAC_NE,2399,00-0032200,Ty Montgomery,WR,NE,steady rain,0.05,0.04,0.20,0.00,,no
+2023,13,2023_13_LAC_NE,3164,00-0033045,Ezekiel Elliott,RB,NE,steady rain,0.69,0.40,13.20,9.35,,no
+2023,13,2023_13_LAC_NE,3214,00-0033090,Hunter Henry,TE,NE,steady rain,0.73,0.78,3.50,5.80,,yes
+2023,13,2023_13_LAC_NE,4443,00-0033439,Pharaoh Brown,TE,NE,steady rain,0.5,0.40,0.00,0.50,,yes
+2023,13,2023_13_LAC_NE,4040,00-0033857,JuJu Smith-Schuster,WR,NE,steady rain,0.92,0.56,2.10,5.45,,yes
+2023,13,2023_13_LAC_NE,4993,00-0034829,Mike Gesicki,TE,NE,steady rain,0.09,0.55,0.00,3.40,,yes
+2023,13,2023_13_LAC_NE,6798,00-0036387,Jalen Reagor,WR,NE,steady rain,0.09,0.56,2.10,1.05,,no
+2023,13,2023_13_LAC_NE,7611,00-0036875,Rhamondre Stevenson,RB,NE,left hurt,0.27,0.65,2.90,14.50,new on the next injury report,yes
+2023,13,2023_13_LAC_NE,8188,00-0038104,Tyquan Thornton,WR,NE,steady rain,0.8,0.30,3.90,2.35,,no
+2023,13,2023_13_LAC_NE,8157,00-0038108,Bailey Zappe,QB,NE,steady rain,1,1.00,7.24,2.82,,no
+2023,13,2023_13_MIA_WAS,8154,00-0037746,Brian Robinson,RB,WAS,left hurt,0.22,0.52,5.30,11.65,new on the next injury report,yes
+2023,13,2023_13_SEA_DAL,11280,00-0038488,Brady Russell,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2023,13,2023_13_SF_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_DEN_LAC,6074,00-0035329,Donald Parham,TE,LAC,left hurt,0.22,0.50,2.10,3.80,new on the next injury report,yes
+2023,14,2023_14_DEN_LAC,6797,00-0036355,Justin Herbert,QB,LAC,left hurt,0.46,1.00,2.84,21.53,"hurt in the play-by-play, didn't return",yes
+2023,14,2023_14_DEN_LAC,10234,00-0038573,Derius Davis,WR,LAC,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_DET_CHI,6012,00-0035594,Travis Homer,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_GB_NYG,6699,00-0035645,Gunner Olszewski,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_HOU_NYJ,1352,00-0030431,Robert Woods,WR,HOU,steady rain,0.71,0.72,0.80,6.00,,yes
+2023,14,2023_14_HOU_NYJ,4189,00-0033576,Eric Saubert,TE,HOU,steady rain,0.3,0.23,0.00,0.00,,no
+2023,14,2023_14_HOU_NYJ,4234,00-0033591,Noah Brown,WR,HOU,steady rain,0.66,0.72,0.00,6.80,,yes
+2023,14,2023_14_HOU_NYJ,4718,00-0033854,Dare Ogunbowale,RB,HOU,steady rain,0.29,0.18,2.10,0.40,,no
+2023,14,2023_14_HOU_NYJ,6323,00-0034959,Andrew Beck,RB,HOU,steady rain,0.27,0.34,3.60,0.80,,no
+2023,14,2023_14_HOU_NYJ,6130,00-0035250,Devin Singletary,RB,HOU,steady rain,0.57,0.50,12.50,8.02,,no
+2023,14,2023_14_HOU_NYJ,7569,00-0036554,Nico Collins,WR,HOU,left hurt,0.05,0.74,2.30,14.20,new on the next injury report,yes
+2023,14,2023_14_HOU_NYJ,7568,00-0036556,Brevin Jordan,TE,HOU,steady rain,0.75,0.23,6.50,2.25,,no
+2023,14,2023_14_HOU_NYJ,7585,00-0036898,Davis Mills,QB,HOU,steady rain,0.14,0.03,0.16,0.08,,no
+2023,14,2023_14_HOU_NYJ,8129,00-0037258,Dameon Pierce,RB,HOU,steady rain,0.14,0.41,1.70,6.10,,yes
+2023,14,2023_14_HOU_NYJ,8147,00-0037614,John Metchie III,WR,HOU,steady rain,0.5,0.25,1.60,2.20,,yes
+2023,14,2023_14_HOU_NYJ,10218,00-0038618,Xavier Hutchinson,WR,HOU,steady rain,0.73,0.14,3.50,1.50,,no
+2023,14,2023_14_HOU_NYJ,9758,00-0039163,C.J. Stroud,QB,HOU,steady rain,0.86,1.00,3.64,19.19,,yes
+2023,14,2023_14_HOU_NYJ,928,00-0028002,Randall Cobb,WR,NYJ,steady rain,0.19,0.37,8.50,0.00,,no
+2023,14,2023_14_HOU_NYJ,4029,00-0033893,Dalvin Cook,RB,NYJ,steady rain,0.24,0.21,1.80,2.35,,yes
+2023,14,2023_14_HOU_NYJ,5094,00-0034270,Tyler Conklin,TE,NYJ,steady rain,0.56,0.70,9.70,6.90,,no
+2023,14,2023_14_HOU_NYJ,5116,00-0034433,Nick Bawden,RB,NYJ,steady rain,0.32,0.09,0.30,0.00,,no
+2023,14,2023_14_HOU_NYJ,5185,00-0034521,Allen Lazard,WR,NYJ,steady rain,0.72,0.86,0.00,4.30,,yes
+2023,14,2023_14_HOU_NYJ,7597,00-0036510,Kenny Yeboah,TE,NYJ,steady rain,0.34,0.30,0.00,0.00,,no
+2023,14,2023_14_HOU_NYJ,7538,00-0037013,Zach Wilson,QB,NYJ,steady rain,1,1.00,19.24,9.56,,no
+2023,14,2023_14_HOU_NYJ,8861,00-0037156,Irvin Charles,WR,NYJ,steady rain,0.03,0.06,0.00,0.00,,no
+2023,14,2023_14_HOU_NYJ,8146,00-0037740,Garrett Wilson,WR,NYJ,steady rain,0.91,0.94,20.10,13.70,,no
+2023,14,2023_14_HOU_NYJ,8145,00-0037805,Jeremy Ruckert,TE,NYJ,steady rain,0.49,0.34,6.70,1.45,,no
+2023,14,2023_14_HOU_NYJ,8155,00-0038120,Breece Hall,RB,NYJ,steady rain,0.62,0.64,26.60,13.80,,no
+2023,14,2023_14_HOU_NYJ,9227,00-0038389,Israel Abanikanda,RB,NYJ,steady rain,0.07,0.18,-0.10,3.90,,yes
+2023,14,2023_14_HOU_NYJ,11306,00-0038496,Xavier Gipson,WR,NYJ,steady rain,0.44,0.60,8.20,3.05,,no
+2023,14,2023_14_JAX_CLE,6957,00-0036133,James Proche,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_LA_BAL,6847,00-0036331,Devin Duvernay,WR,BAL,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_LA_BAL,7562,00-0036849,Tutu Atwell,WR,LAR,left hurt,0.12,0.79,0.00,6.90,"hurt in the play-by-play, didn't return",yes
+2023,14,2023_14_MIN_LV,1034,00-0029239,Brandon Bolden,RB,LV,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_MIN_LV,7989,00-0036527,DJ Turner,WR,LV,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_MIN_LV,5987,00-0034972,Alexander Mattison,RB,MIN,left hurt,0.32,0.56,6.60,7.00,"hurt in the play-by-play, didn't return",yes
+2023,14,2023_14_NE_PIT,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_NE_PIT,5220,00-0034614,Godwin Igwebuike,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_SEA_SF,11280,00-0038488,Brady Russell,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_SEA_SF,10221,00-0038647,Ronnie Bell,WR,SF,no offensive snaps,0,,0.00,,,yes
+2023,14,2023_14_TEN_MIA,6886,00-0036326,Chase Claypool,WR,MIA,no offensive snaps,0,,0.00,,,yes
+2023,15,2023_15_ATL_CAR,1535,00-0030578,Cordarrelle Patterson,RB,ATL,steady rain,0.27,0.17,7.00,1.70,,no
+2023,15,2023_15_ATL_CAR,2073,00-0030968,Keith Smith,RB,ATL,steady rain,0.19,0.20,0.00,0.00,,no
+2023,15,2023_15_ATL_CAR,2446,00-0031585,MyCole Pruitt,TE,ATL,steady rain,0.44,0.35,0.00,0.65,,yes
+2023,15,2023_15_ATL_CAR,4144,00-0033858,Jonnu Smith,TE,ATL,steady rain,0.33,0.59,8.10,6.95,,no
+2023,15,2023_15_ATL_CAR,5773,00-0034854,KhaDarel Hodge,WR,ATL,steady rain,0.37,0.31,2.00,0.75,,no
+2023,15,2023_15_ATL_CAR,6290,00-0035298,Scott Miller,WR,ATL,steady rain,0.19,0.23,0.00,0.70,,yes
+2023,15,2023_15_ATL_CAR,6853,00-0036415,Van Jefferson,WR,ATL,steady rain,0.25,0.49,0.00,2.30,,yes
+2023,15,2023_15_ATL_CAR,7553,00-0036970,Kyle Pitts,TE,ATL,steady rain,0.65,0.64,6.70,7.10,,yes
+2023,15,2023_15_ATL_CAR,8112,00-0037238,Drake London,WR,ATL,steady rain,0.85,0.83,4.40,10.50,,yes
+2023,15,2023_15_ATL_CAR,8132,00-0037263,Tyler Allgeier,RB,ATL,steady rain,0.5,0.29,6.10,5.55,,no
+2023,15,2023_15_ATL_CAR,,00-0037654,Tucker Fisk,TE,ATL,steady rain,0.38,0.17,1.90,0.00,,no
+2023,15,2023_15_ATL_CAR,8159,00-0038122,Desmond Ridder,QB,ATL,steady rain,1,1.00,8.88,10.31,,yes
+2023,15,2023_15_ATL_CAR,9509,00-0038542,Bijan Robinson,RB,ATL,steady rain,0.58,0.74,0.40,15.30,,yes
+2023,15,2023_15_ATL_CAR,1689,00-0030035,Adam Thielen,WR,CAR,steady rain,0.95,0.90,8.30,13.80,,yes
+2023,15,2023_15_ATL_CAR,4951,00-0034777,DJ Chark,WR,CAR,steady rain,0.74,0.74,2.80,5.20,,yes
+2023,15,2023_15_ATL_CAR,6151,00-0035243,Miles Sanders,RB,CAR,steady rain,0.27,0.36,3.30,4.20,,yes
+2023,15,2023_15_ATL_CAR,6970,00-0036438,Stephen Sullivan,TE,CAR,steady rain,0.21,0.21,2.40,2.30,,no
+2023,15,2023_15_ATL_CAR,7594,00-0036555,Chuba Hubbard,RB,CAR,steady rain,0.73,0.64,12.30,10.35,,no
+2023,15,2023_15_ATL_CAR,7559,00-0036635,Ihmir Smith-Marsette,WR,CAR,steady rain,0.27,0.09,5.20,0.50,,no
+2023,15,2023_15_ATL_CAR,7694,00-0037005,Tommy Tremble,TE,CAR,steady rain,0.83,0.45,5.20,3.10,,no
+2023,15,2023_15_ATL_CAR,8255,00-0037429,Raheem Blackshear,RB,CAR,steady rain,0.02,0.06,0.00,1.65,,yes
+2023,15,2023_15_ATL_CAR,10225,00-0039062,Jonathan Mingo,WR,CAR,steady rain,0.91,0.94,7.20,4.60,,no
+2023,15,2023_15_ATL_CAR,9228,00-0039150,Bryce Young,QB,CAR,steady rain,1,1.00,7.58,9.20,,yes
+2023,15,2023_15_CHI_CLE,6012,00-0035594,Travis Homer,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2023,15,2023_15_CHI_CLE,6957,00-0036133,James Proche,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2023,15,2023_15_DAL_BUF,8800,00-0037563,Malik Davis,RB,DAL,no offensive snaps,0,,0.00,,,yes
+2023,15,2023_15_DEN_DET,6659,00-0035567,Craig Reynolds,RB,DET,no offensive snaps,0,,0.00,,,yes
+2023,15,2023_15_DEN_DET,7891,00-0036754,Brock Wright,TE,DET,left hurt,0.18,0.40,0.00,1.70,new on the next injury report,yes
+2023,15,2023_15_KC_NE,8168,00-0038090,Skyy Moore,WR,KC,left hurt,0.25,0.57,0.00,3.10,on injured reserve the next week,yes
+2023,15,2023_15_LAC_LV,3496,00-0032725,Stephen Anderson,TE,LAC,no offensive snaps,0,,0.00,,,yes
+2023,15,2023_15_LAC_LV,6075,00-0035562,Jesper Horsted,TE,LV,no offensive snaps,0,,0.00,,,yes
+2023,15,2023_15_NYJ_MIA,7538,00-0037013,Zach Wilson,QB,NYJ,left hurt,0.38,1.00,-0.96,10.94,"hurt in the play-by-play, didn't return",yes
+2023,15,2023_15_PHI_SEA,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2023,15,2023_15_PHI_SEA,6931,00-0036425,DeeJay Dallas,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2023,15,2023_15_PIT_IND,6819,00-0036252,Michael Pittman,WR,IND,left hurt,0.31,0.97,11.80,16.40,"hurt in the play-by-play, didn't return",yes
+2023,15,2023_15_PIT_IND,5220,00-0034614,Godwin Igwebuike,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2023,15,2023_15_SF_ARI,5848,00-0035662,Marquise Brown,WR,ARI,left hurt,0.32,0.92,0.00,8.70,"on the injury report, missed the next game",yes
+2023,16,2023_16_ARI_CHI,7357,00-0035976,Dan Chisena,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2023,16,2023_16_ARI_CHI,6826,00-0036290,Cole Kmet,TE,CHI,left hurt,0.43,0.84,14.70,9.50,"hurt in the play-by-play, didn't return",no
+2023,16,2023_16_BAL_SF,4219,00-0033955,Jeremy McNichols,RB,SF,no offensive snaps,0,,0.00,,,yes
+2023,16,2023_16_BAL_SF,8408,00-0037525,Jordan Mason,RB,SF,no offensive snaps,0,,0.00,,,yes
+2023,16,2023_16_BAL_SF,8183,00-0037834,Brock Purdy,QB,SF,left hurt,0.73,0.98,6.40,20.30,"hurt in the play-by-play, didn't return",yes
+2023,16,2023_16_CLE_HOU,6957,00-0036133,James Proche,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2023,16,2023_16_DAL_MIA,7526,00-0036613,Jaylen Waddle,WR,MIA,left hurt,0.43,0.69,6.20,12.40,"hurt in the play-by-play, didn't return",yes
+2023,16,2023_16_DET_MIN,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2023,16,2023_16_DET_MIN,9756,00-0038994,Jordan Addison,WR,MIN,left hurt,0.38,0.92,1.20,11.50,new on the next injury report,yes
+2023,16,2023_16_LV_KC,2750,00-0031763,DeAndre Carter,WR,LV,no offensive snaps,0,,0.00,,,yes
+2023,16,2023_16_NE_DEN,5045,00-0034348,Courtland Sutton,WR,DEN,left hurt,0.13,0.86,0.00,13.20,new on the next injury report,yes
+2023,16,2023_16_NO_LA,7746,00-0036841,Austin Trammell,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2023,16,2023_16_SEA_TEN,11280,00-0038488,Brady Russell,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2023,16,2023_16_SEA_TEN,7087,00-0035924,Jonathan Ward,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2023,16,2023_16_WAS_NYJ,8861,00-0037156,Irvin Charles,WR,NYJ,no offensive snaps,0,,0.00,,,yes
+2023,17,2023_17_CIN_KC,10228,00-0038576,Charlie Jones,WR,CIN,no offensive snaps,0,,0.00,,,yes
+2023,17,2023_17_GB_MIN,6828,00-0036265,AJ Dillon,RB,GB,left hurt,0.16,0.53,2.70,9.40,"on the injury report, missed the next game",yes
+2023,17,2023_17_GB_MIN,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2023,17,2023_17_LAC_DEN,6869,00-0036422,Adam Trautman,TE,DEN,left hurt,0.49,0.72,1.90,2.35,"hurt in the play-by-play, didn't return",yes
+2023,17,2023_17_NE_BUF,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2023,17,2023_17_NE_BUF,2319,00-0031547,DeVante Parker,WR,NE,left hurt,0.28,0.79,2.50,4.65,new on the next injury report,yes
+2023,17,2023_17_NYJ_CLE,6957,00-0036133,James Proche,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2023,17,2023_17_NYJ_CLE,7596,00-0036980,Elijah Moore,WR,CLE,left hurt,0.53,0.78,17.10,6.90,"hurt in the play-by-play, didn't return",no
+2023,17,2023_17_PIT_SEA,5220,00-0034614,Godwin Igwebuike,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2023,17,2023_17_PIT_SEA,6931,00-0036425,DeeJay Dallas,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2023,17,2023_17_TEN_HOU,4234,00-0033591,Noah Brown,WR,HOU,left hurt,0.11,0.72,1.80,6.80,"on the injury report, missed the next game",yes
+2023,17,2023_17_TEN_HOU,9999,00-0039152,Will Levis,QB,TEN,left hurt,0.24,1.00,-1.36,11.99,"hurt in the play-by-play, didn't return",yes
+2023,18,2023_18_CHI_GB,6012,00-0035594,Travis Homer,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2023,18,2023_18_HOU_IND,8129,00-0037258,Dameon Pierce,RB,HOU,no offensive snaps,0,,0.00,,,yes
+2023,18,2023_18_LA_SF,4219,00-0033955,Jeremy McNichols,RB,SF,no offensive snaps,0,,0.00,,,yes
+2023,18,2023_18_MIN_DET,10859,00-0039065,Sam LaPorta,TE,DET,left hurt,0.4,0.84,13.90,11.25,"hurt in the play-by-play, didn't return",no
+2023,18,2023_18_MIN_DET,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2023,18,2023_18_NYJ_NE,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2023,18,2023_18_NYJ_NE,8146,00-0037740,Garrett Wilson,WR,NYJ,left hurt,0.58,0.94,5.40,14.70,"hurt in the play-by-play, didn't return",yes
+2023,18,2023_18_PHI_NYG,8194,00-0037410,Jashaun Corbin,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2023,18,2023_18_PHI_NYG,5859,00-0035676,A.J. Brown,WR,PHI,left hurt,0.18,0.95,-0.10,17.55,"hurt in the play-by-play, didn't return",yes
+2023,18,2023_18_PIT_BAL,2325,00-0031549,Nelson Agholor,WR,BAL,steady rain,1,0.45,8.90,4.90,,no
+2023,18,2023_18_PIT_BAL,2320,00-0032144,Melvin Gordon,RB,BAL,steady rain,0.14,0.19,-0.20,7.00,,yes
+2023,18,2023_18_PIT_BAL,3155,00-0032951,Laquon Treadwell,WR,BAL,steady rain,0.75,0.19,2.60,0.00,,no
+2023,18,2023_18_PIT_BAL,4353,00-0033376,Patrick Ricard,RB,BAL,steady rain,0.21,0.40,0.00,0.00,,no
+2023,18,2023_18_PIT_BAL,5248,00-0034184,Gus Edwards,RB,BAL,steady rain,0.33,0.43,2.80,10.30,,yes
+2023,18,2023_18_PIT_BAL,5995,00-0034975,Justice Hill,RB,BAL,steady rain,0.54,0.38,5.60,5.80,,yes
+2023,18,2023_18_PIT_BAL,7083,00-0035993,Tyler Huntley,QB,BAL,steady rain,1,0.06,13.84,2.73,,no
+2023,18,2023_18_PIT_BAL,7571,00-0036550,Rashod Bateman,WR,BAL,steady rain,0.47,0.57,0.00,4.80,,yes
+2023,18,2023_18_PIT_BAL,7595,00-0036630,Tylan Wallace,WR,BAL,steady rain,0.42,0.06,2.10,0.00,,no
+2023,18,2023_18_PIT_BAL,8131,00-0037838,Isaiah Likely,TE,BAL,steady rain,0.33,0.34,11.10,1.90,,no
+2023,18,2023_18_PIT_BAL,8127,00-0038046,Charlie Kolar,TE,BAL,steady rain,0.7,0.22,5.30,0.00,,no
+2023,18,2023_18_PIT_BAL,1992,00-0031428,Allen Robinson,WR,PIT,steady rain,0.68,0.70,0.00,3.15,,yes
+2023,18,2023_18_PIT_BAL,4972,00-0034771,Mason Rudolph,QB,PIT,steady rain,1,1.00,7.98,11.46,,yes
+2023,18,2023_18_PIT_BAL,5937,00-0035216,Diontae Johnson,WR,PIT,steady rain,0.48,0.72,18.90,12.25,,no
+2023,18,2023_18_PIT_BAL,5965,00-0035703,Miles Boykin,WR,PIT,steady rain,0.08,0.10,0.00,0.00,,no
+2023,18,2023_18_PIT_BAL,7528,00-0036893,Najee Harris,RB,PIT,steady rain,0.6,0.54,24.30,10.10,,no
+2023,18,2023_18_PIT_BAL,7600,00-0036894,Pat Freiermuth,TE,PIT,steady rain,0.61,0.63,4.10,5.90,,yes
+2023,18,2023_18_PIT_BAL,8228,00-0037228,Jaylen Warren,RB,PIT,steady rain,0.44,0.48,8.00,10.65,,yes
+2023,18,2023_18_PIT_BAL,8137,00-0037247,George Pickens,WR,PIT,steady rain,0.81,0.89,0.30,9.00,,yes
+2023,18,2023_18_PIT_BAL,8181,00-0037304,Connor Heyward,RB,PIT,steady rain,0.37,0.30,2.40,1.55,,no
+2023,18,2023_18_PIT_BAL,,00-0037451,Rod Williams,TE,PIT,steady rain,0.02,0.06,0.00,0.00,,no
+2023,18,2023_18_PIT_BAL,8125,00-0037837,Calvin Austin III,WR,PIT,steady rain,0.27,0.26,0.80,1.65,,yes
+2023,18,2023_18_PIT_BAL,9479,00-0038558,Darnell Washington,TE,PIT,steady rain,0.63,0.48,0.00,0.00,,no
+2023,18,2023_18_SEA_ARI,6931,00-0036425,DeeJay Dallas,RB,SEA,no offensive snaps,0,,0.00,,,yes

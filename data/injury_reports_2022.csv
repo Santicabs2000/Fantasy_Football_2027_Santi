@@ -1,0 +1,1673 @@
+season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_injury,practice
+2022,1,1339,00-0030061,Zach Ertz,TE,ARI,Questionable,Calf,,Limited Participation in Practice
+2022,1,7087,00-0035924,Jonathan Ward,RB,ARI,,Shoulder,,Full Participation in Practice
+2022,1,7601,00-0036936,Rondale Moore,WR,ARI,Out,Hamstring,,Did Not Participate In Practice
+2022,1,6662,00-0035572,Parker Hesse,TE,ATL,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,1,8112,00-0037238,Drake London,WR,ATL,Questionable,Knee,,Limited Participation in Practice
+2022,1,2474,00-0031598,Nick Boyle,TE,BAL,,Not injury related - resting player,Ankle,Full Participation in Practice
+2022,1,6806,00-0036158,J.K. Dobbins,RB,BAL,Questionable,Knee,,Limited Participation in Practice
+2022,1,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Limited Participation in Practice
+2022,1,4197,00-0033466,Isaiah McKenzie,WR,BUF,,Groin,,Full Participation in Practice
+2022,1,7536,00-0036590,Quintin Morris,TE,BUF,Questionable,Hamstring,,Limited Participation in Practice
+2022,1,4034,00-0033280,Christian McCaffrey,RB,CAR,,Shin,,Full Participation in Practice
+2022,1,7216,00-0035956,Giovanni Ricci,TE,CAR,,Hip,,Full Participation in Practice
+2022,1,8223,00-0037745,Velus Jones,RB,CHI,Doubtful,Hamstring,,Did Not Participate In Practice
+2022,1,4218,00-0033292,Trent Taylor,WR,CIN,Questionable,Hamstring,,Limited Participation in Practice
+2022,1,6001,00-0035631,Drew Sample,TE,CIN,,Knee,,Full Participation in Practice
+2022,1,6894,00-0035771,Mitchell Wilcox,TE,CIN,Questionable,Ankle,,Full Participation in Practice
+2022,1,6956,00-0036194,Devin Asiasi,TE,CIN,Out,Quadricep,,Did Not Participate In Practice
+2022,1,,00-0037300,Mike Woods,WR,CLE,Questionable,Hamstring,Illness,Did Not Participate In Practice
+2022,1,3294,00-0033077,Dak Prescott,QB,DAL,,Ankle,,Full Participation in Practice
+2022,1,5038,00-0034764,Michael Gallup,WR,DAL,Out,Knee,,Limited Participation in Practice
+2022,1,6805,00-0036412,K.J. Hamler,WR,DEN,Questionable,Knee,Hip,Limited Participation in Practice
+2022,1,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,1,4602,00-0033757,Robert Tonyan,TE,GB,,Knee,,Limited Participation in Practice
+2022,1,5185,00-0034521,Allen Lazard,WR,GB,Doubtful,Ankle,,Did Not Participate In Practice
+2022,1,8167,00-0038124,Christian Watson,WR,GB,,Knee,,Full Participation in Practice
+2022,1,4040,00-0033857,JuJu Smith-Schuster,WR,KC,,Knee,,Full Participation in Practice
+2022,1,6074,00-0035329,Donald Parham,TE,LAC,Doubtful,Hamstring,,Did Not Participate In Practice
+2022,1,8153,00-0038045,Isaiah Spiller,RB,LAC,,Ankle,,Full Participation in Practice
+2022,1,6853,00-0036415,Van Jefferson,WR,LAR,Out,Knee,,Did Not Participate In Practice
+2022,1,5000,00-0034681,Chase Edmonds,RB,MIA,,Groin,,Full Participation in Practice
+2022,1,6109,00-0035125,Alec Ingold,RB,MIA,,Hamstring,,Full Participation in Practice
+2022,1,5980,00-0035311,Myles Gaskin,RB,MIA,,Neck,,Full Participation in Practice
+2022,1,6918,00-0036020,Salvon Ahmed,RB,MIA,Questionable,Heel,,Limited Participation in Practice
+2022,1,7526,00-0036613,Jaylen Waddle,WR,MIA,,Quadricep,,Full Participation in Practice
+2022,1,,00-0037348,Tanner Conner,WR,MIA,Questionable,Knee,,Limited Participation in Practice
+2022,1,5987,00-0034972,Alexander Mattison,RB,MIN,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,1,2399,00-0032200,Ty Montgomery,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2022,1,5947,00-0034960,Jakobi Meyers,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2022,1,3391,00-0032450,Dwayne Washington,RB,NO,Out,Hamstring,,Did Not Participate In Practice
+2022,1,3199,00-0032765,Michael Thomas,WR,NO,Questionable,Hamstring,,Limited Participation in Practice
+2022,1,5026,00-0034765,Tre'Quan Smith,WR,NO,Out,Shoulder,,Did Not Participate In Practice
+2022,1,3200,00-0032385,Sterling Shepard,WR,NYG,,Achilles,,Limited Participation in Practice
+2022,1,7538,00-0037013,Zach Wilson,QB,NYJ,Out,Knee,,Did Not Participate In Practice
+2022,1,6151,00-0035243,Miles Sanders,RB,PHI,,Hamstring,,Full Participation in Practice
+2022,1,5937,00-0035216,Diontae Johnson,WR,PIT,,Shoulder,,Full Participation in Practice
+2022,1,8151,00-0038134,Kenneth Walker,RB,SEA,Questionable,Hernia,,Did Not Participate In Practice
+2022,1,1837,00-0031345,Jimmy Garoppolo,QB,SF,,right Shoulder,,Full Participation in Practice
+2022,1,4217,00-0033288,George Kittle,TE,SF,Questionable,Groin,,Did Not Participate In Practice
+2022,1,947,00-0027944,Julio Jones,WR,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,1,1386,00-0030456,Giovani Bernard,RB,TB,,Ankle,,Full Participation in Practice
+2022,1,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Did Not Participate In Practice
+2022,1,4037,00-0033921,Chris Godwin,WR,TB,Questionable,Knee,,Full Participation in Practice
+2022,1,5110,00-0034411,Russell Gage,WR,TB,Questionable,Hamstring,,Limited Participation in Practice
+2022,1,2251,00-0031260,Logan Thomas,TE,WAS,Questionable,Knee,,Limited Participation in Practice
+2022,1,5432,00-0034104,Cam Sims,WR,WAS,,Concussion,,Limited Participation in Practice
+2022,1,7716,00-0036628,John Bates,TE,WAS,,Calf,,Full Participation in Practice
+2022,1,8214,00-0037078,Cole Turner,TE,WAS,Questionable,Hamstring,,Limited Participation in Practice
+2022,2,1339,00-0030061,Zach Ertz,TE,ARI,,Calf,,Full Participation in Practice
+2022,2,5915,00-0035527,Andy Isabella,WR,ARI,Out,Back,,Did Not Participate In Practice
+2022,2,5848,00-0035662,Marquise Brown,WR,ARI,,Not injury related - resting player,,Limited Participation in Practice
+2022,2,7601,00-0036936,Rondale Moore,WR,ARI,Out,Hamstring,,Did Not Participate In Practice
+2022,2,1833,00-0030874,Damien Williams,RB,ATL,Out,Rib,,Did Not Participate In Practice
+2022,2,2474,00-0031598,Nick Boyle,TE,BAL,,Not injury related - resting player,,Did Not Participate In Practice
+2022,2,4353,00-0033376,Patrick Ricard,RB,BAL,Questionable,Calf,,Limited Participation in Practice
+2022,2,6957,00-0036133,James Proche,WR,BAL,Doubtful,Groin,,Did Not Participate In Practice
+2022,2,6806,00-0036158,J.K. Dobbins,RB,BAL,Questionable,Knee,,Full Participation in Practice
+2022,2,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Limited Participation in Practice
+2022,2,6943,00-0036196,Gabe Davis,WR,BUF,Questionable,Ankle,,Limited Participation in Practice
+2022,2,7536,00-0036590,Quintin Morris,TE,BUF,,Hamstring,,Full Participation in Practice
+2022,2,4034,00-0033280,Christian McCaffrey,RB,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2022,2,7603,00-0036572,Shi Smith,WR,CAR,Questionable,Groin,,Did Not Participate In Practice
+2022,2,6379,00-0035099,Khari Blasingame,RB,CHI,,Not injury related - personal matter,,Full Participation in Practice
+2022,2,8223,00-0037745,Velus Jones,RB,CHI,Doubtful,Hamstring,,Did Not Participate In Practice
+2022,2,4218,00-0033292,Trent Taylor,WR,CIN,,Hamstring,,Limited Participation in Practice
+2022,2,4973,00-0034830,Hayden Hurst,TE,CIN,,Groin,,Full Participation in Practice
+2022,2,6956,00-0036194,Devin Asiasi,TE,CIN,Questionable,Quadricep,,Limited Participation in Practice
+2022,2,6801,00-0036410,Tee Higgins,WR,CIN,Questionable,Concussion,,Full Participation in Practice
+2022,2,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Full Participation in Practice
+2022,2,4033,00-0033885,David Njoku,TE,CLE,,Not injury related - personal matter,,Full Participation in Practice
+2022,2,,00-0037300,Mike Woods,WR,CLE,,Illness,,Full Participation in Practice
+2022,2,3294,00-0033077,Dak Prescott,QB,DAL,Out,right Thumb,,Did Not Participate In Practice
+2022,2,5038,00-0034764,Michael Gallup,WR,DAL,Out,Knee,,Limited Participation in Practice
+2022,2,6805,00-0036412,K.J. Hamler,WR,DEN,Out,Knee,Hip,Did Not Participate In Practice
+2022,2,6790,00-0036275,D'Andre Swift,RB,DET,Questionable,Ankle,,Limited Participation in Practice
+2022,2,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,2,5185,00-0034521,Allen Lazard,WR,GB,Questionable,Ankle,,Limited Participation in Practice
+2022,2,7568,00-0036556,Brevin Jordan,TE,HOU,Questionable,Ankle,,Limited Participation in Practice
+2022,2,6819,00-0036252,Michael Pittman,WR,IND,Questionable,Quadricep,,Did Not Participate In Practice
+2022,2,8142,00-0037664,Alec Pierce,WR,IND,Out,Concussion,,Did Not Participate In Practice
+2022,2,4040,00-0033857,JuJu Smith-Schuster,WR,KC,,Shoulder,,Full Participation in Practice
+2022,2,4046,00-0033873,Patrick Mahomes,QB,KC,,left Wrist,,Full Participation in Practice
+2022,2,5374,00-0034386,Justin Watson,WR,KC,,Chest,,Full Participation in Practice
+2022,2,1479,00-0030279,Keenan Allen,WR,LAC,Out,Hamstring,,Did Not Participate In Practice
+2022,2,6074,00-0035329,Donald Parham,TE,LAC,Out,Hamstring,,Did Not Participate In Practice
+2022,2,6853,00-0036415,Van Jefferson,WR,LAR,Out,Knee,,Did Not Participate In Practice
+2022,2,1034,00-0029239,Brandon Bolden,RB,LV,Doubtful,Hamstring,,Did Not Participate In Practice
+2022,2,4362,00-0033338,Cethan Carter,TE,MIA,Out,Concussion,,Did Not Participate In Practice
+2022,2,5113,00-0034418,Cedrick Wilson,WR,MIA,Questionable,Toe,,Limited Participation in Practice
+2022,2,6918,00-0036020,Salvon Ahmed,RB,MIA,Questionable,Heel,,Limited Participation in Practice
+2022,2,7535,00-0037004,Hunter Long,TE,MIA,Questionable,Ankle,,Limited Participation in Practice
+2022,2,,00-0037348,Tanner Conner,WR,MIA,,Knee,,Full Participation in Practice
+2022,2,7527,00-0036972,Mac Jones,QB,NE,,Illness,Back,Full Participation in Practice
+2022,2,8116,00-0038098,Pierre Strong,RB,NE,Questionable,Shoulder,,Limited Participation in Practice
+2022,2,956,00-0027966,Mark Ingram,RB,NO,Questionable,Ankle,,Limited Participation in Practice
+2022,2,2306,00-0031503,Jameis Winston,QB,NO,Questionable,Back,,Limited Participation in Practice
+2022,2,3391,00-0032450,Dwayne Washington,RB,NO,Questionable,Hamstring,,Limited Participation in Practice
+2022,2,4035,00-0033906,Alvin Kamara,RB,NO,Questionable,Rib,,Did Not Participate In Practice
+2022,2,5026,00-0034765,Tre'Quan Smith,WR,NO,Questionable,Shoulder,,Limited Participation in Practice
+2022,2,7606,00-0036913,Kadarius Toney,WR,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2022,2,8126,00-0038117,Wan'Dale Robinson,WR,NYG,Out,Knee,,Did Not Participate In Practice
+2022,2,2460,00-0032134,C.J. Uzomah,TE,NYJ,Doubtful,Hamstring,,Did Not Participate In Practice
+2022,2,5121,00-0034419,Braxton Berrios,WR,NYJ,Questionable,Heel,,Full Participation in Practice
+2022,2,7538,00-0037013,Zach Wilson,QB,NYJ,Out,Knee,,Limited Participation in Practice
+2022,2,7946,00-0036741,Jack Stoll,TE,PHI,,Ankle,,Full Participation in Practice
+2022,2,7528,00-0036893,Najee Harris,RB,PIT,,Foot,,Full Participation in Practice
+2022,2,8151,00-0038134,Kenneth Walker,RB,SEA,,Hernia,,Full Participation in Practice
+2022,2,4217,00-0033288,George Kittle,TE,SF,Questionable,Groin,,Limited Participation in Practice
+2022,2,167,00-0019596,Tom Brady,QB,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,2,947,00-0027944,Julio Jones,WR,TB,Questionable,Knee,,Limited Participation in Practice
+2022,2,2216,00-0031408,Mike Evans,WR,TB,Questionable,Calf,,Limited Participation in Practice
+2022,2,2331,00-0032054,Breshad Perriman,WR,TB,Questionable,Knee,,Limited Participation in Practice
+2022,2,3969,00-0033856,Leonard Fournette,RB,TB,Questionable,Hamstring,,Limited Participation in Practice
+2022,2,4037,00-0033921,Chris Godwin,WR,TB,Out,Hamstring,,Did Not Participate In Practice
+2022,2,5110,00-0034411,Russell Gage,WR,TB,Questionable,Hamstring,,Limited Participation in Practice
+2022,2,5536,00-0034253,Dontrell Hilliard,RB,TEN,Out,Hamstring,,Did Not Participate In Practice
+2022,2,8171,00-0037273,Kyle Philips,WR,TEN,Questionable,Shoulder,,Limited Participation in Practice
+2022,2,8214,00-0037078,Cole Turner,TE,WAS,,Hamstring,,Full Participation in Practice
+2022,3,830,00-0027942,A.J. Green,WR,ARI,,Not injury related - resting player,,Did Not Participate In Practice
+2022,3,1339,00-0030061,Zach Ertz,TE,ARI,,Not injury related - resting player,,Did Not Participate In Practice
+2022,3,4137,00-0033553,James Conner,RB,ARI,Questionable,Ankle,,Limited Participation in Practice
+2022,3,5915,00-0035527,Andy Isabella,WR,ARI,,Back,,Full Participation in Practice
+2022,3,5848,00-0035662,Marquise Brown,WR,ARI,,Not injury related - resting player,,Did Not Participate In Practice
+2022,3,7601,00-0036936,Rondale Moore,WR,ARI,Out,Hamstring,,Did Not Participate In Practice
+2022,3,8130,00-0037744,Trey McBride,TE,ARI,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,3,4881,00-0034796,Lamar Jackson,QB,BAL,,right Elbow,,Full Participation in Practice
+2022,3,6957,00-0036133,James Proche,WR,BAL,Questionable,Groin,,Full Participation in Practice
+2022,3,6806,00-0036158,J.K. Dobbins,RB,BAL,Questionable,Knee,,Full Participation in Practice
+2022,3,6847,00-0036331,Devin Duvernay,WR,BAL,,Concussion,,Full Participation in Practice
+2022,3,7571,00-0036550,Rashod Bateman,WR,BAL,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,3,8131,00-0037838,Isaiah Likely,TE,BAL,Questionable,Groin,,Limited Participation in Practice
+2022,3,886,00-0028063,Taiwan Jones,RB,BUF,,Not injury related - resting player,,Full Participation in Practice
+2022,3,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,3,5906,00-0035689,Dawson Knox,TE,BUF,Questionable,Foot,,Limited Participation in Practice
+2022,3,7204,00-0036187,Reggie Gilliam,RB,BUF,,Elbow,,Full Participation in Practice
+2022,3,6943,00-0036196,Gabe Davis,WR,BUF,Questionable,Ankle,,Limited Participation in Practice
+2022,3,4034,00-0033280,Christian McCaffrey,RB,CAR,,Ankle,,Full Participation in Practice
+2022,3,1425,00-0030108,Ryan Griffin,TE,CHI,Out,Achilles,,Did Not Participate In Practice
+2022,3,8223,00-0037745,Velus Jones,RB,CHI,Doubtful,Hamstring,,Limited Participation in Practice
+2022,3,4973,00-0034830,Hayden Hurst,TE,CIN,Questionable,Groin,,Limited Participation in Practice
+2022,3,6001,00-0035631,Drew Sample,TE,CIN,Out,Knee,,Did Not Participate In Practice
+2022,3,6956,00-0036194,Devin Asiasi,TE,CIN,,Quadricep,,Full Participation in Practice
+2022,3,6801,00-0036410,Tee Higgins,WR,CIN,,Toe,,Full Participation in Practice
+2022,3,2463,00-0032135,Jesse James,TE,CLE,,Biceps,,Did Not Participate In Practice
+2022,3,6850,00-0036232,Harrison Bryant,TE,CLE,,Thumb,Thigh,Full Participation in Practice
+2022,3,3294,00-0033077,Dak Prescott,QB,DAL,Out,right Thumb,,Did Not Participate In Practice
+2022,3,5001,00-0034383,Dalton Schultz,TE,DAL,Questionable,Knee,,Limited Participation in Practice
+2022,3,5038,00-0034764,Michael Gallup,WR,DAL,Questionable,Knee,,Full Participation in Practice
+2022,3,6783,00-0036407,Jerry Jeudy,WR,DEN,Questionable,Rib,Shoulder,Limited Participation in Practice
+2022,3,6805,00-0036412,K.J. Hamler,WR,DEN,Questionable,Knee,Hip,Full Participation in Practice
+2022,3,7032,00-0036439,Tyrie Cleveland,WR,DEN,Questionable,Hamstring,,Did Not Participate In Practice
+2022,3,5844,00-0035229,T.J. Hockenson,TE,DET,Questionable,Hip,,Limited Participation in Practice
+2022,3,6790,00-0036275,D'Andre Swift,RB,DET,Questionable,Ankle,,Limited Participation in Practice
+2022,3,111,00-0024243,Marcedes Lewis,TE,GB,Questionable,Groin,,Limited Participation in Practice
+2022,3,928,00-0028002,Randall Cobb,WR,GB,Questionable,Illness,,Did Not Participate In Practice
+2022,3,1817,00-0031325,Sammy Watkins,WR,GB,Out,Hamstring,,Did Not Participate In Practice
+2022,3,5185,00-0034521,Allen Lazard,WR,GB,,Ankle,,Limited Participation in Practice
+2022,3,8167,00-0038124,Christian Watson,WR,GB,Questionable,Hamstring,,Did Not Participate In Practice
+2022,3,4443,00-0033439,Pharaoh Brown,TE,HOU,Questionable,Shoulder,,Full Participation in Practice
+2022,3,7568,00-0036556,Brevin Jordan,TE,HOU,Out,Ankle,,Did Not Participate In Practice
+2022,3,7585,00-0036898,Davis Mills,QB,HOU,,right Thumb,,Full Participation in Practice
+2022,3,6819,00-0036252,Michael Pittman,WR,IND,,Quadricep,,Full Participation in Practice
+2022,3,8142,00-0037664,Alec Pierce,WR,IND,,Concussion,,Full Participation in Practice
+2022,3,4040,00-0033857,JuJu Smith-Schuster,WR,KC,,Shoulder,,Full Participation in Practice
+2022,3,5086,00-0034272,Marquez Valdes-Scantling,WR,KC,,Hip,,Full Participation in Practice
+2022,3,5374,00-0034386,Justin Watson,WR,KC,,Chest,,Full Participation in Practice
+2022,3,5917,00-0035140,Mecole Hardman,WR,KC,,Heel,,Full Participation in Practice
+2022,3,1479,00-0030279,Keenan Allen,WR,LAC,Questionable,Hamstring,,Did Not Participate In Practice
+2022,3,6074,00-0035329,Donald Parham,TE,LAC,Questionable,Hamstring,,Limited Participation in Practice
+2022,3,6797,00-0036355,Justin Herbert,QB,LAC,Questionable,Ribs,,Did Not Participate In Practice
+2022,3,6853,00-0036415,Van Jefferson,WR,LAR,Out,Knee,,Did Not Participate In Practice
+2022,3,1034,00-0029239,Brandon Bolden,RB,LV,,Hamstring,,Full Participation in Practice
+2022,3,5955,00-0034983,Hunter Renfrow,WR,LV,Out,Concussion,,Did Not Participate In Practice
+2022,3,5850,00-0035700,Josh Jacobs,RB,LV,Questionable,Illness,,Did Not Participate In Practice
+2022,3,6202,00-0035726,Jakob Johnson,RB,LV,,Hamstring,,Limited Participation in Practice
+2022,3,4362,00-0033338,Cethan Carter,TE,MIA,Out,Concussion,,Did Not Participate In Practice
+2022,3,5113,00-0034418,Cedrick Wilson,WR,MIA,Questionable,Ribs,Toe,Limited Participation in Practice
+2022,3,6109,00-0035125,Alec Ingold,RB,MIA,,Shoulder,,Full Participation in Practice
+2022,3,7535,00-0037004,Hunter Long,TE,MIA,Out,Ankle,,Did Not Participate In Practice
+2022,3,,00-0037348,Tanner Conner,WR,MIA,,Knee,,Full Participation in Practice
+2022,3,5947,00-0034960,Jakobi Meyers,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2022,3,2306,00-0031503,Jameis Winston,QB,NO,Questionable,Back,Ankle,Limited Participation in Practice
+2022,3,4381,00-0033357,Taysom Hill,QB,NO,Questionable,Rib,,Limited Participation in Practice
+2022,3,4035,00-0033906,Alvin Kamara,RB,NO,Questionable,Rib,,Limited Participation in Practice
+2022,3,5026,00-0034765,Tre'Quan Smith,WR,NO,,Shoulder,,Full Participation in Practice
+2022,3,6234,00-0035215,Deonte Harty,WR,NO,,Foot,,Full Participation in Practice
+2022,3,8025,00-0036727,Adam Prentice,RB,NO,,Shoulder,,Full Participation in Practice
+2022,3,827,00-0028118,Tyrod Taylor,QB,NYG,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,3,7606,00-0036913,Kadarius Toney,WR,NYG,Doubtful,Hamstring,,Did Not Participate In Practice
+2022,3,8126,00-0038117,Wan'Dale Robinson,WR,NYG,Out,Knee,,Did Not Participate In Practice
+2022,3,2460,00-0032134,C.J. Uzomah,TE,NYJ,Questionable,Hamstring,,Full Participation in Practice
+2022,3,4036,00-0033871,Corey Davis,WR,NYJ,Questionable,Knee,,Limited Participation in Practice
+2022,3,7538,00-0037013,Zach Wilson,QB,NYJ,Out,Knee,,Limited Participation in Practice
+2022,3,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Full Participation in Practice
+2022,3,6927,00-0036271,Quez Watkins,WR,PHI,,Illness,,Full Participation in Practice
+2022,3,6931,00-0036425,DeeJay Dallas,RB,SEA,,Knee,,Full Participation in Practice
+2022,3,2390,00-0032214,Tyler Kroft,TE,SF,Out,Knee,,Did Not Participate In Practice
+2022,3,4217,00-0033288,George Kittle,TE,SF,,Groin,,Full Participation in Practice
+2022,3,8211,00-0037827,Tyrion Davis-Price,RB,SF,Out,Ankle,,Did Not Participate In Practice
+2022,3,167,00-0019596,Tom Brady,QB,TB,,right Finger,,Full Participation in Practice
+2022,3,947,00-0027944,Julio Jones,WR,TB,Questionable,Knee,,Limited Participation in Practice
+2022,3,2331,00-0032054,Breshad Perriman,WR,TB,Questionable,Knee,,Limited Participation in Practice
+2022,3,3969,00-0033856,Leonard Fournette,RB,TB,Questionable,Hamstring,,Limited Participation in Practice
+2022,3,4037,00-0033921,Chris Godwin,WR,TB,Out,Hamstring,,Did Not Participate In Practice
+2022,3,5110,00-0034411,Russell Gage,WR,TB,Questionable,Hamstring,,Did Not Participate In Practice
+2022,3,6290,00-0035298,Scott Miller,WR,TB,,Calf,,Full Participation in Practice
+2022,3,8111,00-0038129,Cade Otton,TE,TB,Doubtful,Not injury related - personal matter,,Did Not Participate In Practice
+2022,3,5536,00-0034253,Dontrell Hilliard,RB,TEN,,Hamstring,,Full Participation in Practice
+2022,3,8171,00-0037273,Kyle Philips,WR,TEN,Doubtful,Shoulder,,Limited Participation in Practice
+2022,3,8135,00-0037742,Treylon Burks,WR,TEN,,Ankle,,Full Participation in Practice
+2022,4,830,00-0027942,A.J. Green,WR,ARI,Out,Knee,,Did Not Participate In Practice
+2022,4,1339,00-0030061,Zach Ertz,TE,ARI,,Not injury related - resting player,,Did Not Participate In Practice
+2022,4,4137,00-0033553,James Conner,RB,ARI,,Knee,,Full Participation in Practice
+2022,4,5970,00-0035500,Greg Dortch,WR,ARI,,Back,,Full Participation in Practice
+2022,4,5848,00-0035662,Marquise Brown,WR,ARI,Questionable,Foot,,Limited Participation in Practice
+2022,4,7601,00-0036936,Rondale Moore,WR,ARI,Questionable,Hamstring,,Limited Participation in Practice
+2022,4,1535,00-0030578,Cordarrelle Patterson,RB,ATL,Questionable,Knee,,Limited Participation in Practice
+2022,4,6957,00-0036133,James Proche,WR,BAL,,Groin,,Full Participation in Practice
+2022,4,6806,00-0036158,J.K. Dobbins,RB,BAL,,Chest,,Full Participation in Practice
+2022,4,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,4,2821,00-0031787,Jake Kumerow,WR,BUF,Out,Ankle,,Did Not Participate In Practice
+2022,4,5906,00-0035689,Dawson Knox,TE,BUF,Questionable,Back,Hip,Limited Participation in Practice
+2022,4,6943,00-0036196,Gabe Davis,WR,BUF,Questionable,Ankle,,Limited Participation in Practice
+2022,4,4034,00-0033280,Christian McCaffrey,RB,CAR,Questionable,Thigh,,Limited Participation in Practice
+2022,4,4995,00-0034365,Ian Thomas,TE,CAR,,Ankle,,Limited Participation in Practice
+2022,4,6814,00-0036268,Laviska Shenault,WR,CAR,Questionable,Hamstring,,Limited Participation in Practice
+2022,4,1425,00-0030108,Ryan Griffin,TE,CHI,Doubtful,Achilles,,Did Not Participate In Practice
+2022,4,5892,00-0035685,David Montgomery,RB,CHI,Out,Ankle,Knee,Did Not Participate In Practice
+2022,4,8223,00-0037745,Velus Jones,RB,CHI,Questionable,Hamstring,,Full Participation in Practice
+2022,4,4018,00-0033897,Joe Mixon,RB,CIN,,Ankle,,Full Participation in Practice
+2022,4,4973,00-0034830,Hayden Hurst,TE,CIN,,Groin,,Full Participation in Practice
+2022,4,6001,00-0035631,Drew Sample,TE,CIN,Out,Knee,,Did Not Participate In Practice
+2022,4,6894,00-0035771,Mitchell Wilcox,TE,CIN,,Ankle,,Full Participation in Practice
+2022,4,6801,00-0036410,Tee Higgins,WR,CIN,,Toe,,Full Participation in Practice
+2022,4,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Full Participation in Practice
+2022,4,4033,00-0033885,David Njoku,TE,CLE,,Knee,,Full Participation in Practice
+2022,4,3294,00-0033077,Dak Prescott,QB,DAL,Out,right Thumb,,Did Not Participate In Practice
+2022,4,5001,00-0034383,Dalton Schultz,TE,DAL,Questionable,Knee,,Limited Participation in Practice
+2022,4,5038,00-0034764,Michael Gallup,WR,DAL,,Knee,,Full Participation in Practice
+2022,4,7812,00-0036646,Simi Fehoko,WR,DAL,,Shoulder,,Full Participation in Practice
+2022,4,2320,00-0032144,Melvin Gordon,RB,DEN,,Neck,,Full Participation in Practice
+2022,4,7032,00-0036439,Tyrie Cleveland,WR,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,4,4171,00-0033943,Josh Reynolds,WR,DET,Questionable,Ankle,,Limited Participation in Practice
+2022,4,4951,00-0034777,D.J. Chark,WR,DET,Questionable,Ankle,,Limited Participation in Practice
+2022,4,5844,00-0035229,T.J. Hockenson,TE,DET,,Foot,,Full Participation in Practice
+2022,4,6790,00-0036275,D'Andre Swift,RB,DET,Out,Shoulder,Ankle,Did Not Participate In Practice
+2022,4,7547,00-0036963,Amon-Ra St. Brown,WR,DET,Out,Ankle,,Did Not Participate In Practice
+2022,4,111,00-0024243,Marcedes Lewis,TE,GB,,Groin,,Limited Participation in Practice
+2022,4,5185,00-0034521,Allen Lazard,WR,GB,,Ankle,,Limited Participation in Practice
+2022,4,6828,00-0036265,A.J. Dillon,RB,GB,,Knee,,Full Participation in Practice
+2022,4,8167,00-0038124,Christian Watson,WR,GB,,Hamstring,,Full Participation in Practice
+2022,4,2197,00-0031236,Brandin Cooks,WR,HOU,,Not injury related - resting player,,Did Not Participate In Practice
+2022,4,4443,00-0033439,Pharaoh Brown,TE,HOU,Questionable,Shoulder,Hip,Limited Participation in Practice
+2022,4,7568,00-0036556,Brevin Jordan,TE,HOU,Out,Ankle,,Did Not Participate In Practice
+2022,4,8129,00-0037258,Dameon Pierce,RB,HOU,,Hip,,Full Participation in Practice
+2022,4,6813,00-0036223,Jonathan Taylor,RB,IND,,Toe,,Full Participation in Practice
+2022,4,4080,00-0033891,Zay Jones,WR,JAX,Questionable,Ankle,,Limited Participation in Practice
+2022,4,4040,00-0033857,JuJu Smith-Schuster,WR,KC,,Shoulder,,Full Participation in Practice
+2022,4,5086,00-0034272,Marquez Valdes-Scantling,WR,KC,Questionable,Abdomen,,Limited Participation in Practice
+2022,4,5052,00-0034816,Ronald Jones,RB,KC,,Illness,,Full Participation in Practice
+2022,4,5917,00-0035140,Mecole Hardman,WR,KC,,Heel,,Limited Participation in Practice
+2022,4,1479,00-0030279,Keenan Allen,WR,LAC,Out,Hamstring,,Did Not Participate In Practice
+2022,4,6074,00-0035329,Donald Parham,TE,LAC,Questionable,Hamstring,,Full Participation in Practice
+2022,4,6797,00-0036355,Justin Herbert,QB,LAC,,Ribs,,Full Participation in Practice
+2022,4,5985,00-0034981,Foster Moreau,TE,LV,Out,Knee,,Did Not Participate In Practice
+2022,4,5955,00-0034983,Hunter Renfrow,WR,LV,Out,Concussion,,Did Not Participate In Practice
+2022,4,4362,00-0033338,Cethan Carter,TE,MIA,Out,Concussion,,Did Not Participate In Practice
+2022,4,5113,00-0034418,Cedrick Wilson,WR,MIA,Questionable,Ribs,Toe,Limited Participation in Practice
+2022,4,6768,00-0036212,Tua Tagovailoa,QB,MIA,Questionable,Back,Ankle,Limited Participation in Practice
+2022,4,7526,00-0036613,Jaylen Waddle,WR,MIA,Questionable,Groin,,Limited Participation in Practice
+2022,4,7535,00-0037004,Hunter Long,TE,MIA,Out,Ankle,,Did Not Participate In Practice
+2022,4,3832,00-0032918,C.J. Ham,RB,MIN,,Foot,,Full Participation in Practice
+2022,4,4029,00-0033893,Dalvin Cook,RB,MIN,,Shoulder,,Full Participation in Practice
+2022,4,5947,00-0034960,Jakobi Meyers,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2022,4,7527,00-0036972,Mac Jones,QB,NE,Out,Ankle,,Did Not Participate In Practice
+2022,4,1825,00-0031382,Jarvis Landry,WR,NO,Questionable,Ankle,,Limited Participation in Practice
+2022,4,2306,00-0031503,Jameis Winston,QB,NO,Doubtful,Back,Ankle,Did Not Participate In Practice
+2022,4,3199,00-0032765,Michael Thomas,WR,NO,Out,Foot,,Did Not Participate In Practice
+2022,4,4381,00-0033357,Taysom Hill,QB,NO,,Rib,,Full Participation in Practice
+2022,4,4035,00-0033906,Alvin Kamara,RB,NO,Questionable,Rib,,Limited Participation in Practice
+2022,4,5026,00-0034765,Tre'Quan Smith,WR,NO,,Concussion,,Full Participation in Practice
+2022,4,6234,00-0035215,Deonte Harty,WR,NO,,Foot,,Limited Participation in Practice
+2022,4,3200,00-0032385,Sterling Shepard,WR,NYG,,Knee,,Did Not Participate In Practice
+2022,4,7606,00-0036913,Kadarius Toney,WR,NYG,Out,Hamstring,,Did Not Participate In Practice
+2022,4,8126,00-0038117,Wan'Dale Robinson,WR,NYG,Out,Knee,,Did Not Participate In Practice
+2022,4,7538,00-0037013,Zach Wilson,QB,NYJ,Questionable,Knee,,Full Participation in Practice
+2022,4,5122,00-0034414,Boston Scott,RB,PHI,Out,Rib,,Did Not Participate In Practice
+2022,4,6151,00-0035243,Miles Sanders,RB,PHI,,Hip,,Full Participation in Practice
+2022,4,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - personal matter,,Full Participation in Practice
+2022,4,7525,00-0036912,DeVonta Smith,WR,PHI,,Back,,Full Participation in Practice
+2022,4,1346,00-0030068,Marquise Goodwin,WR,SEA,,Knee,,Full Participation in Practice
+2022,4,7612,00-0036620,D'Wayne Eskridge,WR,SEA,,Illness,,Full Participation in Practice
+2022,4,8151,00-0038134,Kenneth Walker,RB,SEA,,Shoulder,,Full Participation in Practice
+2022,4,2390,00-0032214,Tyler Kroft,TE,SF,Out,Knee,,Did Not Participate In Practice
+2022,4,5285,00-0034073,Ross Dwelley,TE,SF,Questionable,Rib,,Limited Participation in Practice
+2022,4,5284,00-0034115,Jeffery Wilson,RB,SF,,Heel,,Limited Participation in Practice
+2022,4,8211,00-0037827,Tyrion Davis-Price,RB,SF,Out,Ankle,,Did Not Participate In Practice
+2022,4,8176,00-0037828,Danny Gray,WR,SF,Doubtful,Hip,,Did Not Participate In Practice
+2022,4,167,00-0019596,Tom Brady,QB,TB,,right Finger,,Full Participation in Practice
+2022,4,947,00-0027944,Julio Jones,WR,TB,Questionable,Knee,Not injury related - resting player,Did Not Participate In Practice
+2022,4,2331,00-0032054,Breshad Perriman,WR,TB,Doubtful,Knee,Hamstring,Did Not Participate In Practice
+2022,4,4037,00-0033921,Chris Godwin,WR,TB,Questionable,Hamstring,Not injury related - resting player,Limited Participation in Practice
+2022,4,5110,00-0034411,Russell Gage,WR,TB,Questionable,Hamstring,Not injury related - resting player,Did Not Participate In Practice
+2022,4,3202,00-0032392,Austin Hooper,TE,TEN,,Neck,,Full Participation in Practice
+2022,4,4420,00-0033386,Cody Hollister,WR,TEN,Questionable,Back,,Did Not Participate In Practice
+2022,4,8171,00-0037273,Kyle Philips,WR,TEN,Questionable,Shoulder,,Limited Participation in Practice
+2022,4,8135,00-0037742,Treylon Burks,WR,TEN,,Illness,,Full Participation in Practice
+2022,5,830,00-0027942,A.J. Green,WR,ARI,,Knee,,Full Participation in Practice
+2022,5,1339,00-0030061,Zach Ertz,TE,ARI,,Not injury related - resting player,,Did Not Participate In Practice
+2022,5,2360,00-0031558,Maxx Williams,TE,ARI,,Knee,,Did Not Participate In Practice
+2022,5,5848,00-0035662,Marquise Brown,WR,ARI,,Foot,,Full Participation in Practice
+2022,5,7601,00-0036936,Rondale Moore,WR,ARI,Questionable,Knee,,Limited Participation in Practice
+2022,5,7553,00-0036970,Kyle Pitts,TE,ATL,Out,Hamstring,,Did Not Participate In Practice
+2022,5,5995,00-0034975,Justice Hill,RB,BAL,Out,Hamstring,,Did Not Participate In Practice
+2022,5,6806,00-0036158,J.K. Dobbins,RB,BAL,,Chest,,Full Participation in Practice
+2022,5,7571,00-0036550,Rashod Bateman,WR,BAL,Out,Foot,,Did Not Participate In Practice
+2022,5,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,5,2821,00-0031787,Jake Kumerow,WR,BUF,Out,Ankle,,Did Not Participate In Practice
+2022,5,2410,00-0031941,Jamison Crowder,WR,BUF,Out,Ankle,,Did Not Participate In Practice
+2022,5,4197,00-0033466,Isaiah McKenzie,WR,BUF,Questionable,Concussion,,Limited Participation in Practice
+2022,5,5906,00-0035689,Dawson Knox,TE,BUF,Out,Foot,Hamstring,Did Not Participate In Practice
+2022,5,6943,00-0036196,Gabe Davis,WR,BUF,,Ankle,,Full Participation in Practice
+2022,5,4034,00-0033280,Christian McCaffrey,RB,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2022,5,6814,00-0036268,Laviska Shenault,WR,CAR,Out,Hamstring,,Did Not Participate In Practice
+2022,5,6970,00-0036438,Stephen Sullivan,TE,CAR,Out,Back,,Did Not Participate In Practice
+2022,5,1425,00-0030108,Ryan Griffin,TE,CHI,,Achilles,,Full Participation in Practice
+2022,5,5892,00-0035685,David Montgomery,RB,CHI,Questionable,Ankle,,Limited Participation in Practice
+2022,5,4973,00-0034830,Hayden Hurst,TE,CIN,Questionable,Groin,,Did Not Participate In Practice
+2022,5,6956,00-0036194,Devin Asiasi,TE,CIN,Questionable,Ankle,,Limited Participation in Practice
+2022,5,6801,00-0036410,Tee Higgins,WR,CIN,Questionable,Ankle,,Limited Participation in Practice
+2022,5,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Full Participation in Practice
+2022,5,4033,00-0033885,David Njoku,TE,CLE,,Knee,Not injury related - resting p,Full Participation in Practice
+2022,5,6850,00-0036232,Harrison Bryant,TE,CLE,,Illness,,Full Participation in Practice
+2022,5,3294,00-0033077,Dak Prescott,QB,DAL,Out,right Thumb,,Did Not Participate In Practice
+2022,5,4234,00-0033591,Noah Brown,WR,DAL,,Neck,,Full Participation in Practice
+2022,5,5001,00-0034383,Dalton Schultz,TE,DAL,,Knee,,Full Participation in Practice
+2022,5,5967,00-0035261,Tony Pollard,RB,DAL,Questionable,Illness,,Did Not Participate In Practice
+2022,5,6786,00-0036358,CeeDee Lamb,WR,DAL,Questionable,Groin,,Limited Participation in Practice
+2022,5,8110,00-0038041,Jake Ferguson,TE,DAL,Questionable,Knee,,Limited Participation in Practice
+2022,5,1234,00-0029263,Russell Wilson,QB,DEN,,right Shoulder,,Limited Participation in Practice
+2022,5,2320,00-0032144,Melvin Gordon,RB,DEN,,Neck,,Full Participation in Practice
+2022,5,7032,00-0036439,Tyrie Cleveland,WR,DEN,Questionable,Hamstring,,Limited Participation in Practice
+2022,5,7588,00-0036997,Javonte Williams,RB,DEN,,Knee,,Did Not Participate In Practice
+2022,5,4171,00-0033943,Josh Reynolds,WR,DET,Questionable,Ankle,,Limited Participation in Practice
+2022,5,4951,00-0034777,D.J. Chark,WR,DET,Out,Ankle,,Did Not Participate In Practice
+2022,5,5844,00-0035229,T.J. Hockenson,TE,DET,,Hip,,Full Participation in Practice
+2022,5,6790,00-0036275,D'Andre Swift,RB,DET,Out,Shoulder,Ankle,Did Not Participate In Practice
+2022,5,6895,00-0036277,Quintez Cephus,WR,DET,Out,Foot,,Did Not Participate In Practice
+2022,5,7547,00-0036963,Amon-Ra St. Brown,WR,DET,Questionable,Ankle,,Limited Participation in Practice
+2022,5,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,5,5185,00-0034521,Allen Lazard,WR,GB,,Ankle,,Limited Participation in Practice
+2022,5,2197,00-0031236,Brandin Cooks,WR,HOU,,Not injury related - resting player,,Limited Participation in Practice
+2022,5,3269,00-0032398,Chris Moore,WR,HOU,Out,Hip,,Did Not Participate In Practice
+2022,5,7568,00-0036556,Brevin Jordan,TE,HOU,Out,Ankle,,Did Not Participate In Practice
+2022,5,6813,00-0036223,Jonathan Taylor,RB,IND,Out,Ankle,,Did Not Participate In Practice
+2022,5,4080,00-0033891,Zay Jones,WR,JAX,Questionable,Ankle,,Limited Participation in Practice
+2022,5,4040,00-0033857,JuJu Smith-Schuster,WR,KC,Questionable,Quadricep,Hamstring,Limited Participation in Practice
+2022,5,5086,00-0034272,Marquez Valdes-Scantling,WR,KC,,Abdomen,,Full Participation in Practice
+2022,5,5917,00-0035140,Mecole Hardman,WR,KC,,Heel,,Full Participation in Practice
+2022,5,6665,00-0035547,Joe Fortson,TE,KC,,Shoulder,,Full Participation in Practice
+2022,5,8168,00-0038090,Skyy Moore,WR,KC,,Ankle,,Full Participation in Practice
+2022,5,1479,00-0030279,Keenan Allen,WR,LAC,Out,Hamstring,,Did Not Participate In Practice
+2022,5,4089,00-0033895,Gerald Everett,TE,LAC,,Hamstring,,Full Participation in Practice
+2022,5,6074,00-0035329,Donald Parham,TE,LAC,,Hamstring,,Full Participation in Practice
+2022,5,6797,00-0036355,Justin Herbert,QB,LAC,,Ribs,,Full Participation in Practice
+2022,5,7670,00-0036988,Josh Palmer,WR,LAC,Questionable,Ankle,,Full Participation in Practice
+2022,5,7554,00-0037011,Tre' McKitty,TE,LAC,,Quadricep,,Full Participation in Practice
+2022,5,8428,00-0037331,Zander Horvath,RB,LAC,,Quadricep,,Full Participation in Practice
+2022,5,2505,00-0031610,Darren Waller,TE,LV,,Shoulder,,Full Participation in Practice
+2022,5,5985,00-0034981,Foster Moreau,TE,LV,Questionable,Knee,,Limited Participation in Practice
+2022,5,5955,00-0034983,Hunter Renfrow,WR,LV,,Concussion,,Full Participation in Practice
+2022,5,3321,00-0033040,Tyreek Hill,WR,MIA,Questionable,Quadricep,,Limited Participation in Practice
+2022,5,4362,00-0033338,Cethan Carter,TE,MIA,Out,Concussion,,Did Not Participate In Practice
+2022,5,5113,00-0034418,Cedrick Wilson,WR,MIA,,Ribs,Toe,Full Participation in Practice
+2022,5,6918,00-0036020,Salvon Ahmed,RB,MIA,Questionable,Back,,Limited Participation in Practice
+2022,5,6768,00-0036212,Tua Tagovailoa,QB,MIA,Out,Concussion,"Back, Ankle",Did Not Participate In Practice
+2022,5,7526,00-0036613,Jaylen Waddle,WR,MIA,Questionable,Groin,,Limited Participation in Practice
+2022,5,7535,00-0037004,Hunter Long,TE,MIA,,Ankle,,Full Participation in Practice
+2022,5,,00-0037348,Tanner Conner,WR,MIA,,Knee,,Full Participation in Practice
+2022,5,7288,00-0035823,Ben Ellefson,TE,MIN,Out,Groin,,Did Not Participate In Practice
+2022,5,8180,00-0037291,Jalen Nailor,WR,MIN,Questionable,Hamstring,,Limited Participation in Practice
+2022,5,345,00-0026625,Brian Hoyer,QB,NE,,Concussion,,Did Not Participate In Practice
+2022,5,4144,00-0033858,Jonnu Smith,TE,NE,Doubtful,Ankle,,Limited Participation in Practice
+2022,5,5947,00-0034960,Jakobi Meyers,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2022,5,7527,00-0036972,Mac Jones,QB,NE,Doubtful,Ankle,,Limited Participation in Practice
+2022,5,1825,00-0031382,Jarvis Landry,WR,NO,Questionable,Ankle,,Did Not Participate In Practice
+2022,5,2306,00-0031503,Jameis Winston,QB,NO,Doubtful,Back,Ankle,Did Not Participate In Practice
+2022,5,3199,00-0032765,Michael Thomas,WR,NO,Out,Foot,,Did Not Participate In Practice
+2022,5,4381,00-0033357,Taysom Hill,QB,NO,,Rib,,Full Participation in Practice
+2022,5,4035,00-0033906,Alvin Kamara,RB,NO,Questionable,Rib,,Limited Participation in Practice
+2022,5,827,00-0028118,Tyrod Taylor,QB,NYG,Out,Concussion,,Did Not Participate In Practice
+2022,5,4131,00-0033932,Kenny Golladay,WR,NYG,Out,Knee,,Did Not Participate In Practice
+2022,5,5137,00-0034286,Richie James,WR,NYG,,Ankle,,Full Participation in Practice
+2022,5,5870,00-0035710,Daniel Jones,QB,NYG,,Ankle,,Full Participation in Practice
+2022,5,7606,00-0036913,Kadarius Toney,WR,NYG,Out,Hamstring,,Did Not Participate In Practice
+2022,5,8126,00-0038117,Wan'Dale Robinson,WR,NYG,Out,Knee,,Did Not Participate In Practice
+2022,5,7538,00-0037013,Zach Wilson,QB,NYJ,,Ankle,,Full Participation in Practice
+2022,5,8155,00-0038120,Breece Hall,RB,NYJ,,Knee,,Full Participation in Practice
+2022,5,5122,00-0034414,Boston Scott,RB,PHI,Questionable,Rib,,Limited Participation in Practice
+2022,5,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Limited Participation in Practice
+2022,5,5937,00-0035216,Diontae Johnson,WR,PIT,,Hip,,Full Participation in Practice
+2022,5,1346,00-0030068,Marquise Goodwin,WR,SEA,Questionable,Knee,Back,Did Not Participate In Practice
+2022,5,4985,00-0034750,Rashaad Penny,RB,SEA,,Shoulder,,Full Participation in Practice
+2022,5,5902,00-0035022,Penny Hart,WR,SEA,,Illness,,Full Participation in Practice
+2022,5,8527,00-0037093,Dareke Young,WR,SEA,Out,Quadricep,,Did Not Participate In Practice
+2022,5,8151,00-0038134,Kenneth Walker,RB,SEA,Questionable,Shoulder,,Limited Participation in Practice
+2022,5,2390,00-0032214,Tyler Kroft,TE,SF,Out,Knee,,Did Not Participate In Practice
+2022,5,5285,00-0034073,Ross Dwelley,TE,SF,,Rib,,Full Participation in Practice
+2022,5,7049,00-0036259,Jauan Jennings,WR,SF,,Ankle,,Full Participation in Practice
+2022,5,8211,00-0037827,Tyrion Davis-Price,RB,SF,Out,Ankle,,Did Not Participate In Practice
+2022,5,8176,00-0037828,Danny Gray,WR,SF,,Hip,,Full Participation in Practice
+2022,5,167,00-0019596,Tom Brady,QB,TB,,right Shoulder,right Finger,Full Participation in Practice
+2022,5,947,00-0027944,Julio Jones,WR,TB,Questionable,Knee,,Limited Participation in Practice
+2022,5,2214,00-0031273,Cameron Brate,TE,TB,Out,Concussion,,Limited Participation in Practice
+2022,5,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Did Not Participate In Practice
+2022,5,2331,00-0032054,Breshad Perriman,WR,TB,Questionable,Knee,Hamstring,Limited Participation in Practice
+2022,5,3969,00-0033856,Leonard Fournette,RB,TB,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,5,4037,00-0033921,Chris Godwin,WR,TB,,Knee,,Limited Participation in Practice
+2022,5,5110,00-0034411,Russell Gage,WR,TB,Questionable,Back,,Limited Participation in Practice
+2022,5,7852,00-0036691,Tory Carter,RB,TEN,,Neck,,Limited Participation in Practice
+2022,5,8135,00-0037742,Treylon Burks,WR,TEN,Out,Toe,,Did Not Participate In Practice
+2022,5,2251,00-0031260,Logan Thomas,TE,WAS,Questionable,Calf,,Did Not Participate In Practice
+2022,5,4082,00-0033282,Curtis Samuel,WR,WAS,,Illness,,Full Participation in Practice
+2022,5,8119,00-0037741,Jahan Dotson,WR,WAS,Out,Hamstring,,Did Not Participate In Practice
+2022,6,4137,00-0033553,James Conner,RB,ARI,Out,Ribs,,Did Not Participate In Practice
+2022,6,5549,00-0034301,Darrel Williams,RB,ARI,Out,Knee,,Did Not Participate In Practice
+2022,6,7553,00-0036970,Kyle Pitts,TE,ATL,Questionable,Hamstring,,Limited Participation in Practice
+2022,6,2474,00-0031598,Nick Boyle,TE,BAL,,Not injury related - resting player,,Did Not Participate In Practice
+2022,6,5995,00-0034975,Justice Hill,RB,BAL,Doubtful,Hamstring,,Limited Participation in Practice
+2022,6,7571,00-0036550,Rashod Bateman,WR,BAL,Out,Foot,,Did Not Participate In Practice
+2022,6,886,00-0028063,Taiwan Jones,RB,BUF,,Knee,,Limited Participation in Practice
+2022,6,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,6,2821,00-0031787,Jake Kumerow,WR,BUF,Out,Ankle,,Did Not Participate In Practice
+2022,6,4197,00-0033466,Isaiah McKenzie,WR,BUF,,Concussion,,Full Participation in Practice
+2022,6,5906,00-0035689,Dawson Knox,TE,BUF,,Foot,Hamstring,Limited Participation in Practice
+2022,6,3423,00-0032688,Robbie  Chosen,WR,CAR,Questionable,Illness,,Did Not Participate In Practice
+2022,6,4034,00-0033280,Christian McCaffrey,RB,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2022,6,4983,00-0034827,D.J. Moore,WR,CAR,,Shoulder,,Full Participation in Practice
+2022,6,4892,00-0034855,Baker Mayfield,QB,CAR,Doubtful,Ankle,,Did Not Participate In Practice
+2022,6,6814,00-0036268,Laviska Shenault,WR,CAR,Out,Hamstring,,Did Not Participate In Practice
+2022,6,6970,00-0036438,Stephen Sullivan,TE,CAR,,Back,,Full Participation in Practice
+2022,6,5878,00-0035624,N'Keal Harry,WR,CHI,,Ankle,,Full Participation in Practice
+2022,6,4147,00-0033526,Samaje Perine,RB,CIN,,Abdomen,,Full Participation in Practice
+2022,6,4973,00-0034830,Hayden Hurst,TE,CIN,Questionable,Groin,,Limited Participation in Practice
+2022,6,6956,00-0036194,Devin Asiasi,TE,CIN,,Ankle,,Limited Participation in Practice
+2022,6,6801,00-0036410,Tee Higgins,WR,CIN,Questionable,Ankle,,Limited Participation in Practice
+2022,6,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Full Participation in Practice
+2022,6,7609,00-0036654,Demetric Felton,RB,CLE,,Wrist,,Full Participation in Practice
+2022,6,3294,00-0033077,Dak Prescott,QB,DAL,Questionable,right Thumb,,Limited Participation in Practice
+2022,6,5001,00-0034383,Dalton Schultz,TE,DAL,,Knee,,Full Participation in Practice
+2022,6,7021,00-0036139,Rico Dowdle,RB,DAL,Out,Ankle,,Did Not Participate In Practice
+2022,6,6786,00-0036358,CeeDee Lamb,WR,DAL,Questionable,Hip,,Did Not Participate In Practice
+2022,6,8110,00-0038041,Jake Ferguson,TE,DAL,,Knee,,Full Participation in Practice
+2022,6,1234,00-0029263,Russell Wilson,QB,DEN,,right Shoulder,,Full Participation in Practice
+2022,6,1476,00-0030513,Latavius Murray,RB,DEN,,Wrist,,Full Participation in Practice
+2022,6,2320,00-0032144,Melvin Gordon,RB,DEN,Questionable,Neck,Ribs,Limited Participation in Practice
+2022,6,4189,00-0033576,Eric Saubert,TE,DEN,Questionable,Thigh,,Limited Participation in Practice
+2022,6,5209,00-0034208,Mike Boone,RB,DEN,,Foot,,Full Participation in Practice
+2022,6,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,,Full Participation in Practice
+2022,6,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,6,8167,00-0038124,Christian Watson,WR,GB,Out,Hamstring,,Did Not Participate In Practice
+2022,6,5347,00-0034367,Nyheim Hines,RB,IND,Questionable,Concussion,,Full Participation in Practice
+2022,6,6813,00-0036223,Jonathan Taylor,RB,IND,Questionable,Ankle,,Limited Participation in Practice
+2022,6,1067,00-0029293,Marvin Jones,WR,JAX,Questionable,Hamstring,,Limited Participation in Practice
+2022,6,4080,00-0033891,Zay Jones,WR,JAX,Questionable,Ankle,,Limited Participation in Practice
+2022,6,1466,00-0030506,Travis Kelce,TE,KC,,Hip,Back,Full Participation in Practice
+2022,6,4040,00-0033857,JuJu Smith-Schuster,WR,KC,,Hamstring,Quadricep,Full Participation in Practice
+2022,6,5917,00-0035140,Mecole Hardman,WR,KC,,Heel,,Full Participation in Practice
+2022,6,8168,00-0038090,Skyy Moore,WR,KC,,Ankle,,Full Participation in Practice
+2022,6,1479,00-0030279,Keenan Allen,WR,LAC,Doubtful,Hamstring,,Limited Participation in Practice
+2022,6,6797,00-0036355,Justin Herbert,QB,LAC,,Ribs,,Full Participation in Practice
+2022,6,7670,00-0036988,Josh Palmer,WR,LAC,,Ankle,Knee,Full Participation in Practice
+2022,6,3271,00-0033110,Tyler Higbee,TE,LAR,Questionable,Ankle,,Limited Participation in Practice
+2022,6,4039,00-0033908,Cooper Kupp,WR,LAR,Questionable,Foot,,Limited Participation in Practice
+2022,6,5695,00-0034646,Brandon Powell,WR,LAR,,Hip,,Full Participation in Practice
+2022,6,5806,00-0034899,John Wolford,QB,LAR,Questionable,Neck,,Limited Participation in Practice
+2022,6,6938,00-0036414,Cam Akers,RB,LAR,Out,Not injury related - personal matter,,Did Not Participate In Practice
+2022,6,2152,00-0031237,Teddy Bridgewater,QB,MIA,Questionable,Concussion,Pectoral,Full Participation in Practice
+2022,6,2749,00-0031687,Raheem Mostert,RB,MIA,Questionable,Knee,,Limited Participation in Practice
+2022,6,3321,00-0033040,Tyreek Hill,WR,MIA,,Quadricep,Foot,Full Participation in Practice
+2022,6,5008,00-0034798,Durham Smythe,TE,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2022,6,6768,00-0036212,Tua Tagovailoa,QB,MIA,Out,Concussion,Ankle,Full Participation in Practice
+2022,6,7526,00-0036613,Jaylen Waddle,WR,MIA,,Groin,,Full Participation in Practice
+2022,6,,00-0037348,Tanner Conner,WR,MIA,,Knee,,Full Participation in Practice
+2022,6,8114,00-0038092,Erik Ezukanma,WR,MIA,,Eye,,Full Participation in Practice
+2022,6,5987,00-0034972,Alexander Mattison,RB,MIN,Questionable,Shoulder,,Limited Participation in Practice
+2022,6,8180,00-0037291,Jalen Nailor,WR,MIN,,Hamstring,,Full Participation in Practice
+2022,6,2325,00-0031549,Nelson Agholor,WR,NE,Questionable,Hamstring,,Limited Participation in Practice
+2022,6,4144,00-0033858,Jonnu Smith,TE,NE,Questionable,Ankle,,Limited Participation in Practice
+2022,6,5947,00-0034960,Jakobi Meyers,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2022,6,5890,00-0035657,Damien Harris,RB,NE,Questionable,Hamstring,,Limited Participation in Practice
+2022,6,7527,00-0036972,Mac Jones,QB,NE,Questionable,Ankle,,Limited Participation in Practice
+2022,6,1825,00-0031382,Jarvis Landry,WR,NO,Out,Ankle,,Did Not Participate In Practice
+2022,6,2306,00-0031503,Jameis Winston,QB,NO,Questionable,Back,Ankle,Limited Participation in Practice
+2022,6,3199,00-0032765,Michael Thomas,WR,NO,Out,Foot,,Did Not Participate In Practice
+2022,6,4381,00-0033357,Taysom Hill,QB,NO,,Rib,,Full Participation in Practice
+2022,6,6234,00-0035215,Deonte Harty,WR,NO,Out,Foot,,Did Not Participate In Practice
+2022,6,8144,00-0037239,Chris Olave,WR,NO,Questionable,Concussion,,Full Participation in Practice
+2022,6,827,00-0028118,Tyrod Taylor,QB,NYG,,Concussion,,Full Participation in Practice
+2022,6,4131,00-0033932,Kenny Golladay,WR,NYG,Out,Knee,,Did Not Participate In Practice
+2022,6,5409,00-0034613,Tanner Hudson,TE,NYG,Questionable,Illness,,Did Not Participate In Practice
+2022,6,4866,00-0034844,Saquon Barkley,RB,NYG,,Shoulder,,Limited Participation in Practice
+2022,6,6529,00-0035345,Chris Myarick,TE,NYG,,Ankle,,Limited Participation in Practice
+2022,6,7606,00-0036913,Kadarius Toney,WR,NYG,Out,Hamstring,,Did Not Participate In Practice
+2022,6,8126,00-0038117,Wan'Dale Robinson,WR,NYG,Questionable,Knee,,Limited Participation in Practice
+2022,6,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Limited Participation in Practice
+2022,6,7567,00-0036919,Kenneth Gainwell,RB,PHI,,Rib,,Full Participation in Practice
+2022,6,5937,00-0035216,Diontae Johnson,WR,PIT,,Hip,,Full Participation in Practice
+2022,6,6018,00-0035222,Zach Gentry,TE,PIT,,Knee,,Full Participation in Practice
+2022,6,7600,00-0036894,Pat Freiermuth,TE,PIT,Out,Concussion,,Limited Participation in Practice
+2022,6,1346,00-0030068,Marquise Goodwin,WR,SEA,Questionable,Knee,Back,Full Participation in Practice
+2022,6,2374,00-0032211,Tyler Lockett,WR,SEA,,Hamstring,,Full Participation in Practice
+2022,6,4985,00-0034750,Rashaad Penny,RB,SEA,,Ankle,,Did Not Participate In Practice
+2022,6,5902,00-0035022,Penny Hart,WR,SEA,Out,Hamstring,,Did Not Participate In Practice
+2022,6,7612,00-0036620,D'Wayne Eskridge,WR,SEA,Questionable,Illness,,Full Participation in Practice
+2022,6,8527,00-0037093,Dareke Young,WR,SEA,,Quadricep,,Full Participation in Practice
+2022,6,8151,00-0038134,Kenneth Walker,RB,SEA,,Shoulder,,Full Participation in Practice
+2022,6,2390,00-0032214,Tyler Kroft,TE,SF,Questionable,Knee,,Limited Participation in Practice
+2022,6,5284,00-0034115,Jeffery Wilson,RB,SF,,Shoulder,,Full Participation in Practice
+2022,6,8211,00-0037827,Tyrion Davis-Price,RB,SF,,Ankle,,Full Participation in Practice
+2022,6,8176,00-0037828,Danny Gray,WR,SF,,Illness,,Full Participation in Practice
+2022,6,947,00-0027944,Julio Jones,WR,TB,Doubtful,Knee,,Did Not Participate In Practice
+2022,6,2214,00-0031273,Cameron Brate,TE,TB,,Concussion,,Full Participation in Practice
+2022,6,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Did Not Participate In Practice
+2022,6,2331,00-0032054,Breshad Perriman,WR,TB,,Knee,Hamstring,Full Participation in Practice
+2022,6,4037,00-0033921,Chris Godwin,WR,TB,,Hip,Knee,Full Participation in Practice
+2022,6,5110,00-0034411,Russell Gage,WR,TB,,Ankle,,Full Participation in Practice
+2022,6,7713,00-0036877,Jaelon Darden,WR,TB,,Tooth,,Full Participation in Practice
+2022,6,2251,00-0031260,Logan Thomas,TE,WAS,Out,Calf,,Did Not Participate In Practice
+2022,6,3161,00-0032950,Carson Wentz,QB,WAS,,right Shoulder,,Full Participation in Practice
+2022,6,3312,00-0032975,Jonathan Williams,RB,WAS,Out,Knee,,Did Not Participate In Practice
+2022,6,7587,00-0036626,Dyami Brown,WR,WAS,Questionable,Groin,,Limited Participation in Practice
+2022,6,8119,00-0037741,Jahan Dotson,WR,WAS,Out,Hamstring,,Did Not Participate In Practice
+2022,7,4137,00-0033553,James Conner,RB,ARI,Questionable,Ribs,,Did Not Participate In Practice
+2022,7,5549,00-0034301,Darrel Williams,RB,ARI,Out,Knee,,Did Not Participate In Practice
+2022,7,5848,00-0035662,Marquise Brown,WR,ARI,Out,Foot,,Did Not Participate In Practice
+2022,7,6951,00-0036383,Eno Benjamin,RB,ARI,,Foot,,Full Participation in Practice
+2022,7,8663,00-0037580,Jared Bernhardt,WR,ATL,Out,Groin,,Did Not Participate In Practice
+2022,7,4353,00-0033376,Patrick Ricard,RB,BAL,Questionable,Knee,,Full Participation in Practice
+2022,7,5012,00-0034753,Mark Andrews,TE,BAL,Questionable,Knee,,Limited Participation in Practice
+2022,7,4881,00-0034796,Lamar Jackson,QB,BAL,,Hip,,Full Participation in Practice
+2022,7,5995,00-0034975,Justice Hill,RB,BAL,,Hamstring,,Full Participation in Practice
+2022,7,6806,00-0036158,J.K. Dobbins,RB,BAL,Out,Knee,,Did Not Participate In Practice
+2022,7,6847,00-0036331,Devin Duvernay,WR,BAL,,Not injury related - resting player,,Did Not Participate In Practice
+2022,7,7571,00-0036550,Rashod Bateman,WR,BAL,Questionable,Foot,,Limited Participation in Practice
+2022,7,4034,00-0033280,Christian McCaffrey,RB,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2022,7,4892,00-0034855,Baker Mayfield,QB,CAR,Doubtful,Ankle,,Limited Participation in Practice
+2022,7,6814,00-0036268,Laviska Shenault,WR,CAR,Questionable,Hamstring,,Full Participation in Practice
+2022,7,8255,00-0037429,Raheem Blackshear,RB,CAR,,Knee,,Full Participation in Practice
+2022,7,4973,00-0034830,Hayden Hurst,TE,CIN,,Groin,,Limited Participation in Practice
+2022,7,6069,00-0035399,Stanley Morgan,WR,CIN,Doubtful,Hamstring,,Did Not Participate In Practice
+2022,7,6801,00-0036410,Tee Higgins,WR,CIN,,Ankle,,Full Participation in Practice
+2022,7,7564,00-0036900,Ja'Marr Chase,WR,CIN,,Hip,,Full Participation in Practice
+2022,7,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Full Participation in Practice
+2022,7,4033,00-0033885,David Njoku,TE,CLE,,Not injury related - resting player,,Full Participation in Practice
+2022,7,3294,00-0033077,Dak Prescott,QB,DAL,,right Thumb,,Full Participation in Practice
+2022,7,5001,00-0034383,Dalton Schultz,TE,DAL,,Knee,,Full Participation in Practice
+2022,7,6786,00-0036358,CeeDee Lamb,WR,DAL,,Hip,,Full Participation in Practice
+2022,7,1234,00-0029263,Russell Wilson,QB,DEN,Questionable,Hamstring,,Limited Participation in Practice
+2022,7,2320,00-0032144,Melvin Gordon,RB,DEN,,Neck,Ribs,Full Participation in Practice
+2022,7,4189,00-0033576,Eric Saubert,TE,DEN,,Thigh,,Full Participation in Practice
+2022,7,7032,00-0036439,Tyrie Cleveland,WR,DEN,,Shoulder,,Full Participation in Practice
+2022,7,4171,00-0033943,Josh Reynolds,WR,DET,Questionable,Knee,,Limited Participation in Practice
+2022,7,4951,00-0034777,D.J. Chark,WR,DET,Out,Ankle,,Did Not Participate In Practice
+2022,7,6790,00-0036275,D'Andre Swift,RB,DET,Questionable,Ankle,Shoulder,Limited Participation in Practice
+2022,7,7547,00-0036963,Amon-Ra St. Brown,WR,DET,,Ankle,,Full Participation in Practice
+2022,7,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,,Limited Participation in Practice
+2022,7,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,7,928,00-0028002,Randall Cobb,WR,GB,Out,Ankle,,Did Not Participate In Practice
+2022,7,1817,00-0031325,Sammy Watkins,WR,GB,Questionable,Hamstring,,"
+    "
+2022,7,8167,00-0038124,Christian Watson,WR,GB,Out,Hamstring,,Did Not Participate In Practice
+2022,7,2197,00-0031236,Brandin Cooks,WR,HOU,,Not injury related - resting player,,Did Not Participate In Practice
+2022,7,3269,00-0032398,Chris Moore,WR,HOU,Questionable,Hip,,Full Participation in Practice
+2022,7,7569,00-0036554,Nico Collins,WR,HOU,,Achilles,Wrist,Full Participation in Practice
+2022,7,7568,00-0036556,Brevin Jordan,TE,HOU,Questionable,Ankle,,Full Participation in Practice
+2022,7,5007,00-0034366,Keke Coutee,WR,IND,Out,Concussion,,Full Participation in Practice
+2022,7,5347,00-0034367,Nyheim Hines,RB,IND,,Concussion,,Full Participation in Practice
+2022,7,6813,00-0036223,Jonathan Taylor,RB,IND,,Ankle,,Full Participation in Practice
+2022,7,7551,00-0036493,Deon Jackson,RB,IND,,Quadricep,,Full Participation in Practice
+2022,7,7602,00-0036876,Kylen Granson,TE,IND,,Neck,,Full Participation in Practice
+2022,7,1067,00-0029293,Marvin Jones,WR,JAX,Questionable,Hamstring,,Limited Participation in Practice
+2022,7,4198,00-0033572,Jamal Agnew,WR,JAX,Out,Knee,,Did Not Participate In Practice
+2022,7,5917,00-0035140,Mecole Hardman,WR,KC,,Heel,,Full Participation in Practice
+2022,7,1479,00-0030279,Keenan Allen,WR,LAC,Questionable,Hamstring,,Limited Participation in Practice
+2022,7,4089,00-0033895,Gerald Everett,TE,LAC,,Illness,,Full Participation in Practice
+2022,7,6074,00-0035329,Donald Parham,TE,LAC,Out,Concussion,,Did Not Participate In Practice
+2022,7,7045,00-0036370,Joshua Kelley,RB,LAC,Out,Knee,,Did Not Participate In Practice
+2022,7,7670,00-0036988,Josh Palmer,WR,LAC,Out,Concussion,,Did Not Participate In Practice
+2022,7,2505,00-0031610,Darren Waller,TE,LV,Out,Hamstring,,Did Not Participate In Practice
+2022,7,4177,00-0033555,Mack Hollins,WR,LV,Questionable,Heel,,Limited Participation in Practice
+2022,7,5985,00-0034981,Foster Moreau,TE,LV,,Knee,,Full Participation in Practice
+2022,7,5955,00-0034983,Hunter Renfrow,WR,LV,Questionable,Hip,,Limited Participation in Practice
+2022,7,2749,00-0031687,Raheem Mostert,RB,MIA,,Knee,,Full Participation in Practice
+2022,7,5008,00-0034798,Durham Smythe,TE,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2022,7,7526,00-0036613,Jaylen Waddle,WR,MIA,Questionable,Shoulder,,Limited Participation in Practice
+2022,7,8206,00-0037327,Skylar Thompson,QB,MIA,Questionable,right Thumb,,Limited Participation in Practice
+2022,7,,00-0037348,Tanner Conner,WR,MIA,,Knee,,Full Participation in Practice
+2022,7,2325,00-0031549,Nelson Agholor,WR,NE,Questionable,Hamstring,,Limited Participation in Practice
+2022,7,4454,00-0033307,Kendrick Bourne,WR,NE,Questionable,Toe,,Limited Participation in Practice
+2022,7,4144,00-0033858,Jonnu Smith,TE,NE,,Ankle,,Full Participation in Practice
+2022,7,5890,00-0035657,Damien Harris,RB,NE,,Hamstring,,Full Participation in Practice
+2022,7,7527,00-0036972,Mac Jones,QB,NE,Questionable,Ankle,,Limited Participation in Practice
+2022,7,956,00-0027966,Mark Ingram,RB,NO,,Knee,,Limited Participation in Practice
+2022,7,829,00-0027973,Andy Dalton,QB,NO,,Back,,Full Participation in Practice
+2022,7,1825,00-0031382,Jarvis Landry,WR,NO,Out,Ankle,,Did Not Participate In Practice
+2022,7,2306,00-0031503,Jameis Winston,QB,NO,,Back,Ankle,Limited Participation in Practice
+2022,7,3199,00-0032765,Michael Thomas,WR,NO,Out,Foot,,Did Not Participate In Practice
+2022,7,5134,00-0034317,Keith Kirkwood,WR,NO,Questionable,Ankle,,Limited Participation in Practice
+2022,7,6869,00-0036422,Adam Trautman,TE,NO,Out,Ankle,,Did Not Participate In Practice
+2022,7,4131,00-0033932,Kenny Golladay,WR,NYG,Out,Knee,,Did Not Participate In Practice
+2022,7,4866,00-0034844,Saquon Barkley,RB,NYG,,Shoulder,,Full Participation in Practice
+2022,7,7606,00-0036913,Kadarius Toney,WR,NYG,Out,Hamstring,,Did Not Participate In Practice
+2022,7,5121,00-0034419,Braxton Berrios,WR,NYJ,,Back,,Limited Participation in Practice
+2022,7,7596,00-0036980,Elijah Moore,WR,NYJ,Out,Not injury related - personal matter,,Did Not Participate In Practice
+2022,7,6402,00-0034928,Steven Sims,WR,PIT,Out,Hamstring,,Did Not Participate In Practice
+2022,7,7600,00-0036894,Pat Freiermuth,TE,PIT,,Concussion,,Full Participation in Practice
+2022,7,8160,00-0038102,Kenny Pickett,QB,PIT,,Concussion,,Full Participation in Practice
+2022,7,1346,00-0030068,Marquise Goodwin,WR,SEA,,Knee,Back,Full Participation in Practice
+2022,7,2374,00-0032211,Tyler Lockett,WR,SEA,Questionable,Hamstring,,Did Not Participate In Practice
+2022,7,5902,00-0035022,Penny Hart,WR,SEA,Doubtful,Hamstring,,Did Not Participate In Practice
+2022,7,5857,00-0035644,Noah Fant,TE,SEA,,Illness,,Full Participation in Practice
+2022,7,7612,00-0036620,D'Wayne Eskridge,WR,SEA,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,7,8151,00-0038134,Kenneth Walker,RB,SEA,,Knee,,Full Participation in Practice
+2022,7,2390,00-0032214,Tyler Kroft,TE,SF,,Knee,,Full Participation in Practice
+2022,7,4034,00-0033280,Christian McCaffrey,RB,SF,,not injury related - travel,,Limited Participation in Practice
+2022,7,7075,00-0036429,Charlie Woerner,TE,SF,,Shoulder,,Full Participation in Practice
+2022,7,947,00-0027944,Julio Jones,WR,TB,Out,Knee,,Did Not Participate In Practice
+2022,7,2214,00-0031273,Cameron Brate,TE,TB,Out,Neck,,Did Not Participate In Practice
+2022,7,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Did Not Participate In Practice
+2022,7,7852,00-0036691,Tory Carter,RB,TEN,Out,Neck,,Did Not Participate In Practice
+2022,7,8171,00-0037273,Kyle Philips,WR,TEN,Questionable,Hamstring,,Limited Participation in Practice
+2022,7,2251,00-0031260,Logan Thomas,TE,WAS,Out,Calf,,Did Not Participate In Practice
+2022,7,3161,00-0032950,Carson Wentz,QB,WAS,Out,right Finger,,Did Not Participate In Practice
+2022,7,3312,00-0032975,Jonathan Williams,RB,WAS,Out,Knee,,Did Not Participate In Practice
+2022,7,7587,00-0036626,Dyami Brown,WR,WAS,Out,Groin,,Did Not Participate In Practice
+2022,7,7716,00-0036628,John Bates,TE,WAS,Questionable,Hamstring,,Limited Participation in Practice
+2022,7,8119,00-0037741,Jahan Dotson,WR,WAS,Questionable,Hamstring,,Did Not Participate In Practice
+2022,8,1339,00-0030061,Zach Ertz,TE,ARI,,Not injury related - resting player,,Limited Participation in Practice
+2022,8,4137,00-0033553,James Conner,RB,ARI,Out,Ribs,,Did Not Participate In Practice
+2022,8,5549,00-0034301,Darrel Williams,RB,ARI,Questionable,Knee,,Limited Participation in Practice
+2022,8,7741,00-0036829,Caleb Huntley,RB,ATL,,Illness,,Full Participation in Practice
+2022,8,5248,00-0034184,Gus Edwards,RB,BAL,Questionable,Knee,,Limited Participation in Practice
+2022,8,5012,00-0034753,Mark Andrews,TE,BAL,Questionable,Knee,,Did Not Participate In Practice
+2022,8,7571,00-0036550,Rashod Bateman,WR,BAL,Questionable,Foot,,Full Participation in Practice
+2022,8,886,00-0028063,Taiwan Jones,RB,BUF,Questionable,Knee,,Full Participation in Practice
+2022,8,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,8,2821,00-0031787,Jake Kumerow,WR,BUF,,Ankle,,Full Participation in Practice
+2022,8,6814,00-0036268,Laviska Shenault,WR,CAR,,Hamstring,,Full Participation in Practice
+2022,8,7594,00-0036555,Chuba Hubbard,RB,CAR,Out,Ankle,,Did Not Participate In Practice
+2022,8,4973,00-0034830,Hayden Hurst,TE,CIN,,Groin,Ankle,Limited Participation in Practice
+2022,8,6069,00-0035399,Stanley Morgan,WR,CIN,Out,Hamstring,,Did Not Participate In Practice
+2022,8,7564,00-0036900,Ja'Marr Chase,WR,CIN,Out,Hip,,Did Not Participate In Practice
+2022,8,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Full Participation in Practice
+2022,8,4443,00-0033439,Pharaoh Brown,TE,CLE,Questionable,Concussion,Neck,Limited Participation in Practice
+2022,8,4033,00-0033885,David Njoku,TE,CLE,Out,Ankle,,Did Not Participate In Practice
+2022,8,6850,00-0036232,Harrison Bryant,TE,CLE,,Thumb,,Full Participation in Practice
+2022,8,8118,00-0037257,David Bell,WR,CLE,,Ankle,,Full Participation in Practice
+2022,8,3164,00-0033045,Ezekiel Elliott,RB,DAL,Doubtful,Knee,,Did Not Participate In Practice
+2022,8,4234,00-0033591,Noah Brown,WR,DAL,Questionable,Foot,,Did Not Participate In Practice
+2022,8,5001,00-0034383,Dalton Schultz,TE,DAL,Questionable,Knee,,Limited Participation in Practice
+2022,8,1234,00-0029263,Russell Wilson,QB,DEN,,Hamstring,,Full Participation in Practice
+2022,8,7032,00-0036439,Tyrie Cleveland,WR,DEN,Out,Groin,,Did Not Participate In Practice
+2022,8,4171,00-0033943,Josh Reynolds,WR,DET,,Knee,,Full Participation in Practice
+2022,8,5844,00-0035229,T.J. Hockenson,TE,DET,,Knee,,Full Participation in Practice
+2022,8,6790,00-0036275,D'Andre Swift,RB,DET,,Shoulder,Ankle,Full Participation in Practice
+2022,8,7547,00-0036963,Amon-Ra St. Brown,WR,DET,Questionable,Concussion,,Full Participation in Practice
+2022,8,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,,Limited Participation in Practice
+2022,8,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,8,1817,00-0031325,Sammy Watkins,WR,GB,,Hamstring,,Limited Participation in Practice
+2022,8,5185,00-0034521,Allen Lazard,WR,GB,Out,Shoulder,,Did Not Participate In Practice
+2022,8,8167,00-0038124,Christian Watson,WR,GB,Questionable,Hamstring,,Limited Participation in Practice
+2022,8,2197,00-0031236,Brandin Cooks,WR,HOU,Questionable,Wrist,,Full Participation in Practice
+2022,8,7569,00-0036554,Nico Collins,WR,HOU,Questionable,Groin,,Did Not Participate In Practice
+2022,8,24,00-0026143,Matt Ryan,QB,IND,Out,right Shoulder,,Did Not Participate In Practice
+2022,8,5007,00-0034366,Keke Coutee,WR,IND,,Concussion,,Full Participation in Practice
+2022,8,4198,00-0033572,Jamal Agnew,WR,JAX,Questionable,Knee,,Limited Participation in Practice
+2022,8,5695,00-0034646,Brandon Powell,WR,LAR,Questionable,Ankle,,Limited Participation in Practice
+2022,8,5916,00-0035664,Darrell Henderson,RB,LAR,,Illness,,Full Participation in Practice
+2022,8,6938,00-0036414,Cam Akers,RB,LAR,Out,Not injury related - personal matter,,Did Not Participate In Practice
+2022,8,6853,00-0036415,Van Jefferson,WR,LAR,,Knee,,Limited Participation in Practice
+2022,8,2028,00-0031280,Derek Carr,QB,LV,,Back,,Full Participation in Practice
+2022,8,2133,00-0031381,Davante Adams,WR,LV,Questionable,Illness,,Limited Participation in Practice
+2022,8,2505,00-0031610,Darren Waller,TE,LV,Questionable,Hamstring,,Limited Participation in Practice
+2022,8,4177,00-0033555,Mack Hollins,WR,LV,Questionable,Heel,,Limited Participation in Practice
+2022,8,5955,00-0034983,Hunter Renfrow,WR,LV,,Hip,,Full Participation in Practice
+2022,8,5850,00-0035700,Josh Jacobs,RB,LV,,Foot,,Full Participation in Practice
+2022,8,7989,00-0036527,D.J. Turner,WR,LV,Questionable,Hamstring,,Limited Participation in Practice
+2022,8,2749,00-0031687,Raheem Mostert,RB,MIA,,Knee,,Limited Participation in Practice
+2022,8,4854,00-0034054,River Cracraft,WR,MIA,Out,Neck,,"
+    "
+2022,8,5008,00-0034798,Durham Smythe,TE,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2022,8,6768,00-0036212,Tua Tagovailoa,QB,MIA,,left Hand,,Full Participation in Practice
+2022,8,7526,00-0036613,Jaylen Waddle,WR,MIA,,Shoulder,,Full Participation in Practice
+2022,8,8206,00-0037327,Skylar Thompson,QB,MIA,,right Thumb,,Full Participation in Practice
+2022,8,,00-0037348,Tanner Conner,WR,MIA,Questionable,Knee,,Limited Participation in Practice
+2022,8,8180,00-0037291,Jalen Nailor,WR,MIN,,Hamstring,,Full Participation in Practice
+2022,8,2325,00-0031549,Nelson Agholor,WR,NE,Questionable,Hamstring,,Limited Participation in Practice
+2022,8,4454,00-0033307,Kendrick Bourne,WR,NE,,Toe,,Full Participation in Practice
+2022,8,1825,00-0031382,Jarvis Landry,WR,NO,Out,Ankle,,Did Not Participate In Practice
+2022,8,2306,00-0031503,Jameis Winston,QB,NO,,Back,Ankle,Full Participation in Practice
+2022,8,3199,00-0032765,Michael Thomas,WR,NO,Out,Foot,,Did Not Participate In Practice
+2022,8,5134,00-0034317,Keith Kirkwood,WR,NO,,Ankle,,Full Participation in Practice
+2022,8,7002,00-0036040,Juwan Johnson,TE,NO,Questionable,Hamstring,,Limited Participation in Practice
+2022,8,6869,00-0036422,Adam Trautman,TE,NO,Questionable,Ankle,,Limited Participation in Practice
+2022,8,4131,00-0033932,Kenny Golladay,WR,NYG,Out,Knee,,Did Not Participate In Practice
+2022,8,7606,00-0036913,Kadarius Toney,WR,NYG,,Hamstring,,Did Not Participate In Practice
+2022,8,8225,00-0038115,Daniel Bellinger,TE,NYG,Out,Eye,,Did Not Participate In Practice
+2022,8,4036,00-0033871,Corey Davis,WR,NYJ,Out,Knee,,Did Not Participate In Practice
+2022,8,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Limited Participation in Practice
+2022,8,6904,00-0036389,Jalen Hurts,QB,PHI,,Not injury related - personal matter,,Limited Participation in Practice
+2022,8,6402,00-0034928,Steven Sims,WR,PIT,,Hamstring,,Full Participation in Practice
+2022,8,7600,00-0036894,Pat Freiermuth,TE,PIT,,Ankle,,Full Participation in Practice
+2022,8,2374,00-0032211,Tyler Lockett,WR,SEA,Questionable,Hamstring,Ribs,Limited Participation in Practice
+2022,8,5902,00-0035022,Penny Hart,WR,SEA,Doubtful,Hamstring,,Did Not Participate In Practice
+2022,8,5846,00-0035640,DK Metcalf,WR,SEA,Questionable,Knee,,Limited Participation in Practice
+2022,8,1379,00-0029892,Kyle Juszczyk,RB,SF,Out,Finger,,Did Not Participate In Practice
+2022,8,5872,00-0035719,Deebo Samuel,WR,SF,Out,Hamstring,,Did Not Participate In Practice
+2022,8,7049,00-0036259,Jauan Jennings,WR,SF,Questionable,Hamstring,,Limited Participation in Practice
+2022,8,167,00-0019596,Tom Brady,QB,TB,,Not injury related - resting player,,Limited Participation in Practice
+2022,8,947,00-0027944,Julio Jones,WR,TB,Questionable,Knee,,Limited Participation in Practice
+2022,8,2214,00-0031273,Cameron Brate,TE,TB,Out,Neck,,Did Not Participate In Practice
+2022,8,2216,00-0031408,Mike Evans,WR,TB,,Ankle,,Limited Participation in Practice
+2022,8,5110,00-0034411,Russell Gage,WR,TB,Out,Hamstring,,Did Not Participate In Practice
+2022,8,8484,00-0037311,Ko Kieft,TE,TB,,Ankle,,Limited Participation in Practice
+2022,8,1049,00-0029701,Ryan Tannehill,QB,TEN,Questionable,Ankle,,Did Not Participate In Practice
+2022,8,7852,00-0036691,Tory Carter,RB,TEN,Out,Neck,,Did Not Participate In Practice
+2022,8,2251,00-0031260,Logan Thomas,TE,WAS,Questionable,Calf,,Limited Participation in Practice
+2022,8,2711,00-0031800,Taylor Heinicke,QB,WAS,,Calf,,Full Participation in Practice
+2022,8,3312,00-0032975,Jonathan Williams,RB,WAS,,Knee,,Full Participation in Practice
+2022,8,7587,00-0036626,Dyami Brown,WR,WAS,Questionable,Groin,,Limited Participation in Practice
+2022,8,8214,00-0037078,Cole Turner,TE,WAS,Out,Concussion,,Did Not Participate In Practice
+2022,8,8119,00-0037741,Jahan Dotson,WR,WAS,Out,Hamstring,,Did Not Participate In Practice
+2022,9,4137,00-0033553,James Conner,RB,ARI,Questionable,Ribs,,Limited Participation in Practice
+2022,9,5549,00-0034301,Darrel Williams,RB,ARI,,Hip,,Did Not Participate In Practice
+2022,9,3286,00-0032775,Demarcus Robinson,WR,BAL,Questionable,Groin,,Did Not Participate In Practice
+2022,9,5248,00-0034184,Gus Edwards,RB,BAL,Doubtful,Hamstring,,Did Not Participate In Practice
+2022,9,5012,00-0034753,Mark Andrews,TE,BAL,Doubtful,Knee,Shoulder,Did Not Participate In Practice
+2022,9,7571,00-0036550,Rashod Bateman,WR,BAL,Out,Foot,,Did Not Participate In Practice
+2022,9,886,00-0028063,Taiwan Jones,RB,BUF,,Knee,,Full Participation in Practice
+2022,9,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,9,3328,00-0032977,Rashard Higgins,WR,CAR,Out,Illness,,Did Not Participate In Practice
+2022,9,4111,00-0033925,D'Onta Foreman,RB,CAR,,Not injury related - resting player,,Full Participation in Practice
+2022,9,6970,00-0036438,Stephen Sullivan,TE,CAR,Doubtful,Illness,,Did Not Participate In Practice
+2022,9,7594,00-0036555,Chuba Hubbard,RB,CAR,Out,Ankle,,Did Not Participate In Practice
+2022,9,4147,00-0033526,Samaje Perine,RB,CIN,,Finger,,Full Participation in Practice
+2022,9,6069,00-0035399,Stanley Morgan,WR,CIN,,Hamstring,,Full Participation in Practice
+2022,9,7564,00-0036900,Ja'Marr Chase,WR,CIN,Out,Hip,,Did Not Participate In Practice
+2022,9,4171,00-0033943,Josh Reynolds,WR,DET,Doubtful,Back,,Did Not Participate In Practice
+2022,9,6790,00-0036275,D'Andre Swift,RB,DET,Questionable,Shoulder,Ankle,Limited Participation in Practice
+2022,9,7891,00-0036754,Brock Wright,TE,DET,Questionable,Concussion,,Full Participation in Practice
+2022,9,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,,Limited Participation in Practice
+2022,9,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,9,5185,00-0034521,Allen Lazard,WR,GB,Questionable,Shoulder,,Limited Participation in Practice
+2022,9,8167,00-0038124,Christian Watson,WR,GB,Questionable,Concussion,,Limited Participation in Practice
+2022,9,2197,00-0031236,Brandin Cooks,WR,HOU,Questionable,Wrist,Not injury related - personal matter,Did Not Participate In Practice
+2022,9,7569,00-0036554,Nico Collins,WR,HOU,Out,Groin,,Did Not Participate In Practice
+2022,9,24,00-0026143,Matt Ryan,QB,IND,Out,right Shoulder,,Did Not Participate In Practice
+2022,9,6813,00-0036223,Jonathan Taylor,RB,IND,Out,Ankle,,Did Not Participate In Practice
+2022,9,6845,00-0036251,Zack Moss,RB,IND,,Not Injury Related - Travel,,Full Participation in Practice
+2022,9,4198,00-0033572,Jamal Agnew,WR,JAX,Questionable,Knee,,Limited Participation in Practice
+2022,9,2161,00-0031376,Jerick McKinnon,RB,KC,,Shoulder,,Full Participation in Practice
+2022,9,5917,00-0035140,Mecole Hardman,WR,KC,,Heel,,Full Participation in Practice
+2022,9,6665,00-0035547,Joe Fortson,TE,KC,Out,Quadricep,Illness,Did Not Participate In Practice
+2022,9,1479,00-0030279,Keenan Allen,WR,LAC,Out,Hamstring,,Did Not Participate In Practice
+2022,9,2750,00-0031763,DeAndre Carter,WR,LAC,Questionable,Illness,,Limited Participation in Practice
+2022,9,4068,00-0033536,Mike Williams,WR,LAC,Out,Ankle,,Did Not Participate In Practice
+2022,9,4663,00-0033699,Austin Ekeler,RB,LAC,,Abdomen,,Full Participation in Practice
+2022,9,6074,00-0035329,Donald Parham,TE,LAC,Out,Hamstring,,Did Not Participate In Practice
+2022,9,7670,00-0036988,Josh Palmer,WR,LAC,,Concussion,,Full Participation in Practice
+2022,9,4039,00-0033908,Cooper Kupp,WR,LAR,,Ankle,,Full Participation in Practice
+2022,9,6938,00-0036414,Cam Akers,RB,LAR,,Not injury related - personal matter,,Full Participation in Practice
+2022,9,6853,00-0036415,Van Jefferson,WR,LAR,Questionable,Knee,,Limited Participation in Practice
+2022,9,2028,00-0031280,Derek Carr,QB,LV,,Back,,Full Participation in Practice
+2022,9,2133,00-0031381,Davante Adams,WR,LV,,Illness,,Full Participation in Practice
+2022,9,2505,00-0031610,Darren Waller,TE,LV,Questionable,Hamstring,,Limited Participation in Practice
+2022,9,4177,00-0033555,Mack Hollins,WR,LV,,Heel,,Limited Participation in Practice
+2022,9,2749,00-0031687,Raheem Mostert,RB,MIA,,Not injury related - resting player,,Limited Participation in Practice
+2022,9,4854,00-0034054,River Cracraft,WR,MIA,Out,Illness,,Did Not Participate In Practice
+2022,9,5284,00-0034115,Jeffery Wilson,RB,MIA,,Not injury related - resting player,,Limited Participation in Practice
+2022,9,5008,00-0034798,Durham Smythe,TE,MIA,,Hamstring,,Limited Participation in Practice
+2022,9,7526,00-0036613,Jaylen Waddle,WR,MIA,,Shoulder,,Full Participation in Practice
+2022,9,,00-0037348,Tanner Conner,WR,MIA,Questionable,Knee,,Limited Participation in Practice
+2022,9,1689,00-0030035,Adam Thielen,WR,MIN,,Knee,,Full Participation in Practice
+2022,9,8180,00-0037291,Jalen Nailor,WR,MIN,Questionable,Illness,,Full Participation in Practice
+2022,9,312,00-0026293,Matt Slater,WR,NE,,Hamstring,,Limited Participation in Practice
+2022,9,2319,00-0031547,DeVante Parker,WR,NE,Out,Knee,,Did Not Participate In Practice
+2022,9,5890,00-0035657,Damien Harris,RB,NE,Questionable,Illness,,Limited Participation in Practice
+2022,9,8116,00-0038098,Pierre Strong,RB,NE,Questionable,Hamstring,,Limited Participation in Practice
+2022,9,956,00-0027966,Mark Ingram,RB,NO,Out,Knee,,Did Not Participate In Practice
+2022,9,1825,00-0031382,Jarvis Landry,WR,NO,Questionable,Ankle,,Limited Participation in Practice
+2022,9,3199,00-0032765,Michael Thomas,WR,NO,,Foot,,Did Not Participate In Practice
+2022,9,6869,00-0036422,Adam Trautman,TE,NO,,Ankle,,Full Participation in Practice
+2022,9,2460,00-0032134,C.J. Uzomah,TE,NYJ,,Shoulder,,Full Participation in Practice
+2022,9,4036,00-0033871,Corey Davis,WR,NYJ,Out,Knee,,Did Not Participate In Practice
+2022,9,6955,00-0035831,James Robinson,RB,NYJ,Questionable,Knee,,"
+    "
+2022,9,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Limited Participation in Practice
+2022,9,1346,00-0030068,Marquise Goodwin,WR,SEA,Out,Groin,,Did Not Participate In Practice
+2022,9,2374,00-0032211,Tyler Lockett,WR,SEA,,Hamstring,Ribs,Full Participation in Practice
+2022,9,5902,00-0035022,Penny Hart,WR,SEA,Questionable,Hamstring,,Limited Participation in Practice
+2022,9,5846,00-0035640,DK Metcalf,WR,SEA,,Knee,,Full Participation in Practice
+2022,9,5857,00-0035644,Noah Fant,TE,SEA,,Hamstring,,Full Participation in Practice
+2022,9,167,00-0019596,Tom Brady,QB,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,9,947,00-0027944,Julio Jones,WR,TB,,Knee,,Full Participation in Practice
+2022,9,2214,00-0031273,Cameron Brate,TE,TB,Out,Neck,,Limited Participation in Practice
+2022,9,2216,00-0031408,Mike Evans,WR,TB,,Ankle,Not injury related - resting p,Did Not Participate In Practice
+2022,9,5110,00-0034411,Russell Gage,WR,TB,Out,Hamstring,,Did Not Participate In Practice
+2022,9,1049,00-0029701,Ryan Tannehill,QB,TEN,Questionable,Ankle,,Limited Participation in Practice
+2022,9,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2022,9,7852,00-0036691,Tory Carter,RB,TEN,Out,Neck,,Did Not Participate In Practice
+2022,9,2251,00-0031260,Logan Thomas,TE,WAS,,Calf,,Full Participation in Practice
+2022,9,3664,00-0032602,J.D. McKissic,RB,WAS,Out,Neck,,Did Not Participate In Practice
+2022,9,8214,00-0037078,Cole Turner,TE,WAS,,Concussion,,Full Participation in Practice
+2022,9,8119,00-0037741,Jahan Dotson,WR,WAS,Out,Hamstring,,Did Not Participate In Practice
+2022,10,5849,00-0035228,Kyler Murray,QB,ARI,Questionable,Hamstring,,Limited Participation in Practice
+2022,10,5970,00-0035500,Greg Dortch,WR,ARI,Questionable,Groin,,Limited Participation in Practice
+2022,10,7601,00-0036936,Rondale Moore,WR,ARI,,Hand,,Full Participation in Practice
+2022,10,7531,00-0036825,Feleipe Franks,TE,ATL,Out,Calf,,Did Not Participate In Practice
+2022,10,886,00-0028063,Taiwan Jones,RB,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,10,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,10,4984,00-0034857,Josh Allen,QB,BUF,Questionable,right Elbow,,Limited Participation in Practice
+2022,10,3328,00-0032977,Rashard Higgins,WR,CAR,Out,Illness,,Did Not Participate In Practice
+2022,10,7216,00-0035956,Giovanni Ricci,TE,CAR,,Neck,,Full Participation in Practice
+2022,10,6814,00-0036268,Laviska Shenault,WR,CAR,,Illness,,Full Participation in Practice
+2022,10,6970,00-0036438,Stephen Sullivan,TE,CAR,,Illness,,Full Participation in Practice
+2022,10,7594,00-0036555,Chuba Hubbard,RB,CAR,Questionable,Ankle,,Full Participation in Practice
+2022,10,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Full Participation in Practice
+2022,10,4033,00-0033885,David Njoku,TE,CLE,Out,Ankle,,Did Not Participate In Practice
+2022,10,3164,00-0033045,Ezekiel Elliott,RB,DAL,Questionable,Knee,,Limited Participation in Practice
+2022,10,4234,00-0033591,Noah Brown,WR,DAL,,Foot,,Full Participation in Practice
+2022,10,5001,00-0034383,Dalton Schultz,TE,DAL,,Knee,,Full Participation in Practice
+2022,10,5038,00-0034764,Michael Gallup,WR,DAL,,Chest,,Full Participation in Practice
+2022,10,8917,00-0037801,Kavontae Turpin,WR,DAL,,Chest,,Full Participation in Practice
+2022,10,8110,00-0038041,Jake Ferguson,TE,DAL,,Illness,,Full Participation in Practice
+2022,10,6323,00-0034959,Andrew Beck,RB,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,10,7210,00-0035864,Kendall Hinton,WR,DEN,Questionable,Illness,,Did Not Participate In Practice
+2022,10,6805,00-0036412,K.J. Hamler,WR,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,10,7032,00-0036439,Tyrie Cleveland,WR,DEN,,Groin,,Full Participation in Practice
+2022,10,4171,00-0033943,Josh Reynolds,WR,DET,Out,Back,,Did Not Participate In Practice
+2022,10,4149,00-0033948,Jamaal Williams,RB,DET,,Not injury related - resting player,,Full Participation in Practice
+2022,10,6790,00-0036275,D'Andre Swift,RB,DET,,Ankle,Shoulder,Full Participation in Practice
+2022,10,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,,Limited Participation in Practice
+2022,10,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,10,1817,00-0031325,Sammy Watkins,WR,GB,,Knee,,Limited Participation in Practice
+2022,10,4199,00-0033293,Aaron Jones,RB,GB,,Ankle,,Limited Participation in Practice
+2022,10,5185,00-0034521,Allen Lazard,WR,GB,,Shoulder,,Limited Participation in Practice
+2022,10,7540,00-0036991,Amari Rodgers,WR,GB,Questionable,Hamstring,,Limited Participation in Practice
+2022,10,8121,00-0037816,Romeo Doubs,WR,GB,Out,Ankle,,Did Not Participate In Practice
+2022,10,8167,00-0038124,Christian Watson,WR,GB,,concussion protocol,,Full Participation in Practice
+2022,10,2197,00-0031236,Brandin Cooks,WR,HOU,Questionable,Wrist,,Limited Participation in Practice
+2022,10,2334,00-0032208,Phillip Dorsett,WR,HOU,,Ankle,,Full Participation in Practice
+2022,10,7569,00-0036554,Nico Collins,WR,HOU,Questionable,Groin,,Limited Participation in Practice
+2022,10,8129,00-0037258,Dameon Pierce,RB,HOU,,Chest,Shoulder,Full Participation in Practice
+2022,10,24,00-0026143,Matt Ryan,QB,IND,,right Shoulder,,Full Participation in Practice
+2022,10,4054,00-0033217,Mo Alie-Cox,TE,IND,Questionable,Ankle,,Limited Participation in Practice
+2022,10,6813,00-0036223,Jonathan Taylor,RB,IND,,Ankle,,Full Participation in Practice
+2022,10,7551,00-0036493,Deon Jackson,RB,IND,Out,Knee,,Did Not Participate In Practice
+2022,10,8219,00-0037755,Jelani Woods,TE,IND,Out,Shoulder,,Did Not Participate In Practice
+2022,10,4066,00-0033881,Evan Engram,TE,JAX,,Back,,Full Participation in Practice
+2022,10,1466,00-0030506,Travis Kelce,TE,KC,,Neck,,Full Participation in Practice
+2022,10,2161,00-0031376,Jerick McKinnon,RB,KC,Questionable,Shoulder,Knee / Hamstring,Limited Participation in Practice
+2022,10,5917,00-0035140,Mecole Hardman,WR,KC,Out,Abdomen,,Did Not Participate In Practice
+2022,10,6665,00-0035547,Joe Fortson,TE,KC,,Quadricep,,Full Participation in Practice
+2022,10,1479,00-0030279,Keenan Allen,WR,LAC,Out,Hamstring,,Did Not Participate In Practice
+2022,10,2750,00-0031763,DeAndre Carter,WR,LAC,,Ribs,,Full Participation in Practice
+2022,10,4068,00-0033536,Mike Williams,WR,LAC,Out,Ankle,,Did Not Participate In Practice
+2022,10,7554,00-0037011,Tre' McKitty,TE,LAC,,Hamstring,,Full Participation in Practice
+2022,10,421,00-0026498,Matthew Stafford,QB,LAR,Questionable,Concussion,,Limited Participation in Practice
+2022,10,2588,00-0031806,Malcolm Brown,RB,LAR,Out,Hamstring,,Did Not Participate In Practice
+2022,10,2028,00-0031280,Derek Carr,QB,LV,,Back,,Full Participation in Practice
+2022,10,2505,00-0031610,Darren Waller,TE,LV,,Hamstring,,Limited Participation in Practice
+2022,10,4622,00-0033681,Keelan Cole,WR,LV,,Knee,,Full Participation in Practice
+2022,10,5955,00-0034983,Hunter Renfrow,WR,LV,,Hamstring,Ribs,Limited Participation in Practice
+2022,10,2152,00-0031237,Teddy Bridgewater,QB,MIA,Questionable,Knee,,Limited Participation in Practice
+2022,10,4854,00-0034054,River Cracraft,WR,MIA,,Illness,,Full Participation in Practice
+2022,10,5154,00-0034487,Trent Sherfield,WR,MIA,Questionable,Toe,,"
+    "
+2022,10,5008,00-0034798,Durham Smythe,TE,MIA,,Hamstring,,Limited Participation in Practice
+2022,10,7526,00-0036613,Jaylen Waddle,WR,MIA,,Shoulder,,Full Participation in Practice
+2022,10,7535,00-0037004,Hunter Long,TE,MIA,Out,Concussion,Illness,Did Not Participate In Practice
+2022,10,,00-0037348,Tanner Conner,WR,MIA,Questionable,Knee,,Limited Participation in Practice
+2022,10,1689,00-0030035,Adam Thielen,WR,MIN,,Ankle,,Full Participation in Practice
+2022,10,956,00-0027966,Mark Ingram,RB,NO,Out,Knee,,Did Not Participate In Practice
+2022,10,1825,00-0031382,Jarvis Landry,WR,NO,,Ankle,,Limited Participation in Practice
+2022,10,3445,00-0032980,Marcus Johnson,WR,NYG,,Thumb,,Limited Participation in Practice
+2022,10,4131,00-0033932,Kenny Golladay,WR,NYG,Questionable,Knee,,Limited Participation in Practice
+2022,10,5137,00-0034286,Richie James,WR,NYG,,Concussion,,Full Participation in Practice
+2022,10,8225,00-0038115,Daniel Bellinger,TE,NYG,Out,Eye,,Did Not Participate In Practice
+2022,10,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Limited Participation in Practice
+2022,10,1346,00-0030068,Marquise Goodwin,WR,SEA,Questionable,Groin,,Full Participation in Practice
+2022,10,2374,00-0032211,Tyler Lockett,WR,SEA,,Hamstring,Ribs,Full Participation in Practice
+2022,10,5010,00-0034159,Will Dissly,TE,SEA,,Chest,,Full Participation in Practice
+2022,10,5902,00-0035022,Penny Hart,WR,SEA,,Hamstring,,Full Participation in Practice
+2022,10,6293,00-0035304,Cullen Gillaspia,RB,SEA,Out,Knee,,Did Not Participate In Practice
+2022,10,5846,00-0035640,DK Metcalf,WR,SEA,,Knee,,Full Participation in Practice
+2022,10,5857,00-0035644,Noah Fant,TE,SEA,,Knee,,Full Participation in Practice
+2022,10,6931,00-0036425,DeeJay Dallas,RB,SEA,,Knee,,Full Participation in Practice
+2022,10,1379,00-0029892,Kyle Juszczyk,RB,SF,,Finger,,Full Participation in Practice
+2022,10,2390,00-0032214,Tyler Kroft,TE,SF,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,10,5872,00-0035719,Deebo Samuel,WR,SF,,Hamstring,,Full Participation in Practice
+2022,10,7049,00-0036259,Jauan Jennings,WR,SF,,Hamstring,,Full Participation in Practice
+2022,10,167,00-0019596,Tom Brady,QB,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,10,947,00-0027944,Julio Jones,WR,TB,,Not injury related - resting player,Knee,Full Participation in Practice
+2022,10,2214,00-0031273,Cameron Brate,TE,TB,Questionable,Neck,,Full Participation in Practice
+2022,10,2216,00-0031408,Mike Evans,WR,TB,,Ribs,Ankle,Limited Participation in Practice
+2022,10,5110,00-0034411,Russell Gage,WR,TB,Out,Hamstring,,Did Not Participate In Practice
+2022,10,1049,00-0029701,Ryan Tannehill,QB,TEN,Questionable,Ankle,,Limited Participation in Practice
+2022,10,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2022,10,5536,00-0034253,Dontrell Hilliard,RB,TEN,,Groin,,Full Participation in Practice
+2022,10,7852,00-0036691,Tory Carter,RB,TEN,,Neck,,Full Participation in Practice
+2022,10,3664,00-0032602,J.D. McKissic,RB,WAS,Out,Neck,,Did Not Participate In Practice
+2022,10,8119,00-0037741,Jahan Dotson,WR,WAS,,Hamstring,,Full Participation in Practice
+2022,11,533,00-0027688,Colt McCoy,QB,ARI,,Knee,,Full Participation in Practice
+2022,11,1339,00-0030061,Zach Ertz,TE,ARI,Out,Knee,,Did Not Participate In Practice
+2022,11,1426,00-0030564,DeAndre Hopkins,WR,ARI,Questionable,Hamstring,,Limited Participation in Practice
+2022,11,5849,00-0035228,Kyler Murray,QB,ARI,Questionable,Hamstring,,Limited Participation in Practice
+2022,11,7531,00-0036825,Feleipe Franks,TE,ATL,Out,Calf,,Did Not Participate In Practice
+2022,11,5248,00-0034184,Gus Edwards,RB,BAL,Questionable,Hamstring,Knee,Limited Participation in Practice
+2022,11,5012,00-0034753,Mark Andrews,TE,BAL,Questionable,Knee,Shoulder,Full Participation in Practice
+2022,11,4881,00-0034796,Lamar Jackson,QB,BAL,Questionable,Illness,,Did Not Participate In Practice
+2022,11,2821,00-0031787,Jake Kumerow,WR,BUF,Out,Ankle,,Did Not Participate In Practice
+2022,11,4197,00-0033466,Isaiah McKenzie,WR,BUF,,Illness,,Full Participation in Practice
+2022,11,4984,00-0034857,Josh Allen,QB,BUF,,right Elbow,,Limited Participation in Practice
+2022,11,7204,00-0036187,Reggie Gilliam,RB,BUF,Questionable,Illness,,Limited Participation in Practice
+2022,11,4335,00-0033275,Phillip Walker,QB,CAR,Out,Ankle,,Did Not Participate In Practice
+2022,11,7216,00-0035956,Giovanni Ricci,TE,CAR,Questionable,Neck,,Full Participation in Practice
+2022,11,5878,00-0035624,N'Keal Harry,WR,CHI,Out,Illness,,Did Not Participate In Practice
+2022,11,5892,00-0035685,David Montgomery,RB,CHI,,Not injury related - personal matter,,Full Participation in Practice
+2022,11,6826,00-0036290,Cole Kmet,TE,CHI,,Thigh,,Full Participation in Practice
+2022,11,6069,00-0035399,Stanley Morgan,WR,CIN,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,11,7794,00-0036857,Chris Evans,RB,CIN,Questionable,Knee,,Limited Participation in Practice
+2022,11,7564,00-0036900,Ja'Marr Chase,WR,CIN,Out,Hip,,Did Not Participate In Practice
+2022,11,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Did Not Participate In Practice
+2022,11,4033,00-0033885,David Njoku,TE,CLE,Questionable,Ankle,,Limited Participation in Practice
+2022,11,3164,00-0033045,Ezekiel Elliott,RB,DAL,Questionable,Knee,,Limited Participation in Practice
+2022,11,5038,00-0034764,Michael Gallup,WR,DAL,,Knee,,Full Participation in Practice
+2022,11,1476,00-0030513,Latavius Murray,RB,DEN,,Wrist,,Full Participation in Practice
+2022,11,6323,00-0034959,Andrew Beck,RB,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,11,7210,00-0035864,Kendall Hinton,WR,DEN,Questionable,Shoulder,,Limited Participation in Practice
+2022,11,6783,00-0036407,Jerry Jeudy,WR,DEN,Out,Ankle,,Did Not Participate In Practice
+2022,11,6805,00-0036412,K.J. Hamler,WR,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,11,4171,00-0033943,Josh Reynolds,WR,DET,Questionable,Back,,Did Not Participate In Practice
+2022,11,4149,00-0033948,Jamaal Williams,RB,DET,,Illness,,Full Participation in Practice
+2022,11,6395,00-0034930,Trinity Benson,WR,DET,,Knee,,Did Not Participate In Practice
+2022,11,6790,00-0036275,D'Andre Swift,RB,DET,,Shoulder,Ankle,Full Participation in Practice
+2022,11,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,,Limited Participation in Practice
+2022,11,4199,00-0033293,Aaron Jones,RB,GB,,Shin,,Limited Participation in Practice
+2022,11,5185,00-0034521,Allen Lazard,WR,GB,,Shoulder,,Limited Participation in Practice
+2022,11,8121,00-0037816,Romeo Doubs,WR,GB,Out,Ankle,,Did Not Participate In Practice
+2022,11,8167,00-0038124,Christian Watson,WR,GB,,Ankle,,Full Participation in Practice
+2022,11,2197,00-0031236,Brandin Cooks,WR,HOU,,Hip,Wrist,Full Participation in Practice
+2022,11,4718,00-0033854,Dare Ogunbowale,RB,HOU,,Foot,,Full Participation in Practice
+2022,11,7569,00-0036554,Nico Collins,WR,HOU,,Groin,,Full Participation in Practice
+2022,11,7551,00-0036493,Deon Jackson,RB,IND,,Knee,,Full Participation in Practice
+2022,11,8219,00-0037755,Jelani Woods,TE,IND,Out,Shoulder,,Did Not Participate In Practice
+2022,11,2161,00-0031376,Jerick McKinnon,RB,KC,,Hamstring,Shoulder,Limited Participation in Practice
+2022,11,4040,00-0033857,JuJu Smith-Schuster,WR,KC,Out,Concussion,,Did Not Participate In Practice
+2022,11,5086,00-0034272,Marquez Valdes-Scantling,WR,KC,,Illness,,Full Participation in Practice
+2022,11,5917,00-0035140,Mecole Hardman,WR,KC,,Abdomen,Illness,Did Not Participate In Practice
+2022,11,8205,00-0037197,Isiah Pacheco,RB,KC,,Quadricep,,Full Participation in Practice
+2022,11,1479,00-0030279,Keenan Allen,WR,LAC,Questionable,Hamstring,,Full Participation in Practice
+2022,11,2750,00-0031763,DeAndre Carter,WR,LAC,,Ribs,,Full Participation in Practice
+2022,11,4068,00-0033536,Mike Williams,WR,LAC,Questionable,Ankle,,Full Participation in Practice
+2022,11,4089,00-0033895,Gerald Everett,TE,LAC,Questionable,Groin,,Full Participation in Practice
+2022,11,421,00-0026498,Matthew Stafford,QB,LAR,,Concussion,,Full Participation in Practice
+2022,11,5806,00-0034899,John Wolford,QB,LAR,Questionable,Neck,,Full Participation in Practice
+2022,11,1034,00-0029239,Brandon Bolden,RB,LV,,Not injury related - personal matter,,Full Participation in Practice
+2022,11,2028,00-0031280,Derek Carr,QB,LV,,Back,,Full Participation in Practice
+2022,11,2133,00-0031381,Davante Adams,WR,LV,Questionable,Abdomen,,Limited Participation in Practice
+2022,11,2359,00-0032104,Ameer Abdullah,RB,LV,,Illness,,Full Participation in Practice
+2022,11,6794,00-0036322,Justin Jefferson,WR,MIN,,Toe,,Full Participation in Practice
+2022,11,2319,00-0031547,DeVante Parker,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2022,11,956,00-0027966,Mark Ingram,RB,NO,Out,Knee,,Did Not Participate In Practice
+2022,11,1825,00-0031382,Jarvis Landry,WR,NO,,Ankle,,Limited Participation in Practice
+2022,11,4131,00-0033932,Kenny Golladay,WR,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2022,11,8225,00-0038115,Daniel Bellinger,TE,NYG,Out,Eye,,Did Not Participate In Practice
+2022,11,8126,00-0038117,Wan'Dale Robinson,WR,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2022,11,4036,00-0033871,Corey Davis,WR,NYJ,Out,Knee,,Did Not Participate In Practice
+2022,11,7597,00-0036510,Kenny Yeboah,TE,NYJ,Doubtful,Calf,,Did Not Participate In Practice
+2022,11,5859,00-0035676,A.J. Brown,WR,PHI,,Ankle,,Full Participation in Practice
+2022,11,7525,00-0036912,DeVonta Smith,WR,PHI,,Knee,,Full Participation in Practice
+2022,11,8414,00-0037132,Britain Covey,WR,PHI,,Thigh,,Full Participation in Practice
+2022,11,7528,00-0036893,Najee Harris,RB,PIT,,Knee,,Full Participation in Practice
+2022,11,8176,00-0037828,Danny Gray,WR,SF,,Ankle,,Full Participation in Practice
+2022,11,1049,00-0029701,Ryan Tannehill,QB,TEN,,Ankle,,Full Participation in Practice
+2022,11,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2022,11,4420,00-0033386,Cody Hollister,WR,TEN,,Back,,Full Participation in Practice
+2022,11,2251,00-0031260,Logan Thomas,TE,WAS,,Rib,,Full Participation in Practice
+2022,11,3664,00-0032602,J.D. McKissic,RB,WAS,Out,Neck,,Did Not Participate In Practice
+2022,11,3312,00-0032975,Jonathan Williams,RB,WAS,Questionable,Knee,,Limited Participation in Practice
+2022,11,4082,00-0033282,Curtis Samuel,WR,WAS,,Shin,,Full Participation in Practice
+2022,11,6945,00-0036328,Antonio Gibson,RB,WAS,,Knee,,Full Participation in Practice
+2022,11,8665,00-0037168,Armani Rogers,TE,WAS,Out,Knee,Ankle,Did Not Participate In Practice
+2022,12,533,00-0027688,Colt McCoy,QB,ARI,,right Elbow,,Full Participation in Practice
+2022,12,1339,00-0030061,Zach Ertz,TE,ARI,Out,Knee,,Did Not Participate In Practice
+2022,12,5974,00-0035146,Trace McSorley,QB,ARI,Questionable,Illness,,Did Not Participate In Practice
+2022,12,5849,00-0035228,Kyler Murray,QB,ARI,,Hamstring,,Full Participation in Practice
+2022,12,5970,00-0035500,Greg Dortch,WR,ARI,Questionable,Thumb,,Did Not Participate In Practice
+2022,12,7601,00-0036936,Rondale Moore,WR,ARI,Out,Groin,,Did Not Participate In Practice
+2022,12,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Limited Participation in Practice
+2022,12,7531,00-0036825,Feleipe Franks,TE,ATL,Questionable,Calf,,Limited Participation in Practice
+2022,12,7741,00-0036829,Caleb Huntley,RB,ATL,Questionable,Ankle,,Limited Participation in Practice
+2022,12,3286,00-0032775,Demarcus Robinson,WR,BAL,Questionable,Hip,,Full Participation in Practice
+2022,12,5248,00-0034184,Gus Edwards,RB,BAL,Questionable,Hamstring,Knee,Full Participation in Practice
+2022,12,4881,00-0034796,Lamar Jackson,QB,BAL,,Hip,,Full Participation in Practice
+2022,12,6847,00-0036331,Devin Duvernay,WR,BAL,Questionable,Hamstring,,Limited Participation in Practice
+2022,12,8131,00-0037838,Isaiah Likely,TE,BAL,Questionable,Ankle,,Limited Participation in Practice
+2022,12,4984,00-0034857,Josh Allen,QB,BUF,,right Elbow,,Limited Participation in Practice
+2022,12,4335,00-0033275,Phillip Walker,QB,CAR,Doubtful,Ankle,,Limited Participation in Practice
+2022,12,4111,00-0033925,D'Onta Foreman,RB,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2022,12,4995,00-0034365,Ian Thomas,TE,CAR,Questionable,Illness,,Did Not Participate In Practice
+2022,12,7216,00-0035956,Giovanni Ricci,TE,CAR,Doubtful,Neck,,Did Not Participate In Practice
+2022,12,6970,00-0036438,Stephen Sullivan,TE,CAR,Questionable,Illness,,Did Not Participate In Practice
+2022,12,7603,00-0036572,Shi Smith,WR,CAR,,Illness,,Full Participation in Practice
+2022,12,7565,00-0036955,Terrace Marshall,WR,CAR,Questionable,Shoulder,,Full Participation in Practice
+2022,12,7591,00-0036945,Justin Fields,QB,CHI,Questionable,left Shoulder,,Limited Participation in Practice
+2022,12,4018,00-0033897,Joe Mixon,RB,CIN,Out,Concussion,,Did Not Participate In Practice
+2022,12,7794,00-0036857,Chris Evans,RB,CIN,,Knee,,Full Participation in Practice
+2022,12,7564,00-0036900,Ja'Marr Chase,WR,CIN,Questionable,Hip,,Limited Participation in Practice
+2022,12,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Full Participation in Practice
+2022,12,4033,00-0033885,David Njoku,TE,CLE,,Ankle,Knee,Limited Participation in Practice
+2022,12,3164,00-0033045,Ezekiel Elliott,RB,DAL,,Knee,,Full Participation in Practice
+2022,12,1476,00-0030513,Latavius Murray,RB,DEN,,Wrist,,Full Participation in Practice
+2022,12,6323,00-0034959,Andrew Beck,RB,DEN,Questionable,Hamstring,,Limited Participation in Practice
+2022,12,6783,00-0036407,Jerry Jeudy,WR,DEN,Out,Ankle,,Did Not Participate In Practice
+2022,12,6805,00-0036412,K.J. Hamler,WR,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,12,4171,00-0033943,Josh Reynolds,WR,DET,Questionable,Back,,Limited Participation in Practice
+2022,12,4951,00-0034777,D.J. Chark,WR,DET,,Ankle,,Full Participation in Practice
+2022,12,6790,00-0036275,D'Andre Swift,RB,DET,,Shoulder,Ankle,Full Participation in Practice
+2022,12,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,,Full Participation in Practice
+2022,12,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,12,928,00-0028002,Randall Cobb,WR,GB,,Illness,,Limited Participation in Practice
+2022,12,4199,00-0033293,Aaron Jones,RB,GB,,Shin,Glute,Limited Participation in Practice
+2022,12,4602,00-0033757,Robert Tonyan,TE,GB,,Illness,,Full Participation in Practice
+2022,12,5185,00-0034521,Allen Lazard,WR,GB,,Shoulder,,Limited Participation in Practice
+2022,12,8121,00-0037816,Romeo Doubs,WR,GB,Out,Ankle,,Did Not Participate In Practice
+2022,12,5880,00-0035639,Parris Campbell,WR,IND,,Illness,,Full Participation in Practice
+2022,12,7602,00-0036876,Kylen Granson,TE,IND,Questionable,Illness,,Did Not Participate In Practice
+2022,12,8219,00-0037755,Jelani Woods,TE,IND,,Shoulder,,Full Participation in Practice
+2022,12,2161,00-0031376,Jerick McKinnon,RB,KC,,Hamstring,Shoulder,Full Participation in Practice
+2022,12,2471,00-0031595,Michael Burton,RB,KC,,Illness,,Full Participation in Practice
+2022,12,4040,00-0033857,JuJu Smith-Schuster,WR,KC,,Concussion,,Full Participation in Practice
+2022,12,7606,00-0036913,Kadarius Toney,WR,KC,Out,Hamstring,,Did Not Participate In Practice
+2022,12,1479,00-0030279,Keenan Allen,WR,LAC,,Hamstring,,Full Participation in Practice
+2022,12,4068,00-0033536,Mike Williams,WR,LAC,Out,Ankle,,Did Not Participate In Practice
+2022,12,4089,00-0033895,Gerald Everett,TE,LAC,,Groin,,Full Participation in Practice
+2022,12,421,00-0026498,Matthew Stafford,QB,LAR,Out,Concussion,Neck,Did Not Participate In Practice
+2022,12,1992,00-0031428,Allen Robinson,WR,LAR,Questionable,Ankle,,Limited Participation in Practice
+2022,12,3271,00-0033110,Tyler Higbee,TE,LAR,Questionable,Knee,,Limited Participation in Practice
+2022,12,5806,00-0034899,John Wolford,QB,LAR,,Neck,,Full Participation in Practice
+2022,12,5850,00-0035700,Josh Jacobs,RB,LV,Questionable,Calf,,Limited Participation in Practice
+2022,12,2152,00-0031237,Teddy Bridgewater,QB,MIA,Questionable,Knee,,Limited Participation in Practice
+2022,12,2749,00-0031687,Raheem Mostert,RB,MIA,Doubtful,Knee,,Limited Participation in Practice
+2022,12,5008,00-0034798,Durham Smythe,TE,MIA,,Hamstring,,Full Participation in Practice
+2022,12,7526,00-0036613,Jaylen Waddle,WR,MIA,,Shoulder,,Full Participation in Practice
+2022,12,7535,00-0037004,Hunter Long,TE,MIA,,Concussion,,Full Participation in Practice
+2022,12,,00-0037348,Tanner Conner,WR,MIA,,Knee,Back,Full Participation in Practice
+2022,12,6794,00-0036322,Justin Jefferson,WR,MIN,,Toe,,Full Participation in Practice
+2022,12,2319,00-0031547,DeVante Parker,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2022,12,956,00-0027966,Mark Ingram,RB,NO,Questionable,Knee,,Limited Participation in Practice
+2022,12,1825,00-0031382,Jarvis Landry,WR,NO,,Ankle,,Limited Participation in Practice
+2022,12,4035,00-0033906,Alvin Kamara,RB,NO,Questionable,Illness,,Full Participation in Practice
+2022,12,5137,00-0034286,Richie James,WR,NYG,Questionable,Knee,,Limited Participation in Practice
+2022,12,8225,00-0038115,Daniel Bellinger,TE,NYG,Out,Eye,,Did Not Participate In Practice
+2022,12,4036,00-0033871,Corey Davis,WR,NYJ,,Knee,,Full Participation in Practice
+2022,12,7597,00-0036510,Kenny Yeboah,TE,NYJ,Doubtful,Calf,,Did Not Participate In Practice
+2022,12,5859,00-0035676,A.J. Brown,WR,PHI,,Illness,,Full Participation in Practice
+2022,12,7525,00-0036912,DeVonta Smith,WR,PHI,,Knee,,Full Participation in Practice
+2022,12,5965,00-0035703,Miles Boykin,WR,PIT,Questionable,Oblique,,Limited Participation in Practice
+2022,12,8228,00-0037228,Jaylen Warren,RB,PIT,Out,Hamstring,,Did Not Participate In Practice
+2022,12,8181,00-0037304,Connor Heyward,RB,PIT,,Illness,,Full Participation in Practice
+2022,12,6931,00-0036425,DeeJay Dallas,RB,SEA,,Illness,,Did Not Participate In Practice
+2022,12,7612,00-0036620,D'Wayne Eskridge,WR,SEA,Out,Hand,,Did Not Participate In Practice
+2022,12,5872,00-0035719,Deebo Samuel,WR,SF,Questionable,Hamstring,,Limited Participation in Practice
+2022,12,167,00-0019596,Tom Brady,QB,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,12,947,00-0027944,Julio Jones,WR,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,12,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Did Not Participate In Practice
+2022,12,3969,00-0033856,Leonard Fournette,RB,TB,Doubtful,Hip,,Limited Participation in Practice
+2022,12,5110,00-0034411,Russell Gage,WR,TB,Out,Hamstring,,Did Not Participate In Practice
+2022,12,1049,00-0029701,Ryan Tannehill,QB,TEN,,Ankle,,Full Participation in Practice
+2022,12,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2022,12,8123,00-0037617,Hassan Haskins,RB,TEN,Questionable,Hip,,Limited Participation in Practice
+2022,12,2251,00-0031260,Logan Thomas,TE,WAS,Questionable,Rib,Illness,Did Not Participate In Practice
+2022,12,2711,00-0031800,Taylor Heinicke,QB,WAS,,Back,,Full Participation in Practice
+2022,12,7751,00-0036671,Dax Milne,WR,WAS,Out,Foot,,Did Not Participate In Practice
+2022,13,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2022,13,2474,00-0031598,Nick Boyle,TE,BAL,,Illness,,Full Participation in Practice
+2022,13,4881,00-0034796,Lamar Jackson,QB,BAL,,Quadricep,,Full Participation in Practice
+2022,13,7595,00-0036630,Tylan Wallace,WR,BAL,Out,Hamstring,,Did Not Participate In Practice
+2022,13,8131,00-0037838,Isaiah Likely,TE,BAL,,Ankle,,Full Participation in Practice
+2022,13,886,00-0028063,Taiwan Jones,RB,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,13,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,13,4984,00-0034857,Josh Allen,QB,BUF,,right Elbow,,Full Participation in Practice
+2022,13,7536,00-0036590,Quintin Morris,TE,BUF,Questionable,Illness,,Full Participation in Practice
+2022,13,8134,00-0037261,Khalil Shakir,WR,BUF,,Illness,,Full Participation in Practice
+2022,13,2549,00-0032156,Trevor Siemian,QB,CHI,Out,Oblique,,Did Not Participate In Practice
+2022,13,4992,00-0034860,Dante Pettis,WR,CHI,,Illness,,Full Participation in Practice
+2022,13,6886,00-0036326,Chase Claypool,WR,CHI,,Knee,,Full Participation in Practice
+2022,13,7591,00-0036945,Justin Fields,QB,CHI,,Shoulder,,Full Participation in Practice
+2022,13,4018,00-0033897,Joe Mixon,RB,CIN,Questionable,Concussion,,Limited Participation in Practice
+2022,13,7564,00-0036900,Ja'Marr Chase,WR,CIN,Questionable,Hip,,Full Participation in Practice
+2022,13,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Did Not Participate In Practice
+2022,13,4033,00-0033885,David Njoku,TE,CLE,Out,Knee,,Did Not Participate In Practice
+2022,13,4988,00-0034791,Nick Chubb,RB,CLE,,Not injury related - resting player,,Did Not Participate In Practice
+2022,13,5038,00-0034764,Michael Gallup,WR,DAL,Questionable,Illness,,Limited Participation in Practice
+2022,13,5045,00-0034348,Courtland Sutton,WR,DEN,Questionable,Illness,,Did Not Participate In Practice
+2022,13,6323,00-0034959,Andrew Beck,RB,DEN,Out,Hamstring,Illness,Did Not Participate In Practice
+2022,13,7210,00-0035864,Kendall Hinton,WR,DEN,,Foot,,Full Participation in Practice
+2022,13,6783,00-0036407,Jerry Jeudy,WR,DEN,Questionable,Ankle,,Limited Participation in Practice
+2022,13,6805,00-0036412,K.J. Hamler,WR,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,13,8416,00-0037387,Jalen Virgil,WR,DEN,,Hip,,Full Participation in Practice
+2022,13,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,Rib,Limited Participation in Practice
+2022,13,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,13,4199,00-0033293,Aaron Jones,RB,GB,,Shin,Glute,Limited Participation in Practice
+2022,13,6828,00-0036265,A.J. Dillon,RB,GB,,Quadricep,,Limited Participation in Practice
+2022,13,8121,00-0037816,Romeo Doubs,WR,GB,Questionable,Ankle,,Limited Participation in Practice
+2022,13,1387,00-0030288,Rex Burkhead,RB,HOU,Questionable,Concussion,,Full Participation in Practice
+2022,13,2197,00-0031236,Brandin Cooks,WR,HOU,Out,Calf,,Did Not Participate In Practice
+2022,13,5007,00-0034366,Keke Coutee,WR,IND,,Illness,,Full Participation in Practice
+2022,13,7602,00-0036876,Kylen Granson,TE,IND,,Illness,,Full Participation in Practice
+2022,13,8219,00-0037755,Jelani Woods,TE,IND,Questionable,Shoulder,Quadricep,Full Participation in Practice
+2022,13,4080,00-0033891,Zay Jones,WR,JAX,Questionable,Chest,,Limited Participation in Practice
+2022,13,5916,00-0035664,Darrell Henderson,RB,JAX,Questionable,Illness,,Did Not Participate In Practice
+2022,13,7543,00-0036973,Travis Etienne,RB,JAX,Questionable,Foot,,Limited Participation in Practice
+2022,13,2161,00-0031376,Jerick McKinnon,RB,KC,,Hamstring,,Full Participation in Practice
+2022,13,4040,00-0033857,JuJu Smith-Schuster,WR,KC,,Illness,,Full Participation in Practice
+2022,13,5086,00-0034272,Marquez Valdes-Scantling,WR,KC,,Shoulder,,Full Participation in Practice
+2022,13,5374,00-0034386,Justin Watson,WR,KC,,Knee,,Full Participation in Practice
+2022,13,7606,00-0036913,Kadarius Toney,WR,KC,Out,Hamstring,,Did Not Participate In Practice
+2022,13,4068,00-0033536,Mike Williams,WR,LAC,Out,Ankle,,Did Not Participate In Practice
+2022,13,421,00-0026498,Matthew Stafford,QB,LAR,Out,Concussion,Neck,Did Not Participate In Practice
+2022,13,3271,00-0033110,Tyler Higbee,TE,LAR,,Not injury related - resting player,,Did Not Participate In Practice
+2022,13,6938,00-0036414,Cam Akers,RB,LAR,,Illness,,Full Participation in Practice
+2022,13,8745,00-0037055,Lance McCutcheon,WR,LAR,Out,Shoulder,,Did Not Participate In Practice
+2022,13,1034,00-0029239,Brandon Bolden,RB,LV,Questionable,Calf,,Limited Participation in Practice
+2022,13,2028,00-0031280,Derek Carr,QB,LV,,Back,,Full Participation in Practice
+2022,13,6075,00-0035562,Jesper Horsted,TE,LV,Out,Concussion,,Did Not Participate In Practice
+2022,13,5850,00-0035700,Josh Jacobs,RB,LV,Questionable,Calf,,Limited Participation in Practice
+2022,13,2152,00-0031237,Teddy Bridgewater,QB,MIA,Questionable,Knee,,Limited Participation in Practice
+2022,13,2749,00-0031687,Raheem Mostert,RB,MIA,,Knee,,Full Participation in Practice
+2022,13,5980,00-0035311,Myles Gaskin,RB,MIA,Questionable,Shoulder,Ankle,Limited Participation in Practice
+2022,13,6768,00-0036212,Tua Tagovailoa,QB,MIA,,Ankle,,Full Participation in Practice
+2022,13,,00-0037348,Tanner Conner,WR,MIA,,Knee,,Full Participation in Practice
+2022,13,7288,00-0035823,Ben Ellefson,TE,MIN,Out,Groin,,Did Not Participate In Practice
+2022,13,2319,00-0031547,DeVante Parker,WR,NE,,Knee,,Full Participation in Practice
+2022,13,5947,00-0034960,Jakobi Meyers,WR,NE,Questionable,Shoulder,,Limited Participation in Practice
+2022,13,5890,00-0035657,Damien Harris,RB,NE,Out,Thigh,,Did Not Participate In Practice
+2022,13,956,00-0027966,Mark Ingram,RB,NO,,Foot,,Full Participation in Practice
+2022,13,1825,00-0031382,Jarvis Landry,WR,NO,,Ankle,,Limited Participation in Practice
+2022,13,2312,00-0031545,Kevin White,WR,NO,Questionable,Illness,,Limited Participation in Practice
+2022,13,7002,00-0036040,Juwan Johnson,TE,NO,Out,Ankle,,Did Not Participate In Practice
+2022,13,8676,00-0037545,Rashid Shaheed,WR,NO,,Back,,Limited Participation in Practice
+2022,13,4131,00-0033932,Kenny Golladay,WR,NYG,Questionable,Illness,,"
+    "
+2022,13,5137,00-0034286,Richie James,WR,NYG,Questionable,Knee,,Limited Participation in Practice
+2022,13,6149,00-0035535,Darius Slayton,WR,NYG,Questionable,Illness,,Did Not Participate In Practice
+2022,13,7529,00-0036569,Gary Brightwell,RB,NYG,Questionable,Illness,,Limited Participation in Practice
+2022,13,8225,00-0038115,Daniel Bellinger,TE,NYG,Questionable,Eye,,Limited Participation in Practice
+2022,13,7597,00-0036510,Kenny Yeboah,TE,NYJ,,Calf,,Full Participation in Practice
+2022,13,7607,00-0036924,Michael Carter,RB,NYJ,Doubtful,Ankle,,Did Not Participate In Practice
+2022,13,4319,00-0033251,Zach Pascal,WR,PHI,,Groin,,Full Participation in Practice
+2022,13,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Limited Participation in Practice
+2022,13,7525,00-0036912,DeVonta Smith,WR,PHI,,Groin,,Full Participation in Practice
+2022,13,6156,00-0035217,Benny Snell,RB,PIT,,Knee,,Full Participation in Practice
+2022,13,5965,00-0035703,Miles Boykin,WR,PIT,,Oblique,,Full Participation in Practice
+2022,13,7528,00-0036893,Najee Harris,RB,PIT,,Oblique,,Limited Participation in Practice
+2022,13,8228,00-0037228,Jaylen Warren,RB,PIT,Questionable,Hamstring,,Full Participation in Practice
+2022,13,1346,00-0030068,Marquise Goodwin,WR,SEA,,Illness,,Full Participation in Practice
+2022,13,6012,00-0035594,Travis Homer,RB,SEA,Questionable,Illness,Knee,Limited Participation in Practice
+2022,13,6984,00-0035860,Tony Jones,RB,SEA,,Illness,,Full Participation in Practice
+2022,13,1837,00-0031345,Jimmy Garoppolo,QB,SF,,Knee,,Full Participation in Practice
+2022,13,4034,00-0033280,Christian McCaffrey,RB,SF,,Knee,,Full Participation in Practice
+2022,13,5872,00-0035719,Deebo Samuel,WR,SF,Questionable,Quadricep,,Limited Participation in Practice
+2022,13,7561,00-0036567,Elijah Mitchell,RB,SF,Out,Knee,,Did Not Participate In Practice
+2022,13,167,00-0019596,Tom Brady,QB,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,13,947,00-0027944,Julio Jones,WR,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,13,2214,00-0031273,Cameron Brate,TE,TB,Questionable,Illness,,Full Participation in Practice
+2022,13,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,13,3969,00-0033856,Leonard Fournette,RB,TB,Questionable,Hip,,Full Participation in Practice
+2022,13,5110,00-0034411,Russell Gage,WR,TB,Questionable,Hamstring,,Full Participation in Practice
+2022,13,1049,00-0029701,Ryan Tannehill,QB,TEN,,Ankle,,Full Participation in Practice
+2022,13,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2022,13,4420,00-0033386,Cody Hollister,WR,TEN,Out,Neck,,Did Not Participate In Practice
+2022,13,8123,00-0037617,Hassan Haskins,RB,TEN,Questionable,Hip,,Limited Participation in Practice
+2022,13,8135,00-0037742,Treylon Burks,WR,TEN,,Illness,,Full Participation in Practice
+2022,13,2251,00-0031260,Logan Thomas,TE,WAS,,Rib,,Full Participation in Practice
+2022,13,6945,00-0036328,Antonio Gibson,RB,WAS,Questionable,Foot,,Limited Participation in Practice
+2022,13,7751,00-0036671,Dax Milne,WR,WAS,Out,Foot,,Did Not Participate In Practice
+2022,14,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Illness,,Full Participation in Practice
+2022,14,5970,00-0035500,Greg Dortch,WR,ARI,,Thumb,,Full Participation in Practice
+2022,14,7601,00-0036936,Rondale Moore,WR,ARI,Out,Groin,,Did Not Participate In Practice
+2022,14,4881,00-0034796,Lamar Jackson,QB,BAL,Doubtful,Knee,,Did Not Participate In Practice
+2022,14,6847,00-0036331,Devin Duvernay,WR,BAL,,Not injury related - resting player,,Did Not Participate In Practice
+2022,14,886,00-0028063,Taiwan Jones,RB,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,14,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,14,4984,00-0034857,Josh Allen,QB,BUF,,right Elbow,,Full Participation in Practice
+2022,14,7204,00-0036187,Reggie Gilliam,RB,BUF,Out,Ankle,,Did Not Participate In Practice
+2022,14,4111,00-0033925,D'Onta Foreman,RB,CAR,,Foot,,Full Participation in Practice
+2022,14,7216,00-0035956,Giovanni Ricci,TE,CAR,,Neck,,Full Participation in Practice
+2022,14,4018,00-0033897,Joe Mixon,RB,CIN,,Concussion,,Full Participation in Practice
+2022,14,4973,00-0034830,Hayden Hurst,TE,CIN,Out,Calf,,Did Not Participate In Practice
+2022,14,6801,00-0036410,Tee Higgins,WR,CIN,,Hamstring,,Limited Participation in Practice
+2022,14,2309,00-0031544,Amari Cooper,WR,CLE,Questionable,Not injury related - resting player,Hip,Did Not Participate In Practice
+2022,14,4443,00-0033439,Pharaoh Brown,TE,CLE,,Illness,,Full Participation in Practice
+2022,14,4033,00-0033885,David Njoku,TE,CLE,,Knee,,Limited Participation in Practice
+2022,14,7533,00-0036999,Anthony Schwartz,WR,CLE,,Concussion,,Did Not Participate In Practice
+2022,14,8118,00-0037257,David Bell,WR,CLE,,Thumb,Toe,Did Not Participate In Practice
+2022,14,5045,00-0034348,Courtland Sutton,WR,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,14,6323,00-0034959,Andrew Beck,RB,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,14,6783,00-0036407,Jerry Jeudy,WR,DEN,,Ankle,,Full Participation in Practice
+2022,14,6843,00-0036423,Albert Okwuegbunam,TE,DEN,,Illness,,Full Participation in Practice
+2022,14,3634,00-0032464,Kalif Raymond,WR,DET,Questionable,Illness,,Limited Participation in Practice
+2022,14,3343,00-0032792,Nate Sudfeld,QB,DET,Questionable,Illness,,Did Not Participate In Practice
+2022,14,4149,00-0033948,Jamaal Williams,RB,DET,,Hand,,Full Participation in Practice
+2022,14,6790,00-0036275,D'Andre Swift,RB,DET,,Ankle,,Full Participation in Practice
+2022,14,2197,00-0031236,Brandin Cooks,WR,HOU,Out,Calf,,Did Not Participate In Practice
+2022,14,7569,00-0036554,Nico Collins,WR,HOU,Out,Foot,,Did Not Participate In Practice
+2022,14,8820,00-0037456,Troy Hairston,RB,HOU,Questionable,Chest,,Limited Participation in Practice
+2022,14,4080,00-0033891,Zay Jones,WR,JAX,Questionable,Chest,,Limited Participation in Practice
+2022,14,7523,00-0036971,Trevor Lawrence,QB,JAX,Questionable,Toe,,Limited Participation in Practice
+2022,14,2161,00-0031376,Jerick McKinnon,RB,KC,,Hamstring,,Full Participation in Practice
+2022,14,4046,00-0033873,Patrick Mahomes,QB,KC,,Foot,,Full Participation in Practice
+2022,14,7606,00-0036913,Kadarius Toney,WR,KC,Questionable,Hamstring,,Limited Participation in Practice
+2022,14,8205,00-0037197,Isiah Pacheco,RB,KC,,Shoulder,Quadricep,Full Participation in Practice
+2022,14,2146,00-0031384,Richard Rodgers,TE,LAC,Questionable,Knee,,Did Not Participate In Practice
+2022,14,2750,00-0031763,DeAndre Carter,WR,LAC,,Quadricep,,Full Participation in Practice
+2022,14,4068,00-0033536,Mike Williams,WR,LAC,,Ankle,,Full Participation in Practice
+2022,14,3271,00-0033110,Tyler Higbee,TE,LAR,,Not injury related - resting player,,Full Participation in Practice
+2022,14,5695,00-0034646,Brandon Powell,WR,LAR,Questionable,Illness,,Did Not Participate In Practice
+2022,14,5806,00-0034899,John Wolford,QB,LAR,Questionable,Neck,,Limited Participation in Practice
+2022,14,7757,00-0036862,Ben Skowronek,WR,LAR,,Shoulder,,Full Participation in Practice
+2022,14,8745,00-0037055,Lance McCutcheon,WR,LAR,Questionable,Shoulder,,Limited Participation in Practice
+2022,14,1034,00-0029239,Brandon Bolden,RB,LV,,Calf,,Full Participation in Practice
+2022,14,2359,00-0032104,Ameer Abdullah,RB,LV,,Hamstring,,Full Participation in Practice
+2022,14,6075,00-0035562,Jesper Horsted,TE,LV,Out,Concussion,,Did Not Participate In Practice
+2022,14,5850,00-0035700,Josh Jacobs,RB,LV,Questionable,Quadricep,Calf,Limited Participation in Practice
+2022,14,2152,00-0031237,Teddy Bridgewater,QB,MIA,Questionable,Knee,,Limited Participation in Practice
+2022,14,3321,00-0033040,Tyreek Hill,WR,MIA,,Illness,,Full Participation in Practice
+2022,14,4854,00-0034054,River Cracraft,WR,MIA,Doubtful,Calf,,Did Not Participate In Practice
+2022,14,5008,00-0034798,Durham Smythe,TE,MIA,Questionable,Quadricep,Knee,Limited Participation in Practice
+2022,14,5980,00-0035311,Myles Gaskin,RB,MIA,,Shoulder,,Full Participation in Practice
+2022,14,6768,00-0036212,Tua Tagovailoa,QB,MIA,,Ankle,,Full Participation in Practice
+2022,14,7526,00-0036613,Jaylen Waddle,WR,MIA,,Fibula,,Full Participation in Practice
+2022,14,3832,00-0032918,C.J. Ham,RB,MIN,,Illness,,Full Participation in Practice
+2022,14,5947,00-0034960,Jakobi Meyers,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2022,14,5890,00-0035657,Damien Harris,RB,NE,Doubtful,Thigh,,Did Not Participate In Practice
+2022,14,3445,00-0032980,Marcus Johnson,WR,NYG,,Illness,,Did Not Participate In Practice
+2022,14,4131,00-0033932,Kenny Golladay,WR,NYG,,Illness,,Full Participation in Practice
+2022,14,5137,00-0034286,Richie James,WR,NYG,,Knee,,Full Participation in Practice
+2022,14,4866,00-0034844,Saquon Barkley,RB,NYG,Questionable,Neck,,Limited Participation in Practice
+2022,14,4036,00-0033871,Corey Davis,WR,NYJ,,Illness,,Full Participation in Practice
+2022,14,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Limited Participation in Practice
+2022,14,6927,00-0036271,Quez Watkins,WR,PHI,,Shoulder,,Full Participation in Practice
+2022,14,7593,00-0036984,Trey Sermon,RB,PHI,Questionable,Illness,,"
+    "
+2022,14,5937,00-0035216,Diontae Johnson,WR,PIT,Questionable,Hip,,Limited Participation in Practice
+2022,14,7528,00-0036893,Najee Harris,RB,PIT,,Oblique,,Full Participation in Practice
+2022,14,1346,00-0030068,Marquise Goodwin,WR,SEA,,Hand,,Full Participation in Practice
+2022,14,1373,00-0030565,Geno Smith,QB,SEA,,right Shoulder,,Full Participation in Practice
+2022,14,5010,00-0034159,Will Dissly,TE,SEA,Questionable,Calf,,Limited Participation in Practice
+2022,14,6012,00-0035594,Travis Homer,RB,SEA,,Knee,,Full Participation in Practice
+2022,14,5846,00-0035640,DK Metcalf,WR,SEA,Questionable,Hip,,Did Not Participate In Practice
+2022,14,6931,00-0036425,DeeJay Dallas,RB,SEA,Questionable,Ankle,,Did Not Participate In Practice
+2022,14,8151,00-0038134,Kenneth Walker,RB,SEA,Questionable,Ankle,,Did Not Participate In Practice
+2022,14,1837,00-0031345,Jimmy Garoppolo,QB,SF,Out,Foot,,Did Not Participate In Practice
+2022,14,4034,00-0033280,Christian McCaffrey,RB,SF,,Knee,,Full Participation in Practice
+2022,14,5872,00-0035719,Deebo Samuel,WR,SF,,Quadricep,,Full Participation in Practice
+2022,14,2214,00-0031273,Cameron Brate,TE,TB,,Illness,,Full Participation in Practice
+2022,14,3969,00-0033856,Leonard Fournette,RB,TB,Questionable,Foot,,Did Not Participate In Practice
+2022,14,1049,00-0029701,Ryan Tannehill,QB,TEN,,Ankle,,Full Participation in Practice
+2022,14,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2022,14,4344,00-0033367,C.J. Board,WR,TEN,Out,Rib,,Did Not Participate In Practice
+2022,14,8123,00-0037617,Hassan Haskins,RB,TEN,Questionable,Hip,,Limited Participation in Practice
+2022,14,8135,00-0037742,Treylon Burks,WR,TEN,Out,Concussion,,Did Not Participate In Practice
+2022,15,533,00-0027688,Colt McCoy,QB,ARI,,Neck,,Full Participation in Practice
+2022,15,5848,00-0035662,Marquise Brown,WR,ARI,Questionable,Illness,,Limited Participation in Practice
+2022,15,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2022,15,5773,00-0034854,KhaDarel Hodge,WR,ATL,,Illness,,Full Participation in Practice
+2022,15,3286,00-0032775,Demarcus Robinson,WR,BAL,,Illness,,Full Participation in Practice
+2022,15,4881,00-0034796,Lamar Jackson,QB,BAL,Out,Knee,,Did Not Participate In Practice
+2022,15,7083,00-0035993,Tyler Huntley,QB,BAL,,Concussion,,Full Participation in Practice
+2022,15,886,00-0028063,Taiwan Jones,RB,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,15,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,15,4984,00-0034857,Josh Allen,QB,BUF,,right Elbow,,Full Participation in Practice
+2022,15,7204,00-0036187,Reggie Gilliam,RB,BUF,,Ankle,,Full Participation in Practice
+2022,15,4111,00-0033925,D'Onta Foreman,RB,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2022,15,4983,00-0034827,D.J. Moore,WR,CAR,Questionable,Ankle,,Limited Participation in Practice
+2022,15,6814,00-0036268,Laviska Shenault,WR,CAR,Questionable,Shoulder,,Limited Participation in Practice
+2022,15,6181,00-0035259,Trevon Wesco,TE,CHI,Out,Calf,,Did Not Participate In Practice
+2022,15,5878,00-0035624,N'Keal Harry,WR,CHI,Questionable,Back,,Full Participation in Practice
+2022,15,5892,00-0035685,David Montgomery,RB,CHI,,Illness,,Full Participation in Practice
+2022,15,6886,00-0036326,Chase Claypool,WR,CHI,Out,Knee,,Did Not Participate In Practice
+2022,15,7591,00-0036945,Justin Fields,QB,CHI,,Illness,,Full Participation in Practice
+2022,15,3225,00-0033009,Tyler Boyd,WR,CIN,Questionable,Finger,,Full Participation in Practice
+2022,15,4218,00-0033292,Trent Taylor,WR,CIN,Questionable,Hamstring,,Limited Participation in Practice
+2022,15,4973,00-0034830,Hayden Hurst,TE,CIN,Out,Calf,,Did Not Participate In Practice
+2022,15,6801,00-0036410,Tee Higgins,WR,CIN,Questionable,Hamstring,,Full Participation in Practice
+2022,15,6770,00-0036442,Joe Burrow,QB,CIN,,right Elbow,,Full Participation in Practice
+2022,15,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Hip,Limited Participation in Practice
+2022,15,4033,00-0033885,David Njoku,TE,CLE,,Knee,,Full Participation in Practice
+2022,15,8118,00-0037257,David Bell,WR,CLE,Questionable,Thumb,Toe,Did Not Participate In Practice
+2022,15,8110,00-0038041,Jake Ferguson,TE,DAL,Out,Concussion,,Did Not Participate In Practice
+2022,15,1234,00-0029263,Russell Wilson,QB,DEN,Out,Concussion,,Full Participation in Practice
+2022,15,5045,00-0034348,Courtland Sutton,WR,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,15,6323,00-0034959,Andrew Beck,RB,DEN,Questionable,Hamstring,,Limited Participation in Practice
+2022,15,7210,00-0035864,Kendall Hinton,WR,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,15,8756,00-0037382,Brandon Johnson,WR,DEN,,Hip,,Full Participation in Practice
+2022,15,5565,00-0034171,Jason Cabinda,RB,DET,Questionable,Ankle,,Limited Participation in Practice
+2022,15,5131,00-0034440,Justin Jackson,RB,DET,Questionable,Illness,,"
+    "
+2022,15,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,Rib,Full Participation in Practice
+2022,15,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,15,4199,00-0033293,Aaron Jones,RB,GB,,Ankle,,Limited Participation in Practice
+2022,15,8121,00-0037816,Romeo Doubs,WR,GB,,Ankle,,Full Participation in Practice
+2022,15,2197,00-0031236,Brandin Cooks,WR,HOU,Out,Calf,,Limited Participation in Practice
+2022,15,7569,00-0036554,Nico Collins,WR,HOU,Out,Foot,,Did Not Participate In Practice
+2022,15,8129,00-0037258,Dameon Pierce,RB,HOU,Out,Ankle,,Did Not Participate In Practice
+2022,15,8820,00-0037456,Troy Hairston,RB,HOU,,Chest,,Full Participation in Practice
+2022,15,7944,00-0036482,Mike Strachan,WR,IND,Out,Concussion,,Did Not Participate In Practice
+2022,15,7523,00-0036971,Trevor Lawrence,QB,JAX,Questionable,Toe,,Limited Participation in Practice
+2022,15,4040,00-0033857,JuJu Smith-Schuster,WR,KC,,Toe,,Full Participation in Practice
+2022,15,4046,00-0033873,Patrick Mahomes,QB,KC,,right Hand,,Full Participation in Practice
+2022,15,7606,00-0036913,Kadarius Toney,WR,KC,Questionable,Hamstring,,Limited Participation in Practice
+2022,15,8205,00-0037197,Isiah Pacheco,RB,KC,,Shoulder,Quadricep,Full Participation in Practice
+2022,15,4068,00-0033536,Mike Williams,WR,LAC,,Ankle,,Full Participation in Practice
+2022,15,5806,00-0034899,John Wolford,QB,LAR,Out,Neck,,Did Not Participate In Practice
+2022,15,5850,00-0035700,Josh Jacobs,RB,LV,Questionable,Quadricep,Hand,Limited Participation in Practice
+2022,15,2152,00-0031237,Teddy Bridgewater,QB,MIA,Questionable,Knee,,Limited Participation in Practice
+2022,15,3321,00-0033040,Tyreek Hill,WR,MIA,,Ankle,,Full Participation in Practice
+2022,15,4854,00-0034054,River Cracraft,WR,MIA,Doubtful,Calf,,Did Not Participate In Practice
+2022,15,5284,00-0034115,Jeffery Wilson,RB,MIA,Questionable,Hip,,Limited Participation in Practice
+2022,15,5008,00-0034798,Durham Smythe,TE,MIA,,Quadricep,Knee,Full Participation in Practice
+2022,15,1689,00-0030035,Adam Thielen,WR,MIN,,Not injury related - resting player,,Full Participation in Practice
+2022,15,2319,00-0031547,DeVante Parker,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2022,15,5947,00-0034960,Jakobi Meyers,WR,NE,Questionable,Concussion,,Limited Participation in Practice
+2022,15,5890,00-0035657,Damien Harris,RB,NE,Questionable,Thigh,,Limited Participation in Practice
+2022,15,7611,00-0036875,Rhamondre Stevenson,RB,NE,Questionable,Ankle,,Limited Participation in Practice
+2022,15,956,00-0027966,Mark Ingram,RB,NO,,Knee,,Did Not Participate In Practice
+2022,15,3391,00-0032450,Dwayne Washington,RB,NO,Questionable,Illness,,Did Not Participate In Practice
+2022,15,7002,00-0036040,Juwan Johnson,TE,NO,Questionable,Ankle,,Limited Participation in Practice
+2022,15,6869,00-0036422,Adam Trautman,TE,NO,Questionable,Ankle,,Limited Participation in Practice
+2022,15,5137,00-0034286,Richie James,WR,NYG,Questionable,Concussion,,Full Participation in Practice
+2022,15,8225,00-0038115,Daniel Bellinger,TE,NYG,Questionable,Rib,,Limited Participation in Practice
+2022,15,4036,00-0033871,Corey Davis,WR,NYJ,Out,Concussion,,Did Not Participate In Practice
+2022,15,5089,00-0034401,Mike White,QB,NYJ,Out,Ribs,,Did Not Participate In Practice
+2022,15,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Limited Participation in Practice
+2022,15,6927,00-0036271,Quez Watkins,WR,PHI,,Shoulder,,Full Participation in Practice
+2022,15,5937,00-0035216,Diontae Johnson,WR,PIT,,Hip,,Limited Participation in Practice
+2022,15,7528,00-0036893,Najee Harris,RB,PIT,,Hip,,Full Participation in Practice
+2022,15,7600,00-0036894,Pat Freiermuth,TE,PIT,,Groin,,Limited Participation in Practice
+2022,15,8160,00-0038102,Kenny Pickett,QB,PIT,Doubtful,Concussion,,Limited Participation in Practice
+2022,15,5010,00-0034159,Will Dissly,TE,SEA,,Calf,,Full Participation in Practice
+2022,15,5846,00-0035640,DK Metcalf,WR,SEA,,Hip,,Full Participation in Practice
+2022,15,6931,00-0036425,DeeJay Dallas,RB,SEA,Questionable,Ankle,,Did Not Participate In Practice
+2022,15,8151,00-0038134,Kenneth Walker,RB,SEA,,Ankle,,Full Participation in Practice
+2022,15,1837,00-0031345,Jimmy Garoppolo,QB,SF,Out,Foot,,Did Not Participate In Practice
+2022,15,4034,00-0033280,Christian McCaffrey,RB,SF,,Knee,,Full Participation in Practice
+2022,15,5872,00-0035719,Deebo Samuel,WR,SF,Out,Ankle,Knee,Did Not Participate In Practice
+2022,15,8183,00-0037834,Brock Purdy,QB,SF,Questionable,Oblique,Rib,Limited Participation in Practice
+2022,15,947,00-0027944,Julio Jones,WR,TB,Questionable,Knee,,Limited Participation in Practice
+2022,15,1049,00-0029701,Ryan Tannehill,QB,TEN,,Ankle,,Full Participation in Practice
+2022,15,1352,00-0030431,Robert Woods,WR,TEN,,Illness,,Full Participation in Practice
+2022,15,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2022,15,4344,00-0033367,C.J. Board,WR,TEN,Out,Rib,,Did Not Participate In Practice
+2022,15,5536,00-0034253,Dontrell Hilliard,RB,TEN,Out,Neck,,Did Not Participate In Practice
+2022,15,8123,00-0037617,Hassan Haskins,RB,TEN,,Hip,,Full Participation in Practice
+2022,15,8135,00-0037742,Treylon Burks,WR,TEN,Out,Concussion,,Did Not Participate In Practice
+2022,15,5432,00-0034104,Cam Sims,WR,WAS,Questionable,Back,,Limited Participation in Practice
+2022,15,6945,00-0036328,Antonio Gibson,RB,WAS,,Foot,,Limited Participation in Practice
+2022,15,7751,00-0036671,Dax Milne,WR,WAS,,Foot,,Full Participation in Practice
+2022,15,8154,00-0037746,Brian Robinson,RB,WAS,,Quadricep,,Limited Participation in Practice
+2022,16,533,00-0027688,Colt McCoy,QB,ARI,Out,Concussion,,Limited Participation in Practice
+2022,16,5970,00-0035500,Greg Dortch,WR,ARI,,Knee,,Full Participation in Practice
+2022,16,5848,00-0035662,Marquise Brown,WR,ARI,Questionable,Groin,,Limited Participation in Practice
+2022,16,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2022,16,4881,00-0034796,Lamar Jackson,QB,BAL,Out,Knee,,Did Not Participate In Practice
+2022,16,7083,00-0035993,Tyler Huntley,QB,BAL,Questionable,right Shoulder,,Limited Participation in Practice
+2022,16,6806,00-0036158,J.K. Dobbins,RB,BAL,,Not injury related - resting player,Knee,Did Not Participate In Practice
+2022,16,6847,00-0036331,Devin Duvernay,WR,BAL,,Foot,,Limited Participation in Practice
+2022,16,886,00-0028063,Taiwan Jones,RB,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,16,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,16,4984,00-0034857,Josh Allen,QB,BUF,,right Elbow,,Full Participation in Practice
+2022,16,4995,00-0034365,Ian Thomas,TE,CAR,,Thigh,,Full Participation in Practice
+2022,16,5323,00-0034279,Equanimeous St. Brown,WR,CHI,Out,Concussion,,Did Not Participate In Practice
+2022,16,6181,00-0035259,Trevon Wesco,TE,CHI,Out,Calf,,Did Not Participate In Practice
+2022,16,5878,00-0035624,N'Keal Harry,WR,CHI,,Back,,Full Participation in Practice
+2022,16,6886,00-0036326,Chase Claypool,WR,CHI,Doubtful,Knee,,Did Not Participate In Practice
+2022,16,4218,00-0033292,Trent Taylor,WR,CIN,,Hamstring,,Limited Participation in Practice
+2022,16,4973,00-0034830,Hayden Hurst,TE,CIN,Questionable,Calf,,Limited Participation in Practice
+2022,16,6801,00-0036410,Tee Higgins,WR,CIN,,Hamstring,,Full Participation in Practice
+2022,16,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Hip,Limited Participation in Practice
+2022,16,4033,00-0033885,David Njoku,TE,CLE,,Knee,,Full Participation in Practice
+2022,16,4988,00-0034791,Nick Chubb,RB,CLE,,Foot,,Limited Participation in Practice
+2022,16,6824,00-0036233,Donovan Peoples-Jones,WR,CLE,,Not injury related - resting player,,Full Participation in Practice
+2022,16,8118,00-0037257,David Bell,WR,CLE,,Toe,,Full Participation in Practice
+2022,16,4234,00-0033591,Noah Brown,WR,DAL,,Foot,,Full Participation in Practice
+2022,16,8110,00-0038041,Jake Ferguson,TE,DAL,Questionable,Concussion,,Limited Participation in Practice
+2022,16,1476,00-0030513,Latavius Murray,RB,DEN,Questionable,Foot,,Limited Participation in Practice
+2022,16,5045,00-0034348,Courtland Sutton,WR,DEN,Questionable,Hamstring,,Limited Participation in Practice
+2022,16,7210,00-0035864,Kendall Hinton,WR,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,16,5565,00-0034171,Jason Cabinda,RB,DET,Out,Illness,,Did Not Participate In Practice
+2022,16,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,Rib,Full Participation in Practice
+2022,16,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,16,4199,00-0033293,Aaron Jones,RB,GB,,Knee,,Limited Participation in Practice
+2022,16,6828,00-0036265,A.J. Dillon,RB,GB,,Concussion Protocol,,Full Participation in Practice
+2022,16,2197,00-0031236,Brandin Cooks,WR,HOU,Questionable,Calf,,Full Participation in Practice
+2022,16,3269,00-0032398,Chris Moore,WR,HOU,Questionable,Foot,,Limited Participation in Practice
+2022,16,7569,00-0036554,Nico Collins,WR,HOU,Out,Foot,,Did Not Participate In Practice
+2022,16,7944,00-0036482,Mike Strachan,WR,IND,,Concussion,,Full Participation in Practice
+2022,16,7602,00-0036876,Kylen Granson,TE,IND,Out,Ankle,,Did Not Participate In Practice
+2022,16,7523,00-0036971,Trevor Lawrence,QB,JAX,Questionable,Toe,,Limited Participation in Practice
+2022,16,6665,00-0035547,Joe Fortson,TE,KC,Out,Elbow,,Did Not Participate In Practice
+2022,16,7828,00-0036637,Noah Gray,TE,KC,,Shoulder,,Full Participation in Practice
+2022,16,7606,00-0036913,Kadarius Toney,WR,KC,,Hamstring,,Full Participation in Practice
+2022,16,8205,00-0037197,Isiah Pacheco,RB,KC,,Shoulder,,Full Participation in Practice
+2022,16,5806,00-0034899,John Wolford,QB,LAR,Out,Neck,,Did Not Participate In Practice
+2022,16,7757,00-0036862,Ben Skowronek,WR,LAR,Out,Calf,,Did Not Participate In Practice
+2022,16,8139,00-0038040,Zamir White,RB,LV,Questionable,Ankle,,Limited Participation in Practice
+2022,16,2152,00-0031237,Teddy Bridgewater,QB,MIA,,Knee,,Full Participation in Practice
+2022,16,2749,00-0031687,Raheem Mostert,RB,MIA,,Not injury related - resting player,,Limited Participation in Practice
+2022,16,4854,00-0034054,River Cracraft,WR,MIA,Doubtful,Calf,,Did Not Participate In Practice
+2022,16,5284,00-0034115,Jeffery Wilson,RB,MIA,Questionable,Hip,,Limited Participation in Practice
+2022,16,5008,00-0034798,Durham Smythe,TE,MIA,,Quadricep,,Full Participation in Practice
+2022,16,5980,00-0035311,Myles Gaskin,RB,MIA,Questionable,Illness,,Did Not Participate In Practice
+2022,16,1689,00-0030035,Adam Thielen,WR,MIN,,Not injury related - resting player,,Limited Participation in Practice
+2022,16,2319,00-0031547,DeVante Parker,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2022,16,5947,00-0034960,Jakobi Meyers,WR,NE,Questionable,Shoulder,,Limited Participation in Practice
+2022,16,5890,00-0035657,Damien Harris,RB,NE,Questionable,Thigh,,Limited Participation in Practice
+2022,16,7611,00-0036875,Rhamondre Stevenson,RB,NE,Questionable,Ankle,,Limited Participation in Practice
+2022,16,8188,00-0038104,Tyquan Thornton,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2022,16,1825,00-0031382,Jarvis Landry,WR,NO,Out,Ankle,,Did Not Participate In Practice
+2022,16,3391,00-0032450,Dwayne Washington,RB,NO,Out,Illness,,Did Not Participate In Practice
+2022,16,6869,00-0036422,Adam Trautman,TE,NO,Questionable,Ankle,,Limited Participation in Practice
+2022,16,8144,00-0037239,Chris Olave,WR,NO,Out,Hamstring,,Did Not Participate In Practice
+2022,16,3258,00-0032394,Nick Vannett,TE,NYG,,Shoulder,,Limited Participation in Practice
+2022,16,6920,00-0036165,Isaiah Hodgins,WR,NYG,,Calf,,Full Participation in Practice
+2022,16,4036,00-0033871,Corey Davis,WR,NYJ,,Concussion,,Full Participation in Practice
+2022,16,5089,00-0034401,Mike White,QB,NYJ,Out,Rib,,Limited Participation in Practice
+2022,16,6557,00-0035510,Jeff Smith,WR,NYJ,Out,Knee,,Did Not Participate In Practice
+2022,16,6849,00-0036255,Denzel Mims,WR,NYJ,Out,Concussion,,Did Not Participate In Practice
+2022,16,8122,00-0037157,Zonovan Knight,RB,NYJ,Questionable,Ankle,,Full Participation in Practice
+2022,16,4319,00-0033251,Zach Pascal,WR,PHI,Questionable,Concussion,,Limited Participation in Practice
+2022,16,6011,00-0035289,Gardner Minshew,QB,PHI,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,16,6040,00-0035356,Tyree Jackson,TE,PHI,Out,Knee,,Did Not Participate In Practice
+2022,16,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Limited Participation in Practice
+2022,16,6904,00-0036389,Jalen Hurts,QB,PHI,Out,right Shoulder,,Did Not Participate In Practice
+2022,16,3354,00-0032897,Derek Watt,RB,PIT,,Ankle,,Full Participation in Practice
+2022,16,5937,00-0035216,Diontae Johnson,WR,PIT,Questionable,Toe,,Did Not Participate In Practice
+2022,16,7528,00-0036893,Najee Harris,RB,PIT,,Hip,,Full Participation in Practice
+2022,16,7600,00-0036894,Pat Freiermuth,TE,PIT,,Foot,,Full Participation in Practice
+2022,16,8160,00-0038102,Kenny Pickett,QB,PIT,,Concussion,,Full Participation in Practice
+2022,16,1346,00-0030068,Marquise Goodwin,WR,SEA,Questionable,Wrist,Ankle,Did Not Participate In Practice
+2022,16,2374,00-0032211,Tyler Lockett,WR,SEA,Out,Hand,,Did Not Participate In Practice
+2022,16,5857,00-0035644,Noah Fant,TE,SEA,Questionable,Knee,,Limited Participation in Practice
+2022,16,6931,00-0036425,DeeJay Dallas,RB,SEA,Questionable,Ankle,,Limited Participation in Practice
+2022,16,8151,00-0038134,Kenneth Walker,RB,SEA,Questionable,Ankle,Back,Did Not Participate In Practice
+2022,16,1837,00-0031345,Jimmy Garoppolo,QB,SF,Out,Foot,,Did Not Participate In Practice
+2022,16,4034,00-0033280,Christian McCaffrey,RB,SF,,Knee,,Full Participation in Practice
+2022,16,5872,00-0035719,Deebo Samuel,WR,SF,Out,Ankle,Knee,Did Not Participate In Practice
+2022,16,8408,00-0037525,Jordan Mason,RB,SF,Questionable,Hamstring,,Limited Participation in Practice
+2022,16,8176,00-0037828,Danny Gray,WR,SF,,Hamstring,,Full Participation in Practice
+2022,16,8183,00-0037834,Brock Purdy,QB,SF,,Oblique,Rib,Limited Participation in Practice
+2022,16,167,00-0019596,Tom Brady,QB,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,16,947,00-0027944,Julio Jones,WR,TB,Questionable,Knee,,Limited Participation in Practice
+2022,16,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,16,1049,00-0029701,Ryan Tannehill,QB,TEN,Out,Ankle,,Did Not Participate In Practice
+2022,16,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2022,16,8135,00-0037742,Treylon Burks,WR,TEN,Questionable,Concussion,,Full Participation in Practice
+2022,16,6945,00-0036328,Antonio Gibson,RB,WAS,,Foot,,Full Participation in Practice
+2022,16,8154,00-0037746,Brian Robinson,RB,WAS,,Quadricep,,Full Participation in Practice
+2022,17,533,00-0027688,Colt McCoy,QB,ARI,Out,Concussion,,Did Not Participate In Practice
+2022,17,830,00-0027942,A.J. Green,WR,ARI,,Illness,,Full Participation in Practice
+2022,17,1426,00-0030564,DeAndre Hopkins,WR,ARI,Questionable,Knee,,Did Not Participate In Practice
+2022,17,4137,00-0033553,James Conner,RB,ARI,,Illness,,Full Participation in Practice
+2022,17,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2022,17,7531,00-0036825,Feleipe Franks,TE,ATL,Out,Concussion,,Did Not Participate In Practice
+2022,17,147,00-0026189,DeSean Jackson,WR,BAL,,Illness,,Full Participation in Practice
+2022,17,2474,00-0031598,Nick Boyle,TE,BAL,Questionable,Illness,,Did Not Participate In Practice
+2022,17,3286,00-0032775,Demarcus Robinson,WR,BAL,,Not injury related - resting player,Groin,Full Participation in Practice
+2022,17,4881,00-0034796,Lamar Jackson,QB,BAL,Out,Knee,,Did Not Participate In Practice
+2022,17,6806,00-0036158,J.K. Dobbins,RB,BAL,,Not injury related - resting player,,Did Not Participate In Practice
+2022,17,886,00-0028063,Taiwan Jones,RB,BUF,,Hamstring,,Full Participation in Practice
+2022,17,2449,00-0031588,Stefon Diggs,WR,BUF,,Illness,Not injury related - resting p,Did Not Participate In Practice
+2022,17,4984,00-0034857,Josh Allen,QB,BUF,,right Elbow,,Full Participation in Practice
+2022,17,5906,00-0035689,Dawson Knox,TE,BUF,,Hip,,Full Participation in Practice
+2022,17,627,00-0027691,Andre Roberts,WR,CAR,Questionable,Knee,Illness,"
+    "
+2022,17,4111,00-0033925,D'Onta Foreman,RB,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2022,17,6970,00-0036438,Stephen Sullivan,TE,CAR,,Ankle,,Full Participation in Practice
+2022,17,7603,00-0036572,Shi Smith,WR,CAR,,Foot,,Full Participation in Practice
+2022,17,7694,00-0037005,Tommy Tremble,TE,CAR,Questionable,Hip,,Full Participation in Practice
+2022,17,5323,00-0034279,Equanimeous St. Brown,WR,CHI,,Concussion,,Limited Participation in Practice
+2022,17,4992,00-0034860,Dante Pettis,WR,CHI,,Ankle,,Did Not Participate In Practice
+2022,17,6181,00-0035259,Trevon Wesco,TE,CHI,,Calf,,Limited Participation in Practice
+2022,17,6886,00-0036326,Chase Claypool,WR,CHI,,Knee,,Limited Participation in Practice
+2022,17,4218,00-0033292,Trent Taylor,WR,CIN,,Hamstring,,Full Participation in Practice
+2022,17,4973,00-0034830,Hayden Hurst,TE,CIN,,Calf,,Full Participation in Practice
+2022,17,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Hip,Limited Participation in Practice
+2022,17,4098,00-0033923,Kareem Hunt,RB,CLE,,Shoulder,,Full Participation in Practice
+2022,17,7609,00-0036654,Demetric Felton,RB,CLE,,Illness,,Full Participation in Practice
+2022,17,4234,00-0033591,Noah Brown,WR,DAL,,Foot,,Full Participation in Practice
+2022,17,5967,00-0035261,Tony Pollard,RB,DAL,Questionable,Thigh,,Did Not Participate In Practice
+2022,17,1476,00-0030513,Latavius Murray,RB,DEN,,Not injury related - resting player,,Full Participation in Practice
+2022,17,5045,00-0034348,Courtland Sutton,WR,DEN,,Hamstring,,Full Participation in Practice
+2022,17,7210,00-0035864,Kendall Hinton,WR,DEN,Questionable,Hamstring,,Limited Participation in Practice
+2022,17,6783,00-0036407,Jerry Jeudy,WR,DEN,Questionable,Ankle,,Limited Participation in Practice
+2022,17,8172,00-0037252,Greg Dulcich,TE,DEN,Out,Hamstring,,Did Not Participate In Practice
+2022,17,4171,00-0033943,Josh Reynolds,WR,DET,,Illness,,Full Participation in Practice
+2022,17,5565,00-0034171,Jason Cabinda,RB,DET,,Illness,,Full Participation in Practice
+2022,17,5131,00-0034440,Justin Jackson,RB,DET,Questionable,Hip,,Limited Participation in Practice
+2022,17,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,Knee,Full Participation in Practice
+2022,17,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,17,4199,00-0033293,Aaron Jones,RB,GB,,Knee,Ankle,Limited Participation in Practice
+2022,17,8167,00-0038124,Christian Watson,WR,GB,Questionable,Hip,,Limited Participation in Practice
+2022,17,2197,00-0031236,Brandin Cooks,WR,HOU,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,17,4718,00-0033854,Dare Ogunbowale,RB,HOU,Questionable,Knee,,Limited Participation in Practice
+2022,17,8227,00-0037277,Teagan Quitoriano,TE,HOU,Out,Thigh,,Did Not Participate In Practice
+2022,17,6427,00-0035021,Ashton Dulin,WR,IND,Out,Concussion,,Did Not Participate In Practice
+2022,17,7602,00-0036876,Kylen Granson,TE,IND,Out,Ankle,,Did Not Participate In Practice
+2022,17,7523,00-0036971,Trevor Lawrence,QB,JAX,Questionable,Toe,,Limited Participation in Practice
+2022,17,2471,00-0031595,Michael Burton,RB,KC,,Groin,,Full Participation in Practice
+2022,17,7828,00-0036637,Noah Gray,TE,KC,,Shoulder,Knee,Full Participation in Practice
+2022,17,4663,00-0033699,Austin Ekeler,RB,LAC,,Knee,,Full Participation in Practice
+2022,17,8428,00-0037331,Zander Horvath,RB,LAC,Questionable,Ankle,,Limited Participation in Practice
+2022,17,3271,00-0033110,Tyler Higbee,TE,LAR,Questionable,Not injury related - resting player,Elbow,Limited Participation in Practice
+2022,17,5806,00-0034899,John Wolford,QB,LAR,Out,Neck,,Did Not Participate In Practice
+2022,17,7757,00-0036862,Ben Skowronek,WR,LAR,Out,Calf,,Did Not Participate In Practice
+2022,17,2028,00-0031280,Derek Carr,QB,LV,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,17,8139,00-0038040,Zamir White,RB,LV,Questionable,Ankle,,Limited Participation in Practice
+2022,17,2152,00-0031237,Teddy Bridgewater,QB,MIA,,Knee,,Full Participation in Practice
+2022,17,2749,00-0031687,Raheem Mostert,RB,MIA,,Not injury related - resting player,,Limited Participation in Practice
+2022,17,4854,00-0034054,River Cracraft,WR,MIA,Questionable,Calf,,Limited Participation in Practice
+2022,17,6109,00-0035125,Alec Ingold,RB,MIA,Questionable,Thumb,,Limited Participation in Practice
+2022,17,6768,00-0036212,Tua Tagovailoa,QB,MIA,Out,Concussion,,Did Not Participate In Practice
+2022,17,312,00-0026293,Matt Slater,WR,NE,,Not injury related - resting player,,Full Participation in Practice
+2022,17,2319,00-0031547,DeVante Parker,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2022,17,3214,00-0033090,Hunter Henry,TE,NE,Questionable,Knee,,Limited Participation in Practice
+2022,17,4144,00-0033858,Jonnu Smith,TE,NE,Out,Concussion,,Did Not Participate In Practice
+2022,17,5890,00-0035657,Damien Harris,RB,NE,,Not injury related - personal matter,,Full Participation in Practice
+2022,17,7611,00-0036875,Rhamondre Stevenson,RB,NE,Questionable,Ankle,,Limited Participation in Practice
+2022,17,8188,00-0038104,Tyquan Thornton,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2022,17,3391,00-0032450,Dwayne Washington,RB,NO,Out,Illness,,Did Not Participate In Practice
+2022,17,4035,00-0033906,Alvin Kamara,RB,NO,,Not injury related - personal matter,Quadricep,Full Participation in Practice
+2022,17,8144,00-0037239,Chris Olave,WR,NO,Questionable,Hamstring,,Limited Participation in Practice
+2022,17,5089,00-0034401,Mike White,QB,NYJ,,Rib,,Full Participation in Practice
+2022,17,6557,00-0035510,Jeff Smith,WR,NYJ,Out,Knee,,Did Not Participate In Practice
+2022,17,6849,00-0036255,Denzel Mims,WR,NYJ,,Concussion,,Full Participation in Practice
+2022,17,6151,00-0035243,Miles Sanders,RB,PHI,,Knee,,Full Participation in Practice
+2022,17,5859,00-0035676,A.J. Brown,WR,PHI,,Knee,,Full Participation in Practice
+2022,17,6904,00-0036389,Jalen Hurts,QB,PHI,Doubtful,right Shoulder,,Limited Participation in Practice
+2022,17,5937,00-0035216,Diontae Johnson,WR,PIT,,Hip,,Full Participation in Practice
+2022,17,7528,00-0036893,Najee Harris,RB,PIT,,Not injury related - personal matter,,Full Participation in Practice
+2022,17,7600,00-0036894,Pat Freiermuth,TE,PIT,,Not injury related - personal matter,,Full Participation in Practice
+2022,17,1346,00-0030068,Marquise Goodwin,WR,SEA,Doubtful,Shoulder,Wrist,Did Not Participate In Practice
+2022,17,2374,00-0032211,Tyler Lockett,WR,SEA,Questionable,Hand,,Full Participation in Practice
+2022,17,6012,00-0035594,Travis Homer,RB,SEA,Questionable,Ankle,,Did Not Participate In Practice
+2022,17,5846,00-0035640,DK Metcalf,WR,SEA,,Knee,,Limited Participation in Practice
+2022,17,5857,00-0035644,Noah Fant,TE,SEA,,Knee,,Limited Participation in Practice
+2022,17,6931,00-0036425,DeeJay Dallas,RB,SEA,,Ankle,,Limited Participation in Practice
+2022,17,8151,00-0038134,Kenneth Walker,RB,SEA,Questionable,Ankle,,Limited Participation in Practice
+2022,17,1837,00-0031345,Jimmy Garoppolo,QB,SF,Out,Foot,,Did Not Participate In Practice
+2022,17,4034,00-0033280,Christian McCaffrey,RB,SF,,Knee,,Full Participation in Practice
+2022,17,5872,00-0035719,Deebo Samuel,WR,SF,Out,Ankle,Knee,Limited Participation in Practice
+2022,17,8408,00-0037525,Jordan Mason,RB,SF,,Hamstring,,Full Participation in Practice
+2022,17,8183,00-0037834,Brock Purdy,QB,SF,,Oblique,Rib,Full Participation in Practice
+2022,17,167,00-0019596,Tom Brady,QB,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,17,947,00-0027944,Julio Jones,WR,TB,Questionable,Knee,,Limited Participation in Practice
+2022,17,8111,00-0038129,Cade Otton,TE,TB,,Quadricep,,Full Participation in Practice
+2022,17,1049,00-0029701,Ryan Tannehill,QB,TEN,Out,Ankle,,Did Not Participate In Practice
+2022,17,3198,00-0032764,Derrick Henry,RB,TEN,Doubtful,Hip,,Limited Participation in Practice
+2022,17,6945,00-0036328,Antonio Gibson,RB,WAS,Out,Knee,Foot,Did Not Participate In Practice
+2022,17,8154,00-0037746,Brian Robinson,RB,WAS,,Quadricep,,Full Participation in Practice
+2022,18,533,00-0027688,Colt McCoy,QB,ARI,Out,Concussion,,Did Not Participate In Practice
+2022,18,1426,00-0030564,DeAndre Hopkins,WR,ARI,Out,Knee,,Did Not Participate In Practice
+2022,18,3423,00-0032688,Robbie  Chosen,WR,ARI,Out,Back,,Did Not Participate In Practice
+2022,18,4137,00-0033553,James Conner,RB,ARI,Out,Knee,Shin,Did Not Participate In Practice
+2022,18,5848,00-0035662,Marquise Brown,WR,ARI,,Wrist,,Full Participation in Practice
+2022,18,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2022,18,7531,00-0036825,Feleipe Franks,TE,ATL,,Concussion,,Full Participation in Practice
+2022,18,7809,00-0036950,Avery Williams,RB,ATL,,Foot,,Full Participation in Practice
+2022,18,147,00-0026189,DeSean Jackson,WR,BAL,Questionable,Illness,,Did Not Participate In Practice
+2022,18,2474,00-0031598,Nick Boyle,TE,BAL,,Illness,,Full Participation in Practice
+2022,18,4881,00-0034796,Lamar Jackson,QB,BAL,Out,Knee,,Did Not Participate In Practice
+2022,18,7083,00-0035993,Tyler Huntley,QB,BAL,Questionable,right Shoulder,Wrist,Limited Participation in Practice
+2022,18,6806,00-0036158,J.K. Dobbins,RB,BAL,,Not injury related - resting player,,Did Not Participate In Practice
+2022,18,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2022,18,4984,00-0034857,Josh Allen,QB,BUF,,Ankle,right Elbow,Full Participation in Practice
+2022,18,5906,00-0035689,Dawson Knox,TE,BUF,,Hip,,Full Participation in Practice
+2022,18,4111,00-0033925,D'Onta Foreman,RB,CAR,Questionable,Knee,,Limited Participation in Practice
+2022,18,4995,00-0034365,Ian Thomas,TE,CAR,,Not injury related - personal matter,,Did Not Participate In Practice
+2022,18,6970,00-0036438,Stephen Sullivan,TE,CAR,,Elbow,,Full Participation in Practice
+2022,18,4992,00-0034860,Dante Pettis,WR,CHI,,Head,,Full Participation in Practice
+2022,18,6181,00-0035259,Trevon Wesco,TE,CHI,,Ankle,,Full Participation in Practice
+2022,18,7591,00-0036945,Justin Fields,QB,CHI,Out,Hip,,Did Not Participate In Practice
+2022,18,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Hip,Limited Participation in Practice
+2022,18,6694,00-0035628,D'Ernest Johnson,RB,CLE,,Shoulder,,Limited Participation in Practice
+2022,18,5967,00-0035261,Tony Pollard,RB,DAL,,Thigh,,Full Participation in Practice
+2022,18,8917,00-0037801,Kavontae Turpin,WR,DAL,Questionable,Illness,,Did Not Participate In Practice
+2022,18,2755,00-0031690,Eric Tomlinson,TE,DEN,Questionable,Ankle,,Limited Participation in Practice
+2022,18,4189,00-0033576,Eric Saubert,TE,DEN,Questionable,Knee,,Limited Participation in Practice
+2022,18,6323,00-0034959,Andrew Beck,RB,DEN,,Elbow,,Full Participation in Practice
+2022,18,7210,00-0035864,Kendall Hinton,WR,DEN,Out,Chest,Foot,Did Not Participate In Practice
+2022,18,6783,00-0036407,Jerry Jeudy,WR,DEN,,Ankle,,Full Participation in Practice
+2022,18,5565,00-0034171,Jason Cabinda,RB,DET,Questionable,Knee,,Limited Participation in Practice
+2022,18,5131,00-0034440,Justin Jackson,RB,DET,,Hip,,Full Participation in Practice
+2022,18,96,00-0023459,Aaron Rodgers,QB,GB,,right Thumb,Knee,Full Participation in Practice
+2022,18,111,00-0024243,Marcedes Lewis,TE,GB,,Not injury related - resting player,,Full Participation in Practice
+2022,18,4199,00-0033293,Aaron Jones,RB,GB,,Knee,Ankle,Limited Participation in Practice
+2022,18,7050,00-0036332,Josiah Deguara,TE,GB,Questionable,Calf,,Limited Participation in Practice
+2022,18,8167,00-0038124,Christian Watson,WR,GB,,Hip,,Limited Participation in Practice
+2022,18,2334,00-0032208,Phillip Dorsett,WR,HOU,Out,Hamstring,,Did Not Participate In Practice
+2022,18,4055,00-0033879,O.J. Howard,TE,HOU,Questionable,Hip,,Full Participation in Practice
+2022,18,8227,00-0037277,Teagan Quitoriano,TE,HOU,,Thigh,,Full Participation in Practice
+2022,18,1029,00-0029567,Nick Foles,QB,IND,Out,Ribs,,Did Not Participate In Practice
+2022,18,6427,00-0035021,Ashton Dulin,WR,IND,,Concussion,,Full Participation in Practice
+2022,18,7602,00-0036876,Kylen Granson,TE,IND,Out,Ankle,,Did Not Participate In Practice
+2022,18,7523,00-0036971,Trevor Lawrence,QB,JAX,Questionable,Toe,,Limited Participation in Practice
+2022,18,5917,00-0035140,Mecole Hardman,WR,KC,Questionable,Pelvis,,Limited Participation in Practice
+2022,18,8168,00-0038090,Skyy Moore,WR,KC,Out,Hand,,Did Not Participate In Practice
+2022,18,6797,00-0036355,Justin Herbert,QB,LAC,,left Shoulder,,Full Participation in Practice
+2022,18,8428,00-0037331,Zander Horvath,RB,LAC,Questionable,Ankle,,Limited Participation in Practice
+2022,18,3271,00-0033110,Tyler Higbee,TE,LAR,,Not injury related - resting player,,Full Participation in Practice
+2022,18,7757,00-0036862,Ben Skowronek,WR,LAR,Out,Calf,,Did Not Participate In Practice
+2022,18,2133,00-0031381,Davante Adams,WR,LV,,Illness,,Full Participation in Practice
+2022,18,6136,00-0035264,Jarrett Stidham,QB,LV,,right Elbow,,Full Participation in Practice
+2022,18,5850,00-0035700,Josh Jacobs,RB,LV,Questionable,Hip,Not injury related - personal matter,Did Not Participate In Practice
+2022,18,8139,00-0038040,Zamir White,RB,LV,,Ankle,,Full Participation in Practice
+2022,18,2152,00-0031237,Teddy Bridgewater,QB,MIA,Questionable,Knee,right Finger,Limited Participation in Practice
+2022,18,2749,00-0031687,Raheem Mostert,RB,MIA,,Not injury related - resting player,,Limited Participation in Practice
+2022,18,5113,00-0034418,Cedrick Wilson,WR,MIA,Doubtful,Hip,,Did Not Participate In Practice
+2022,18,6109,00-0035125,Alec Ingold,RB,MIA,Questionable,Thumb,,Limited Participation in Practice
+2022,18,6768,00-0036212,Tua Tagovailoa,QB,MIA,Out,Concussion,,Did Not Participate In Practice
+2022,18,7526,00-0036613,Jaylen Waddle,WR,MIA,,Shoulder,,Full Participation in Practice
+2022,18,2319,00-0031547,DeVante Parker,WR,NE,,Concussion,,Full Participation in Practice
+2022,18,4144,00-0033858,Jonnu Smith,TE,NE,Questionable,Concussion,,Limited Participation in Practice
+2022,18,5947,00-0034960,Jakobi Meyers,WR,NE,Questionable,Shoulder,,Limited Participation in Practice
+2022,18,3391,00-0032450,Dwayne Washington,RB,NO,,Illness,,Did Not Participate In Practice
+2022,18,4381,00-0033357,Taysom Hill,QB,NO,Questionable,Back,,Limited Participation in Practice
+2022,18,7002,00-0036040,Juwan Johnson,TE,NO,Questionable,Quadricep,,Limited Participation in Practice
+2022,18,2460,00-0032134,C.J. Uzomah,TE,NYJ,Questionable,Ankle,,Did Not Participate In Practice
+2022,18,5089,00-0034401,Mike White,QB,NYJ,Questionable,Rib,,Limited Participation in Practice
+2022,18,6151,00-0035243,Miles Sanders,RB,PHI,,Knee,,Full Participation in Practice
+2022,18,5859,00-0035676,A.J. Brown,WR,PHI,,Not injury related - resting player,,Limited Participation in Practice
+2022,18,6904,00-0036389,Jalen Hurts,QB,PHI,Questionable,right Shoulder,,Limited Participation in Practice
+2022,18,5937,00-0035216,Diontae Johnson,WR,PIT,,Hip,,Full Participation in Practice
+2022,18,7528,00-0036893,Najee Harris,RB,PIT,,Not injury related - resting player,,Full Participation in Practice
+2022,18,2374,00-0032211,Tyler Lockett,WR,SEA,Questionable,Shin,,Limited Participation in Practice
+2022,18,6012,00-0035594,Travis Homer,RB,SEA,Doubtful,Ankle,,Did Not Participate In Practice
+2022,18,5846,00-0035640,DK Metcalf,WR,SEA,,Knee,Not injury related - resting p,Full Participation in Practice
+2022,18,5857,00-0035644,Noah Fant,TE,SEA,,Knee,,Limited Participation in Practice
+2022,18,6931,00-0036425,DeeJay Dallas,RB,SEA,,Ankle,,Limited Participation in Practice
+2022,18,8151,00-0038134,Kenneth Walker,RB,SEA,,Ankle,Illness,Full Participation in Practice
+2022,18,1837,00-0031345,Jimmy Garoppolo,QB,SF,Out,Foot,,Did Not Participate In Practice
+2022,18,4034,00-0033280,Christian McCaffrey,RB,SF,,Ankle,Knee,Full Participation in Practice
+2022,18,5872,00-0035719,Deebo Samuel,WR,SF,,Ankle,Knee,Full Participation in Practice
+2022,18,8183,00-0037834,Brock Purdy,QB,SF,,Oblique,Rib,Full Participation in Practice
+2022,18,167,00-0019596,Tom Brady,QB,TB,,Not injury related - resting player,,Full Participation in Practice
+2022,18,947,00-0027944,Julio Jones,WR,TB,Questionable,Knee,Illness,Limited Participation in Practice
+2022,18,3198,00-0032764,Derrick Henry,RB,TEN,,Hip,,Full Participation in Practice
+2022,18,8135,00-0037742,Treylon Burks,WR,TEN,Questionable,Groin,,Did Not Participate In Practice
+2022,18,6945,00-0036328,Antonio Gibson,RB,WAS,,Knee,Foot,Did Not Participate In Practice
+2022,18,8154,00-0037746,Brian Robinson,RB,WAS,Out,Knee,,Did Not Participate In Practice

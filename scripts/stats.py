@@ -10,6 +10,7 @@ The numbers come from nflverse, a free public source. Fantasy points use the
 league's own scoring rules from Sleeper.
 
 Run it with: python scripts/stats.py (after scripts/rosters.py)
+For an earlier season: python scripts/stats.py 2025
 """
 
 import csv
@@ -19,7 +20,7 @@ import urllib.request
 from datetime import date
 
 from rosters import DATA, PLAYERS_FILE, POSITIONS, save_season
-from sleeper import LEAGUE_ID, fetch
+from sleeper import LEAGUE_ID, chosen_season, fetch
 
 NFLVERSE = "https://github.com/nflverse/nflverse-data/releases/download"
 
@@ -227,7 +228,7 @@ def check_against_sleeper(games, weeks):
 
 def main():
     league = fetch(f"league/{LEAGUE_ID}")
-    season = league["season"]
+    season = chosen_season()
     weekly_rosters = nflverse(f"weekly_rosters/roster_weekly_{season}.csv")
     stats = regular_season(nflverse(f"stats_player/stats_player_week_{season}.csv"), "season_type")
     snaps = regular_season(nflverse(f"snap_counts/snap_counts_{season}.csv"), "game_type")
@@ -249,7 +250,8 @@ def main():
         print(f"Snap counts pending for weeks: {pending}")
     no_link = sorted({row["name"] for row in games if not row["player_id"]})
     print(f"Players without a Sleeper ID: {len(no_link)} {no_link[:20]}")
-    check_against_sleeper(games, weeks)
+    if season == league["season"]:  # the league ID only covers its own season
+        check_against_sleeper(games, weeks)
 
 
 if __name__ == "__main__":

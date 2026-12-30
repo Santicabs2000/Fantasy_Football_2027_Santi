@@ -1,0 +1,321 @@
+season,week,game_id,player_id,gsis_id,name,position,nfl_team,reason,offense_snap_pct,usual_snap_pct,league_points,usual_points,injury_sign,remove
+2021,1,2021_01_ARI_TEN,7087,00-0035924,Jonathan Ward,RB,ARI,no offensive snaps,0,,0.00,,,yes
+2021,1,2021_01_CHI_LA,6387,00-0035621,Nsimba Webster,WR,CHI,no offensive snaps,0,,0.00,,,yes
+2021,1,2021_01_CHI_LA,7771,00-0036860,Jake Funk,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2021,1,2021_01_CLE_KC,7609,00-0036654,Demetric Felton,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2021,1,2021_01_DAL_TB,3852,00-0033006,Jaydon Mickens,WR,TB,no offensive snaps,0,,0.00,,,yes
+2021,1,2021_01_DEN_NYG,5828,00-0031319,Diontae Spencer,WR,DEN,no offensive snaps,0,,0.00,,,yes
+2021,1,2021_01_DEN_NYG,6783,00-0036407,Jerry Jeudy,WR,DEN,left hurt,0.47,0.69,13.20,9.00,"hurt in the play-by-play, didn't return",no
+2021,1,2021_01_JAX_HOU,627,00-0027691,Andre Roberts,WR,HOU,no offensive snaps,0,,0.00,,,yes
+2021,1,2021_01_JAX_HOU,4718,00-0033854,Dare Ogunbowale,RB,JAX,no offensive snaps,0,,0.00,,,yes
+2021,1,2021_01_NYJ_CAR,2751,00-0032098,Daniel Brown,TE,NYJ,no offensive snaps,0,,0.00,,,yes
+2021,1,2021_01_PHI_ATL,5122,00-0034414,Boston Scott,RB,PHI,no offensive snaps,0,,0.00,,,yes
+2021,1,2021_01_PIT_BUF,6156,00-0035217,Benny Snell,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2021,1,2021_01_SEA_IND,4985,00-0034750,Rashaad Penny,RB,SEA,left hurt,0.13,0.42,0.80,7.20,"on the injury report, missed the next game",yes
+2021,1,2021_01_SF_DET,5220,00-0034614,Godwin Igwebuike,RB,DET,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_ATL_TB,3852,00-0033006,Jaydon Mickens,WR,TB,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_BUF_MIA,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_BUF_MIA,6768,00-0036212,Tua Tagovailoa,QB,MIA,left hurt,0.12,0.99,0.52,15.97,"hurt in the play-by-play, didn't return",yes
+2021,2,2021_02_CIN_CHI,829,00-0027973,Andy Dalton,QB,CHI,left hurt,0.35,0.98,8.74,15.76,new on the next injury report,yes
+2021,2,2021_02_CIN_CHI,6387,00-0035621,Nsimba Webster,WR,CHI,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_CIN_CHI,6069,00-0035399,Stanley Morgan,WR,CIN,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_DAL_LAC,6866,00-0036382,K.J. Hill,WR,LAC,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_DEN_JAX,2476,00-0031951,James O'Shaughnessy,TE,JAX,left hurt,0.05,0.70,3.40,8.40,on injured reserve the next week,yes
+2021,2,2021_02_DET_GB,5220,00-0034614,Godwin Igwebuike,RB,DET,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_DET_GB,7540,00-0036991,Amari Rodgers,WR,GB,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_HOU_CLE,1825,00-0031382,Jarvis Landry,WR,CLE,left hurt,0.03,0.79,1.90,10.00,on injured reserve the next week,yes
+2021,2,2021_02_HOU_CLE,491,00-0026035,Danny Amendola,WR,HOU,left hurt,0.2,0.43,1.90,5.30,new on the next injury report,yes
+2021,2,2021_02_HOU_CLE,827,00-0028118,Tyrod Taylor,QB,HOU,left hurt,0.43,1.00,16.50,16.32,on injured reserve the next week,no
+2021,2,2021_02_HOU_CLE,7569,00-0036554,Nico Collins,WR,HOU,left hurt,0.03,0.63,4.20,5.50,on injured reserve the next week,yes
+2021,2,2021_02_LA_IND,7562,00-0036849,Tutu Atwell,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_MIN_ARI,5915,00-0035527,Andy Isabella,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_MIN_ARI,7559,00-0036635,Ihmir Smith-Marsette,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_NE_NYJ,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_NO_CAR,3391,00-0032450,Dwayne Washington,RB,NO,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_NYG_WAS,7529,00-0036569,Gary Brightwell,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_NYG_WAS,7537,00-0036755,Jaret Patterson,RB,WAS,no offensive snaps,0,,0.00,,,yes
+2021,2,2021_02_SF_PHI,7593,00-0036984,Trey Sermon,RB,SF,left hurt,0.01,0.43,0.80,7.70,new on the next injury report,yes
+2021,2,2021_02_TEN_SEA,6931,00-0036425,DeeJay Dallas,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2021,3,2021_03_ATL_NYG,5241,00-0034132,Christian Blake,WR,ATL,no offensive snaps,0,,0.00,,,yes
+2021,3,2021_03_ATL_NYG,3200,00-0032385,Sterling Shepard,WR,NYG,left hurt,0.34,0.86,3.60,12.00,new on the next injury report,yes
+2021,3,2021_03_ATL_NYG,6149,00-0035535,Darius Slayton,WR,NYG,left hurt,0.13,0.69,1.80,5.00,new on the next injury report,yes
+2021,3,2021_03_CAR_HOU,4034,00-0033280,Christian McCaffrey,RB,CAR,left hurt,0.3,0.65,6.00,24.80,new on the next injury report,yes
+2021,3,2021_03_CAR_HOU,627,00-0027691,Andre Roberts,WR,HOU,no offensive snaps,0,,0.00,,,yes
+2021,3,2021_03_CHI_CLE,6387,00-0035621,Nsimba Webster,WR,CHI,no offensive snaps,0,,0.00,,,yes
+2021,3,2021_03_CIN_PIT,4040,00-0033857,JuJu Smith-Schuster,WR,PIT,left hurt,0.4,0.93,5.50,6.15,new on the next injury report,yes
+2021,3,2021_03_GB_SF,7572,00-0036669,Kylin Hill,RB,GB,no offensive snaps,0,,0.00,,,yes
+2021,3,2021_03_GB_SF,5123,00-0034164,Trenton Cannon,RB,SF,no offensive snaps,0,,0.00,,,yes
+2021,3,2021_03_IND_TEN,5100,00-0034400,Jordan Wilkins,RB,IND,no offensive snaps,0,,0.00,,,yes
+2021,3,2021_03_IND_TEN,5859,00-0035676,A.J. Brown,WR,TEN,left hurt,0.12,0.79,0.30,12.35,"on the injury report, missed the next game",yes
+2021,3,2021_03_LAC_KC,6866,00-0036382,K.J. Hill,WR,LAC,no offensive snaps,0,,0.00,,,yes
+2021,3,2021_03_NO_NE,1848,00-0031062,James White,RB,NE,left hurt,0.08,0.43,0.60,15.30,"hurt in the play-by-play, didn't return",yes
+2021,3,2021_03_NYJ_DEN,6805,00-0036412,KJ Hamler,WR,DEN,left hurt,0.22,0.53,3.80,4.30,"hurt in the play-by-play, didn't return",yes
+2021,3,2021_03_SEA_MIN,7559,00-0036635,Ihmir Smith-Marsette,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2021,3,2021_03_SEA_MIN,6931,00-0036425,DeeJay Dallas,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2021,3,2021_03_TB_LA,7562,00-0036849,Tutu Atwell,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,4,2021_04_ARI_LA,5271,00-0034449,Buddy Howell,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2021,4,2021_04_ARI_LA,7562,00-0036849,Tutu Atwell,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,4,2021_04_CLE_MIN,6694,00-0035628,D'Ernest Johnson,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2021,4,2021_04_DET_CHI,6387,00-0035621,Nsimba Webster,WR,CHI,no offensive snaps,0,,0.00,,,yes
+2021,4,2021_04_HOU_BUF,538,00-0027685,Emmanuel Sanders,WR,BUF,steady rain,0.71,0.79,13.10,6.80,,no
+2021,4,2021_04_HOU_BUF,1144,00-0029000,Cole Beasley,WR,BUF,steady rain,0.5,0.66,3.60,7.60,,yes
+2021,4,2021_04_HOU_BUF,2449,00-0031588,Stefon Diggs,WR,BUF,steady rain,0.74,0.81,18.40,15.45,,no
+2021,4,2021_04_HOU_BUF,2821,00-0031787,Jake Kumerow,WR,BUF,steady rain,0.17,0.10,0.00,0.00,,no
+2021,4,2021_04_HOU_BUF,4197,00-0033466,Isaiah McKenzie,WR,BUF,steady rain,0.06,0.20,0.00,1.65,,yes
+2021,4,2021_04_HOU_BUF,3976,00-0033869,Mitchell Trubisky,QB,BUF,steady rain,0.13,0.06,7.32,0.00,,no
+2021,4,2021_04_HOU_BUF,4984,00-0034857,Josh Allen,QB,BUF,steady rain,0.88,1.00,21.02,23.88,,yes
+2021,4,2021_04_HOU_BUF,6130,00-0035250,Devin Singletary,RB,BUF,steady rain,0.44,0.67,9.60,11.45,,yes
+2021,4,2021_04_HOU_BUF,6137,00-0035308,Tommy Sweeney,TE,BUF,steady rain,0.31,0.21,0.00,0.00,,no
+2021,4,2021_04_HOU_BUF,5906,00-0035689,Dawson Knox,TE,BUF,steady rain,0.81,0.91,20.70,8.70,,no
+2021,4,2021_04_HOU_BUF,7204,00-0036187,Reggie Gilliam,RB,BUF,steady rain,0.25,0.12,1.90,0.00,,no
+2021,4,2021_04_HOU_BUF,6943,00-0036196,Gabe Davis,WR,BUF,steady rain,0.43,0.42,0.00,6.90,,yes
+2021,4,2021_04_HOU_BUF,6845,00-0036251,Zack Moss,RB,BUF,steady rain,0.56,0.37,12.10,5.60,,no
+2021,4,2021_04_HOU_BUF,627,00-0027691,Andre Roberts,WR,HOU,steady rain,0.04,0.03,0.00,0.50,,yes
+2021,4,2021_04_HOU_BUF,956,00-0027966,Mark Ingram,RB,HOU,steady rain,0.21,0.44,2.40,5.70,,yes
+2021,4,2021_04_HOU_BUF,1387,00-0030288,Rex Burkhead,RB,HOU,left hurt,0.06,0.44,-0.10,5.50,new on the next injury report,yes
+2021,4,2021_04_HOU_BUF,2197,00-0031236,Brandin Cooks,WR,HOU,steady rain,0.87,0.83,9.70,17.90,,yes
+2021,4,2021_04_HOU_BUF,2381,00-0032128,Chris Conley,WR,HOU,steady rain,0.87,0.57,0.00,3.20,,yes
+2021,4,2021_04_HOU_BUF,2391,00-0032187,David Johnson,RB,HOU,steady rain,0.57,0.41,7.80,6.65,,no
+2021,4,2021_04_HOU_BUF,4468,00-0033421,Antony Auclair,TE,HOU,steady rain,0.34,0.31,0.00,0.00,,no
+2021,4,2021_04_HOU_BUF,4443,00-0033439,Pharaoh Brown,TE,HOU,steady rain,0.72,0.62,1.60,2.65,,yes
+2021,4,2021_04_HOU_BUF,5170,00-0034109,Phillip Lindsay,RB,HOU,steady rain,0.17,0.20,-0.10,2.80,,yes
+2021,4,2021_04_HOU_BUF,5013,00-0034353,Anthony Miller,WR,HOU,steady rain,0.74,0.52,1.30,6.60,,yes
+2021,4,2021_04_HOU_BUF,5032,00-0034364,Jordan Akins,TE,HOU,steady rain,0.38,0.45,-0.30,3.00,,yes
+2021,4,2021_04_HOU_BUF,7585,00-0036898,Davis Mills,QB,HOU,steady rain,1,1.00,-0.32,13.14,,yes
+2021,4,2021_04_JAX_CIN,4951,00-0034777,DJ Chark,WR,JAX,left hurt,0.05,0.85,0.00,13.90,"hurt in the play-by-play, didn't return",yes
+2021,4,2021_04_NYG_NO,7529,00-0036569,Gary Brightwell,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2021,4,2021_04_PIT_GB,7572,00-0036669,Kylin Hill,RB,GB,no offensive snaps,0,,0.00,,,yes
+2021,4,2021_04_SEA_SF,1837,00-0031345,Jimmy Garoppolo,QB,SF,left hurt,0.49,1.00,9.60,15.51,new on the next injury report,yes
+2021,4,2021_04_TB_NE,6699,00-0035645,Gunner Olszewski,WR,NE,no offensive snaps,0,,0.00,,,yes
+2021,4,2021_04_WAS_ATL,2251,00-0031260,Logan Thomas,TE,WAS,left hurt,0.07,1.00,0.00,12.00,on injured reserve the next week,yes
+2021,5,2021_05_BUF_KC,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,left hurt,0.26,0.52,3.40,11.20,"hurt in the play-by-play, didn't return",yes
+2021,5,2021_05_CLE_LAC,7574,00-0036650,Larry Rountree III,RB,LAC,no offensive snaps,0,,0.00,,,yes
+2021,5,2021_05_DEN_PIT,4040,00-0033857,JuJu Smith-Schuster,WR,PIT,left hurt,0.38,0.93,0.60,7.35,"hurt in the play-by-play, didn't return",yes
+2021,5,2021_05_DET_MIN,5220,00-0034614,Godwin Igwebuike,RB,DET,no offensive snaps,0,,0.00,,,yes
+2021,5,2021_05_DET_MIN,6895,00-0036277,Quintez Cephus,WR,DET,left hurt,0.32,0.79,6.80,12.25,"hurt in the play-by-play, didn't return",yes
+2021,5,2021_05_GB_CIN,6069,00-0035399,Stanley Morgan,WR,CIN,no offensive snaps,0,,0.00,,,yes
+2021,5,2021_05_LA_SEA,7562,00-0036849,Tutu Atwell,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,5,2021_05_LA_SEA,7757,00-0036862,Ben Skowronek,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,5,2021_05_NE_HOU,627,00-0027691,Andre Roberts,WR,HOU,no offensive snaps,0,,0.00,,,yes
+2021,5,2021_05_NE_HOU,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2021,5,2021_05_NE_HOU,6699,00-0035645,Gunner Olszewski,WR,NE,no offensive snaps,0,,0.00,,,yes
+2021,5,2021_05_NE_HOU,5890,00-0035657,Damien Harris,RB,NE,left hurt,0.33,0.44,9.80,13.70,"hurt in the play-by-play, didn't return",yes
+2021,5,2021_05_NO_WAS,6234,00-0035215,Deonte Harty,WR,NO,left hurt,0.04,0.40,14.20,7.50,new on the next injury report,no
+2021,5,2021_05_NYG_DAL,4131,00-0033932,Kenny Golladay,WR,NYG,left hurt,0.35,0.80,0.00,6.70,"on the injury report, missed the next game",yes
+2021,5,2021_05_NYG_DAL,4866,00-0034844,Saquon Barkley,RB,NYG,left hurt,0.09,0.61,0.90,9.80,"on the injury report, missed the next game",yes
+2021,5,2021_05_NYG_DAL,5870,00-0035710,Daniel Jones,QB,NYG,left hurt,0.43,1.00,4.82,16.81,"hurt in the play-by-play, didn't return",yes
+2021,5,2021_05_SF_ARI,2360,00-0031558,Maxx Williams,TE,ARI,left hurt,0.41,0.75,2.40,10.65,"hurt in the play-by-play, didn't return",yes
+2021,5,2021_05_SF_ARI,7087,00-0035924,Jonathan Ward,RB,ARI,no offensive snaps,0,,0.00,,,yes
+2021,5,2021_05_SF_ARI,6951,00-0036383,Eno Benjamin,RB,ARI,no offensive snaps,0,,0.00,,,yes
+2021,5,2021_05_SF_ARI,5123,00-0034164,Trenton Cannon,RB,SF,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_BUF_TEN,5289,00-0034652,Cameron Batson,WR,TEN,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_CIN_DET,6069,00-0035399,Stanley Morgan,WR,CIN,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_CIN_DET,5220,00-0034614,Godwin Igwebuike,RB,DET,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_GB_CHI,6075,00-0035562,Jesper Horsted,TE,CHI,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_GB_CHI,7131,00-0036250,Tyler Davis,TE,GB,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_GB_CHI,7572,00-0036669,Kylin Hill,RB,GB,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_HOU_IND,5880,00-0035639,Parris Campbell,WR,IND,left hurt,0.1,0.55,12.10,3.40,on injured reserve the next week,no
+2021,6,2021_06_LAC_BAL,4068,00-0033536,Mike Williams,WR,LAC,left hurt,0.36,0.83,4.70,15.30,"hurt in the play-by-play, came back briefly",yes
+2021,6,2021_06_LA_NYG,7771,00-0036860,Jake Funk,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_LA_NYG,6293,00-0035304,Cullen Gillaspia,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_LA_NYG,7529,00-0036569,Gary Brightwell,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_LA_NYG,7606,00-0036913,Kadarius Toney,WR,NYG,left hurt,0.08,0.55,6.60,6.80,"on the injury report, missed the next game",yes
+2021,6,2021_06_MIA_JAX,4718,00-0033854,Dare Ogunbowale,RB,JAX,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_MIN_CAR,2359,00-0032104,Ameer Abdullah,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2021,6,2021_06_SEA_PIT,6156,00-0035217,Benny Snell,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2021,7,2021_07_ATL_MIA,4362,00-0033338,Cethan Carter,TE,MIA,no offensive snaps,0,,0.00,,,yes
+2021,7,2021_07_CAR_NYG,2359,00-0032104,Ameer Abdullah,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2021,7,2021_07_CHI_TB,3342,00-0032791,Jakeem Grant,WR,CHI,no offensive snaps,0,,0.00,,,yes
+2021,7,2021_07_DET_LA,5220,00-0034614,Godwin Igwebuike,RB,DET,no offensive snaps,0,,0.00,,,yes
+2021,7,2021_07_DET_LA,5271,00-0034449,Buddy Howell,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2021,7,2021_07_DET_LA,7703,00-0036918,Jacob Harris,TE,LAR,no offensive snaps,0,,0.00,,,yes
+2021,7,2021_07_HOU_ARI,1387,00-0030288,Rex Burkhead,RB,HOU,left hurt,0.07,0.44,0.00,5.50,new on the next injury report,yes
+2021,7,2021_07_IND_SF,1706,00-0030181,Jack Doyle,TE,IND,steady rain,0.74,0.60,0.00,2.85,,yes
+2021,7,2021_07_IND_SF,3161,00-0032950,Carson Wentz,QB,IND,steady rain,1,1.00,20.30,17.21,,no
+2021,7,2021_07_IND_SF,4054,00-0033217,Mo Alie-Cox,TE,IND,steady rain,0.63,0.51,11.50,3.10,,no
+2021,7,2021_07_IND_SF,4319,00-0033251,Zach Pascal,WR,IND,steady rain,0.84,0.86,4.40,3.30,,no
+2021,7,2021_07_IND_SF,4152,00-0033951,Marlon Mack,RB,IND,steady rain,0.06,0.19,0.40,1.60,,yes
+2021,7,2021_07_IND_SF,5347,00-0034367,Nyheim Hines,RB,IND,steady rain,0.28,0.31,2.20,4.40,,yes
+2021,7,2021_07_IND_SF,6427,00-0035021,Ashton Dulin,WR,IND,steady rain,0.63,0.30,2.00,2.65,,yes
+2021,7,2021_07_IND_SF,6813,00-0036223,Jonathan Taylor,RB,IND,steady rain,0.69,0.71,18.00,20.80,,yes
+2021,7,2021_07_IND_SF,6819,00-0036252,Michael Pittman,WR,IND,steady rain,0.91,0.89,20.50,12.70,,no
+2021,7,2021_07_IND_SF,7602,00-0036876,Kylen Granson,TE,IND,steady rain,0.07,0.19,0.00,1.15,,yes
+2021,7,2021_07_IND_SF,1071,00-0029632,Mohamed Sanu,WR,SF,steady rain,0.5,0.46,2.60,3.90,,yes
+2021,7,2021_07_IND_SF,1379,00-0029892,Kyle Juszczyk,RB,SF,steady rain,0.46,0.55,0.00,3.55,,yes
+2021,7,2021_07_IND_SF,1837,00-0031345,Jimmy Garoppolo,QB,SF,steady rain,1,1.00,7.24,15.51,,yes
+2021,7,2021_07_IND_SF,5285,00-0034073,Ross Dwelley,TE,SF,steady rain,0.48,0.11,1.50,0.00,,no
+2021,7,2021_07_IND_SF,5123,00-0034164,Trenton Cannon,RB,SF,no offensive snaps,0,,0.00,,,yes
+2021,7,2021_07_IND_SF,5154,00-0034487,Trent Sherfield,WR,SF,steady rain,0.29,0.17,1.90,0.00,,no
+2021,7,2021_07_IND_SF,5872,00-0035719,Deebo Samuel Sr.,WR,SF,steady rain,0.86,0.81,21.00,18.90,,no
+2021,7,2021_07_IND_SF,6996,00-0035806,JaMycal Hasty,RB,SF,steady rain,0.34,0.23,4.60,4.40,,no
+2021,7,2021_07_IND_SF,7049,00-0036259,Jauan Jennings,WR,SF,steady rain,0.16,0.44,0.00,2.40,,yes
+2021,7,2021_07_IND_SF,6803,00-0036261,Brandon Aiyuk,WR,SF,steady rain,0.71,0.90,1.90,11.50,,yes
+2021,7,2021_07_IND_SF,7075,00-0036429,Charlie Woerner,TE,SF,steady rain,0.54,0.17,5.00,0.00,,no
+2021,7,2021_07_IND_SF,7561,00-0036567,Elijah Mitchell,RB,SF,steady rain,0.66,0.64,16.70,14.65,,no
+2021,7,2021_07_KC_TEN,4046,00-0033873,Patrick Mahomes,QB,KC,left hurt,0.75,1.00,8.74,23.61,"hurt in the play-by-play, didn't return",yes
+2021,7,2021_07_NYJ_NE,4144,00-0033858,Jonnu Smith,TE,NE,left hurt,0.22,0.52,7.70,2.70,new on the next injury report,no
+2021,7,2021_07_NYJ_NE,7538,00-0037013,Zach Wilson,QB,NYJ,left hurt,0.28,1.00,2.04,11.69,"hurt in the play-by-play, didn't return",yes
+2021,7,2021_07_PHI_LV,6151,00-0035243,Miles Sanders,RB,PHI,left hurt,0.17,0.60,3.70,8.50,"hurt in the play-by-play, didn't return",yes
+2021,8,2021_08_GB_ARI,1426,00-0030564,DeAndre Hopkins,WR,ARI,left hurt,0.25,0.89,8.60,15.40,"on the injury report, missed the next game",yes
+2021,8,2021_08_GB_ARI,7087,00-0035924,Jonathan Ward,RB,ARI,no offensive snaps,0,,0.00,,,yes
+2021,8,2021_08_GB_ARI,7572,00-0036669,Kylin Hill,RB,GB,no offensive snaps,0,,0.00,,,yes
+2021,8,2021_08_JAX_SEA,6955,00-0035831,James Robinson,RB,JAX,left hurt,0.11,0.63,4.90,12.50,new on the next injury report,yes
+2021,8,2021_08_LA_HOU,7562,00-0036849,Tutu Atwell,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,8,2021_08_MIA_BUF,4362,00-0033338,Cethan Carter,TE,MIA,no offensive snaps,0,,0.00,,,yes
+2021,8,2021_08_NE_LAC,627,00-0027691,Andre Roberts,WR,LAC,no offensive snaps,0,,0.00,,,yes
+2021,8,2021_08_NE_LAC,6699,00-0035645,Gunner Olszewski,WR,NE,no offensive snaps,0,,0.00,,,yes
+2021,8,2021_08_NYG_KC,3200,00-0032385,Sterling Shepard,WR,NYG,left hurt,0.38,0.86,6.50,11.10,"hurt in the play-by-play, didn't return",yes
+2021,8,2021_08_NYG_KC,4992,00-0034860,Dante Pettis,WR,NYG,left hurt,0.02,0.55,0.00,12.67,on injured reserve the next week,yes
+2021,8,2021_08_PHI_DET,6798,00-0036387,Jalen Reagor,WR,PHI,left hurt,0.18,0.70,3.10,3.30,new on the next injury report,yes
+2021,8,2021_08_SF_CHI,5123,00-0034164,Trenton Cannon,RB,SF,no offensive snaps,0,,0.00,,,yes
+2021,8,2021_08_TB_NO,2306,00-0031503,Jameis Winston,QB,NO,left hurt,0.26,0.96,10.24,15.20,"hurt in the play-by-play, didn't return",yes
+2021,8,2021_08_TB_NO,515,00-0027656,Rob Gronkowski,TE,TB,left hurt,0.1,0.83,0.00,18.50,"on the injury report, missed the next game",yes
+2021,8,2021_08_TEN_IND,1110,00-0029608,T.Y. Hilton,WR,IND,left hurt,0.44,0.61,3.60,5.90,"hurt in the play-by-play, didn't return",yes
+2021,8,2021_08_TEN_IND,4435,00-0033455,Anthony Firkser,TE,TEN,left hurt,0.27,0.41,1.80,3.60,"hurt in the play-by-play, didn't return",yes
+2021,8,2021_08_TEN_IND,5536,00-0034253,Dontrell Hilliard,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2021,8,2021_08_WAS_DEN,7032,00-0036439,Tyrie Cleveland,WR,DEN,no offensive snaps,0,,0.00,,,yes
+2021,9,2021_09_ARI_SF,5000,00-0034681,Chase Edmonds,RB,ARI,left hurt,0.01,0.64,0.30,13.20,on injured reserve the next week,yes
+2021,9,2021_09_ARI_SF,5123,00-0034164,Trenton Cannon,RB,SF,no offensive snaps,0,,0.00,,,yes
+2021,9,2021_09_ATL_NO,3391,00-0032450,Dwayne Washington,RB,NO,no offensive snaps,0,,0.00,,,yes
+2021,9,2021_09_BUF_JAX,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2021,9,2021_09_DEN_DAL,5828,00-0031319,Diontae Spencer,WR,DEN,no offensive snaps,0,,0.00,,,yes
+2021,9,2021_09_DEN_DAL,4351,00-0033375,Tim Patrick,WR,DEN,left hurt,0.62,0.87,18.50,9.40,"hurt in the play-by-play, didn't return",no
+2021,9,2021_09_DEN_DAL,5209,00-0034208,Mike Boone,RB,DEN,no offensive snaps,0,,0.00,,,yes
+2021,9,2021_09_GB_KC,6239,00-0035480,Malik Taylor,WR,GB,no offensive snaps,0,,-2.00,,,yes
+2021,9,2021_09_GB_KC,7540,00-0036991,Amari Rodgers,WR,GB,no offensive snaps,0,,0.00,,,yes
+2021,9,2021_09_MIN_BAL,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,6.90,,,yes
+2021,9,2021_09_NYJ_IND,2390,00-0032214,Tyler Kroft,TE,NYJ,left hurt,0.19,0.71,5.80,4.35,on injured reserve the next week,no
+2021,9,2021_09_TEN_LA,5271,00-0034449,Buddy Howell,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2021,9,2021_09_TEN_LA,7339,00-0035935,J.J. Koski,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,10,2021_10_BUF_NYJ,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2021,10,2021_10_BUF_NYJ,7597,00-0036510,Kenny Yeboah,TE,NYJ,no offensive snaps,0,,0.00,,,yes
+2021,10,2021_10_CLE_NE,4892,00-0034855,Baker Mayfield,QB,CLE,left hurt,0.61,1.00,5.92,13.98,"hurt in the play-by-play, didn't return",yes
+2021,10,2021_10_KC_LV,5985,00-0034981,Foster Moreau,TE,LV,left hurt,0.39,0.59,0.00,3.20,"hurt in the play-by-play, didn't return",yes
+2021,10,2021_10_LA_SF,7339,00-0035935,J.J. Koski,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,10,2021_10_LA_SF,5123,00-0034164,Trenton Cannon,RB,SF,no offensive snaps,0,,0.00,,,yes
+2021,10,2021_10_LA_SF,7593,00-0036984,Trey Sermon,RB,SF,no offensive snaps,0,,0.00,,,yes
+2021,10,2021_10_MIN_LAC,627,00-0027691,Andre Roberts,WR,LAC,no offensive snaps,0,,0.00,,,yes
+2021,10,2021_10_MIN_LAC,7234,00-0035883,Maurice Ffrench,WR,LAC,no offensive snaps,0,,0.00,,,yes
+2021,10,2021_10_MIN_LAC,7357,00-0035976,Dan Chisena,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2021,10,2021_10_MIN_LAC,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2021,10,2021_10_NO_TEN,2399,00-0032200,Ty Montgomery,WR,NO,left hurt,0.09,0.42,0.20,1.10,"on the injury report, missed the next game",yes
+2021,10,2021_10_PHI_DEN,5022,00-0034351,Dallas Goedert,TE,PHI,left hurt,0.2,0.89,4.80,11.60,"hurt in the play-by-play, didn't return",yes
+2021,10,2021_10_SEA_GB,4199,00-0033293,Aaron Jones,RB,GB,left hurt,0.46,0.63,12.60,14.95,"hurt in the play-by-play, didn't return",yes
+2021,10,2021_10_SEA_GB,6931,00-0036425,DeeJay Dallas,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2021,11,2021_11_ARI_SEA,4985,00-0034750,Rashaad Penny,RB,SEA,left hurt,0.16,0.42,1.90,7.20,new on the next injury report,yes
+2021,11,2021_11_BAL_CHI,5163,00-0034597,Ryan Nall,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2021,11,2021_11_BAL_CHI,7591,00-0036945,Justin Fields,QB,CHI,left hurt,0.51,1.00,3.46,8.84,"hurt in the play-by-play, didn't return",yes
+2021,11,2021_11_DAL_KC,4221,00-0033528,Jeremy Sprinkle,TE,DAL,no offensive snaps,0,,0.00,,,yes
+2021,11,2021_11_DAL_KC,4651,00-0033725,Corey Clement,RB,DAL,no offensive snaps,0,,0.00,,,yes
+2021,11,2021_11_DAL_KC,2161,00-0031376,Jerick McKinnon,RB,KC,no offensive snaps,0,,0.00,,,yes
+2021,11,2021_11_GB_MIN,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2021,11,2021_11_HOU_TEN,3445,00-0032980,Marcus Johnson,WR,TEN,left hurt,0.17,0.53,0.00,1.15,on injured reserve the next week,yes
+2021,11,2021_11_MIA_NYJ,4362,00-0033338,Cethan Carter,TE,MIA,no offensive snaps,0,,0.00,,,yes
+2021,11,2021_11_MIA_NYJ,7607,00-0036924,Michael Carter,RB,NYJ,left hurt,0.33,0.52,7.50,10.40,"hurt in the play-by-play, didn't return",yes
+2021,11,2021_11_NE_ATL,6699,00-0035645,Gunner Olszewski,WR,NE,no offensive snaps,0,,0.00,,,yes
+2021,11,2021_11_SF_JAX,4198,00-0033572,Jamal Agnew,WR,JAX,left hurt,0.22,0.54,5.00,6.80,"hurt in the play-by-play, didn't return",yes
+2021,11,2021_11_SF_JAX,5123,00-0034164,Trenton Cannon,RB,SF,no offensive snaps,0,,0.00,,,yes
+2021,12,2021_12_ATL_JAX,7530,00-0036951,Frank Darby,WR,ATL,no offensive snaps,0,,0.00,,,yes
+2021,12,2021_12_ATL_JAX,3852,00-0033006,Jaydon Mickens,WR,JAX,no offensive snaps,0,,0.00,,,yes
+2021,12,2021_12_ATL_JAX,4741,00-0034011,Dan Arnold,TE,JAX,left hurt,0.07,0.59,1.90,6.70,"hurt in the play-by-play, didn't return",yes
+2021,12,2021_12_BUF_NO,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2021,12,2021_12_BUF_NO,3391,00-0032450,Dwayne Washington,RB,NO,no offensive snaps,0,,0.00,,,yes
+2021,12,2021_12_CAR_MIA,7352,00-0035838,Matt Cole,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2021,12,2021_12_CHI_DET,6790,00-0036275,D'Andre Swift,RB,DET,left hurt,0.2,0.72,3.90,17.10,"hurt in the play-by-play, didn't return",yes
+2021,12,2021_12_LAC_DEN,627,00-0027691,Andre Roberts,WR,LAC,no offensive snaps,0,,0.00,,,yes
+2021,12,2021_12_LAC_DEN,5131,00-0034440,Justin Jackson,RB,LAC,no offensive snaps,0,,0.00,,,yes
+2021,12,2021_12_LA_GB,928,00-0028002,Randall Cobb,WR,GB,left hurt,0.23,0.52,17.50,5.10,on injured reserve the next week,no
+2021,12,2021_12_LA_GB,5271,00-0034449,Buddy Howell,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2021,12,2021_12_LA_GB,7339,00-0035935,J.J. Koski,WR,LAR,no offensive snaps,0,,-2.00,,,yes
+2021,12,2021_12_LV_DAL,2505,00-0031610,Darren Waller,TE,LV,left hurt,0.24,0.92,5.30,11.20,"hurt in the play-by-play, didn't return",yes
+2021,12,2021_12_TB_IND,7713,00-0036877,Jaelon Darden,WR,TB,no offensive snaps,0,,0.00,,,yes
+2021,12,2021_12_TEN_NE,6699,00-0035645,Gunner Olszewski,WR,NE,no offensive snaps,0,,0.00,,,yes
+2021,13,2021_13_DAL_NO,4651,00-0033725,Corey Clement,RB,DAL,no offensive snaps,0,,0.00,,,yes
+2021,13,2021_13_DAL_NO,3391,00-0032450,Dwayne Washington,RB,NO,no offensive snaps,0,,0.00,,,yes
+2021,13,2021_13_JAX_LA,4718,00-0033854,Dare Ogunbowale,RB,JAX,no offensive snaps,0,,0.00,,,yes
+2021,13,2021_13_JAX_LA,5695,00-0034646,Brandon Powell,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,13,2021_13_LAC_CIN,6144,00-0035291,Trayveon Williams,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2021,13,2021_13_LAC_CIN,7560,00-0036734,Pooka Williams Jr.,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2021,13,2021_13_LAC_CIN,627,00-0027691,Andre Roberts,WR,LAC,no offensive snaps,0,,0.00,,,yes
+2021,13,2021_13_MIN_DET,1689,00-0030035,Adam Thielen,WR,MIN,left hurt,0.08,0.95,1.00,16.45,"hurt in the play-by-play, didn't return",yes
+2021,13,2021_13_NE_BUF,6699,00-0035645,Gunner Olszewski,WR,NE,no offensive snaps,0,,0.00,,,yes
+2021,13,2021_13_SF_SEA,5284,00-0034115,Jeff Wilson,RB,SF,left hurt,0.03,0.45,0.00,4.20,new on the next injury report,yes
+2021,14,2021_14_ATL_CAR,7530,00-0036951,Frank Darby,WR,ATL,no offensive snaps,0,,0.00,,,yes
+2021,14,2021_14_ATL_CAR,3433,00-0032543,Alex Erickson,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2021,14,2021_14_BAL_CLE,4881,00-0034796,Lamar Jackson,QB,BAL,left hurt,0.14,1.00,1.18,19.44,"hurt in the play-by-play, didn't return",yes
+2021,14,2021_14_BAL_CLE,7595,00-0036630,Tylan Wallace,WR,BAL,no offensive snaps,0,,0.00,,,yes
+2021,14,2021_14_BAL_CLE,4098,00-0033923,Kareem Hunt,RB,CLE,left hurt,0.2,0.44,3.80,16.60,new on the next injury report,yes
+2021,14,2021_14_BUF_TB,538,00-0027685,Emmanuel Sanders,WR,BUF,left hurt,0.32,0.79,3.50,7.10,new on the next injury report,yes
+2021,14,2021_14_BUF_TB,7556,00-0036571,Marquez Stevenson,WR,BUF,no offensive snaps,0,,0.00,,,yes
+2021,14,2021_14_DAL_WAS,2711,00-0031800,Taylor Heinicke,QB,WAS,left hurt,0.71,1.00,8.68,13.80,"hurt in the play-by-play, didn't return",yes
+2021,14,2021_14_DAL_WAS,5927,00-0035659,Terry McLaurin,WR,WAS,left hurt,0.49,0.93,0.00,10.20,"hurt in the play-by-play, didn't return",yes
+2021,14,2021_14_LA_ARI,5695,00-0034646,Brandon Powell,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,14,2021_14_NO_NYJ,3391,00-0032450,Dwayne Washington,RB,NO,no offensive snaps,0,,0.00,,,yes
+2021,14,2021_14_NYG_LAC,627,00-0027691,Andre Roberts,WR,LAC,no offensive snaps,0,,0.00,,,yes
+2021,14,2021_14_NYG_LAC,4663,00-0033699,Austin Ekeler,RB,LAC,left hurt,0.46,0.68,16.40,21.90,"hurt in the play-by-play, didn't return",yes
+2021,14,2021_14_SF_CIN,6144,00-0035291,Trayveon Williams,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2021,14,2021_14_SF_CIN,6894,00-0035771,Mitchell Wilcox,TE,CIN,no offensive snaps,0,,0.00,,,yes
+2021,14,2021_14_SF_CIN,4854,00-0034054,River Cracraft,WR,SF,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_ARI_DET,7601,00-0036936,Rondale Moore,WR,ARI,left hurt,0.27,0.44,4.00,5.60,"hurt in the play-by-play, didn't return",yes
+2021,15,2021_15_ATL_SF,4187,00-0033567,Brian Hill,RB,SF,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_ATL_SF,4854,00-0034054,River Cracraft,WR,SF,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_CAR_BUF,3433,00-0032543,Alex Erickson,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_CIN_DEN,4218,00-0033292,Trent Taylor,WR,CIN,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_CIN_DEN,2152,00-0031237,Teddy Bridgewater,QB,DEN,left hurt,0.57,1.00,4.92,15.16,"hurt in the play-by-play, didn't return",yes
+2021,15,2021_15_DAL_NYG,4651,00-0033725,Corey Clement,RB,DAL,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_DAL_NYG,6386,00-0035602,Alex Bachman,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_GB_BAL,7540,00-0036991,Amari Rodgers,WR,GB,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_HOU_JAX,2391,00-0032187,David Johnson,RB,HOU,left hurt,0.2,0.43,3.70,6.85,new on the next injury report,yes
+2021,15,2021_15_HOU_JAX,3269,00-0032398,Chris Moore,WR,HOU,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_KC_LAC,6074,00-0035329,Donald Parham,TE,LAC,left hurt,0.03,0.46,0.00,2.90,"hurt in the play-by-play, didn't return",yes
+2021,15,2021_15_NE_IND,2325,00-0031549,Nelson Agholor,WR,NE,left hurt,0.47,0.78,7.40,5.05,"hurt in the play-by-play, didn't return",no
+2021,15,2021_15_NO_TB,2216,00-0031408,Mike Evans,WR,TB,left hurt,0.23,0.88,2.40,16.90,new on the next injury report,yes
+2021,15,2021_15_NO_TB,4037,00-0033921,Chris Godwin Jr.,WR,TB,left hurt,0.22,0.94,10.90,19.20,"hurt in the play-by-play, didn't return",yes
+2021,15,2021_15_NYJ_MIA,3614,00-0032881,Tommylee Lewis,WR,MIA,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_SEA_LA,7915,00-0036598,Landen Akers,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_TEN_PIT,6156,00-0035217,Benny Snell,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2021,15,2021_15_TEN_PIT,7600,00-0036894,Pat Freiermuth,TE,PIT,left hurt,0.45,0.62,7.70,11.10,"hurt in the play-by-play, didn't return",yes
+2021,16,2021_16_BUF_NE,7556,00-0036571,Marquez Stevenson,WR,BUF,no offensive snaps,0,,0.00,,,yes
+2021,16,2021_16_CHI_SEA,6387,00-0035621,Nsimba Webster,WR,CHI,no offensive snaps,0,,0.00,,,yes
+2021,16,2021_16_CLE_GB,6963,00-0035973,Patrick Taylor,RB,GB,no offensive snaps,0,,0.00,,,yes
+2021,16,2021_16_CLE_GB,7540,00-0036991,Amari Rodgers,WR,GB,no offensive snaps,0,,0.00,,,yes
+2021,16,2021_16_DET_ATL,8041,00-0036534,Shane Zylstra,TE,DET,left hurt,0.19,0.54,0.00,3.20,"hurt in the play-by-play, didn't return",yes
+2021,16,2021_16_IND_ARI,5970,00-0035500,Greg Dortch,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2021,16,2021_16_IND_ARI,1706,00-0030181,Jack Doyle,TE,IND,left hurt,0.03,0.62,0.00,2.85,"hurt in the play-by-play, didn't return",yes
+2021,16,2021_16_JAX_NYJ,6955,00-0035831,James Robinson,RB,JAX,left hurt,0.15,0.63,1.00,12.50,"hurt in the play-by-play, didn't return",yes
+2021,16,2021_16_LA_MIN,5916,00-0035664,Darrell Henderson,RB,LAR,left hurt,0.07,0.75,1.70,16.60,on injured reserve the next week,yes
+2021,16,2021_16_LA_MIN,1689,00-0030035,Adam Thielen,WR,MIN,left hurt,0.37,0.95,7.00,16.45,"hurt in the play-by-play, came back briefly",yes
+2021,16,2021_16_LA_MIN,4150,00-0033950,Wayne Gallman,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2021,16,2021_16_MIA_NO,5026,00-0034765,Tre'Quan Smith,WR,NO,left hurt,0.27,0.71,0.00,7.70,"on the injury report, missed the next game",yes
+2021,16,2021_16_MIA_NO,7752,00-0036939,Kawaan Baker,WR,NO,no offensive snaps,0,,0.00,,,yes
+2021,16,2021_16_NYG_PHI,6151,00-0035243,Miles Sanders,RB,PHI,left hurt,0.3,0.60,5.80,8.50,"on the injury report, missed the next game",yes
+2021,16,2021_16_TB_CAR,1546,00-0030465,Kenjon Barner,RB,TB,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_ARI_DAL,4651,00-0033725,Corey Clement,RB,DAL,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_ARI_DAL,5038,00-0034764,Michael Gallup,WR,DAL,left hurt,0.41,0.86,12.60,8.50,"hurt in the play-by-play, didn't return",no
+2021,17,2021_17_ATL_BUF,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_CAR_NO,3433,00-0032543,Alex Erickson,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_CLE_PIT,7244,00-0036110,Ja'Marcus Bradley,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_DEN_LAC,627,00-0027691,Andre Roberts,WR,LAC,no offensive snaps,0,,6.00,,,yes
+2021,17,2021_17_DET_SEA,5220,00-0034614,Godwin Igwebuike,RB,DET,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_HOU_SF,4854,00-0034054,River Cracraft,WR,SF,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_JAX_NE,7466,00-0035835,Nathan Cottrell,RB,JAX,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_KC_CIN,4218,00-0033292,Trent Taylor,WR,CIN,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_LA_BAL,5695,00-0034646,Brandon Powell,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_MIA_TEN,2446,00-0031585,MyCole Pruitt,TE,TEN,left hurt,0.25,0.46,0.00,1.70,"hurt in the play-by-play, didn't return",yes
+2021,17,2021_17_MIN_GB,4274,00-0033589,David Moore,WR,GB,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_MIN_GB,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2021,17,2021_17_PHI_WAS,4531,00-0033611,Ricky Seals-Jones,TE,WAS,left hurt,0.21,0.53,1.80,4.95,"hurt in the play-by-play, didn't return",yes
+2021,17,2021_17_TB_NYJ,7607,00-0036924,Michael Carter,RB,NYJ,left hurt,0.13,0.52,7.30,10.40,"hurt in the play-by-play, didn't return",yes
+2021,17,2021_17_TB_NYJ,1546,00-0030465,Kenjon Barner,RB,TB,no offensive snaps,0,,0.00,,,yes
+2021,18,2021_18_GB_DET,5220,00-0034614,Godwin Igwebuike,RB,DET,no offensive snaps,0,,0.00,,,yes
+2021,18,2021_18_IND_JAX,3852,00-0033006,Jaydon Mickens,WR,JAX,no offensive snaps,0,,0.00,,,yes
+2021,18,2021_18_IND_JAX,7466,00-0035835,Nathan Cottrell,RB,JAX,no offensive snaps,0,,0.00,,,yes
+2021,18,2021_18_NE_MIA,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2021,18,2021_18_NO_ATL,4381,00-0033357,Taysom Hill,QB,NO,left hurt,0.36,0.50,10.08,9.20,"hurt in the play-by-play, didn't return",no
+2021,18,2021_18_NO_ATL,5938,00-0035406,Lil'Jordan Humphrey,WR,NO,left hurt,0.1,0.43,3.60,4.60,"hurt in the play-by-play, didn't return",yes
+2021,18,2021_18_NYJ_BUF,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2021,18,2021_18_SEA_ARI,6171,00-0035164,Cody Thompson,WR,SEA,no offensive snaps,0,,0.00,,,yes
+2021,18,2021_18_SEA_ARI,8051,00-0036799,Josh Johnson,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2021,18,2021_18_SF_LA,5695,00-0034646,Brandon Powell,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2021,18,2021_18_TEN_HOU,5100,00-0034400,Jordan Wilkins,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2021,18,2021_18_WAS_NYG,6293,00-0035304,Cullen Gillaspia,RB,NYG,no offensive snaps,0,,0.00,,,yes

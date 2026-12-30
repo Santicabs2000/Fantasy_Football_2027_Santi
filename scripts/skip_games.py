@@ -18,6 +18,7 @@ Santi's rules:
 the next injury report comes out.
 
 Run it with: python scripts/skip_games.py (after scripts/stats.py and scripts/weather.py)
+For an earlier season: python scripts/skip_games.py 2025
 """
 
 import csv
@@ -30,7 +31,7 @@ from collections import defaultdict
 from statistics import median
 
 from rosters import DATA, save_season
-from sleeper import LEAGUE_ID, fetch
+from sleeper import chosen_season
 from stats import NFLVERSE, nflverse
 
 HALF, MOST = 0.50, 0.75  # share of his usual snaps
@@ -38,6 +39,7 @@ REGULAR = 0.40  # his usual share of the team's snaps, to leave out part-timers
 MIN_OTHER_GAMES = 2  # fewer than this can't show what's usual
 # Listings that aren't injuries.
 NOT_INJURIES = re.compile("rest|personal|illness|not injury", re.IGNORECASE)
+COVID_LIST = "R59"  # a reserve list used only in 2020 and 2021
 # "DET-23-J.Smith was injured during the play", "... has returned to the game"
 NOTE = re.compile(r"\b([A-Z]{2,3})-(\d+)-[^,;*]*?(was injured during|has returned to the game)")
 COLUMNS = [
@@ -87,14 +89,17 @@ def read_notes(season, jerseys):
 
 
 def main():
-    season = fetch(f"league/{LEAGUE_ID}")["season"]
+    season = chosen_season()
     games = read_saved(f"player_games_{season}.csv")
     rosters = nflverse(f"weekly_rosters/roster_weekly_{season}.csv")
     jerseys = {
         (int(r["week"]), r["team"], int(float(r["jersey_number"]))): r["gsis_id"]
         for r in rosters if r["jersey_number"] not in ("", "NA")
     }
-    on_ir = {(r["gsis_id"], int(r["week"])) for r in rosters if r["status"] == "RES"}
+    on_ir = {
+        (r["gsis_id"], int(r["week"])) for r in rosters
+        if r["status"] == "RES" and r["status_description_abbr"] != COVID_LIST
+    }
     listed = {
         (r["gsis_id"], int(r["week"])) for r in read_saved(f"injury_reports_{season}.csv")
         if r["injury"] and not NOT_INJURIES.search(r["injury"])

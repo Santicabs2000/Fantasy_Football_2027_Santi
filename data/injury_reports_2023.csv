@@ -1,0 +1,1732 @@
+season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_injury,practice
+2023,1,1339,00-0030061,Zach Ertz,TE,ARI,Questionable,Knee,,Limited Participation in Practice
+2023,1,5848,00-0035662,Marquise Brown,WR,ARI,Questionable,Hamstring,,Limited Participation in Practice
+2023,1,1535,00-0030578,Cordarrelle Patterson,RB,ATL,Questionable,Thigh,,Limited Participation in Practice
+2023,1,4144,00-0033858,Jonnu Smith,TE,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,1,5773,00-0034854,KhaDarel Hodge,WR,ATL,Questionable,Ankle,,Full Participation in Practice
+2023,1,2078,00-0031235,Odell Beckham,WR,BAL,,Ankle,,Full Participation in Practice
+2023,1,5012,00-0034753,Mark Andrews,TE,BAL,Questionable,Quadricep,,Limited Participation in Practice
+2023,1,1689,00-0030035,Adam Thielen,WR,CAR,Questionable,Ankle,,Limited Participation in Practice
+2023,1,4951,00-0034777,D.J. Chark,WR,CAR,Out,Hamstring,,Limited Participation in Practice
+2023,1,7559,00-0036635,Ihmir Smith-Marsette,WR,CAR,,Ankle,,Full Participation in Practice
+2023,1,7565,00-0036955,Terrace Marshall,WR,CAR,,Back,,Full Participation in Practice
+2023,1,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Full Participation in Practice
+2023,1,4602,00-0033757,Robert Tonyan,TE,CHI,Questionable,Back,,"
+    "
+2023,1,3225,00-0033009,Tyler Boyd,WR,CIN,,Toe,,Full Participation in Practice
+2023,1,6770,00-0036442,Joe Burrow,QB,CIN,,Calf,,Full Participation in Practice
+2023,1,1346,00-0030068,Marquise Goodwin,WR,CLE,,Illness,,Limited Participation in Practice
+2023,1,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Full Participation in Practice
+2023,1,3048,00-0031484,Chris Manhertz,TE,DEN,,Chest,,Full Participation in Practice
+2023,1,6783,00-0036407,Jerry Jeudy,WR,DEN,Questionable,Hamstring,,Limited Participation in Practice
+2023,1,8172,00-0037252,Greg Dulcich,TE,DEN,,Not injury related - personal matter,,Full Participation in Practice
+2023,1,8121,00-0037816,Romeo Doubs,WR,GB,Questionable,Hamstring,,Limited Participation in Practice
+2023,1,8167,00-0038124,Christian Watson,WR,GB,Out,Hamstring,,Did Not Participate In Practice
+2023,1,9486,00-0038393,Dontayvion Wicks,WR,GB,,Hamstring,,Full Participation in Practice
+2023,1,4718,00-0033854,Dare Ogunbowale,RB,HOU,Questionable,Hamstring,,Limited Participation in Practice
+2023,1,8147,00-0037614,John Metchie,WR,HOU,Out,Hamstring,,Did Not Participate In Practice
+2023,1,6845,00-0036251,Zack Moss,RB,IND,Questionable,Forearm,,Limited Participation in Practice
+2023,1,1466,00-0030506,Travis Kelce,TE,KC,Questionable,Knee,,Did Not Participate In Practice
+2023,1,5137,00-0034286,Richie James,WR,KC,,Knee,,Full Participation in Practice
+2023,1,7606,00-0036913,Kadarius Toney,WR,KC,,Knee,,Full Participation in Practice
+2023,1,4039,00-0033908,Cooper Kupp,WR,LAR,Questionable,Hamstring,,Did Not Participate In Practice
+2023,1,6853,00-0036415,Van Jefferson,WR,LAR,,Not injury related - resting player,,Did Not Participate In Practice
+2023,1,7535,00-0037004,Hunter Long,TE,LAR,Questionable,Thigh,,Did Not Participate In Practice
+2023,1,10857,00-0039107,Stetson Bennett,QB,LAR,Questionable,right Shoulder,,Did Not Participate In Practice
+2023,1,2750,00-0031763,DeAndre Carter,WR,LV,Questionable,Knee,,Limited Participation in Practice
+2023,1,6918,00-0036020,Salvon Ahmed,RB,MIA,,Back,,Full Participation in Practice
+2023,1,7526,00-0036613,Jaylen Waddle,WR,MIA,,Oblique,,Full Participation in Practice
+2023,1,11371,00-0038720,Julian Hill,TE,MIA,Questionable,Ankle,,Limited Participation in Practice
+2023,1,9226,00-0039040,Devon Achane,RB,MIA,,Shoulder,,Full Participation in Practice
+2023,1,2319,00-0031547,DeVante Parker,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2023,1,7611,00-0036875,Rhamondre Stevenson,RB,NE,Questionable,Illness,,Did Not Participate In Practice
+2023,1,8164,00-0038132,Matt Corral,QB,NE,Questionable,Not injury related - personal matter,,Did Not Participate In Practice
+2023,1,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Full Participation in Practice
+2023,1,5026,00-0034765,Tre'Quan Smith,WR,NO,Out,Groin,,Did Not Participate In Practice
+2023,1,9757,00-0038551,Kendre Miller,RB,NO,Questionable,Hamstring,,Did Not Participate In Practice
+2023,1,2505,00-0031610,Darren Waller,TE,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2023,1,7106,00-0036145,Lawrence Cager,TE,NYG,,Ankle,,Limited Participation in Practice
+2023,1,7529,00-0036569,Gary Brightwell,RB,NYG,,Knee,,Limited Participation in Practice
+2023,1,8126,00-0038117,Wan'Dale Robinson,WR,NYG,Doubtful,Knee,,Limited Participation in Practice
+2023,1,8155,00-0038120,Breece Hall,RB,NYJ,Questionable,Knee,,Full Participation in Practice
+2023,1,6171,00-0035164,Cody Thompson,WR,SEA,,Shoulder,,Full Participation in Practice
+2023,1,8151,00-0038134,Kenneth Walker,RB,SEA,,Groin,,Limited Participation in Practice
+2023,1,9488,00-0038543,Jaxon Smith-Njigba,WR,SEA,,Wrist,,Full Participation in Practice
+2023,1,10216,00-0038636,Kenny McIntosh,RB,SEA,Out,Knee,Hamstring,Did Not Participate In Practice
+2023,1,4217,00-0033288,George Kittle,TE,SF,Questionable,Groin,,Limited Participation in Practice
+2023,1,5096,00-0034407,Ray-Ray McCloud,WR,SF,,Wrist,,Full Participation in Practice
+2023,1,8408,00-0037525,Jordan Mason,RB,SF,,Foot,,Full Participation in Practice
+2023,1,8183,00-0037834,Brock Purdy,QB,SF,,right Elbow,,Full Participation in Practice
+2023,1,6885,00-0036450,Ke'Shawn Vaughn,RB,TB,,Not injury related - personal matter,,Full Participation in Practice
+2023,1,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,1,6181,00-0035259,Trevon Wesco,TE,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,1,8135,00-0037742,Treylon Burks,WR,TEN,,Knee,,Full Participation in Practice
+2023,1,9999,00-0039152,Will Levis,QB,TEN,,Quadricep,,Full Participation in Practice
+2023,1,5927,00-0035659,Terry McLaurin,WR,WAS,,Toe,,Full Participation in Practice
+2023,1,7751,00-0036671,Dax Milne,WR,WAS,,Groin,,Did Not Participate In Practice
+2023,2,4137,00-0033553,James Conner,RB,ARI,,Calf,,Full Participation in Practice
+2023,2,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Thigh,,Full Participation in Practice
+2023,2,4144,00-0033858,Jonnu Smith,TE,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,2,5012,00-0034753,Mark Andrews,TE,BAL,Questionable,Quadricep,,Full Participation in Practice
+2023,2,4951,00-0034777,D.J. Chark,WR,CAR,Questionable,Hamstring,,Full Participation in Practice
+2023,2,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,2,6770,00-0036442,Joe Burrow,QB,CIN,,Calf,,Full Participation in Practice
+2023,2,7794,00-0036857,Chris Evans,RB,CIN,Questionable,Hamstring,,Limited Participation in Practice
+2023,2,2309,00-0031544,Amari Cooper,WR,CLE,Questionable,Groin,Groin,Limited Participation in Practice
+2023,2,2197,00-0031236,Brandin Cooks,WR,DAL,Questionable,Knee,,Did Not Participate In Practice
+2023,2,6783,00-0036407,Jerry Jeudy,WR,DEN,,Hamstring,,Full Participation in Practice
+2023,2,8172,00-0037252,Greg Dulcich,TE,DEN,Out,Hamstring,,Did Not Participate In Practice
+2023,2,4199,00-0033293,Aaron Jones,RB,GB,Questionable,Hamstring,,Did Not Participate In Practice
+2023,2,8121,00-0037816,Romeo Doubs,WR,GB,,Hamstring,,Full Participation in Practice
+2023,2,8167,00-0038124,Christian Watson,WR,GB,Questionable,Hamstring,,Limited Participation in Practice
+2023,2,1352,00-0030431,Robert Woods,WR,HOU,,Not injury related - resting player,,Full Participation in Practice
+2023,2,4718,00-0033854,Dare Ogunbowale,RB,HOU,,Hamstring,,Full Participation in Practice
+2023,2,5001,00-0034383,Dalton Schultz,TE,HOU,,Thigh,,Full Participation in Practice
+2023,2,8147,00-0037614,John Metchie,WR,HOU,,Hamstring,,Full Participation in Practice
+2023,2,9758,00-0039163,C.J. Stroud,QB,HOU,Questionable,right Shoulder,,Limited Participation in Practice
+2023,2,6845,00-0036251,Zack Moss,RB,IND,,Forearm,,Full Participation in Practice
+2023,2,7602,00-0036876,Kylen Granson,TE,IND,Questionable,Hamstring,,"
+    "
+2023,2,8489,00-0037292,Andrew Ogletree,TE,IND,Questionable,Concussion,,Full Participation in Practice
+2023,2,1466,00-0030506,Travis Kelce,TE,KC,Questionable,Knee,,Limited Participation in Practice
+2023,2,5137,00-0034286,Richie James,WR,KC,,Knee,,Full Participation in Practice
+2023,2,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,Questionable,Illness,,Did Not Participate In Practice
+2023,2,7606,00-0036913,Kadarius Toney,WR,KC,,Knee,,Full Participation in Practice
+2023,2,4663,00-0033699,Austin Ekeler,RB,LAC,Doubtful,Ankle,,Did Not Participate In Practice
+2023,2,9493,00-0039075,Puka Nacua,WR,LAR,Questionable,Oblique,,Limited Participation in Practice
+2023,2,1837,00-0031345,Jimmy Garoppolo,QB,LV,,Ankle,,Full Participation in Practice
+2023,2,2133,00-0031381,Davante Adams,WR,LV,,Foot,,Full Participation in Practice
+2023,2,2750,00-0031763,DeAndre Carter,WR,LV,,Knee,,Full Participation in Practice
+2023,2,5947,00-0034960,Jakobi Meyers,WR,LV,Out,Concussion,,Did Not Participate In Practice
+2023,2,2749,00-0031687,Raheem Mostert,RB,MIA,,Knee,,Full Participation in Practice
+2023,2,7526,00-0036613,Jaylen Waddle,WR,MIA,,Oblique,,Full Participation in Practice
+2023,2,11371,00-0038720,Julian Hill,TE,MIA,Questionable,Ankle,,Limited Participation in Practice
+2023,2,9226,00-0039040,Devon Achane,RB,MIA,,Shoulder,,Full Participation in Practice
+2023,2,2319,00-0031547,DeVante Parker,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2023,2,9504,00-0038608,Kayshon Boutte,WR,NE,,Hamstring,,Limited Participation in Practice
+2023,2,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Full Participation in Practice
+2023,2,7002,00-0036040,Juwan Johnson,TE,NO,,Calf,,Full Participation in Practice
+2023,2,9757,00-0038551,Kendre Miller,RB,NO,Questionable,Hamstring,,Limited Participation in Practice
+2023,2,2505,00-0031610,Darren Waller,TE,NYG,,Hamstring,,Limited Participation in Practice
+2023,2,3200,00-0032385,Sterling Shepard,WR,NYG,,Not injury related - resting player,,Full Participation in Practice
+2023,2,8126,00-0038117,Wan'Dale Robinson,WR,NYG,Doubtful,Knee,,Limited Participation in Practice
+2023,2,8155,00-0038120,Breece Hall,RB,NYJ,Questionable,Knee,,Full Participation in Practice
+2023,2,7567,00-0036919,Kenneth Gainwell,RB,PHI,Out,Ribs,,Did Not Participate In Practice
+2023,2,5937,00-0035216,Diontae Johnson,WR,PIT,Out,Hamstring,,Did Not Participate In Practice
+2023,2,6878,00-0036336,Anthony McFarland,RB,PIT,Out,Knee,,Did Not Participate In Practice
+2023,2,7600,00-0036894,Pat Freiermuth,TE,PIT,,Chest,,Full Participation in Practice
+2023,2,8137,00-0037247,George Pickens,WR,PIT,,Hamstring,,Limited Participation in Practice
+2023,2,5010,00-0034159,Will Dissly,TE,SEA,,Shoulder,,Full Participation in Practice
+2023,2,4217,00-0033288,George Kittle,TE,SF,,Groin,,Full Participation in Practice
+2023,2,5096,00-0034407,Ray-Ray McCloud,WR,SF,,Wrist,,Full Participation in Practice
+2023,2,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Did Not Participate In Practice
+2023,2,4892,00-0034855,Baker Mayfield,QB,TB,,right Shoulder,,Full Participation in Practice
+2023,2,1426,00-0030564,DeAndre Hopkins,WR,TEN,Questionable,Ankle,,Did Not Participate In Practice
+2023,2,8135,00-0037742,Treylon Burks,WR,TEN,,Not injury related - personal matter,,Full Participation in Practice
+2023,2,9508,00-0039032,Tyjae Spears,RB,TEN,,Groin,,Full Participation in Practice
+2023,2,4082,00-0033282,Curtis Samuel,WR,WAS,,Hip,,Limited Participation in Practice
+2023,2,5927,00-0035659,Terry McLaurin,WR,WAS,,Toe,,Full Participation in Practice
+2023,3,1535,00-0030578,Cordarrelle Patterson,RB,ATL,Questionable,Thigh,,Limited Participation in Practice
+2023,3,2078,00-0031235,Odell Beckham,WR,BAL,Out,Ankle,,Did Not Participate In Practice
+2023,3,5995,00-0034975,Justice Hill,RB,BAL,Out,Foot,,Did Not Participate In Practice
+2023,3,6847,00-0036331,Devin Duvernay,WR,BAL,,Shoulder,,Full Participation in Practice
+2023,3,5906,00-0035689,Dawson Knox,TE,BUF,,Back,,Full Participation in Practice
+2023,3,8138,00-0037248,James Cook,RB,BUF,,Not injury related - personal matter,,Full Participation in Practice
+2023,3,6151,00-0035243,Miles Sanders,RB,CAR,,Pectoral,,Full Participation in Practice
+2023,3,9228,00-0039150,Bryce Young,QB,CAR,Out,Ankle,,Did Not Participate In Practice
+2023,3,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,3,7090,00-0036309,Darnell Mooney,WR,CHI,,Knee,,Full Participation in Practice
+2023,3,6126,00-0034970,Irv Smith,TE,CIN,Doubtful,Hamstring,,Limited Participation in Practice
+2023,3,6770,00-0036442,Joe Burrow,QB,CIN,Questionable,Calf,,Limited Participation in Practice
+2023,3,2309,00-0031544,Amari Cooper,WR,CLE,,Groin,Shoulder,Limited Participation in Practice
+2023,3,4033,00-0033885,David Njoku,TE,CLE,,Not injury related - resting player,,Full Participation in Practice
+2023,3,2197,00-0031236,Brandin Cooks,WR,DAL,,Knee,,Full Participation in Practice
+2023,3,4171,00-0033943,Josh Reynolds,WR,DET,Questionable,Groin,,Full Participation in Practice
+2023,3,5892,00-0035685,David Montgomery,RB,DET,Doubtful,Thigh,,Did Not Participate In Practice
+2023,3,7547,00-0036963,Amon-Ra St. Brown,WR,DET,Questionable,Toe,,Full Participation in Practice
+2023,3,11053,00-0038627,Antoine Green,WR,DET,,gameday concussion protocol evaluation,,Full Participation in Practice
+2023,3,4199,00-0033293,Aaron Jones,RB,GB,Questionable,Hamstring,,Limited Participation in Practice
+2023,3,8167,00-0038124,Christian Watson,WR,GB,Questionable,Hamstring,,Limited Participation in Practice
+2023,3,1352,00-0030431,Robert Woods,WR,HOU,,Not injury related - resting player,,Full Participation in Practice
+2023,3,9502,00-0038977,Tank Dell,WR,HOU,,Thigh,,Full Participation in Practice
+2023,3,9758,00-0039163,C.J. Stroud,QB,HOU,,right Shoulder,,Full Participation in Practice
+2023,3,9229,00-0039164,Anthony Richardson,QB,IND,Out,Concussion,,Did Not Participate In Practice
+2023,3,4080,00-0033891,Zay Jones,WR,JAX,Out,Knee,,Did Not Participate In Practice
+2023,3,5137,00-0034286,Richie James,WR,KC,Out,Knee,,Did Not Participate In Practice
+2023,3,5374,00-0034386,Justin Watson,WR,KC,,Ankle,,Full Participation in Practice
+2023,3,7606,00-0036913,Kadarius Toney,WR,KC,Questionable,Toe,,Limited Participation in Practice
+2023,3,8205,00-0037197,Isiah Pacheco,RB,KC,Questionable,Hamstring,,Limited Participation in Practice
+2023,3,4068,00-0033536,Mike Williams,WR,LAC,,Ankle,,Full Participation in Practice
+2023,3,4663,00-0033699,Austin Ekeler,RB,LAC,Out,Ankle,,Did Not Participate In Practice
+2023,3,9493,00-0039075,Puka Nacua,WR,LAR,Questionable,Oblique,,Limited Participation in Practice
+2023,3,2133,00-0031381,Davante Adams,WR,LV,,gameday concussion protocol evaluation,,Full Participation in Practice
+2023,3,5947,00-0034960,Jakobi Meyers,WR,LV,,Concussion,,Full Participation in Practice
+2023,3,2390,00-0032214,Tyler Kroft,TE,MIA,Questionable,Back,,Limited Participation in Practice
+2023,3,3321,00-0033040,Tyreek Hill,WR,MIA,,Ankle,,Full Participation in Practice
+2023,3,6918,00-0036020,Salvon Ahmed,RB,MIA,Doubtful,Groin,,Limited Participation in Practice
+2023,3,7526,00-0036613,Jaylen Waddle,WR,MIA,Questionable,Concussion,,Limited Participation in Practice
+2023,3,11371,00-0038720,Julian Hill,TE,MIA,Questionable,Ankle,,Full Participation in Practice
+2023,3,8180,00-0037291,Jalen Nailor,WR,MIN,,Hamstring,,Limited Participation in Practice
+2023,3,2319,00-0031547,DeVante Parker,WR,NE,,Knee,,Limited Participation in Practice
+2023,3,4381,00-0033357,Taysom Hill,QB,NO,,Knee,,Full Participation in Practice
+2023,3,4149,00-0033948,Jamaal Williams,RB,NO,Out,Hamstring,,Did Not Participate In Practice
+2023,3,5985,00-0034981,Foster Moreau,TE,NO,Doubtful,Ankle,,Did Not Participate In Practice
+2023,3,9757,00-0038551,Kendre Miller,RB,NO,,Hamstring,,Full Participation in Practice
+2023,3,4866,00-0034844,Saquon Barkley,RB,NYG,Out,Ankle,,Did Not Participate In Practice
+2023,3,8126,00-0038117,Wan'Dale Robinson,WR,NYG,Questionable,Knee,,Limited Participation in Practice
+2023,3,8155,00-0038120,Breece Hall,RB,NYJ,,Knee,,Full Participation in Practice
+2023,3,5122,00-0034414,Boston Scott,RB,PHI,Out,Concussion,,Limited Participation in Practice
+2023,3,6927,00-0036271,Quez Watkins,WR,PHI,Out,Hamstring,,Did Not Participate In Practice
+2023,3,7946,00-0036741,Jack Stoll,TE,PHI,,Ankle,,Full Participation in Practice
+2023,3,7525,00-0036912,DeVonta Smith,WR,PHI,,Hamstring,Thigh,Full Participation in Practice
+2023,3,7567,00-0036919,Kenneth Gainwell,RB,PHI,,Ribs,,Full Participation in Practice
+2023,3,6699,00-0035645,Gunner Olszewski,WR,PIT,Out,Concussion,,Did Not Participate In Practice
+2023,3,9479,00-0038558,Darnell Washington,TE,PIT,,Knee,,Full Participation in Practice
+2023,3,5010,00-0034159,Will Dissly,TE,SEA,Doubtful,Shoulder,,Did Not Participate In Practice
+2023,3,5846,00-0035640,DK Metcalf,WR,SEA,Questionable,Ribs,,Full Participation in Practice
+2023,3,5857,00-0035644,Noah Fant,TE,SEA,,Ribs,,Full Participation in Practice
+2023,3,6931,00-0036425,DeeJay Dallas,RB,SEA,Questionable,Illness,,Did Not Participate In Practice
+2023,3,6803,00-0036261,Brandon Aiyuk,WR,SF,Questionable,Shoulder,,Limited Participation in Practice
+2023,3,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Did Not Participate In Practice
+2023,3,1426,00-0030564,DeAndre Hopkins,WR,TEN,Questionable,Ankle,,Did Not Participate In Practice
+2023,3,3198,00-0032764,Derrick Henry,RB,TEN,,Toe,Not injury related - resting p,Full Participation in Practice
+2023,3,11099,00-0038969,Kearis Jackson,WR,TEN,Out,Ankle,,Did Not Participate In Practice
+2023,3,2251,00-0031260,Logan Thomas,TE,WAS,Out,Concussion,,Did Not Participate In Practice
+2023,3,4082,00-0033282,Curtis Samuel,WR,WAS,Questionable,Illness,Hip,Did Not Participate In Practice
+2023,3,8154,00-0037746,Brian Robinson,RB,WAS,,Hip,,Full Participation in Practice
+2023,4,4137,00-0033553,James Conner,RB,ARI,,Back,,Full Participation in Practice
+2023,4,5848,00-0035662,Marquise Brown,WR,ARI,Questionable,Thumb,,Limited Participation in Practice
+2023,4,8221,00-0037299,Keaontay Ingram,RB,ARI,Questionable,Neck,,Did Not Participate In Practice
+2023,4,1535,00-0030578,Cordarrelle Patterson,RB,ATL,Questionable,Thigh,,Limited Participation in Practice
+2023,4,,00-0038149,Josh Ali,WR,ATL,Out,Ankle,,Did Not Participate In Practice
+2023,4,2078,00-0031235,Odell Beckham,WR,BAL,Out,Ankle,,Did Not Participate In Practice
+2023,4,5248,00-0034184,Gus Edwards,RB,BAL,,Concussion,,Full Participation in Practice
+2023,4,5995,00-0034975,Justice Hill,RB,BAL,Questionable,Foot,,Full Participation in Practice
+2023,4,7571,00-0036550,Rashod Bateman,WR,BAL,Out,Hamstring,,Did Not Participate In Practice
+2023,4,1689,00-0030035,Adam Thielen,WR,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2023,4,4951,00-0034777,D.J. Chark,WR,CAR,,Hamstring,,Full Participation in Practice
+2023,4,6151,00-0035243,Miles Sanders,RB,CAR,Questionable,Groin,,Did Not Participate In Practice
+2023,4,10225,00-0039062,Jonathan Mingo,WR,CAR,Questionable,Concussion,,Full Participation in Practice
+2023,4,9228,00-0039150,Bryce Young,QB,CAR,,Ankle,,Full Participation in Practice
+2023,4,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,4,6012,00-0035594,Travis Homer,RB,CHI,Questionable,Ankle,,Limited Participation in Practice
+2023,4,6126,00-0034970,Irv Smith,TE,CIN,Out,Hamstring,,Did Not Participate In Practice
+2023,4,6770,00-0036442,Joe Burrow,QB,CIN,,Calf,,Full Participation in Practice
+2023,4,10228,00-0038576,Charlie Jones,WR,CIN,Out,Thumb,,Did Not Participate In Practice
+2023,4,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Did Not Participate In Practice
+2023,4,4017,00-0033537,Deshaun Watson,QB,CLE,Questionable,right Shoulder,,Limited Participation in Practice
+2023,4,4033,00-0033885,David Njoku,TE,CLE,Questionable,Face,Arm,"
+    "
+2023,4,4098,00-0033923,Kareem Hunt,RB,CLE,,Ribs,Groin,Limited Participation in Practice
+2023,4,8143,00-0037267,Jerome Ford,RB,CLE,,Shoulder,,Full Participation in Practice
+2023,4,5967,00-0035261,Tony Pollard,RB,DAL,,Not injury related - resting player,,Limited Participation in Practice
+2023,4,6786,00-0036358,CeeDee Lamb,WR,DAL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,4,8197,00-0037569,Peyton Hendershot,TE,DAL,Questionable,Ankle,,Limited Participation in Practice
+2023,4,6783,00-0036407,Jerry Jeudy,WR,DEN,,Knee,,Full Participation in Practice
+2023,4,5565,00-0034171,Jason Cabinda,RB,DET,Out,Knee,,Did Not Participate In Practice
+2023,4,5892,00-0035685,David Montgomery,RB,DET,Questionable,Thigh,,Limited Participation in Practice
+2023,4,4199,00-0033293,Aaron Jones,RB,GB,Questionable,Hamstring,,Limited Participation in Practice
+2023,4,8167,00-0038124,Christian Watson,WR,GB,Questionable,Hamstring,,Limited Participation in Practice
+2023,4,1352,00-0030431,Robert Woods,WR,HOU,,Not injury related - resting player,,Did Not Participate In Practice
+2023,4,9502,00-0038977,Tank Dell,WR,HOU,,Not injury related - resting player,,Limited Participation in Practice
+2023,4,7583,00-0036879,Sam Ehlinger,QB,IND,Questionable,right Shoulder,,Did Not Participate In Practice
+2023,4,9229,00-0039164,Anthony Richardson,QB,IND,,Concussion,,Full Participation in Practice
+2023,4,4198,00-0033572,Jamal Agnew,WR,JAX,Questionable,Quadricep,,Limited Participation in Practice
+2023,4,4080,00-0033891,Zay Jones,WR,JAX,Out,Knee,,Did Not Participate In Practice
+2023,4,4046,00-0033873,Patrick Mahomes,QB,KC,,Ankle,,Full Participation in Practice
+2023,4,5374,00-0034386,Justin Watson,WR,KC,,Ankle,,Full Participation in Practice
+2023,4,7828,00-0036637,Noah Gray,TE,KC,,Illness,,Full Participation in Practice
+2023,4,7606,00-0036913,Kadarius Toney,WR,KC,,Toe,,Limited Participation in Practice
+2023,4,8205,00-0037197,Isiah Pacheco,RB,KC,,Abdomen,,Full Participation in Practice
+2023,4,1479,00-0030279,Keenan Allen,WR,LAC,,Hip,,Limited Participation in Practice
+2023,4,4663,00-0033699,Austin Ekeler,RB,LAC,Doubtful,Ankle,,Limited Participation in Practice
+2023,4,4089,00-0033895,Gerald Everett,TE,LAC,,Illness,,Full Participation in Practice
+2023,4,3271,00-0033110,Tyler Higbee,TE,LAR,Questionable,Achilles,,Limited Participation in Practice
+2023,4,7757,00-0036862,Ben Skowronek,WR,LAR,Questionable,Achilles,,Limited Participation in Practice
+2023,4,9493,00-0039075,Puka Nacua,WR,LAR,,Oblique,,Full Participation in Practice
+2023,4,1837,00-0031345,Jimmy Garoppolo,QB,LV,Questionable,Concussion,,Limited Participation in Practice
+2023,4,2390,00-0032214,Tyler Kroft,TE,MIA,,Back,,Full Participation in Practice
+2023,4,4854,00-0034054,River Cracraft,WR,MIA,,Shoulder,,Did Not Participate In Practice
+2023,4,5008,00-0034798,Durham Smythe,TE,MIA,,Hamstring,,Full Participation in Practice
+2023,4,6918,00-0036020,Salvon Ahmed,RB,MIA,Questionable,Groin,,Limited Participation in Practice
+2023,4,7526,00-0036613,Jaylen Waddle,WR,MIA,,Concussion,,Full Participation in Practice
+2023,4,8114,00-0038092,Erik Ezukanma,WR,MIA,,Neck,,Did Not Participate In Practice
+2023,4,11371,00-0038720,Julian Hill,TE,MIA,,Ankle,,Full Participation in Practice
+2023,4,9231,00-0038598,Jaren Hall,QB,MIN,Questionable,Not injury related - personal matter,,Did Not Participate In Practice
+2023,4,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Did Not Participate In Practice
+2023,4,2028,00-0031280,Derek Carr,QB,NO,Questionable,right Shoulder,,Limited Participation in Practice
+2023,4,5985,00-0034981,Foster Moreau,TE,NO,Questionable,Ankle,,Limited Participation in Practice
+2023,4,4866,00-0034844,Saquon Barkley,RB,NYG,Doubtful,Ankle,,Limited Participation in Practice
+2023,4,8225,00-0038115,Daniel Bellinger,TE,NYG,,Neck,,Full Participation in Practice
+2023,4,8155,00-0038120,Breece Hall,RB,NYJ,,Knee,,Full Participation in Practice
+2023,4,5122,00-0034414,Boston Scott,RB,PHI,,Concussion,,Full Participation in Practice
+2023,4,6927,00-0036271,Quez Watkins,WR,PHI,Out,Hamstring,,Limited Participation in Practice
+2023,4,7525,00-0036912,DeVonta Smith,WR,PHI,,Illness,,Limited Participation in Practice
+2023,4,8414,00-0037132,Britain Covey,WR,PHI,,Hamstring,,Full Participation in Practice
+2023,4,1992,00-0031428,Allen Robinson,WR,PIT,,Ankle,,Full Participation in Practice
+2023,4,6699,00-0035645,Gunner Olszewski,WR,PIT,,Concussion,,Full Participation in Practice
+2023,4,8181,00-0037304,Connor Heyward,RB,PIT,,Ankle,,Full Participation in Practice
+2023,4,9479,00-0038558,Darnell Washington,TE,PIT,,Knee,,Full Participation in Practice
+2023,4,5010,00-0034159,Will Dissly,TE,SEA,Questionable,Shoulder,,Full Participation in Practice
+2023,4,5846,00-0035640,DK Metcalf,WR,SEA,,Ribs,,Full Participation in Practice
+2023,4,5857,00-0035644,Noah Fant,TE,SEA,Questionable,Knee,,Did Not Participate In Practice
+2023,4,5872,00-0035719,Deebo Samuel,WR,SF,Questionable,Ribs,Knee,Limited Participation in Practice
+2023,4,7049,00-0036259,Jauan Jennings,WR,SF,Doubtful,Shin,,Did Not Participate In Practice
+2023,4,6803,00-0036261,Brandon Aiyuk,WR,SF,,Shoulder,,Full Participation in Practice
+2023,4,7561,00-0036567,Elijah Mitchell,RB,SF,Questionable,Knee,,Did Not Participate In Practice
+2023,4,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Ankle,,Full Participation in Practice
+2023,4,3198,00-0032764,Derrick Henry,RB,TEN,,Toe,Not injury related - resting p,Full Participation in Practice
+2023,4,8135,00-0037742,Treylon Burks,WR,TEN,Out,Knee,,Did Not Participate In Practice
+2023,4,10212,00-0038589,Josh Whyle,TE,TEN,,Illness,,Full Participation in Practice
+2023,4,2251,00-0031260,Logan Thomas,TE,WAS,,Concussion,,Full Participation in Practice
+2023,4,10219,00-0038611,Chris Rodriguez,RB,WAS,Out,Illness,,Did Not Participate In Practice
+2023,5,8221,00-0037299,Keaontay Ingram,RB,ARI,Questionable,Neck,,Limited Participation in Practice
+2023,5,2078,00-0031235,Odell Beckham,WR,BAL,Questionable,Ankle,,Limited Participation in Practice
+2023,5,5995,00-0034975,Justice Hill,RB,BAL,Questionable,Foot,Hamstring,Full Participation in Practice
+2023,5,7571,00-0036550,Rashod Bateman,WR,BAL,,Hamstring,,Full Participation in Practice
+2023,5,9511,00-0038454,Keaton Mitchell,RB,BAL,Questionable,Shoulder,,Full Participation in Practice
+2023,5,5890,00-0035657,Damien Harris,RB,BUF,,Neck,,Full Participation in Practice
+2023,5,5906,00-0035689,Dawson Knox,TE,BUF,,Quadricep,,Full Participation in Practice
+2023,5,6151,00-0035243,Miles Sanders,RB,CAR,,Groin,,Full Participation in Practice
+2023,5,7216,00-0035956,Giovanni Ricci,TE,CAR,,Shoulder,,Full Participation in Practice
+2023,5,6970,00-0036438,Stephen Sullivan,TE,CAR,Out,Hip,,Full Participation in Practice
+2023,5,6886,00-0036326,Chase Claypool,WR,CHI,Out,not injury related - team decision,,Did Not Participate In Practice
+2023,5,6126,00-0034970,Irv Smith,TE,CIN,,Hamstring,,Full Participation in Practice
+2023,5,6801,00-0036410,Tee Higgins,WR,CIN,Questionable,Ribs,,Limited Participation in Practice
+2023,5,7021,00-0036139,Rico Dowdle,RB,DAL,,Hip,,Full Participation in Practice
+2023,5,6786,00-0036358,CeeDee Lamb,WR,DAL,,Not injury related - resting player,Knee,Full Participation in Practice
+2023,5,8197,00-0037569,Peyton Hendershot,TE,DAL,Out,Ankle,,Did Not Participate In Practice
+2023,5,6783,00-0036407,Jerry Jeudy,WR,DEN,,Knee,,Full Participation in Practice
+2023,5,7588,00-0036997,Javonte Williams,RB,DEN,Questionable,Quadricep,,Full Participation in Practice
+2023,5,4171,00-0033943,Josh Reynolds,WR,DET,Questionable,Groin,,Full Participation in Practice
+2023,5,5565,00-0034171,Jason Cabinda,RB,DET,Out,Knee,,Did Not Participate In Practice
+2023,5,7547,00-0036963,Amon-Ra St. Brown,WR,DET,Doubtful,Abdomen,,Did Not Participate In Practice
+2023,5,8148,00-0037240,Jameson Williams,WR,DET,Questionable,not injury related - returning from suspension,,Full Participation in Practice
+2023,5,8170,00-0037282,James Mitchell,TE,DET,Doubtful,Hamstring,,Did Not Participate In Practice
+2023,5,9221,00-0039139,Jahmyr Gibbs,RB,DET,Questionable,Hamstring,,Limited Participation in Practice
+2023,5,4199,00-0033293,Aaron Jones,RB,GB,Questionable,Hamstring,,Limited Participation in Practice
+2023,5,8167,00-0038124,Christian Watson,WR,GB,,Hamstring,,Limited Participation in Practice
+2023,5,9481,00-0039144,Luke Musgrave,TE,GB,,Concussion,,Full Participation in Practice
+2023,5,1352,00-0030431,Robert Woods,WR,HOU,,Not injury related - resting player,,Did Not Participate In Practice
+2023,5,8129,00-0037258,Dameon Pierce,RB,HOU,,Knee,,Full Participation in Practice
+2023,5,8147,00-0037614,John Metchie,WR,HOU,Questionable,Illness,,Full Participation in Practice
+2023,5,4054,00-0033217,Mo Alie-Cox,TE,IND,,Ankle,,Full Participation in Practice
+2023,5,6813,00-0036223,Jonathan Taylor,RB,IND,Questionable,Ankle,,Full Participation in Practice
+2023,5,4198,00-0033572,Jamal Agnew,WR,JAX,Questionable,Quadricep,,Limited Participation in Practice
+2023,5,4080,00-0033891,Zay Jones,WR,JAX,Questionable,Knee,,Limited Participation in Practice
+2023,5,9487,00-0038606,Parker Washington,WR,JAX,Out,Knee,,Did Not Participate In Practice
+2023,5,7606,00-0036913,Kadarius Toney,WR,KC,,Toe,,Full Participation in Practice
+2023,5,421,00-0026498,Matthew Stafford,QB,LAR,,Hip,,Full Participation in Practice
+2023,5,4039,00-0033908,Cooper Kupp,WR,LAR,,Hamstring,,Full Participation in Practice
+2023,5,7757,00-0036862,Ben Skowronek,WR,LAR,,Achilles,,Full Participation in Practice
+2023,5,8150,00-0037840,Kyren Williams,RB,LAR,,Hip,,Full Participation in Practice
+2023,5,1837,00-0031345,Jimmy Garoppolo,QB,LV,,Concussion,,Full Participation in Practice
+2023,5,2133,00-0031381,Davante Adams,WR,LV,Questionable,Shoulder,,Limited Participation in Practice
+2023,5,2749,00-0031687,Raheem Mostert,RB,MIA,,Not injury related - resting player,,Did Not Participate In Practice
+2023,5,5121,00-0034419,Braxton Berrios,WR,MIA,,Knee,,Full Participation in Practice
+2023,5,6918,00-0036020,Salvon Ahmed,RB,MIA,,Groin,,Full Participation in Practice
+2023,5,4464,00-0033319,Nick Mullens,QB,MIN,Questionable,Back,,Limited Participation in Practice
+2023,5,2399,00-0032200,Ty Montgomery,WR,NE,,Illness,,Limited Participation in Practice
+2023,5,7611,00-0036875,Rhamondre Stevenson,RB,NE,Questionable,Thigh,,Limited Participation in Practice
+2023,5,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Did Not Participate In Practice
+2023,5,2028,00-0031280,Derek Carr,QB,NO,Questionable,right Shoulder,,Limited Participation in Practice
+2023,5,5985,00-0034981,Foster Moreau,TE,NO,,Ankle,,Full Participation in Practice
+2023,5,7002,00-0036040,Juwan Johnson,TE,NO,Out,Calf,,Did Not Participate In Practice
+2023,5,4866,00-0034844,Saquon Barkley,RB,NYG,Questionable,Ankle,,Limited Participation in Practice
+2023,5,7529,00-0036569,Gary Brightwell,RB,NYG,,Ankle,,Limited Participation in Practice
+2023,5,8225,00-0038115,Daniel Bellinger,TE,NYG,Questionable,Knee,,Limited Participation in Practice
+2023,5,8126,00-0038117,Wan'Dale Robinson,WR,NYG,,Knee,,Limited Participation in Practice
+2023,5,4985,00-0034750,Rashaad Penny,RB,PHI,Doubtful,Illness,,"
+    "
+2023,5,6927,00-0036271,Quez Watkins,WR,PHI,,Hamstring,,Full Participation in Practice
+2023,5,8414,00-0037132,Britain Covey,WR,PHI,Questionable,Concussion,,Full Participation in Practice
+2023,5,7528,00-0036893,Najee Harris,RB,PIT,,Hamstring,,Limited Participation in Practice
+2023,5,7600,00-0036894,Pat Freiermuth,TE,PIT,Out,Hamstring,,Did Not Participate In Practice
+2023,5,8160,00-0038102,Kenny Pickett,QB,PIT,,Knee,,Full Participation in Practice
+2023,5,4034,00-0033280,Christian McCaffrey,RB,SF,,Not injury related - resting player,,Did Not Participate In Practice
+2023,5,5872,00-0035719,Deebo Samuel,WR,SF,,Ribs,Knee,Full Participation in Practice
+2023,5,7049,00-0036259,Jauan Jennings,WR,SF,,Shin,,Full Participation in Practice
+2023,5,7561,00-0036567,Elijah Mitchell,RB,SF,Out,Knee,,Did Not Participate In Practice
+2023,5,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,5,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,5,8171,00-0037273,Kyle Philips,WR,TEN,,Knee,,Full Participation in Practice
+2023,5,8135,00-0037742,Treylon Burks,WR,TEN,Out,Knee,,Did Not Participate In Practice
+2023,5,10212,00-0038589,Josh Whyle,TE,TEN,,Ankle,,Full Participation in Practice
+2023,5,4082,00-0033282,Curtis Samuel,WR,WAS,,Quadricep,,Limited Participation in Practice
+2023,5,8119,00-0037741,Jahan Dotson,WR,WAS,,Ankle,,Full Participation in Practice
+2023,5,10219,00-0038611,Chris Rodriguez,RB,WAS,Questionable,Illness,,Limited Participation in Practice
+2023,6,5848,00-0035662,Marquise Brown,WR,ARI,Questionable,Illness,,Limited Participation in Practice
+2023,6,8221,00-0037299,Keaontay Ingram,RB,ARI,,Neck,,Full Participation in Practice
+2023,6,10231,00-0039041,Elijah Higgins,TE,ARI,Questionable,Illness,,Limited Participation in Practice
+2023,6,4144,00-0033858,Jonnu Smith,TE,ATL,,Ankle,,Full Participation in Practice
+2023,6,2078,00-0031235,Odell Beckham,WR,BAL,,Ankle,,Full Participation in Practice
+2023,6,9511,00-0038454,Keaton Mitchell,RB,BAL,Questionable,Shoulder,,Full Participation in Practice
+2023,6,5906,00-0035689,Dawson Knox,TE,BUF,Questionable,Wrist,,Limited Participation in Practice
+2023,6,10236,00-0038933,Dalton Kincaid,TE,BUF,Questionable,Concussion,,Limited Participation in Practice
+2023,6,1689,00-0030035,Adam Thielen,WR,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2023,6,4995,00-0034365,Ian Thomas,TE,CAR,Questionable,Calf,,Limited Participation in Practice
+2023,6,6151,00-0035243,Miles Sanders,RB,CAR,Out,Shoulder,,Did Not Participate In Practice
+2023,6,7216,00-0035956,Giovanni Ricci,TE,CAR,Out,Shoulder,,Did Not Participate In Practice
+2023,6,6970,00-0036438,Stephen Sullivan,TE,CAR,Questionable,Hip,,Full Participation in Practice
+2023,6,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,6,5323,00-0034279,Equanimeous St. Brown,WR,CHI,Out,Hamstring,,Did Not Participate In Practice
+2023,6,6012,00-0035594,Travis Homer,RB,CHI,Out,Hamstring,,Did Not Participate In Practice
+2023,6,6826,00-0036290,Cole Kmet,TE,CHI,,Hamstring,,Full Participation in Practice
+2023,6,7608,00-0036906,Khalil Herbert,RB,CHI,Out,Ankle,,Did Not Participate In Practice
+2023,6,10235,00-0039021,Roschon Johnson,RB,CHI,Out,Concussion,,Did Not Participate In Practice
+2023,6,6801,00-0036410,Tee Higgins,WR,CIN,Questionable,Ribs,,Full Participation in Practice
+2023,6,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Did Not Participate In Practice
+2023,6,4017,00-0033537,Deshaun Watson,QB,CLE,Out,right Shoulder,,Did Not Participate In Practice
+2023,6,4033,00-0033885,David Njoku,TE,CLE,Questionable,Hand,Face,Limited Participation in Practice
+2023,6,8143,00-0037267,Jerome Ford,RB,CLE,,Knee,,Full Participation in Practice
+2023,6,10444,00-0038979,Cedric Tillman,WR,CLE,Out,Hip,,Did Not Participate In Practice
+2023,6,5967,00-0035261,Tony Pollard,RB,DAL,,Shoulder,,Full Participation in Practice
+2023,6,8917,00-0037801,Kavontae Turpin,WR,DAL,,Ankle,,Full Participation in Practice
+2023,6,7588,00-0036997,Javonte Williams,RB,DEN,,Quadricep,,Full Participation in Practice
+2023,6,8172,00-0037252,Greg Dulcich,TE,DEN,Questionable,Hamstring,,Full Participation in Practice
+2023,6,2152,00-0031237,Teddy Bridgewater,QB,DET,,Not injury related - personal matter,,Did Not Participate In Practice
+2023,6,7547,00-0036963,Amon-Ra St. Brown,WR,DET,,Abdomen,,Full Participation in Practice
+2023,6,8122,00-0037157,Zonovan Knight,RB,DET,Out,Shoulder,,Did Not Participate In Practice
+2023,6,8170,00-0037282,James Mitchell,TE,DET,Out,Hamstring,,Did Not Participate In Practice
+2023,6,10859,00-0039065,Sam LaPorta,TE,DET,Questionable,Calf,,Limited Participation in Practice
+2023,6,9221,00-0039139,Jahmyr Gibbs,RB,DET,Out,Hamstring,,Did Not Participate In Practice
+2023,6,1352,00-0030431,Robert Woods,WR,HOU,Questionable,Ribs,,Full Participation in Practice
+2023,6,4234,00-0033591,Noah Brown,WR,HOU,,Groin,,Full Participation in Practice
+2023,6,9502,00-0038977,Tank Dell,WR,HOU,Questionable,Concussion,,Limited Participation in Practice
+2023,6,4054,00-0033217,Mo Alie-Cox,TE,IND,Questionable,Concussion,,Full Participation in Practice
+2023,6,4080,00-0033891,Zay Jones,WR,JAX,Out,Knee,,Did Not Participate In Practice
+2023,6,1466,00-0030506,Travis Kelce,TE,KC,Questionable,Ankle,,Limited Participation in Practice
+2023,6,7606,00-0036913,Kadarius Toney,WR,KC,,Toe,,Full Participation in Practice
+2023,6,4663,00-0033699,Austin Ekeler,RB,LAC,,Ankle,,Full Participation in Practice
+2023,6,6074,00-0035329,Donald Parham,TE,LAC,Questionable,Wrist,,Full Participation in Practice
+2023,6,6797,00-0036355,Justin Herbert,QB,LAC,,left Finger,,Full Participation in Practice
+2023,6,7757,00-0036862,Ben Skowronek,WR,LAR,,Achilles,,Full Participation in Practice
+2023,6,2133,00-0031381,Davante Adams,WR,LV,,Shoulder,,Full Participation in Practice
+2023,6,5947,00-0034960,Jakobi Meyers,WR,LV,,Wrist,,Full Participation in Practice
+2023,6,10213,00-0038563,Tre Tucker,WR,LV,,Knee,,Full Participation in Practice
+2023,6,2749,00-0031687,Raheem Mostert,RB,MIA,,Not injury related - resting player,,Limited Participation in Practice
+2023,6,3321,00-0033040,Tyreek Hill,WR,MIA,,Not injury related - resting player,,Limited Participation in Practice
+2023,6,5284,00-0034115,Jeffery Wilson,RB,MIA,Doubtful,Ribs,Finger,Limited Participation in Practice
+2023,6,5121,00-0034419,Braxton Berrios,WR,MIA,,Knee,,Full Participation in Practice
+2023,6,6109,00-0035125,Alec Ingold,RB,MIA,Questionable,Foot,,Limited Participation in Practice
+2023,6,7720,00-0036842,Kene Nwangwu,RB,MIN,Questionable,Back,,Full Participation in Practice
+2023,6,9756,00-0038994,Jordan Addison,WR,MIN,,Ankle,,Full Participation in Practice
+2023,6,4040,00-0033857,JuJu Smith-Schuster,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2023,6,8188,00-0038104,Tyquan Thornton,WR,NE,Questionable,Shoulder,,Limited Participation in Practice
+2023,6,9501,00-0038621,Demario Douglas,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2023,6,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Limited Participation in Practice
+2023,6,2028,00-0031280,Derek Carr,QB,NO,,right Shoulder,,Full Participation in Practice
+2023,6,7002,00-0036040,Juwan Johnson,TE,NO,Out,Calf,,Did Not Participate In Practice
+2023,6,8025,00-0036727,Adam Prentice,RB,NO,Out,Knee,,Did Not Participate In Practice
+2023,6,8144,00-0037239,Chris Olave,WR,NO,,Toe,,Full Participation in Practice
+2023,6,2505,00-0031610,Darren Waller,TE,NYG,Questionable,Groin,,Limited Participation in Practice
+2023,6,4866,00-0034844,Saquon Barkley,RB,NYG,Questionable,Ankle,,Limited Participation in Practice
+2023,6,5870,00-0035710,Daniel Jones,QB,NYG,Out,Neck,,Did Not Participate In Practice
+2023,6,7529,00-0036569,Gary Brightwell,RB,NYG,Questionable,Ankle,,Limited Participation in Practice
+2023,6,8126,00-0038117,Wan'Dale Robinson,WR,NYG,,Knee,,Limited Participation in Practice
+2023,6,5116,00-0034433,Nick Bawden,RB,NYJ,Questionable,Calf,,Full Participation in Practice
+2023,6,11306,00-0038496,Xavier Gipson,WR,NYJ,Questionable,Ankle,,Limited Participation in Practice
+2023,6,4985,00-0034750,Rashaad Penny,RB,PHI,,Illness,,Full Participation in Practice
+2023,6,6927,00-0036271,Quez Watkins,WR,PHI,Out,Hamstring,,Did Not Participate In Practice
+2023,6,7946,00-0036741,Jack Stoll,TE,PHI,,Shoulder,,Full Participation in Practice
+2023,6,1373,00-0030565,Geno Smith,QB,SEA,,Knee,,Full Participation in Practice
+2023,6,5846,00-0035640,DK Metcalf,WR,SEA,,Ribs,,Full Participation in Practice
+2023,6,5854,00-0035704,Drew Lock,QB,SEA,Questionable,Ankle,,Limited Participation in Practice
+2023,6,4217,00-0033288,George Kittle,TE,SF,,Not injury related - resting player,,Did Not Participate In Practice
+2023,6,7561,00-0036567,Elijah Mitchell,RB,SF,Questionable,Knee,,Limited Participation in Practice
+2023,6,2216,00-0031408,Mike Evans,WR,TB,,Hamstring,,Full Participation in Practice
+2023,6,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Limited Participation in Practice
+2023,6,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Limited Participation in Practice
+2023,6,8135,00-0037742,Treylon Burks,WR,TEN,Out,Knee,,Did Not Participate In Practice
+2023,6,4082,00-0033282,Curtis Samuel,WR,WAS,,Finger,,Full Participation in Practice
+2023,6,8192,00-0037164,Curtis Hodges,TE,WAS,,Illness,,Full Participation in Practice
+2023,7,4319,00-0033251,Zach Pascal,WR,ARI,Questionable,Neck,,Did Not Participate In Practice
+2023,7,5849,00-0035228,Kyler Murray,QB,ARI,Out,Knee,,Limited Participation in Practice
+2023,7,4984,00-0034857,Josh Allen,QB,BUF,,right Shoulder,,Full Participation in Practice
+2023,7,5890,00-0035657,Damien Harris,RB,BUF,,Neck,Concussion,Did Not Participate In Practice
+2023,7,5906,00-0035689,Dawson Knox,TE,BUF,,Wrist,,Full Participation in Practice
+2023,7,7536,00-0036590,Quintin Morris,TE,BUF,Out,Ankle,,Did Not Participate In Practice
+2023,7,10236,00-0038933,Dalton Kincaid,TE,BUF,,Concussion,,Full Participation in Practice
+2023,7,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,7,6012,00-0035594,Travis Homer,RB,CHI,,Hamstring,,Full Participation in Practice
+2023,7,7591,00-0036945,Justin Fields,QB,CHI,Out,right Thumb,,Did Not Participate In Practice
+2023,7,10235,00-0039021,Roschon Johnson,RB,CHI,Out,Concussion,,Did Not Participate In Practice
+2023,7,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Ankle,Full Participation in Practice
+2023,7,4017,00-0033537,Deshaun Watson,QB,CLE,Questionable,right Shoulder,,Full Participation in Practice
+2023,7,4098,00-0033923,Kareem Hunt,RB,CLE,Questionable,Thigh,,Limited Participation in Practice
+2023,7,6850,00-0036232,Harrison Bryant,TE,CLE,Questionable,Hip,,Limited Participation in Practice
+2023,7,10444,00-0038979,Cedric Tillman,WR,CLE,,Hip,,Full Participation in Practice
+2023,7,8172,00-0037252,Greg Dulcich,TE,DEN,Out,Hamstring,,Did Not Participate In Practice
+2023,7,1067,00-0029293,Marvin Jones,WR,DET,Out,Not injury related - personal matter,,"
+    "
+2023,7,2152,00-0031237,Teddy Bridgewater,QB,DET,,Knee,,Full Participation in Practice
+2023,7,6659,00-0035567,Craig Reynolds,RB,DET,Questionable,Hamstring,Toe,Limited Participation in Practice
+2023,7,5892,00-0035685,David Montgomery,RB,DET,Out,Ribs,,Did Not Participate In Practice
+2023,7,8170,00-0037282,James Mitchell,TE,DET,Questionable,Hamstring,,Limited Participation in Practice
+2023,7,10859,00-0039065,Sam LaPorta,TE,DET,,Calf,,Full Participation in Practice
+2023,7,9221,00-0039139,Jahmyr Gibbs,RB,DET,,Hamstring,,Full Participation in Practice
+2023,7,4199,00-0033293,Aaron Jones,RB,GB,Questionable,Hamstring,,Limited Participation in Practice
+2023,7,7602,00-0036876,Kylen Granson,TE,IND,Out,Concussion,,Did Not Participate In Practice
+2023,7,8142,00-0037664,Alec Pierce,WR,IND,Questionable,Shoulder,,Full Participation in Practice
+2023,7,4080,00-0033891,Zay Jones,WR,JAX,Out,Knee,,Did Not Participate In Practice
+2023,7,7523,00-0036971,Trevor Lawrence,QB,JAX,Questionable,Knee,,Limited Participation in Practice
+2023,7,1466,00-0030506,Travis Kelce,TE,KC,,Ankle,,Full Participation in Practice
+2023,7,5374,00-0034386,Justin Watson,WR,KC,Out,Elbow,,Did Not Participate In Practice
+2023,7,7606,00-0036913,Kadarius Toney,WR,KC,,Toe,,Full Participation in Practice
+2023,7,1479,00-0030279,Keenan Allen,WR,LAC,,Not injury related - personal matter,,Did Not Participate In Practice
+2023,7,6074,00-0035329,Donald Parham,TE,LAC,,Wrist,,Full Participation in Practice
+2023,7,6421,00-0035414,Jalen Guyton,WR,LAC,Out,Knee,,Limited Participation in Practice
+2023,7,6797,00-0036355,Justin Herbert,QB,LAC,,left Finger,,Full Participation in Practice
+2023,7,7757,00-0036862,Ben Skowronek,WR,LAR,Questionable,Achilles,,Limited Participation in Practice
+2023,7,8150,00-0037840,Kyren Williams,RB,LAR,Out,Ankle,,Did Not Participate In Practice
+2023,7,1837,00-0031345,Jimmy Garoppolo,QB,LV,Out,Back,,Did Not Participate In Practice
+2023,7,2133,00-0031381,Davante Adams,WR,LV,,Shoulder,,Full Participation in Practice
+2023,7,5284,00-0034115,Jeffery Wilson,RB,MIA,,Ribs,Finger,Full Participation in Practice
+2023,7,6109,00-0035125,Alec Ingold,RB,MIA,Questionable,Foot,,Limited Participation in Practice
+2023,7,6886,00-0036326,Chase Claypool,WR,MIA,,Knee,,Full Participation in Practice
+2023,7,,00-0038685,Christopher Brooks,RB,MIA,,Ankle,Knee,Did Not Participate In Practice
+2023,7,8180,00-0037291,Jalen Nailor,WR,MIN,Questionable,Hamstring,,Limited Participation in Practice
+2023,7,3214,00-0033090,Hunter Henry,TE,NE,Questionable,Ankle,,Limited Participation in Practice
+2023,7,4040,00-0033857,JuJu Smith-Schuster,WR,NE,Questionable,Concussion,,Limited Participation in Practice
+2023,7,7611,00-0036875,Rhamondre Stevenson,RB,NE,,Ankle,,Limited Participation in Practice
+2023,7,9504,00-0038608,Kayshon Boutte,WR,NE,Questionable,Hamstring,,Limited Participation in Practice
+2023,7,9501,00-0038621,Demario Douglas,WR,NE,Questionable,Concussion,,Limited Participation in Practice
+2023,7,2028,00-0031280,Derek Carr,QB,NO,,right Shoulder,Chest,Full Participation in Practice
+2023,7,4149,00-0033948,Jamaal Williams,RB,NO,Questionable,Hamstring,,Limited Participation in Practice
+2023,7,7002,00-0036040,Juwan Johnson,TE,NO,Out,Calf,,Did Not Participate In Practice
+2023,7,8144,00-0037239,Chris Olave,WR,NO,,Toe,,Full Participation in Practice
+2023,7,10215,00-0038998,Jake Haener,QB,NO,,not injury related - returning from suspension,,Full Participation in Practice
+2023,7,4866,00-0034844,Saquon Barkley,RB,NYG,,Ankle,,Limited Participation in Practice
+2023,7,5870,00-0035710,Daniel Jones,QB,NYG,Questionable,Neck,,Limited Participation in Practice
+2023,7,7529,00-0036569,Gary Brightwell,RB,NYG,,Ankle,,Full Participation in Practice
+2023,7,8126,00-0038117,Wan'Dale Robinson,WR,NYG,,Knee,,Full Participation in Practice
+2023,7,5022,00-0034351,Dallas Goedert,TE,PHI,,Groin,,Limited Participation in Practice
+2023,7,7525,00-0036912,DeVonta Smith,WR,PHI,,Hamstring,,Limited Participation in Practice
+2023,7,5937,00-0035216,Diontae Johnson,WR,PIT,,Hamstring,,Full Participation in Practice
+2023,7,6878,00-0036336,Anthony McFarland,RB,PIT,,Knee,,Full Participation in Practice
+2023,7,7600,00-0036894,Pat Freiermuth,TE,PIT,Out,Hamstring,,Did Not Participate In Practice
+2023,7,2374,00-0032211,Tyler Lockett,WR,SEA,,Hamstring,,Did Not Participate In Practice
+2023,7,5846,00-0035640,DK Metcalf,WR,SEA,Questionable,Ribs,Hip,Limited Participation in Practice
+2023,7,9753,00-0039165,Zach Charbonnet,RB,SEA,Questionable,Hamstring,,Did Not Participate In Practice
+2023,7,4034,00-0033280,Christian McCaffrey,RB,SF,Questionable,Oblique,,Limited Participation in Practice
+2023,7,5872,00-0035719,Deebo Samuel,WR,SF,Out,Shoulder,,Did Not Participate In Practice
+2023,7,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Did Not Participate In Practice
+2023,7,10219,00-0038611,Chris Rodriguez,RB,WAS,,Not injury related - personal matter,,Did Not Participate In Practice
+2023,8,4319,00-0033251,Zach Pascal,WR,ARI,,Neck,,Full Participation in Practice
+2023,8,5849,00-0035228,Kyler Murray,QB,ARI,Doubtful,Knee,,Full Participation in Practice
+2023,8,5970,00-0035500,Greg Dortch,WR,ARI,Questionable,Ankle,,Did Not Participate In Practice
+2023,8,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,8,2078,00-0031235,Odell Beckham,WR,BAL,,Shoulder,,Full Participation in Practice
+2023,8,7595,00-0036630,Tylan Wallace,WR,BAL,Questionable,Hamstring,,Full Participation in Practice
+2023,8,9511,00-0038454,Keaton Mitchell,RB,BAL,Questionable,Hamstring,,Full Participation in Practice
+2023,8,4984,00-0034857,Josh Allen,QB,BUF,,right Shoulder,,Full Participation in Practice
+2023,8,5906,00-0035689,Dawson Knox,TE,BUF,Out,Wrist,,Did Not Participate In Practice
+2023,8,7536,00-0036590,Quintin Morris,TE,BUF,Out,Ankle,,Did Not Participate In Practice
+2023,8,1689,00-0030035,Adam Thielen,WR,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2023,8,6151,00-0035243,Miles Sanders,RB,CAR,,Shoulder,,Full Participation in Practice
+2023,8,6814,00-0036268,Laviska Shenault,WR,CAR,Out,Ankle,,Did Not Participate In Practice
+2023,8,6970,00-0036438,Stephen Sullivan,TE,CAR,,Illness,,Full Participation in Practice
+2023,8,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,8,7591,00-0036945,Justin Fields,QB,CHI,Out,right Thumb,,Did Not Participate In Practice
+2023,8,10235,00-0039021,Roschon Johnson,RB,CHI,,Concussion,,Full Participation in Practice
+2023,8,9224,00-0038597,Chase Brown,RB,CIN,Out,Hamstring,,Did Not Participate In Practice
+2023,8,1346,00-0030068,Marquise Goodwin,WR,CLE,Questionable,Back,,Limited Participation in Practice
+2023,8,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Ankle,Full Participation in Practice
+2023,8,4017,00-0033537,Deshaun Watson,QB,CLE,Out,right Shoulder,,Did Not Participate In Practice
+2023,8,4033,00-0033885,David Njoku,TE,CLE,,Knee,,Limited Participation in Practice
+2023,8,4098,00-0033923,Kareem Hunt,RB,CLE,,Thigh,,Limited Participation in Practice
+2023,8,6850,00-0036232,Harrison Bryant,TE,CLE,,Hip,,Full Participation in Practice
+2023,8,8143,00-0037267,Jerome Ford,RB,CLE,Questionable,Ankle,,Limited Participation in Practice
+2023,8,3391,00-0032450,Dwayne Washington,RB,DEN,,Knee,,Full Participation in Practice
+2023,8,8756,00-0037382,Brandon Johnson,WR,DEN,Questionable,Hamstring,,Did Not Participate In Practice
+2023,8,5892,00-0035685,David Montgomery,RB,DET,Out,Ribs,,Did Not Participate In Practice
+2023,8,7547,00-0036963,Amon-Ra St. Brown,WR,DET,Questionable,Illness,,"
+    "
+2023,8,4199,00-0033293,Aaron Jones,RB,GB,,Hamstring,,Limited Participation in Practice
+2023,8,8167,00-0038124,Christian Watson,WR,GB,,Knee,,Full Participation in Practice
+2023,8,9481,00-0039144,Luke Musgrave,TE,GB,Questionable,Ankle,,Limited Participation in Practice
+2023,8,1352,00-0030431,Robert Woods,WR,HOU,Out,Foot,,Did Not Participate In Practice
+2023,8,7568,00-0036556,Brevin Jordan,TE,HOU,Out,Foot,,Did Not Participate In Practice
+2023,8,10218,00-0038618,Xavier Hutchinson,WR,HOU,Questionable,Foot,,Full Participation in Practice
+2023,8,9502,00-0038977,Tank Dell,WR,HOU,,Concussion,,Full Participation in Practice
+2023,8,6845,00-0036251,Zack Moss,RB,IND,Questionable,Elbow,Heel,Did Not Participate In Practice
+2023,8,7602,00-0036876,Kylen Granson,TE,IND,Out,Concussion,,Limited Participation in Practice
+2023,8,4080,00-0033891,Zay Jones,WR,JAX,Out,Knee,,Did Not Participate In Practice
+2023,8,7523,00-0036971,Trevor Lawrence,QB,JAX,Questionable,Knee,,Limited Participation in Practice
+2023,8,2161,00-0031376,Jerick McKinnon,RB,KC,,Groin,,Full Participation in Practice
+2023,8,5374,00-0034386,Justin Watson,WR,KC,,Elbow,,Full Participation in Practice
+2023,8,1479,00-0030279,Keenan Allen,WR,LAC,,Back,,Limited Participation in Practice
+2023,8,4663,00-0033699,Austin Ekeler,RB,LAC,,Ankle,,Full Participation in Practice
+2023,8,4089,00-0033895,Gerald Everett,TE,LAC,Questionable,Hip,,Full Participation in Practice
+2023,8,6421,00-0035414,Jalen Guyton,WR,LAC,Questionable,Knee,,Full Participation in Practice
+2023,8,6797,00-0036355,Justin Herbert,QB,LAC,,left Finger,,Full Participation in Practice
+2023,8,7670,00-0036988,Josh Palmer,WR,LAC,Questionable,Knee,,Limited Participation in Practice
+2023,8,7757,00-0036862,Ben Skowronek,WR,LAR,Questionable,Achilles,,Limited Participation in Practice
+2023,8,7535,00-0037004,Hunter Long,TE,LAR,Out,Hamstring,,Full Participation in Practice
+2023,8,1837,00-0031345,Jimmy Garoppolo,QB,LV,,Back,,Full Participation in Practice
+2023,8,2133,00-0031381,Davante Adams,WR,LV,,Shoulder,,Full Participation in Practice
+2023,8,2749,00-0031687,Raheem Mostert,RB,MIA,Questionable,Ankle,,Limited Participation in Practice
+2023,8,3321,00-0033040,Tyreek Hill,WR,MIA,,Hip,,Limited Participation in Practice
+2023,8,4854,00-0034054,River Cracraft,WR,MIA,Questionable,Shoulder,,Limited Participation in Practice
+2023,8,5121,00-0034419,Braxton Berrios,WR,MIA,,Not injury related - personal matter,,Did Not Participate In Practice
+2023,8,6109,00-0035125,Alec Ingold,RB,MIA,Questionable,Foot,,Limited Participation in Practice
+2023,8,7526,00-0036613,Jaylen Waddle,WR,MIA,,Back,,Limited Participation in Practice
+2023,8,5844,00-0035229,T.J. Hockenson,TE,MIN,,Foot,,Full Participation in Practice
+2023,8,7720,00-0036842,Kene Nwangwu,RB,MIN,Out,Illness,,"
+    "
+2023,8,8180,00-0037291,Jalen Nailor,WR,MIN,Questionable,Hamstring,,Limited Participation in Practice
+2023,8,2399,00-0032200,Ty Montgomery,WR,NE,,Not injury related - personal matter,,Full Participation in Practice
+2023,8,3214,00-0033090,Hunter Henry,TE,NE,,Ankle,,Full Participation in Practice
+2023,8,616,00-0027696,Jimmy Graham,TE,NO,Questionable,Illness,,Limited Participation in Practice
+2023,8,3199,00-0032765,Michael Thomas,WR,NO,Questionable,Illness,,"
+    "
+2023,8,4381,00-0033357,Taysom Hill,QB,NO,Questionable,Chest,,Limited Participation in Practice
+2023,8,4035,00-0033906,Alvin Kamara,RB,NO,,Illness,,Full Participation in Practice
+2023,8,7002,00-0036040,Juwan Johnson,TE,NO,Questionable,Calf,,Full Participation in Practice
+2023,8,9757,00-0038551,Kendre Miller,RB,NO,,Shoulder,,Full Participation in Practice
+2023,8,2505,00-0031610,Darren Waller,TE,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2023,8,4866,00-0034844,Saquon Barkley,RB,NYG,,Elbow,,Full Participation in Practice
+2023,8,5870,00-0035710,Daniel Jones,QB,NYG,Out,Neck,,Limited Participation in Practice
+2023,8,7529,00-0036569,Gary Brightwell,RB,NYG,Out,Hamstring,,Did Not Participate In Practice
+2023,8,8126,00-0038117,Wan'Dale Robinson,WR,NYG,,Knee,,Limited Participation in Practice
+2023,8,928,00-0028002,Randall Cobb,WR,NYJ,Questionable,Shoulder,,Limited Participation in Practice
+2023,8,8861,00-0037156,Irvin Charles,WR,NYJ,Doubtful,Shoulder,,Did Not Participate In Practice
+2023,8,5937,00-0035216,Diontae Johnson,WR,PIT,,Hamstring,,Full Participation in Practice
+2023,8,6878,00-0036336,Anthony McFarland,RB,PIT,,Knee,,Full Participation in Practice
+2023,8,2374,00-0032211,Tyler Lockett,WR,SEA,Questionable,Hamstring,,Full Participation in Practice
+2023,8,5846,00-0035640,DK Metcalf,WR,SEA,,Ribs,Hip,Full Participation in Practice
+2023,8,5857,00-0035644,Noah Fant,TE,SEA,,Toe,,Full Participation in Practice
+2023,8,7612,00-0036620,D'Wayne Eskridge,WR,SEA,,Knee,,Full Participation in Practice
+2023,8,8151,00-0038134,Kenneth Walker,RB,SEA,,Calf,,Full Participation in Practice
+2023,8,10216,00-0038636,Kenny McIntosh,RB,SEA,Out,Knee,,Full Participation in Practice
+2023,8,9753,00-0039165,Zach Charbonnet,RB,SEA,,Hamstring,,Full Participation in Practice
+2023,8,4034,00-0033280,Christian McCaffrey,RB,SF,,Oblique,,Full Participation in Practice
+2023,8,5872,00-0035719,Deebo Samuel,WR,SF,Out,Shoulder,,Did Not Participate In Practice
+2023,8,8183,00-0037834,Brock Purdy,QB,SF,Questionable,Concussion,,Full Participation in Practice
+2023,8,4037,00-0033921,Chris Godwin,WR,TB,Questionable,Neck,,Full Participation in Practice
+2023,8,5000,00-0034681,Chase Edmonds,RB,TB,,Knee,,Full Participation in Practice
+2023,8,4892,00-0034855,Baker Mayfield,QB,TB,Questionable,Knee,,Full Participation in Practice
+2023,8,1049,00-0029701,Ryan Tannehill,QB,TEN,Out,Ankle,,Did Not Participate In Practice
+2023,8,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,8,3269,00-0032398,Chris Moore,WR,TEN,,Concussion,,Full Participation in Practice
+2023,8,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,8,8135,00-0037742,Treylon Burks,WR,TEN,,Knee,,Full Participation in Practice
+2023,8,10212,00-0038589,Josh Whyle,TE,TEN,Out,Concussion,,Did Not Participate In Practice
+2023,8,4082,00-0033282,Curtis Samuel,WR,WAS,Questionable,Foot,,Limited Participation in Practice
+2023,8,8214,00-0037078,Cole Turner,TE,WAS,,Ankle,,Full Participation in Practice
+2023,9,5849,00-0035228,Kyler Murray,QB,ARI,Questionable,Knee,,Full Participation in Practice
+2023,9,5970,00-0035500,Greg Dortch,WR,ARI,Questionable,Ankle,,Limited Participation in Practice
+2023,9,10232,00-0038559,Michael Wilson,WR,ARI,Questionable,Shoulder,,Did Not Participate In Practice
+2023,9,11199,00-0038705,Emari Demercado,RB,ARI,Out,Toe,,Did Not Participate In Practice
+2023,9,2073,00-0030968,Keith Smith,RB,ATL,Out,Concussion,,Did Not Participate In Practice
+2023,9,8112,00-0037238,Drake London,WR,ATL,Out,Groin,,Did Not Participate In Practice
+2023,9,8159,00-0038122,Desmond Ridder,QB,ATL,,gameday concussion protocol evaluation,,Full Participation in Practice
+2023,9,2078,00-0031235,Odell Beckham,WR,BAL,,Shoulder,,Full Participation in Practice
+2023,9,5248,00-0034184,Gus Edwards,RB,BAL,,Toe,,Full Participation in Practice
+2023,9,9511,00-0038454,Keaton Mitchell,RB,BAL,,Hamstring,,Full Participation in Practice
+2023,9,4984,00-0034857,Josh Allen,QB,BUF,,right Shoulder,,Full Participation in Practice
+2023,9,7536,00-0036590,Quintin Morris,TE,BUF,,Ankle,,Full Participation in Practice
+2023,9,1689,00-0030035,Adam Thielen,WR,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2023,9,4951,00-0034777,D.J. Chark,WR,CAR,Questionable,Elbow,,Limited Participation in Practice
+2023,9,4973,00-0034830,Hayden Hurst,TE,CAR,,Illness,,Full Participation in Practice
+2023,9,6151,00-0035243,Miles Sanders,RB,CAR,,Calf,,Full Participation in Practice
+2023,9,6814,00-0036268,Laviska Shenault,WR,CAR,Out,Ankle,,Did Not Participate In Practice
+2023,9,8255,00-0037429,Raheem Blackshear,RB,CAR,,Groin,,Full Participation in Practice
+2023,9,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,9,7591,00-0036945,Justin Fields,QB,CHI,Doubtful,right Thumb,,Limited Participation in Practice
+2023,9,4018,00-0033897,Joe Mixon,RB,CIN,Questionable,Chest,,Full Participation in Practice
+2023,9,1346,00-0030068,Marquise Goodwin,WR,CLE,,Illness,,Full Participation in Practice
+2023,9,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Ankle,Full Participation in Practice
+2023,9,4017,00-0033537,Deshaun Watson,QB,CLE,,right Shoulder,,Full Participation in Practice
+2023,9,4033,00-0033885,David Njoku,TE,CLE,,Ankle,,Full Participation in Practice
+2023,9,8118,00-0037257,David Bell,WR,CLE,Out,Knee,,Did Not Participate In Practice
+2023,9,8143,00-0037267,Jerome Ford,RB,CLE,,Ankle,,Full Participation in Practice
+2023,9,2197,00-0031236,Brandin Cooks,WR,DAL,,Not injury related - resting player,,Limited Participation in Practice
+2023,9,5038,00-0034764,Michael Gallup,WR,DAL,,Illness,,Full Participation in Practice
+2023,9,4199,00-0033293,Aaron Jones,RB,GB,,Hamstring,,Limited Participation in Practice
+2023,9,9481,00-0039144,Luke Musgrave,TE,GB,,Ankle,,Limited Participation in Practice
+2023,9,1352,00-0030431,Robert Woods,WR,HOU,Out,Foot,,Did Not Participate In Practice
+2023,9,7568,00-0036556,Brevin Jordan,TE,HOU,Out,Knee,,Did Not Participate In Practice
+2023,9,8129,00-0037258,Dameon Pierce,RB,HOU,Out,Ankle,,Did Not Participate In Practice
+2023,9,6845,00-0036251,Zack Moss,RB,IND,,Heel,,Did Not Participate In Practice
+2023,9,7602,00-0036876,Kylen Granson,TE,IND,,Concussion,,Full Participation in Practice
+2023,9,9500,00-0038997,Josh Downs,WR,IND,Questionable,Knee,,Limited Participation in Practice
+2023,9,2161,00-0031376,Jerick McKinnon,RB,KC,,Groin,,Full Participation in Practice
+2023,9,4046,00-0033873,Patrick Mahomes,QB,KC,,left Hand,,Full Participation in Practice
+2023,9,5137,00-0034286,Richie James,WR,KC,Questionable,Knee,,Full Participation in Practice
+2023,9,5374,00-0034386,Justin Watson,WR,KC,,Elbow,,Full Participation in Practice
+2023,9,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,Out,Illness,,Did Not Participate In Practice
+2023,9,7606,00-0036913,Kadarius Toney,WR,KC,,Ankle,,Full Participation in Practice
+2023,9,8168,00-0038090,Skyy Moore,WR,KC,,Heel,,Full Participation in Practice
+2023,9,4089,00-0033895,Gerald Everett,TE,LAC,,Hip,,Full Participation in Practice
+2023,9,6421,00-0035414,Jalen Guyton,WR,LAC,Questionable,Knee,,Full Participation in Practice
+2023,9,6797,00-0036355,Justin Herbert,QB,LAC,,left Finger,,Full Participation in Practice
+2023,9,7670,00-0036988,Josh Palmer,WR,LAC,Out,Knee,,Did Not Participate In Practice
+2023,9,421,00-0026498,Matthew Stafford,QB,LAR,Questionable,right Thumb,,Did Not Participate In Practice
+2023,9,7746,00-0036841,Austin Trammell,WR,LAR,,Hip,,Full Participation in Practice
+2023,9,7757,00-0036862,Ben Skowronek,WR,LAR,,Achilles,,Full Participation in Practice
+2023,9,7535,00-0037004,Hunter Long,TE,LAR,Out,Hamstring,,Full Participation in Practice
+2023,9,9493,00-0039075,Puka Nacua,WR,LAR,Questionable,Knee,,Limited Participation in Practice
+2023,9,1034,00-0029239,Brandon Bolden,RB,LV,,Knee,,Full Participation in Practice
+2023,9,6202,00-0035726,Jakob Johnson,RB,LV,Out,Concussion,,Did Not Participate In Practice
+2023,9,2749,00-0031687,Raheem Mostert,RB,MIA,,Ankle,,Limited Participation in Practice
+2023,9,4854,00-0034054,River Cracraft,WR,MIA,Questionable,Shoulder,,Limited Participation in Practice
+2023,9,5121,00-0034419,Braxton Berrios,WR,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2023,9,5008,00-0034798,Durham Smythe,TE,MIA,Questionable,Ankle,,Limited Participation in Practice
+2023,9,6109,00-0035125,Alec Ingold,RB,MIA,,Foot,,Full Participation in Practice
+2023,9,7526,00-0036613,Jaylen Waddle,WR,MIA,,Back,,Full Participation in Practice
+2023,9,5695,00-0034646,Brandon Powell,WR,MIN,,Shoulder,,Full Participation in Practice
+2023,9,7066,00-0036345,K.J. Osborn,WR,MIN,,Chest,,Full Participation in Practice
+2023,9,8180,00-0037291,Jalen Nailor,WR,MIN,Questionable,Hamstring,,Full Participation in Practice
+2023,9,2319,00-0031547,DeVante Parker,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2023,9,4443,00-0033439,Pharaoh Brown,TE,NE,Questionable,Back,,Limited Participation in Practice
+2023,9,8188,00-0038104,Tyquan Thornton,WR,NE,Questionable,Foot,,Limited Participation in Practice
+2023,9,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Limited Participation in Practice
+2023,9,3199,00-0032765,Michael Thomas,WR,NO,,Not injury related - resting player,,Full Participation in Practice
+2023,9,4381,00-0033357,Taysom Hill,QB,NO,,Hip,,Full Participation in Practice
+2023,9,6909,00-0036364,Lynn Bowden,WR,NO,,Illness,,Full Participation in Practice
+2023,9,9757,00-0038551,Kendre Miller,RB,NO,Questionable,Illness,,Did Not Participate In Practice
+2023,9,827,00-0028118,Tyrod Taylor,QB,NYG,Out,Ribs,,Did Not Participate In Practice
+2023,9,2505,00-0031610,Darren Waller,TE,NYG,Out,Hamstring,,Did Not Participate In Practice
+2023,9,4866,00-0034844,Saquon Barkley,RB,NYG,,Ankle,,Full Participation in Practice
+2023,9,5870,00-0035710,Daniel Jones,QB,NYG,,Neck,,Full Participation in Practice
+2023,9,8194,00-0037410,Jashaun Corbin,RB,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2023,9,8126,00-0038117,Wan'Dale Robinson,WR,NYG,,Knee,,Full Participation in Practice
+2023,9,928,00-0028002,Randall Cobb,WR,NYJ,,Shoulder,,Full Participation in Practice
+2023,9,5185,00-0034521,Allen Lazard,WR,NYJ,Questionable,Knee,,Limited Participation in Practice
+2023,9,8861,00-0037156,Irvin Charles,WR,NYJ,,Shoulder,,Full Participation in Practice
+2023,9,11306,00-0038496,Xavier Gipson,WR,NYJ,,Ankle,,Full Participation in Practice
+2023,9,5122,00-0034414,Boston Scott,RB,PHI,Out,Not injury related - personal matter,,Did Not Participate In Practice
+2023,9,7946,00-0036741,Jack Stoll,TE,PHI,,Ankle,,Full Participation in Practice
+2023,9,8177,00-0037086,Grant Calcaterra,TE,PHI,Out,Concussion,,Limited Participation in Practice
+2023,9,6878,00-0036336,Anthony McFarland,RB,PIT,,Knee,,Full Participation in Practice
+2023,9,8160,00-0038102,Kenny Pickett,QB,PIT,,Rib,,Full Participation in Practice
+2023,9,2374,00-0032211,Tyler Lockett,WR,SEA,,Hamstring,,Full Participation in Practice
+2023,9,5846,00-0035640,DK Metcalf,WR,SEA,,Hip,,Full Participation in Practice
+2023,9,11280,00-0038488,Brady Russell,RB,SEA,,Biceps,,Full Participation in Practice
+2023,9,10216,00-0038636,Kenny McIntosh,RB,SEA,Questionable,Knee,,Full Participation in Practice
+2023,9,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Did Not Participate In Practice
+2023,9,4892,00-0034855,Baker Mayfield,QB,TB,,Knee,,Full Participation in Practice
+2023,9,8484,00-0037311,Ko Kieft,TE,TB,,Ankle,,Full Participation in Practice
+2023,9,1049,00-0029701,Ryan Tannehill,QB,TEN,Out,Ankle,,Did Not Participate In Practice
+2023,9,1426,00-0030564,DeAndre Hopkins,WR,TEN,Questionable,Toe,,Did Not Participate In Practice
+2023,9,3269,00-0032398,Chris Moore,WR,TEN,,Not injury related - personal matter,,Full Participation in Practice
+2023,9,3198,00-0032764,Derrick Henry,RB,TEN,,Ankle,,Full Participation in Practice
+2023,9,10212,00-0038589,Josh Whyle,TE,TEN,,Concussion,,Full Participation in Practice
+2023,9,9508,00-0039032,Tyjae Spears,RB,TEN,,Ankle,,Full Participation in Practice
+2023,9,2251,00-0031260,Logan Thomas,TE,WAS,,Heel,,Full Participation in Practice
+2023,9,4082,00-0033282,Curtis Samuel,WR,WAS,Out,Toe,,Did Not Participate In Practice
+2023,10,2545,00-0032141,Geoff Swaim,TE,ARI,Questionable,Back,,Limited Participation in Practice
+2023,10,4137,00-0033553,James Conner,RB,ARI,Questionable,Knee,,Limited Participation in Practice
+2023,10,10232,00-0038559,Michael Wilson,WR,ARI,Questionable,Shoulder,,Limited Participation in Practice
+2023,10,11199,00-0038705,Emari Demercado,RB,ARI,Out,Toe,,Did Not Participate In Practice
+2023,10,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,10,2073,00-0030968,Keith Smith,RB,ATL,,Concussion,,Full Participation in Practice
+2023,10,4177,00-0033555,Mack Hollins,WR,ATL,Out,Ankle,,Did Not Participate In Practice
+2023,10,7553,00-0036970,Kyle Pitts,TE,ATL,,Not injury related - personal matter,,Did Not Participate In Practice
+2023,10,8112,00-0037238,Drake London,WR,ATL,,Groin,,Full Participation in Practice
+2023,10,2078,00-0031235,Odell Beckham,WR,BAL,,Not injury related - resting player,Knee,Full Participation in Practice
+2023,10,7571,00-0036550,Rashod Bateman,WR,BAL,,Back,,Full Participation in Practice
+2023,10,9511,00-0038454,Keaton Mitchell,RB,BAL,Questionable,Hamstring,,Full Participation in Practice
+2023,10,2449,00-0031588,Stefon Diggs,WR,BUF,,Back,,Limited Participation in Practice
+2023,10,4984,00-0034857,Josh Allen,QB,BUF,,right Shoulder,,Full Participation in Practice
+2023,10,4951,00-0034777,D.J. Chark,WR,CAR,Doubtful,Elbow,,Did Not Participate In Practice
+2023,10,6814,00-0036268,Laviska Shenault,WR,CAR,Out,Ankle,,Did Not Participate In Practice
+2023,10,6970,00-0036438,Stephen Sullivan,TE,CAR,Out,Shoulder,,Did Not Participate In Practice
+2023,10,7694,00-0037005,Tommy Tremble,TE,CAR,,Shoulder,,Full Participation in Practice
+2023,10,8255,00-0037429,Raheem Blackshear,RB,CAR,,Ankle,,Full Participation in Practice
+2023,10,5323,00-0034279,Equanimeous St. Brown,WR,CHI,Questionable,Hamstring,,Full Participation in Practice
+2023,10,6379,00-0035099,Khari Blasingame,RB,CHI,Out,Concussion,,Did Not Participate In Practice
+2023,10,6826,00-0036290,Cole Kmet,TE,CHI,,Knee,,Full Participation in Practice
+2023,10,7608,00-0036906,Khalil Herbert,RB,CHI,Questionable,Ankle,,Full Participation in Practice
+2023,10,7591,00-0036945,Justin Fields,QB,CHI,Doubtful,right Thumb,,Limited Participation in Practice
+2023,10,6801,00-0036410,Tee Higgins,WR,CIN,Out,Hamstring,,Did Not Participate In Practice
+2023,10,7564,00-0036900,Ja'Marr Chase,WR,CIN,Questionable,Back,,Limited Participation in Practice
+2023,10,10228,00-0038576,Charlie Jones,WR,CIN,Questionable,Thumb,,Full Participation in Practice
+2023,10,1346,00-0030068,Marquise Goodwin,WR,CLE,Out,Concussion,,Did Not Participate In Practice
+2023,10,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Ankle,Full Participation in Practice
+2023,10,4017,00-0033537,Deshaun Watson,QB,CLE,,right Shoulder,,Full Participation in Practice
+2023,10,4033,00-0033885,David Njoku,TE,CLE,,Knee,,Full Participation in Practice
+2023,10,8118,00-0037257,David Bell,WR,CLE,Out,Knee,,Did Not Participate In Practice
+2023,10,8116,00-0038098,Pierre Strong,RB,CLE,Questionable,Hamstring,,Limited Participation in Practice
+2023,10,8917,00-0037801,Kavontae Turpin,WR,DAL,Questionable,Shoulder,,Did Not Participate In Practice
+2023,10,5892,00-0035685,David Montgomery,RB,DET,,Ribs,,Full Participation in Practice
+2023,10,6824,00-0036233,Donovan Peoples-Jones,WR,DET,Questionable,Ribs,,Limited Participation in Practice
+2023,10,4199,00-0033293,Aaron Jones,RB,GB,,Hamstring,,Limited Participation in Practice
+2023,10,8167,00-0038124,Christian Watson,WR,GB,,Back,,Full Participation in Practice
+2023,10,1352,00-0030431,Robert Woods,WR,HOU,Questionable,Foot,,Full Participation in Practice
+2023,10,6323,00-0034959,Andrew Beck,RB,HOU,Out,Ankle,Elbow,Did Not Participate In Practice
+2023,10,7569,00-0036554,Nico Collins,WR,HOU,Out,Calf,,Did Not Participate In Practice
+2023,10,7568,00-0036556,Brevin Jordan,TE,HOU,Out,Foot,,Did Not Participate In Practice
+2023,10,8129,00-0037258,Dameon Pierce,RB,HOU,Out,Ankle,,Did Not Participate In Practice
+2023,10,8147,00-0037614,John Metchie,WR,HOU,,Ribs,,Full Participation in Practice
+2023,10,8489,00-0037292,Andrew Ogletree,TE,IND,Out,Foot,,Did Not Participate In Practice
+2023,10,8142,00-0037664,Alec Pierce,WR,IND,Questionable,Ankle,,Full Participation in Practice
+2023,10,9500,00-0038997,Josh Downs,WR,IND,Questionable,Knee,,Did Not Participate In Practice
+2023,10,4080,00-0033891,Zay Jones,WR,JAX,Out,Knee,,Limited Participation in Practice
+2023,10,6797,00-0036355,Justin Herbert,QB,LAC,,left Finger,,Full Participation in Practice
+2023,10,345,00-0026625,Brian Hoyer,QB,LV,,Knee,,Limited Participation in Practice
+2023,10,2133,00-0031381,Davante Adams,WR,LV,,Not injury related - resting player,,Did Not Participate In Practice
+2023,10,3202,00-0032392,Austin Hooper,TE,LV,,Calf,,Full Participation in Practice
+2023,10,6202,00-0035726,Jakob Johnson,RB,LV,Questionable,Concussion,,Limited Participation in Practice
+2023,10,4314,00-0033246,Johnny Mundt,TE,MIN,,Knee,,Full Participation in Practice
+2023,10,5844,00-0035229,T.J. Hockenson,TE,MIN,Questionable,Ribs,,Limited Participation in Practice
+2023,10,6794,00-0036322,Justin Jefferson,WR,MIN,Questionable,Hamstring,,Limited Participation in Practice
+2023,10,7066,00-0036345,K.J. Osborn,WR,MIN,Questionable,Concussion,,Full Participation in Practice
+2023,10,8180,00-0037291,Jalen Nailor,WR,MIN,,Hamstring,,Full Participation in Practice
+2023,10,9231,00-0038598,Jaren Hall,QB,MIN,Out,Concussion,,Did Not Participate In Practice
+2023,10,312,00-0026293,Matt Slater,WR,NE,Questionable,Ankle,,Limited Participation in Practice
+2023,10,2319,00-0031547,DeVante Parker,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2023,10,9501,00-0038621,Demario Douglas,WR,NE,Questionable,Ankle,,Limited Participation in Practice
+2023,10,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Limited Participation in Practice
+2023,10,8025,00-0036727,Adam Prentice,RB,NO,Questionable,Knee,,Full Participation in Practice
+2023,10,9757,00-0038551,Kendre Miller,RB,NO,Out,Ankle,,Did Not Participate In Practice
+2023,10,5880,00-0035639,Parris Campbell,WR,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2023,10,7551,00-0036493,Deon Jackson,RB,NYG,Out,Concussion,,Limited Participation in Practice
+2023,10,8194,00-0037410,Jashaun Corbin,RB,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2023,10,5185,00-0034521,Allen Lazard,WR,NYJ,,Knee,,Full Participation in Practice
+2023,10,8145,00-0037805,Jeremy Ruckert,TE,NYJ,,Shoulder,,Full Participation in Practice
+2023,10,2374,00-0032211,Tyler Lockett,WR,SEA,,Hamstring,,Full Participation in Practice
+2023,10,5846,00-0035640,DK Metcalf,WR,SEA,,Hip,,Full Participation in Practice
+2023,10,5857,00-0035644,Noah Fant,TE,SEA,,Wrist,,Full Participation in Practice
+2023,10,6865,00-0036244,Colby Parkinson,TE,SEA,Questionable,Biceps,,Full Participation in Practice
+2023,10,6931,00-0036425,DeeJay Dallas,RB,SEA,Questionable,Shoulder,,Full Participation in Practice
+2023,10,8527,00-0037093,Dareke Young,WR,SEA,,Groin,,Full Participation in Practice
+2023,10,8151,00-0038134,Kenneth Walker,RB,SEA,,Chest,,Full Participation in Practice
+2023,10,9488,00-0038543,Jaxon Smith-Njigba,WR,SEA,,Hip,,Full Participation in Practice
+2023,10,10216,00-0038636,Kenny McIntosh,RB,SEA,Questionable,Knee,,Full Participation in Practice
+2023,10,5096,00-0034407,Ray-Ray McCloud,WR,SF,,Illness,,Full Participation in Practice
+2023,10,5872,00-0035719,Deebo Samuel,WR,SF,,Shoulder,,Full Participation in Practice
+2023,10,2216,00-0031408,Mike Evans,WR,TB,,Not injury related - resting player,,Did Not Participate In Practice
+2023,10,8253,00-0037487,Deven Thompkins,WR,TB,,Not injury related - personal matter,,Full Participation in Practice
+2023,10,9492,00-0039052,Trey Palmer,WR,TB,Questionable,Neck,Illness,Full Participation in Practice
+2023,10,1049,00-0029701,Ryan Tannehill,QB,TEN,Questionable,Ankle,,Limited Participation in Practice
+2023,10,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,10,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,10,8135,00-0037742,Treylon Burks,WR,TEN,Out,Concussion,,Did Not Participate In Practice
+2023,10,9999,00-0039152,Will Levis,QB,TEN,,Foot,,Full Participation in Practice
+2023,10,4082,00-0033282,Curtis Samuel,WR,WAS,Questionable,Toe,,Limited Participation in Practice
+2023,10,8119,00-0037741,Jahan Dotson,WR,WAS,,Not injury related - personal matter,,Did Not Participate In Practice
+2023,11,4319,00-0033251,Zach Pascal,WR,ARI,Out,Hamstring,,Did Not Participate In Practice
+2023,11,7607,00-0036924,Michael Carter,RB,ARI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,11,10232,00-0038559,Michael Wilson,WR,ARI,Questionable,Shoulder,,Limited Participation in Practice
+2023,11,11199,00-0038705,Emari Demercado,RB,ARI,Out,Toe,,Did Not Participate In Practice
+2023,11,2078,00-0031235,Odell Beckham,WR,BAL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,11,6847,00-0036331,Devin Duvernay,WR,BAL,Questionable,Hamstring,,Did Not Participate In Practice
+2023,11,5154,00-0034487,Trent Sherfield,WR,BUF,Questionable,Ankle,,Full Participation in Practice
+2023,11,4984,00-0034857,Josh Allen,QB,BUF,,right Shoulder,,Full Participation in Practice
+2023,11,4995,00-0034365,Ian Thomas,TE,CAR,Questionable,Calf,,Full Participation in Practice
+2023,11,4951,00-0034777,D.J. Chark,WR,CAR,,Elbow,,Full Participation in Practice
+2023,11,4973,00-0034830,Hayden Hurst,TE,CAR,Out,Concussion,,Did Not Participate In Practice
+2023,11,6814,00-0036268,Laviska Shenault,WR,CAR,Questionable,Ankle,,Full Participation in Practice
+2023,11,6970,00-0036438,Stephen Sullivan,TE,CAR,Questionable,Shoulder,,Full Participation in Practice
+2023,11,9228,00-0039150,Bryce Young,QB,CAR,,Thigh,,Full Participation in Practice
+2023,11,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,11,4111,00-0033925,D'Onta Foreman,RB,CHI,Questionable,Ankle,,Limited Participation in Practice
+2023,11,6379,00-0035099,Khari Blasingame,RB,CHI,,Concussion,,Full Participation in Practice
+2023,11,7608,00-0036906,Khalil Herbert,RB,CHI,,Ankle,Shin,Full Participation in Practice
+2023,11,7591,00-0036945,Justin Fields,QB,CHI,,right Thumb,,Full Participation in Practice
+2023,11,6801,00-0036410,Tee Higgins,WR,CIN,Out,Hamstring,,Did Not Participate In Practice
+2023,11,10228,00-0038576,Charlie Jones,WR,CIN,Questionable,Thumb,,Full Participation in Practice
+2023,11,10226,00-0038619,Andrei Iosivas,WR,CIN,Out,Knee,,Did Not Participate In Practice
+2023,11,1346,00-0030068,Marquise Goodwin,WR,CLE,Out,Concussion,,Did Not Participate In Practice
+2023,11,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Ankle,Did Not Participate In Practice
+2023,11,4033,00-0033885,David Njoku,TE,CLE,,Not injury related - resting player,Knee,Full Participation in Practice
+2023,11,8118,00-0037257,David Bell,WR,CLE,,Knee,,Full Participation in Practice
+2023,11,8116,00-0038098,Pierre Strong,RB,CLE,,Hamstring,,Full Participation in Practice
+2023,11,7021,00-0036139,Rico Dowdle,RB,DAL,Questionable,Ankle,,Full Participation in Practice
+2023,11,8197,00-0037569,Peyton Hendershot,TE,DAL,,Ankle,,Full Participation in Practice
+2023,11,8117,00-0037666,Jalen Tolbert,WR,DAL,,Knee,,Full Participation in Practice
+2023,11,8917,00-0037801,Kavontae Turpin,WR,DAL,,Shoulder,,Full Participation in Practice
+2023,11,4147,00-0033526,Samaje Perine,RB,DEN,,Ankle,,Limited Participation in Practice
+2023,11,6783,00-0036407,Jerry Jeudy,WR,DEN,,Hip,,Full Participation in Practice
+2023,11,9494,00-0038976,Marvin Mims,WR,DEN,,Ankle,,Full Participation in Practice
+2023,11,3634,00-0032464,Kalif Raymond,WR,DET,,Ankle,,Full Participation in Practice
+2023,11,6824,00-0036233,Donovan Peoples-Jones,WR,DET,,Ribs,,Full Participation in Practice
+2023,11,4199,00-0033293,Aaron Jones,RB,GB,,Hamstring,,Limited Participation in Practice
+2023,11,8167,00-0038124,Christian Watson,WR,GB,,Shoulder,,Limited Participation in Practice
+2023,11,1352,00-0030431,Robert Woods,WR,HOU,,Foot,,Full Participation in Practice
+2023,11,4234,00-0033591,Noah Brown,WR,HOU,Questionable,Knee,,Did Not Participate In Practice
+2023,11,5001,00-0034383,Dalton Schultz,TE,HOU,,Hamstring,,Full Participation in Practice
+2023,11,6323,00-0034959,Andrew Beck,RB,HOU,,Ankle,Elbow,Full Participation in Practice
+2023,11,7569,00-0036554,Nico Collins,WR,HOU,,Calf,,Full Participation in Practice
+2023,11,7568,00-0036556,Brevin Jordan,TE,HOU,,Foot,,Full Participation in Practice
+2023,11,8129,00-0037258,Dameon Pierce,RB,HOU,Out,Ankle,,Limited Participation in Practice
+2023,11,4198,00-0033572,Jamal Agnew,WR,JAX,Out,Shoulder,Ribs,Did Not Participate In Practice
+2023,11,4080,00-0033891,Zay Jones,WR,JAX,Questionable,Knee,,Limited Participation in Practice
+2023,11,7523,00-0036971,Trevor Lawrence,QB,JAX,,Knee,,Full Participation in Practice
+2023,11,9487,00-0038606,Parker Washington,WR,JAX,Questionable,Knee,,Limited Participation in Practice
+2023,11,2161,00-0031376,Jerick McKinnon,RB,KC,,Groin,,Full Participation in Practice
+2023,11,5137,00-0034286,Richie James,WR,KC,Questionable,Knee,,Full Participation in Practice
+2023,11,5374,00-0034386,Justin Watson,WR,KC,,Elbow,,Full Participation in Practice
+2023,11,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,,Illness,,Full Participation in Practice
+2023,11,7606,00-0036913,Kadarius Toney,WR,KC,,Ankle,,Full Participation in Practice
+2023,11,1479,00-0030279,Keenan Allen,WR,LAC,Questionable,Shoulder,,Full Participation in Practice
+2023,11,4089,00-0033895,Gerald Everett,TE,LAC,Out,Chest,,Did Not Participate In Practice
+2023,11,6074,00-0035329,Donald Parham,TE,LAC,,Hip,,Full Participation in Practice
+2023,11,6421,00-0035414,Jalen Guyton,WR,LAC,Questionable,Groin,,Limited Participation in Practice
+2023,11,8153,00-0038045,Isaiah Spiller,RB,LAC,Questionable,Illness,,Did Not Participate In Practice
+2023,11,421,00-0026498,Matthew Stafford,QB,LAR,,right Thumb,,Full Participation in Practice
+2023,11,4039,00-0033908,Cooper Kupp,WR,LAR,,Not injury related - resting player,,Did Not Participate In Practice
+2023,11,7535,00-0037004,Hunter Long,TE,LAR,,Hamstring,,Full Participation in Practice
+2023,11,9493,00-0039075,Puka Nacua,WR,LAR,,Knee,,Full Participation in Practice
+2023,11,6202,00-0035726,Jakob Johnson,RB,LV,,Concussion,,Full Participation in Practice
+2023,11,2749,00-0031687,Raheem Mostert,RB,MIA,,Ankle,Knee,Limited Participation in Practice
+2023,11,3321,00-0033040,Tyreek Hill,WR,MIA,,Foot,,Limited Participation in Practice
+2023,11,5121,00-0034419,Braxton Berrios,WR,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2023,11,5008,00-0034798,Durham Smythe,TE,MIA,Questionable,Ankle,,Limited Participation in Practice
+2023,11,6109,00-0035125,Alec Ingold,RB,MIA,Questionable,Foot,,Limited Participation in Practice
+2023,11,6918,00-0036020,Salvon Ahmed,RB,MIA,,Rib,,Full Participation in Practice
+2023,11,6886,00-0036326,Chase Claypool,WR,MIA,Out,Knee,,Did Not Participate In Practice
+2023,11,7526,00-0036613,Jaylen Waddle,WR,MIA,,Knee,,Full Participation in Practice
+2023,11,9226,00-0039040,Devon Achane,RB,MIA,Questionable,Knee,,Limited Participation in Practice
+2023,11,4464,00-0033319,Nick Mullens,QB,MIN,Questionable,Back,,Limited Participation in Practice
+2023,11,4179,00-0033949,Joshua Dobbs,QB,MIN,,Ankle,,Full Participation in Practice
+2023,11,5987,00-0034972,Alexander Mattison,RB,MIN,Questionable,Concussion,,Full Participation in Practice
+2023,11,5844,00-0035229,T.J. Hockenson,TE,MIN,,Ribs,,Full Participation in Practice
+2023,11,6794,00-0036322,Justin Jefferson,WR,MIN,Questionable,Hamstring,,Limited Participation in Practice
+2023,11,7066,00-0036345,K.J. Osborn,WR,MIN,,Concussion,,Full Participation in Practice
+2023,11,9231,00-0038598,Jaren Hall,QB,MIN,Out,Concussion,,Did Not Participate In Practice
+2023,11,4866,00-0034844,Saquon Barkley,RB,NYG,,Ankle,,Limited Participation in Practice
+2023,11,7551,00-0036493,Deon Jackson,RB,NYG,,Concussion,,Full Participation in Practice
+2023,11,8126,00-0038117,Wan'Dale Robinson,WR,NYG,,Knee,,Limited Participation in Practice
+2023,11,11292,00-0038476,Tommy DeVito,QB,NYG,,left Shoulder,Knee,Full Participation in Practice
+2023,11,9497,00-0038938,Jalin Hyatt,WR,NYG,,Concussion,,Full Participation in Practice
+2023,11,7597,00-0036510,Kenny Yeboah,TE,NYJ,Out,Hamstring,,Full Participation in Practice
+2023,11,8146,00-0037740,Garrett Wilson,WR,NYJ,Questionable,Elbow,,Limited Participation in Practice
+2023,11,5022,00-0034351,Dallas Goedert,TE,PHI,Out,Forearm,,Did Not Participate In Practice
+2023,11,8177,00-0037086,Grant Calcaterra,TE,PHI,,Concussion,,Full Participation in Practice
+2023,11,5937,00-0035216,Diontae Johnson,WR,PIT,,Thumb,,Full Participation in Practice
+2023,11,7600,00-0036894,Pat Freiermuth,TE,PIT,Questionable,Hamstring,,Full Participation in Practice
+2023,11,2374,00-0032211,Tyler Lockett,WR,SEA,Questionable,Hamstring,,Did Not Participate In Practice
+2023,11,6865,00-0036244,Colby Parkinson,TE,SEA,,Biceps,,Full Participation in Practice
+2023,11,8527,00-0037093,Dareke Young,WR,SEA,Out,Abdomen,,Did Not Participate In Practice
+2023,11,2216,00-0031408,Mike Evans,WR,TB,,Quadricep,Not injury related - resting p,Did Not Participate In Practice
+2023,11,1049,00-0029701,Ryan Tannehill,QB,TEN,,Ankle,,Full Participation in Practice
+2023,11,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,11,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,11,8135,00-0037742,Treylon Burks,WR,TEN,Out,Concussion,,Did Not Participate In Practice
+2023,11,9999,00-0039152,Will Levis,QB,TEN,,Foot,,Full Participation in Practice
+2023,11,4082,00-0033282,Curtis Samuel,WR,WAS,,Toe,,Full Participation in Practice
+2023,11,4226,00-0033296,Alex Armah,RB,WAS,Out,Hamstring,,Did Not Participate In Practice
+2023,11,6945,00-0036328,Antonio Gibson,RB,WAS,Doubtful,Toe,,Did Not Participate In Practice
+2023,12,4319,00-0033251,Zach Pascal,WR,ARI,Questionable,Hamstring,,Limited Participation in Practice
+2023,12,5848,00-0035662,Marquise Brown,WR,ARI,Questionable,Heel,,Did Not Participate In Practice
+2023,12,10232,00-0038559,Michael Wilson,WR,ARI,Out,Shoulder,,Did Not Participate In Practice
+2023,12,11199,00-0038705,Emari Demercado,RB,ARI,Questionable,Toe,,Limited Participation in Practice
+2023,12,2711,00-0031800,Taylor Heinicke,QB,ATL,Questionable,Hamstring,,Limited Participation in Practice
+2023,12,4177,00-0033555,Mack Hollins,WR,ATL,Out,Ankle,,Did Not Participate In Practice
+2023,12,2078,00-0031235,Odell Beckham,WR,BAL,Questionable,Shoulder,,Full Participation in Practice
+2023,12,5012,00-0034753,Mark Andrews,TE,BAL,Out,Ankle,,Did Not Participate In Practice
+2023,12,6847,00-0036331,Devin Duvernay,WR,BAL,,Knee,,Full Participation in Practice
+2023,12,7571,00-0036550,Rashod Bateman,WR,BAL,,Foot,,Full Participation in Practice
+2023,12,8127,00-0038046,Charlie Kolar,TE,BAL,Questionable,Illness,,Did Not Participate In Practice
+2023,12,9997,00-0039064,Zay Flowers,WR,BAL,Questionable,Hip,,Full Participation in Practice
+2023,12,5154,00-0034487,Trent Sherfield,WR,BUF,,Ankle,,Full Participation in Practice
+2023,12,4984,00-0034857,Josh Allen,QB,BUF,,right Shoulder,,Full Participation in Practice
+2023,12,1689,00-0030035,Adam Thielen,WR,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2023,12,4973,00-0034830,Hayden Hurst,TE,CAR,Out,Concussion,,Did Not Participate In Practice
+2023,12,9228,00-0039150,Bryce Young,QB,CAR,,Thigh,,Full Participation in Practice
+2023,12,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,12,4111,00-0033925,D'Onta Foreman,RB,CHI,Doubtful,Ankle,Shin,Limited Participation in Practice
+2023,12,6379,00-0035099,Khari Blasingame,RB,CHI,,Shoulder,,Full Participation in Practice
+2023,12,6598,00-0035341,Trenton Irwin,WR,CIN,,Hip,,Full Participation in Practice
+2023,12,6801,00-0036410,Tee Higgins,WR,CIN,Out,Hamstring,,Did Not Participate In Practice
+2023,12,6770,00-0036442,Joe Burrow,QB,CIN,Out,right Wrist,,Did Not Participate In Practice
+2023,12,9224,00-0038597,Chase Brown,RB,CIN,Questionable,Hamstring,,Full Participation in Practice
+2023,12,10226,00-0038619,Andrei Iosivas,WR,CIN,,Knee,,Full Participation in Practice
+2023,12,1346,00-0030068,Marquise Goodwin,WR,CLE,Out,Concussion,,Did Not Participate In Practice
+2023,12,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Did Not Participate In Practice
+2023,12,4033,00-0033885,David Njoku,TE,CLE,,Not injury related - resting player,Knee,Full Participation in Practice
+2023,12,5038,00-0034764,Michael Gallup,WR,DAL,,Not injury related - personal matter,,Did Not Participate In Practice
+2023,12,7021,00-0036139,Rico Dowdle,RB,DAL,Questionable,Ankle,,Limited Participation in Practice
+2023,12,6786,00-0036358,CeeDee Lamb,WR,DAL,,Ankle,,Full Participation in Practice
+2023,12,8197,00-0037569,Peyton Hendershot,TE,DAL,,Ankle,,Full Participation in Practice
+2023,12,8917,00-0037801,Kavontae Turpin,WR,DAL,,Shoulder,,Full Participation in Practice
+2023,12,3391,00-0032450,Dwayne Washington,RB,DEN,Questionable,Illness,,Did Not Participate In Practice
+2023,12,4147,00-0033526,Samaje Perine,RB,DEN,,Knee,,Full Participation in Practice
+2023,12,4199,00-0033293,Aaron Jones,RB,GB,Out,Knee,,Did Not Participate In Practice
+2023,12,6828,00-0036265,A.J. Dillon,RB,GB,Questionable,Groin,,Limited Participation in Practice
+2023,12,7050,00-0036332,Josiah Deguara,TE,GB,Doubtful,Hip,,Did Not Participate In Practice
+2023,12,8167,00-0038124,Christian Watson,WR,GB,,Shoulder,,Full Participation in Practice
+2023,12,9486,00-0038393,Dontayvion Wicks,WR,GB,Questionable,Concussion,Knee,Limited Participation in Practice
+2023,12,11435,00-0038797,Emanuel Wilson,RB,GB,,Shoulder,,Did Not Participate In Practice
+2023,12,9481,00-0039144,Luke Musgrave,TE,GB,,Abdomen,,Did Not Participate In Practice
+2023,12,10222,00-0039146,Jayden Reed,WR,GB,,Chest,,Full Participation in Practice
+2023,12,1737,00-0028986,Case Keenum,QB,HOU,Questionable,Calf,,Did Not Participate In Practice
+2023,12,1352,00-0030431,Robert Woods,WR,HOU,,Not injury related - resting player,,Did Not Participate In Practice
+2023,12,4234,00-0033591,Noah Brown,WR,HOU,Out,Knee,,Did Not Participate In Practice
+2023,12,8129,00-0037258,Dameon Pierce,RB,HOU,Questionable,Ankle,,Full Participation in Practice
+2023,12,8489,00-0037292,Andrew Ogletree,TE,IND,Out,Foot,,Did Not Participate In Practice
+2023,12,4080,00-0033891,Zay Jones,WR,JAX,Questionable,Knee,,Limited Participation in Practice
+2023,12,862,00-0027948,Blaine Gabbert,QB,KC,,Not injury related - personal matter,,Did Not Participate In Practice
+2023,12,2161,00-0031376,Jerick McKinnon,RB,KC,Out,Groin,,Did Not Participate In Practice
+2023,12,5917,00-0035140,Mecole Hardman,WR,KC,Out,Thumb,,Did Not Participate In Practice
+2023,12,7606,00-0036913,Kadarius Toney,WR,KC,Out,Ankle,Hip,Full Participation in Practice
+2023,12,1479,00-0030279,Keenan Allen,WR,LAC,,Shoulder,,Full Participation in Practice
+2023,12,3258,00-0032394,Nick Vannett,TE,LAC,Out,Concussion,,Did Not Participate In Practice
+2023,12,4089,00-0033895,Gerald Everett,TE,LAC,Questionable,Chest,,Full Participation in Practice
+2023,12,6074,00-0035329,Donald Parham,TE,LAC,,Hip,,Full Participation in Practice
+2023,12,6421,00-0035414,Jalen Guyton,WR,LAC,Questionable,Groin,,Limited Participation in Practice
+2023,12,6797,00-0036355,Justin Herbert,QB,LAC,,left Finger,,Full Participation in Practice
+2023,12,4039,00-0033908,Cooper Kupp,WR,LAR,,Ankle,,Full Participation in Practice
+2023,12,7757,00-0036862,Ben Skowronek,WR,LAR,Questionable,Hip,,Limited Participation in Practice
+2023,12,8150,00-0037840,Kyren Williams,RB,LAR,,Ankle,,Full Participation in Practice
+2023,12,9493,00-0039075,Puka Nacua,WR,LAR,,Shoulder,,Full Participation in Practice
+2023,12,2749,00-0031687,Raheem Mostert,RB,MIA,,Ankle,Knee,Limited Participation in Practice
+2023,12,3321,00-0033040,Tyreek Hill,WR,MIA,,Hand,,Limited Participation in Practice
+2023,12,5121,00-0034419,Braxton Berrios,WR,MIA,,Hamstring,,Full Participation in Practice
+2023,12,5008,00-0034798,Durham Smythe,TE,MIA,Questionable,Ankle,,Limited Participation in Practice
+2023,12,6109,00-0035125,Alec Ingold,RB,MIA,Questionable,Foot,Ankle,Limited Participation in Practice
+2023,12,6886,00-0036326,Chase Claypool,WR,MIA,Questionable,Knee,,Limited Participation in Practice
+2023,12,9226,00-0039040,Devon Achane,RB,MIA,Questionable,Knee,,Limited Participation in Practice
+2023,12,4464,00-0033319,Nick Mullens,QB,MIN,,Back,,Full Participation in Practice
+2023,12,5844,00-0035229,T.J. Hockenson,TE,MIN,,Ribs,,Full Participation in Practice
+2023,12,6794,00-0036322,Justin Jefferson,WR,MIN,Questionable,Hamstring,,Limited Participation in Practice
+2023,12,9231,00-0038598,Jaren Hall,QB,MIN,,Concussion,,Full Participation in Practice
+2023,12,312,00-0026293,Matt Slater,WR,NE,Questionable,Ankle,,Limited Participation in Practice
+2023,12,2319,00-0031547,DeVante Parker,WR,NE,Questionable,Concussion,,Limited Participation in Practice
+2023,12,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Did Not Participate In Practice
+2023,12,2028,00-0031280,Derek Carr,QB,NO,,Concussion,,Full Participation in Practice
+2023,12,9757,00-0038551,Kendre Miller,RB,NO,Out,Ankle,,Did Not Participate In Practice
+2023,12,3200,00-0032385,Sterling Shepard,WR,NYG,,Hip,,Full Participation in Practice
+2023,12,4866,00-0034844,Saquon Barkley,RB,NYG,,Not injury related - resting player,,Full Participation in Practice
+2023,12,6149,00-0035535,Darius Slayton,WR,NYG,Doubtful,Neck,,Limited Participation in Practice
+2023,12,10223,00-0038396,Eric Gray,RB,NYG,Questionable,Ankle,,Full Participation in Practice
+2023,12,7597,00-0036510,Kenny Yeboah,TE,NYJ,Questionable,Hamstring,,Full Participation in Practice
+2023,12,8146,00-0037740,Garrett Wilson,WR,NYJ,,Elbow,,Full Participation in Practice
+2023,12,8145,00-0037805,Jeremy Ruckert,TE,NYJ,,Shoulder,,Full Participation in Practice
+2023,12,947,00-0027944,Julio Jones,WR,PHI,,Knee,,Full Participation in Practice
+2023,12,5022,00-0034351,Dallas Goedert,TE,PHI,Out,Forearm,,Did Not Participate In Practice
+2023,12,5859,00-0035676,A.J. Brown,WR,PHI,,Thigh,,Full Participation in Practice
+2023,12,6927,00-0036271,Quez Watkins,WR,PHI,Questionable,Hamstring,,Limited Participation in Practice
+2023,12,6790,00-0036275,D'Andre Swift,RB,PHI,,Ankle,,Full Participation in Practice
+2023,12,7525,00-0036912,DeVonta Smith,WR,PHI,,Knee,,Did Not Participate In Practice
+2023,12,8177,00-0037086,Grant Calcaterra,TE,PHI,Out,Ankle,,Did Not Participate In Practice
+2023,12,8137,00-0037247,George Pickens,WR,PIT,,Shin,,Full Participation in Practice
+2023,12,1373,00-0030565,Geno Smith,QB,SEA,Questionable,right Elbow,,Full Participation in Practice
+2023,12,2374,00-0032211,Tyler Lockett,WR,SEA,,Hamstring,,Full Participation in Practice
+2023,12,5846,00-0035640,DK Metcalf,WR,SEA,,Toe,,Full Participation in Practice
+2023,12,6865,00-0036244,Colby Parkinson,TE,SEA,,Biceps,,Full Participation in Practice
+2023,12,6931,00-0036425,DeeJay Dallas,RB,SEA,,Shoulder,,Full Participation in Practice
+2023,12,8527,00-0037093,Dareke Young,WR,SEA,Doubtful,Abdomen,,Did Not Participate In Practice
+2023,12,8151,00-0038134,Kenneth Walker,RB,SEA,Doubtful,Oblique,,Did Not Participate In Practice
+2023,12,10867,00-0038752,Jake Bobo,WR,SEA,,Shoulder,,Full Participation in Practice
+2023,12,5096,00-0034407,Ray-Ray McCloud,WR,SF,,Rib,,Full Participation in Practice
+2023,12,4037,00-0033921,Chris Godwin,WR,TB,,Knee,Elbow,Limited Participation in Practice
+2023,12,8136,00-0037256,Rachaad White,RB,TB,Questionable,Knee,,"
+    "
+2023,12,1049,00-0029701,Ryan Tannehill,QB,TEN,,Ankle,,Full Participation in Practice
+2023,12,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,12,3198,00-0032764,Derrick Henry,RB,TEN,,Ankle,,Full Participation in Practice
+2023,12,8135,00-0037742,Treylon Burks,WR,TEN,Out,Concussion,,Did Not Participate In Practice
+2023,12,9999,00-0039152,Will Levis,QB,TEN,,Ankle,Foot,Full Participation in Practice
+2023,12,4082,00-0033282,Curtis Samuel,WR,WAS,,Toe,,Full Participation in Practice
+2023,12,4226,00-0033296,Alex Armah,RB,WAS,Out,Hamstring,,Did Not Participate In Practice
+2023,12,6945,00-0036328,Antonio Gibson,RB,WAS,Questionable,Toe,,Limited Participation in Practice
+2023,13,4319,00-0033251,Zach Pascal,WR,ARI,Questionable,Not injury related - personal matter,,Did Not Participate In Practice
+2023,13,5848,00-0035662,Marquise Brown,WR,ARI,Questionable,Heel,,Did Not Participate In Practice
+2023,13,8130,00-0037744,Trey McBride,TE,ARI,Questionable,Groin,,Limited Participation in Practice
+2023,13,10232,00-0038559,Michael Wilson,WR,ARI,Out,Shoulder,,Did Not Participate In Practice
+2023,13,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,13,4177,00-0033555,Mack Hollins,WR,ATL,Questionable,Ankle,,Limited Participation in Practice
+2023,13,1689,00-0030035,Adam Thielen,WR,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2023,13,4973,00-0034830,Hayden Hurst,TE,CAR,Out,Concussion,,Did Not Participate In Practice
+2023,13,6814,00-0036268,Laviska Shenault,WR,CAR,,Ankle,,Did Not Participate In Practice
+2023,13,7694,00-0037005,Tommy Tremble,TE,CAR,Doubtful,Hip,,Did Not Participate In Practice
+2023,13,10225,00-0039062,Jonathan Mingo,WR,CAR,,Achilles,,Full Participation in Practice
+2023,13,5409,00-0034613,Tanner Hudson,TE,CIN,,Finger,Ankle,Full Participation in Practice
+2023,13,6111,00-0035100,Jake Browning,QB,CIN,,right Wrist,,Full Participation in Practice
+2023,13,6001,00-0035631,Drew Sample,TE,CIN,,Foot,,Full Participation in Practice
+2023,13,6801,00-0036410,Tee Higgins,WR,CIN,,Hamstring,Ankle,Full Participation in Practice
+2023,13,1346,00-0030068,Marquise Goodwin,WR,CLE,Out,Concussion,,Did Not Participate In Practice
+2023,13,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Ribs,Limited Participation in Practice
+2023,13,4033,00-0033885,David Njoku,TE,CLE,,Not injury related - resting player,Knee,Full Participation in Practice
+2023,13,4098,00-0033923,Kareem Hunt,RB,CLE,,Groin,,Full Participation in Practice
+2023,13,10862,00-0038583,Dorian Thompson-Robinson,QB,CLE,Out,Concussion,,Did Not Participate In Practice
+2023,13,7021,00-0036139,Rico Dowdle,RB,DAL,,Ankle,,Full Participation in Practice
+2023,13,8197,00-0037569,Peyton Hendershot,TE,DAL,Questionable,Ankle,,Full Participation in Practice
+2023,13,3048,00-0031484,Chris Manhertz,TE,DEN,,Not injury related - resting player,,Full Participation in Practice
+2023,13,6783,00-0036407,Jerry Jeudy,WR,DEN,,Groin,,Full Participation in Practice
+2023,13,8756,00-0037382,Brandon Johnson,WR,DEN,,Hamstring,,Full Participation in Practice
+2023,13,9494,00-0038976,Marvin Mims,WR,DEN,,Hamstring,,Full Participation in Practice
+2023,13,5892,00-0035685,David Montgomery,RB,DET,,Foot,,Full Participation in Practice
+2023,13,9998,00-0038550,Hendon Hooker,QB,DET,Out,Knee,,Full Participation in Practice
+2023,13,4199,00-0033293,Aaron Jones,RB,GB,Out,Knee,,Did Not Participate In Practice
+2023,13,6828,00-0036265,A.J. Dillon,RB,GB,,Groin,,Limited Participation in Practice
+2023,13,7050,00-0036332,Josiah Deguara,TE,GB,Questionable,Hip,,Limited Participation in Practice
+2023,13,9486,00-0038393,Dontayvion Wicks,WR,GB,Questionable,Knee,,Limited Participation in Practice
+2023,13,10222,00-0039146,Jayden Reed,WR,GB,Questionable,Chest,,Limited Participation in Practice
+2023,13,1352,00-0030431,Robert Woods,WR,HOU,,Not injury related - resting player,,Did Not Participate In Practice
+2023,13,4234,00-0033591,Noah Brown,WR,HOU,Questionable,Knee,,Did Not Participate In Practice
+2023,13,5001,00-0034383,Dalton Schultz,TE,HOU,Out,Hamstring,,Did Not Participate In Practice
+2023,13,9502,00-0038977,Tank Dell,WR,HOU,Questionable,Calf,,Limited Participation in Practice
+2023,13,9758,00-0039163,C.J. Stroud,QB,HOU,,Thigh,,Full Participation in Practice
+2023,13,4197,00-0033466,Isaiah McKenzie,WR,IND,,Toe,,Full Participation in Practice
+2023,13,6813,00-0036223,Jonathan Taylor,RB,IND,Out,Thumb,,Did Not Participate In Practice
+2023,13,8489,00-0037292,Andrew Ogletree,TE,IND,,Foot,,Full Participation in Practice
+2023,13,7842,00-0036887,Luke Farrell,TE,JAX,Questionable,Toe,,Limited Participation in Practice
+2023,13,7543,00-0036973,Travis Etienne,RB,JAX,Questionable,Ribs,,Limited Participation in Practice
+2023,13,9480,00-0038935,Brenton Strange,TE,JAX,Questionable,Foot,,Did Not Participate In Practice
+2023,13,2161,00-0031376,Jerick McKinnon,RB,KC,Questionable,Groin,,Limited Participation in Practice
+2023,13,7606,00-0036913,Kadarius Toney,WR,KC,,Ankle,Hip,Full Participation in Practice
+2023,13,8168,00-0038090,Skyy Moore,WR,KC,,Knee,,Full Participation in Practice
+2023,13,10229,00-0039067,Rashee Rice,WR,KC,,Foot,,Full Participation in Practice
+2023,13,1479,00-0030279,Keenan Allen,WR,LAC,Questionable,Quadricep,,Limited Participation in Practice
+2023,13,3258,00-0032394,Nick Vannett,TE,LAC,Out,Concussion,,Did Not Participate In Practice
+2023,13,4089,00-0033895,Gerald Everett,TE,LAC,,Shoulder,,Full Participation in Practice
+2023,13,9754,00-0038544,Quentin Johnston,WR,LAC,,Ribs,Finger,Full Participation in Practice
+2023,13,4039,00-0033908,Cooper Kupp,WR,LAR,,Ankle,,Full Participation in Practice
+2023,13,7757,00-0036862,Ben Skowronek,WR,LAR,,Hip,,Full Participation in Practice
+2023,13,2749,00-0031687,Raheem Mostert,RB,MIA,,Ankle,Knee,Limited Participation in Practice
+2023,13,3321,00-0033040,Tyreek Hill,WR,MIA,,Ankle,,Limited Participation in Practice
+2023,13,5008,00-0034798,Durham Smythe,TE,MIA,,Ankle,,Limited Participation in Practice
+2023,13,6109,00-0035125,Alec Ingold,RB,MIA,,Foot,Ankle,Full Participation in Practice
+2023,13,6768,00-0036212,Tua Tagovailoa,QB,MIA,,Right Arm (Laceration),,Full Participation in Practice
+2023,13,6886,00-0036326,Chase Claypool,WR,MIA,,Knee,,Full Participation in Practice
+2023,13,,00-0038685,Christopher Brooks,RB,MIA,Questionable,Knee,,Limited Participation in Practice
+2023,13,9226,00-0039040,Devon Achane,RB,MIA,,Knee,,Full Participation in Practice
+2023,13,312,00-0026293,Matt Slater,WR,NE,,Ankle,,Full Participation in Practice
+2023,13,2399,00-0032200,Ty Montgomery,WR,NE,,Illness,,Full Participation in Practice
+2023,13,3164,00-0033045,Ezekiel Elliott,RB,NE,Questionable,Thigh,,Limited Participation in Practice
+2023,13,9504,00-0038608,Kayshon Boutte,WR,NE,Out,Shoulder,Illness,Did Not Participate In Practice
+2023,13,9501,00-0038621,Demario Douglas,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2023,13,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Limited Participation in Practice
+2023,13,8144,00-0037239,Chris Olave,WR,NO,Questionable,Concussion,,Full Participation in Practice
+2023,13,8676,00-0037545,Rashid Shaheed,WR,NO,Out,Thigh,,Did Not Participate In Practice
+2023,13,9757,00-0038551,Kendre Miller,RB,NO,Out,Ankle,,Did Not Participate In Practice
+2023,13,96,00-0023459,Aaron Rodgers,QB,NYJ,Out,Achilles,,Limited Participation in Practice
+2023,13,4029,00-0033893,Dalvin Cook,RB,NYJ,Questionable,Shoulder,,Limited Participation in Practice
+2023,13,7597,00-0036510,Kenny Yeboah,TE,NYJ,Questionable,Hamstring,,Full Participation in Practice
+2023,13,8155,00-0038120,Breece Hall,RB,NYJ,Questionable,Hamstring,,Full Participation in Practice
+2023,13,9227,00-0038389,Israel Abanikanda,RB,NYJ,Questionable,Illness,,Limited Participation in Practice
+2023,13,947,00-0027944,Julio Jones,WR,PHI,,Knee,,Limited Participation in Practice
+2023,13,5022,00-0034351,Dallas Goedert,TE,PHI,Doubtful,Forearm,,Limited Participation in Practice
+2023,13,5859,00-0035676,A.J. Brown,WR,PHI,,Thigh,,Full Participation in Practice
+2023,13,6790,00-0036275,D'Andre Swift,RB,PHI,,Ankle,,Full Participation in Practice
+2023,13,7525,00-0036912,DeVonta Smith,WR,PHI,,Knee,,Full Participation in Practice
+2023,13,8177,00-0037086,Grant Calcaterra,TE,PHI,Questionable,Ankle,,Limited Participation in Practice
+2023,13,1992,00-0031428,Allen Robinson,WR,PIT,,Not injury related - resting player,Foot,Full Participation in Practice
+2023,13,5937,00-0035216,Diontae Johnson,WR,PIT,,Illness,,Full Participation in Practice
+2023,13,8125,00-0037837,Calvin Austin,WR,PIT,,Ankle,,Full Participation in Practice
+2023,13,8160,00-0038102,Kenny Pickett,QB,PIT,,Ankle,,Full Participation in Practice
+2023,13,5010,00-0034159,Will Dissly,TE,SEA,Questionable,Hip,,Full Participation in Practice
+2023,13,7612,00-0036620,D'Wayne Eskridge,WR,SEA,Questionable,Ribs,,Did Not Participate In Practice
+2023,13,8527,00-0037093,Dareke Young,WR,SEA,Doubtful,Abdomen,,Limited Participation in Practice
+2023,13,8151,00-0038134,Kenneth Walker,RB,SEA,Doubtful,Oblique,,Did Not Participate In Practice
+2023,13,10867,00-0038752,Jake Bobo,WR,SEA,,Shoulder,,Full Participation in Practice
+2023,13,5096,00-0034407,Ray-Ray McCloud,WR,SF,Questionable,Rib,,Limited Participation in Practice
+2023,13,8408,00-0037525,Jordan Mason,RB,SF,Questionable,Hamstring,,Limited Participation in Practice
+2023,13,4037,00-0033921,Chris Godwin,WR,TB,Questionable,Neck,,Did Not Participate In Practice
+2023,13,4892,00-0034855,Baker Mayfield,QB,TB,,Ankle,,Full Participation in Practice
+2023,13,1049,00-0029701,Ryan Tannehill,QB,TEN,,Ankle,,Full Participation in Practice
+2023,13,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,13,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,13,8135,00-0037742,Treylon Burks,WR,TEN,Questionable,Concussion,,Full Participation in Practice
+2023,13,9999,00-0039152,Will Levis,QB,TEN,,Ankle,,Full Participation in Practice
+2023,13,4226,00-0033296,Alex Armah,RB,WAS,,Hamstring,,Full Participation in Practice
+2023,14,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Illness,,Did Not Participate In Practice
+2023,14,4177,00-0033555,Mack Hollins,WR,ATL,Questionable,Ankle,,Full Participation in Practice
+2023,14,2078,00-0031235,Odell Beckham,WR,BAL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,14,4881,00-0034796,Lamar Jackson,QB,BAL,,Illness,,Full Participation in Practice
+2023,14,7571,00-0036550,Rashod Bateman,WR,BAL,,Illness,,Full Participation in Practice
+2023,14,4984,00-0034857,Josh Allen,QB,BUF,,right Shoulder,,Full Participation in Practice
+2023,14,5906,00-0035689,Dawson Knox,TE,BUF,Questionable,Wrist,,Full Participation in Practice
+2023,14,10236,00-0038933,Dalton Kincaid,TE,BUF,,Thumb,,Full Participation in Practice
+2023,14,1689,00-0030035,Adam Thielen,WR,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2023,14,4973,00-0034830,Hayden Hurst,TE,CAR,Out,Concussion,,Limited Participation in Practice
+2023,14,6970,00-0036438,Stephen Sullivan,TE,CAR,Questionable,Shoulder,,Full Participation in Practice
+2023,14,7694,00-0037005,Tommy Tremble,TE,CAR,Questionable,Hip,,Full Participation in Practice
+2023,14,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,14,4111,00-0033925,D'Onta Foreman,RB,CHI,,Ankle,,Full Participation in Practice
+2023,14,5323,00-0034279,Equanimeous St. Brown,WR,CHI,Out,Pectoral,,Did Not Participate In Practice
+2023,14,8223,00-0037745,Velus Jones,RB,CHI,Questionable,Illness,,Did Not Participate In Practice
+2023,14,9490,00-0038941,Tyler Scott,WR,CHI,Questionable,Hamstring,,Limited Participation in Practice
+2023,14,3225,00-0033009,Tyler Boyd,WR,CIN,Questionable,Ankle,,Limited Participation in Practice
+2023,14,9224,00-0038597,Chase Brown,RB,CIN,,Hamstring,,Full Participation in Practice
+2023,14,1346,00-0030068,Marquise Goodwin,WR,CLE,,Concussion,,Full Participation in Practice
+2023,14,2309,00-0031544,Amari Cooper,WR,CLE,Questionable,Concussion,Ribs,Limited Participation in Practice
+2023,14,4033,00-0033885,David Njoku,TE,CLE,,Not injury related - resting player,Knee,Limited Participation in Practice
+2023,14,4098,00-0033923,Kareem Hunt,RB,CLE,,Groin,,Full Participation in Practice
+2023,14,10862,00-0038583,Dorian Thompson-Robinson,QB,CLE,,Concussion,,Full Participation in Practice
+2023,14,2197,00-0031236,Brandin Cooks,WR,DAL,,Not injury related - resting player,,Limited Participation in Practice
+2023,14,7021,00-0036139,Rico Dowdle,RB,DAL,Questionable,Ankle,,Full Participation in Practice
+2023,14,8197,00-0037569,Peyton Hendershot,TE,DAL,Questionable,Ankle,,Full Participation in Practice
+2023,14,3048,00-0031484,Chris Manhertz,TE,DEN,,Not injury related - resting player,,Full Participation in Practice
+2023,14,4147,00-0033526,Samaje Perine,RB,DEN,Questionable,Knee,,Did Not Participate In Practice
+2023,14,9494,00-0038976,Marvin Mims,WR,DEN,,Ribs,,Full Participation in Practice
+2023,14,9998,00-0038550,Hendon Hooker,QB,DET,Out,Knee,,Full Participation in Practice
+2023,14,4199,00-0033293,Aaron Jones,RB,GB,Questionable,Knee,,Limited Participation in Practice
+2023,14,6828,00-0036265,A.J. Dillon,RB,GB,,Groin,,Full Participation in Practice
+2023,14,7050,00-0036332,Josiah Deguara,TE,GB,,Hip,,Full Participation in Practice
+2023,14,8167,00-0038124,Christian Watson,WR,GB,Out,Hamstring,,Did Not Participate In Practice
+2023,14,10222,00-0039146,Jayden Reed,WR,GB,,Chest,,Limited Participation in Practice
+2023,14,1352,00-0030431,Robert Woods,WR,HOU,,Not injury related - resting player,,Did Not Participate In Practice
+2023,14,4234,00-0033591,Noah Brown,WR,HOU,Questionable,Knee,,Did Not Participate In Practice
+2023,14,5001,00-0034383,Dalton Schultz,TE,HOU,Out,Hamstring,,Did Not Participate In Practice
+2023,14,6813,00-0036223,Jonathan Taylor,RB,IND,Out,Thumb,,Did Not Participate In Practice
+2023,14,4080,00-0033891,Zay Jones,WR,JAX,,Knee,,Limited Participation in Practice
+2023,14,4127,00-0033936,C.J. Beathard,QB,JAX,,left Shoulder,,Full Participation in Practice
+2023,14,4950,00-0034775,Christian Kirk,WR,JAX,,Groin,,Did Not Participate In Practice
+2023,14,6694,00-0035628,D'Ernest Johnson,RB,JAX,Questionable,Knee,,Limited Participation in Practice
+2023,14,7523,00-0036971,Trevor Lawrence,QB,JAX,Questionable,Ankle,,Limited Participation in Practice
+2023,14,7543,00-0036973,Travis Etienne,RB,JAX,Questionable,Ribs,,Limited Participation in Practice
+2023,14,9480,00-0038935,Brenton Strange,TE,JAX,Out,Foot,,Did Not Participate In Practice
+2023,14,2161,00-0031376,Jerick McKinnon,RB,KC,,Groin,,Full Participation in Practice
+2023,14,4046,00-0033873,Patrick Mahomes,QB,KC,,Pectoral,,Full Participation in Practice
+2023,14,7606,00-0036913,Kadarius Toney,WR,KC,,Hip,,Full Participation in Practice
+2023,14,8205,00-0037197,Isiah Pacheco,RB,KC,Out,Shoulder,,Did Not Participate In Practice
+2023,14,8168,00-0038090,Skyy Moore,WR,KC,,Knee,,Full Participation in Practice
+2023,14,11320,00-0038519,Nikko Remigio,WR,KC,,Foot,,Full Participation in Practice
+2023,14,10229,00-0039067,Rashee Rice,WR,KC,,Foot,,Full Participation in Practice
+2023,14,1479,00-0030279,Keenan Allen,WR,LAC,,Not injury related - resting player,,Did Not Participate In Practice
+2023,14,3258,00-0032394,Nick Vannett,TE,LAC,,Concussion,,Full Participation in Practice
+2023,14,7670,00-0036988,Josh Palmer,WR,LAC,Out,Knee,,Limited Participation in Practice
+2023,14,3271,00-0033110,Tyler Higbee,TE,LAR,Doubtful,Neck,,Did Not Participate In Practice
+2023,14,9493,00-0039075,Puka Nacua,WR,LAR,,Shoulder,,Full Participation in Practice
+2023,14,2749,00-0031687,Raheem Mostert,RB,MIA,,Knee,,Limited Participation in Practice
+2023,14,3321,00-0033040,Tyreek Hill,WR,MIA,,Ankle,Wrist,Limited Participation in Practice
+2023,14,5008,00-0034798,Durham Smythe,TE,MIA,,Ankle,,Limited Participation in Practice
+2023,14,6109,00-0035125,Alec Ingold,RB,MIA,,Ankle,,Full Participation in Practice
+2023,14,,00-0038685,Christopher Brooks,RB,MIA,Questionable,Knee,,Limited Participation in Practice
+2023,14,9226,00-0039040,Devon Achane,RB,MIA,,Ribs,,Full Participation in Practice
+2023,14,6794,00-0036322,Justin Jefferson,WR,MIN,,Hamstring,,Full Participation in Practice
+2023,14,7720,00-0036842,Kene Nwangwu,RB,MIN,,Concussion,,Full Participation in Practice
+2023,14,2319,00-0031547,DeVante Parker,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2023,14,3164,00-0033045,Ezekiel Elliott,RB,NE,,Thigh,,Limited Participation in Practice
+2023,14,4040,00-0033857,JuJu Smith-Schuster,WR,NE,Questionable,Ankle,,Limited Participation in Practice
+2023,14,7611,00-0036875,Rhamondre Stevenson,RB,NE,Out,Ankle,,Did Not Participate In Practice
+2023,14,9504,00-0038608,Kayshon Boutte,WR,NE,Out,Shoulder,,Limited Participation in Practice
+2023,14,9501,00-0038621,Demario Douglas,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2023,14,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Limited Participation in Practice
+2023,14,2028,00-0031280,Derek Carr,QB,NO,Questionable,Concussion,"right Shoulder, rib",Full Participation in Practice
+2023,14,4381,00-0033357,Taysom Hill,QB,NO,Questionable,Foot,left Hand,Did Not Participate In Practice
+2023,14,7002,00-0036040,Juwan Johnson,TE,NO,Questionable,Quadricep,,Limited Participation in Practice
+2023,14,8144,00-0037239,Chris Olave,WR,NO,Questionable,Illness,,Did Not Participate In Practice
+2023,14,8676,00-0037545,Rashid Shaheed,WR,NO,Questionable,Thigh,,Did Not Participate In Practice
+2023,14,9757,00-0038551,Kendre Miller,RB,NO,Out,Ankle,,Did Not Participate In Practice
+2023,14,827,00-0028118,Tyrod Taylor,QB,NYG,,Ribs,,Full Participation in Practice
+2023,14,5880,00-0035639,Parris Campbell,WR,NYG,Questionable,Knee,,Did Not Participate In Practice
+2023,14,8225,00-0038115,Daniel Bellinger,TE,NYG,Questionable,Illness,,Did Not Participate In Practice
+2023,14,96,00-0023459,Aaron Rodgers,QB,NYJ,Out,Achilles,,Limited Participation in Practice
+2023,14,5094,00-0034270,Tyler Conklin,TE,NYJ,,Hamstring,,Full Participation in Practice
+2023,14,8155,00-0038120,Breece Hall,RB,NYJ,Questionable,Ankle,,Limited Participation in Practice
+2023,14,11311,00-0038492,Jason Brownlee,WR,NYJ,Out,Ankle,,Did Not Participate In Practice
+2023,14,947,00-0027944,Julio Jones,WR,PHI,,Groin,,Limited Participation in Practice
+2023,14,5022,00-0034351,Dallas Goedert,TE,PHI,,Forearm,,Full Participation in Practice
+2023,14,7946,00-0036741,Jack Stoll,TE,PHI,,Knee,,Full Participation in Practice
+2023,14,8177,00-0037086,Grant Calcaterra,TE,PHI,,Ankle,,Full Participation in Practice
+2023,14,7528,00-0036893,Najee Harris,RB,PIT,Questionable,Knee,,Did Not Participate In Practice
+2023,14,8160,00-0038102,Kenny Pickett,QB,PIT,Out,Ankle,,Did Not Participate In Practice
+2023,14,1373,00-0030565,Geno Smith,QB,SEA,Questionable,Groin,,Did Not Participate In Practice
+2023,14,7612,00-0036620,D'Wayne Eskridge,WR,SEA,Questionable,Ribs,,Limited Participation in Practice
+2023,14,8527,00-0037093,Dareke Young,WR,SEA,,Abdomen,,Full Participation in Practice
+2023,14,8151,00-0038134,Kenneth Walker,RB,SEA,Questionable,Oblique,,Full Participation in Practice
+2023,14,10867,00-0038752,Jake Bobo,WR,SEA,,Knee,Shoulder,Full Participation in Practice
+2023,14,9753,00-0039165,Zach Charbonnet,RB,SEA,Questionable,Knee,,Full Participation in Practice
+2023,14,5285,00-0034073,Ross Dwelley,TE,SF,Out,Ankle,,Did Not Participate In Practice
+2023,14,5096,00-0034407,Ray-Ray McCloud,WR,SF,Out,Rib,,Did Not Participate In Practice
+2023,14,7561,00-0036567,Elijah Mitchell,RB,SF,Doubtful,Knee,,Did Not Participate In Practice
+2023,14,4037,00-0033921,Chris Godwin,WR,TB,,Not injury related - resting player,,Full Participation in Practice
+2023,14,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,14,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,14,6181,00-0035259,Trevon Wesco,TE,TEN,,Ankle,,Full Participation in Practice
+2023,14,10212,00-0038589,Josh Whyle,TE,TEN,Out,Knee,,Did Not Participate In Practice
+2023,14,9999,00-0039152,Will Levis,QB,TEN,,Ankle,,Full Participation in Practice
+2023,15,2545,00-0032141,Geoff Swaim,TE,ARI,Questionable,Back,,Limited Participation in Practice
+2023,15,5849,00-0035228,Kyler Murray,QB,ARI,,right Thumb,,Full Participation in Practice
+2023,15,5848,00-0035662,Marquise Brown,WR,ARI,Questionable,Heel,,Limited Participation in Practice
+2023,15,10232,00-0038559,Michael Wilson,WR,ARI,Questionable,Neck,,Limited Participation in Practice
+2023,15,11199,00-0038705,Emari Demercado,RB,ARI,,Neck,,Full Participation in Practice
+2023,15,2078,00-0031235,Odell Beckham,WR,BAL,,Not injury related - resting player,,Limited Participation in Practice
+2023,15,7083,00-0035993,Tyler Huntley,QB,BAL,,Not injury related - personal matter,,Did Not Participate In Practice
+2023,15,4984,00-0034857,Josh Allen,QB,BUF,,right Shoulder,,Full Participation in Practice
+2023,15,5906,00-0035689,Dawson Knox,TE,BUF,,Wrist,,Full Participation in Practice
+2023,15,9489,00-0038590,Justin Shorter,WR,BUF,Questionable,Hamstring,,Full Participation in Practice
+2023,15,10236,00-0038933,Dalton Kincaid,TE,BUF,,Thumb,Shoulder,Limited Participation in Practice
+2023,15,1689,00-0030035,Adam Thielen,WR,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2023,15,4995,00-0034365,Ian Thomas,TE,CAR,Out,Ankle,,Did Not Participate In Practice
+2023,15,4973,00-0034830,Hayden Hurst,TE,CAR,Out,Concussion,,Did Not Participate In Practice
+2023,15,7694,00-0037005,Tommy Tremble,TE,CAR,,Hip,,Full Participation in Practice
+2023,15,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,15,5323,00-0034279,Equanimeous St. Brown,WR,CHI,Out,Pectoral,,Did Not Participate In Practice
+2023,15,4983,00-0034827,D.J. Moore,WR,CHI,Questionable,Ankle,,Full Participation in Practice
+2023,15,3225,00-0033009,Tyler Boyd,WR,CIN,,Foot,Ankle,Full Participation in Practice
+2023,15,6111,00-0035100,Jake Browning,QB,CIN,,right Forearm,,Full Participation in Practice
+2023,15,6001,00-0035631,Drew Sample,TE,CIN,Questionable,Illness,,"
+    "
+2023,15,6894,00-0035771,Mitchell Wilcox,TE,CIN,,Knee,,Full Participation in Practice
+2023,15,7564,00-0036900,Ja'Marr Chase,WR,CIN,,Ankle,,Full Participation in Practice
+2023,15,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,Ribs,Full Participation in Practice
+2023,15,4033,00-0033885,David Njoku,TE,CLE,,Not injury related - resting player,Knee,Full Participation in Practice
+2023,15,4098,00-0033923,Kareem Hunt,RB,CLE,,Groin,,Full Participation in Practice
+2023,15,8143,00-0037267,Jerome Ford,RB,CLE,,Wrist,,Full Participation in Practice
+2023,15,8116,00-0038098,Pierre Strong,RB,CLE,,Illness,,Full Participation in Practice
+2023,15,2197,00-0031236,Brandin Cooks,WR,DAL,Questionable,Not injury related - resting player,Illness,Did Not Participate In Practice
+2023,15,7021,00-0036139,Rico Dowdle,RB,DAL,,Ankle,,Full Participation in Practice
+2023,15,8117,00-0037666,Jalen Tolbert,WR,DAL,Questionable,Illness,,Limited Participation in Practice
+2023,15,3048,00-0031484,Chris Manhertz,TE,DEN,,Not injury related - resting player,,Limited Participation in Practice
+2023,15,4147,00-0033526,Samaje Perine,RB,DEN,,Knee,Not injury related - resting p,Full Participation in Practice
+2023,15,8172,00-0037252,Greg Dulcich,TE,DEN,Out,Hamstring,Foot,Did Not Participate In Practice
+2023,15,4171,00-0033943,Josh Reynolds,WR,DET,Questionable,Back,,Limited Participation in Practice
+2023,15,9998,00-0038550,Hendon Hooker,QB,DET,Out,Knee,,Full Participation in Practice
+2023,15,4199,00-0033293,Aaron Jones,RB,GB,Questionable,Knee,,Limited Participation in Practice
+2023,15,6828,00-0036265,A.J. Dillon,RB,GB,Questionable,Thumb,,Limited Participation in Practice
+2023,15,8167,00-0038124,Christian Watson,WR,GB,Doubtful,Hamstring,,Did Not Participate In Practice
+2023,15,9486,00-0038393,Dontayvion Wicks,WR,GB,Questionable,Ankle,,Limited Participation in Practice
+2023,15,10222,00-0039146,Jayden Reed,WR,GB,,Ankle,,Limited Participation in Practice
+2023,15,1352,00-0030431,Robert Woods,WR,HOU,,Not injury related - resting player,,Limited Participation in Practice
+2023,15,4234,00-0033591,Noah Brown,WR,HOU,Questionable,Knee,,Limited Participation in Practice
+2023,15,5001,00-0034383,Dalton Schultz,TE,HOU,,Hamstring,,Full Participation in Practice
+2023,15,7569,00-0036554,Nico Collins,WR,HOU,Questionable,Calf,,Did Not Participate In Practice
+2023,15,9758,00-0039163,C.J. Stroud,QB,HOU,Doubtful,Concussion,,Did Not Participate In Practice
+2023,15,6813,00-0036223,Jonathan Taylor,RB,IND,Out,Thumb,,Did Not Participate In Practice
+2023,15,10220,00-0038394,Will Mallory,TE,IND,,Rib,,Full Participation in Practice
+2023,15,4198,00-0033572,Jamal Agnew,WR,JAX,Questionable,Shoulder,,Limited Participation in Practice
+2023,15,4080,00-0033891,Zay Jones,WR,JAX,,Knee,,Limited Participation in Practice
+2023,15,4127,00-0033936,C.J. Beathard,QB,JAX,,left Shoulder,,Full Participation in Practice
+2023,15,6694,00-0035628,D'Ernest Johnson,RB,JAX,,Knee,,Limited Participation in Practice
+2023,15,7523,00-0036971,Trevor Lawrence,QB,JAX,,Ankle,,Full Participation in Practice
+2023,15,7543,00-0036973,Travis Etienne,RB,JAX,,Ribs,,Limited Participation in Practice
+2023,15,9480,00-0038935,Brenton Strange,TE,JAX,Questionable,Foot,,Limited Participation in Practice
+2023,15,2161,00-0031376,Jerick McKinnon,RB,KC,,Groin,,Full Participation in Practice
+2023,15,7606,00-0036913,Kadarius Toney,WR,KC,,Hip,,Full Participation in Practice
+2023,15,8205,00-0037197,Isiah Pacheco,RB,KC,Out,Shoulder,,Did Not Participate In Practice
+2023,15,8140,00-0037216,Justyn Ross,WR,KC,Doubtful,Returning from Suspension,,Full Participation in Practice
+2023,15,1479,00-0030279,Keenan Allen,WR,LAC,Out,Heel,,Did Not Participate In Practice
+2023,15,4089,00-0033895,Gerald Everett,TE,LAC,,Hip,,Full Participation in Practice
+2023,15,6074,00-0035329,Donald Parham,TE,LAC,Questionable,Shoulder,,Limited Participation in Practice
+2023,15,6797,00-0036355,Justin Herbert,QB,LAC,,right Finger,,Did Not Participate In Practice
+2023,15,7670,00-0036988,Josh Palmer,WR,LAC,,Knee,,Full Participation in Practice
+2023,15,3271,00-0033110,Tyler Higbee,TE,LAR,,Neck,,Full Participation in Practice
+2023,15,7562,00-0036849,Tutu Atwell,WR,LAR,Questionable,Concussion,,Full Participation in Practice
+2023,15,7757,00-0036862,Ben Skowronek,WR,LAR,,Ankle,,Full Participation in Practice
+2023,15,2133,00-0031381,Davante Adams,WR,LV,Questionable,Illness,,Did Not Participate In Practice
+2023,15,5850,00-0035700,Josh Jacobs,RB,LV,Questionable,Quadricep,,Did Not Participate In Practice
+2023,15,2749,00-0031687,Raheem Mostert,RB,MIA,,Knee,,Limited Participation in Practice
+2023,15,3321,00-0033040,Tyreek Hill,WR,MIA,Questionable,Ankle,,Did Not Participate In Practice
+2023,15,,00-0038685,Christopher Brooks,RB,MIA,Questionable,Knee,,Limited Participation in Practice
+2023,15,9226,00-0039040,Devon Achane,RB,MIA,Questionable,Toe,,Limited Participation in Practice
+2023,15,5987,00-0034972,Alexander Mattison,RB,MIN,Out,Ankle,,Did Not Participate In Practice
+2023,15,6794,00-0036322,Justin Jefferson,WR,MIN,Questionable,Chest,,Full Participation in Practice
+2023,15,8180,00-0037291,Jalen Nailor,WR,MIN,Out,Concussion,,Did Not Participate In Practice
+2023,15,312,00-0026293,Matt Slater,WR,NE,Questionable,Groin,,Limited Participation in Practice
+2023,15,2319,00-0031547,DeVante Parker,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2023,15,4443,00-0033439,Pharaoh Brown,TE,NE,Questionable,Foot,,"
+    "
+2023,15,4040,00-0033857,JuJu Smith-Schuster,WR,NE,Questionable,Ankle,,Limited Participation in Practice
+2023,15,7611,00-0036875,Rhamondre Stevenson,RB,NE,Out,Ankle,,Did Not Participate In Practice
+2023,15,8188,00-0038104,Tyquan Thornton,WR,NE,Questionable,Hamstring,,Limited Participation in Practice
+2023,15,9504,00-0038608,Kayshon Boutte,WR,NE,,Shoulder,,Limited Participation in Practice
+2023,15,9501,00-0038621,Demario Douglas,WR,NE,,Concussion,,Limited Participation in Practice
+2023,15,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Limited Participation in Practice
+2023,15,4381,00-0033357,Taysom Hill,QB,NO,,Foot,left Hand,Full Participation in Practice
+2023,15,4149,00-0033948,Jamaal Williams,RB,NO,Questionable,Groin,,Limited Participation in Practice
+2023,15,8144,00-0037239,Chris Olave,WR,NO,Questionable,Ankle,,Did Not Participate In Practice
+2023,15,8676,00-0037545,Rashid Shaheed,WR,NO,,Thigh,,Limited Participation in Practice
+2023,15,9757,00-0038551,Kendre Miller,RB,NO,Out,Ankle,,Did Not Participate In Practice
+2023,15,2505,00-0031610,Darren Waller,TE,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2023,15,5880,00-0035639,Parris Campbell,WR,NYG,,Knee,,Full Participation in Practice
+2023,15,8126,00-0038117,Wan'Dale Robinson,WR,NYG,,Quadricep,,Limited Participation in Practice
+2023,15,96,00-0023459,Aaron Rodgers,QB,NYJ,Out,Achilles,,Limited Participation in Practice
+2023,15,5116,00-0034433,Nick Bawden,RB,NYJ,Questionable,Knee,,Full Participation in Practice
+2023,15,7538,00-0037013,Zach Wilson,QB,NYJ,,Knee,,Full Participation in Practice
+2023,15,8155,00-0038120,Breece Hall,RB,NYJ,,Ankle,,Full Participation in Practice
+2023,15,11311,00-0038492,Jason Brownlee,WR,NYJ,Out,Ankle,,Did Not Participate In Practice
+2023,15,6904,00-0036389,Jalen Hurts,QB,PHI,,Illness,,Did Not Participate In Practice
+2023,15,5937,00-0035216,Diontae Johnson,WR,PIT,,Knee,,Full Participation in Practice
+2023,15,7528,00-0036893,Najee Harris,RB,PIT,,Knee,,Full Participation in Practice
+2023,15,8160,00-0038102,Kenny Pickett,QB,PIT,Out,Ankle,,Did Not Participate In Practice
+2023,15,1373,00-0030565,Geno Smith,QB,SEA,Questionable,Groin,,Limited Participation in Practice
+2023,15,7612,00-0036620,D'Wayne Eskridge,WR,SEA,Questionable,Ribs,,Did Not Participate In Practice
+2023,15,5285,00-0034073,Ross Dwelley,TE,SF,Out,Ankle,,Did Not Participate In Practice
+2023,15,7561,00-0036567,Elijah Mitchell,RB,SF,Out,Knee,,Did Not Participate In Practice
+2023,15,4037,00-0033921,Chris Godwin,WR,TB,Questionable,Knee,,Full Participation in Practice
+2023,15,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,15,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,15,5171,00-0034193,Kevin Rader,TE,TEN,,Illness,,Full Participation in Practice
+2023,15,7496,00-0036182,Nick Westbrook-Ikhine,WR,TEN,Questionable,Illness,,Did Not Participate In Practice
+2023,15,8171,00-0037273,Kyle Philips,WR,TEN,Out,Hamstring,,Did Not Participate In Practice
+2023,15,8210,00-0037809,Chigoziem Okonkwo,TE,TEN,,Ribs,,Limited Participation in Practice
+2023,15,10212,00-0038589,Josh Whyle,TE,TEN,Out,Knee,,Did Not Participate In Practice
+2023,15,9999,00-0039152,Will Levis,QB,TEN,,Ankle,,Full Participation in Practice
+2023,15,8192,00-0037164,Curtis Hodges,TE,WAS,Out,Back,,Did Not Participate In Practice
+2023,15,8154,00-0037746,Brian Robinson,RB,WAS,Out,Hamstring,,Did Not Participate In Practice
+2023,16,5970,00-0035500,Greg Dortch,WR,ARI,Questionable,Shoulder,,Limited Participation in Practice
+2023,16,5848,00-0035662,Marquise Brown,WR,ARI,Out,Heel,,Did Not Participate In Practice
+2023,16,11381,00-0038456,Travis Vokolek,TE,ARI,,not injury related - travel,,Did Not Participate In Practice
+2023,16,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,16,2073,00-0030968,Keith Smith,RB,ATL,Doubtful,Ankle,,Did Not Participate In Practice
+2023,16,2078,00-0031235,Odell Beckham,WR,BAL,,Illness,,Full Participation in Practice
+2023,16,9997,00-0039064,Zay Flowers,WR,BAL,Questionable,Foot,,Full Participation in Practice
+2023,16,4984,00-0034857,Josh Allen,QB,BUF,,right Shoulder,,Full Participation in Practice
+2023,16,6039,00-0035537,Ty Johnson,RB,BUF,Questionable,Shoulder,,Limited Participation in Practice
+2023,16,5906,00-0035689,Dawson Knox,TE,BUF,,Wrist,,Full Participation in Practice
+2023,16,8138,00-0037248,James Cook,RB,BUF,,Illness,,Full Participation in Practice
+2023,16,9489,00-0038590,Justin Shorter,WR,BUF,Out,Hamstring,,Full Participation in Practice
+2023,16,10236,00-0038933,Dalton Kincaid,TE,BUF,,Shoulder,,Limited Participation in Practice
+2023,16,829,00-0027973,Andy Dalton,QB,CAR,,Illness,,Full Participation in Practice
+2023,16,1689,00-0030035,Adam Thielen,WR,CAR,,Not injury related - resting player,,Limited Participation in Practice
+2023,16,4995,00-0034365,Ian Thomas,TE,CAR,Questionable,Ankle,,Full Participation in Practice
+2023,16,6970,00-0036438,Stephen Sullivan,TE,CAR,,Shoulder,,Full Participation in Practice
+2023,16,7694,00-0037005,Tommy Tremble,TE,CAR,,Illness,,Limited Participation in Practice
+2023,16,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,16,4111,00-0033925,D'Onta Foreman,RB,CHI,Questionable,Not injury related - personal matter,,Limited Participation in Practice
+2023,16,5323,00-0034279,Equanimeous St. Brown,WR,CHI,Out,Pectoral,,Did Not Participate In Practice
+2023,16,6012,00-0035594,Travis Homer,RB,CHI,Questionable,Hamstring,,Limited Participation in Practice
+2023,16,6826,00-0036290,Cole Kmet,TE,CHI,Questionable,Quadricep,,Limited Participation in Practice
+2023,16,7090,00-0036309,Darnell Mooney,WR,CHI,,Illness,,Full Participation in Practice
+2023,16,6111,00-0035100,Jake Browning,QB,CIN,,right Forearm,,Full Participation in Practice
+2023,16,7564,00-0036900,Ja'Marr Chase,WR,CIN,Out,Shoulder,,Did Not Participate In Practice
+2023,16,9224,00-0038597,Chase Brown,RB,CIN,,Chest,,Full Participation in Practice
+2023,16,19,00-0026158,Joe Flacco,QB,CLE,,Calf,,Full Participation in Practice
+2023,16,2309,00-0031544,Amari Cooper,WR,CLE,,Not injury related - resting player,,Did Not Participate In Practice
+2023,16,4033,00-0033885,David Njoku,TE,CLE,,Not injury related - resting player,Knee,Full Participation in Practice
+2023,16,4098,00-0033923,Kareem Hunt,RB,CLE,,Groin,,Full Participation in Practice
+2023,16,8143,00-0037267,Jerome Ford,RB,CLE,,Wrist,,Full Participation in Practice
+2023,16,10444,00-0038979,Cedric Tillman,WR,CLE,,Knee,,Limited Participation in Practice
+2023,16,2197,00-0031236,Brandin Cooks,WR,DAL,,Not injury related - resting player,,Limited Participation in Practice
+2023,16,5967,00-0035261,Tony Pollard,RB,DAL,,Thumb,,Full Participation in Practice
+2023,16,7021,00-0036139,Rico Dowdle,RB,DAL,,Ankle,,Full Participation in Practice
+2023,16,3048,00-0031484,Chris Manhertz,TE,DEN,,Not injury related - resting player,,Full Participation in Practice
+2023,16,4147,00-0033526,Samaje Perine,RB,DEN,,Not injury related - resting player,,Full Participation in Practice
+2023,16,8172,00-0037252,Greg Dulcich,TE,DEN,Out,Hamstring,Foot,Did Not Participate In Practice
+2023,16,5565,00-0034171,Jason Cabinda,RB,DET,Out,Knee,,Limited Participation in Practice
+2023,16,7891,00-0036754,Brock Wright,TE,DET,Out,Hip,,Did Not Participate In Practice
+2023,16,4199,00-0033293,Aaron Jones,RB,GB,,Knee,Finger,Limited Participation in Practice
+2023,16,6828,00-0036265,A.J. Dillon,RB,GB,Questionable,Thumb,,Limited Participation in Practice
+2023,16,8167,00-0038124,Christian Watson,WR,GB,Doubtful,Hamstring,,Did Not Participate In Practice
+2023,16,9486,00-0038393,Dontayvion Wicks,WR,GB,Questionable,Ankle,,Limited Participation in Practice
+2023,16,11435,00-0038797,Emanuel Wilson,RB,GB,Doubtful,Shoulder,,Limited Participation in Practice
+2023,16,9481,00-0039144,Luke Musgrave,TE,GB,Out,kidney,,Did Not Participate In Practice
+2023,16,10222,00-0039146,Jayden Reed,WR,GB,Questionable,Toe,Chest,Did Not Participate In Practice
+2023,16,1352,00-0030431,Robert Woods,WR,HOU,,Not injury related - resting player,,Limited Participation in Practice
+2023,16,4234,00-0033591,Noah Brown,WR,HOU,,Knee,,Full Participation in Practice
+2023,16,7569,00-0036554,Nico Collins,WR,HOU,Questionable,Calf,,Limited Participation in Practice
+2023,16,7568,00-0036556,Brevin Jordan,TE,HOU,,Illness,,Full Participation in Practice
+2023,16,8147,00-0037614,John Metchie,WR,HOU,,Illness,,Full Participation in Practice
+2023,16,9758,00-0039163,C.J. Stroud,QB,HOU,Out,Concussion,,Did Not Participate In Practice
+2023,16,6813,00-0036223,Jonathan Taylor,RB,IND,,Thumb,,Full Participation in Practice
+2023,16,6845,00-0036251,Zack Moss,RB,IND,Questionable,Forearm,,Did Not Participate In Practice
+2023,16,6819,00-0036252,Michael Pittman,WR,IND,Questionable,Shoulder,,Limited Participation in Practice
+2023,16,4080,00-0033891,Zay Jones,WR,JAX,Questionable,Knee,Hamstring,Limited Participation in Practice
+2023,16,4127,00-0033936,C.J. Beathard,QB,JAX,,left Shoulder,,Full Participation in Practice
+2023,16,7523,00-0036971,Trevor Lawrence,QB,JAX,Questionable,Ankle,Concussion,Limited Participation in Practice
+2023,16,9480,00-0038935,Brenton Strange,TE,JAX,Questionable,Foot,,Limited Participation in Practice
+2023,16,1466,00-0030506,Travis Kelce,TE,KC,,Neck,,Full Participation in Practice
+2023,16,2161,00-0031376,Jerick McKinnon,RB,KC,Out,Groin,,Did Not Participate In Practice
+2023,16,5917,00-0035140,Mecole Hardman,WR,KC,Out,Thumb,,Limited Participation in Practice
+2023,16,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,,Not injury related - personal matter,,Full Participation in Practice
+2023,16,7606,00-0036913,Kadarius Toney,WR,KC,Out,Hip,,Did Not Participate In Practice
+2023,16,8205,00-0037197,Isiah Pacheco,RB,KC,,Shoulder,,Full Participation in Practice
+2023,16,10229,00-0039067,Rashee Rice,WR,KC,,Hamstring,,Full Participation in Practice
+2023,16,1479,00-0030279,Keenan Allen,WR,LAC,Out,Heel,,Did Not Participate In Practice
+2023,16,3258,00-0032394,Nick Vannett,TE,LAC,Questionable,Back,,Limited Participation in Practice
+2023,16,7562,00-0036849,Tutu Atwell,WR,LAR,,Concussion,,Full Participation in Practice
+2023,16,8195,00-0037557,Ronnie Rivers,RB,LAR,,Knee,,Full Participation in Practice
+2023,16,6075,00-0035562,Jesper Horsted,TE,LV,Questionable,Hamstring,,Limited Participation in Practice
+2023,16,5850,00-0035700,Josh Jacobs,RB,LV,Questionable,Quadricep,Illness,Did Not Participate In Practice
+2023,16,7989,00-0036527,D.J. Turner,WR,LV,Questionable,Shoulder,,Limited Participation in Practice
+2023,16,9482,00-0039066,Michael Mayer,TE,LV,Out,Toe,,Did Not Participate In Practice
+2023,16,2749,00-0031687,Raheem Mostert,RB,MIA,,Knee,Ankle,Full Participation in Practice
+2023,16,3321,00-0033040,Tyreek Hill,WR,MIA,Questionable,Ankle,,Limited Participation in Practice
+2023,16,5008,00-0034798,Durham Smythe,TE,MIA,,Ankle,,Limited Participation in Practice
+2023,16,,00-0038685,Christopher Brooks,RB,MIA,,Knee,,Full Participation in Practice
+2023,16,9226,00-0039040,Devon Achane,RB,MIA,,Toe,,Limited Participation in Practice
+2023,16,5987,00-0034972,Alexander Mattison,RB,MIN,Questionable,Ankle,,Limited Participation in Practice
+2023,16,8180,00-0037291,Jalen Nailor,WR,MIN,Out,Concussion,,Did Not Participate In Practice
+2023,16,312,00-0026293,Matt Slater,WR,NE,Questionable,Hamstring,,Limited Participation in Practice
+2023,16,3214,00-0033090,Hunter Henry,TE,NE,Questionable,Knee,,Limited Participation in Practice
+2023,16,4040,00-0033857,JuJu Smith-Schuster,WR,NE,Out,Ankle,,Did Not Participate In Practice
+2023,16,7611,00-0036875,Rhamondre Stevenson,RB,NE,Out,Ankle,,Did Not Participate In Practice
+2023,16,8144,00-0037239,Chris Olave,WR,NO,,Ankle,,Full Participation in Practice
+2023,16,9757,00-0038551,Kendre Miller,RB,NO,Questionable,Ankle,,Limited Participation in Practice
+2023,16,2505,00-0031610,Darren Waller,TE,NYG,,Hamstring,,Full Participation in Practice
+2023,16,4455,00-0033308,Matt Breida,RB,NYG,,Hamstring,,Full Participation in Practice
+2023,16,7106,00-0036145,Lawrence Cager,TE,NYG,Questionable,Groin,,Limited Participation in Practice
+2023,16,7529,00-0036569,Gary Brightwell,RB,NYG,Questionable,Hamstring,,Full Participation in Practice
+2023,16,96,00-0023459,Aaron Rodgers,QB,NYJ,Out,Achilles,,Limited Participation in Practice
+2023,16,7538,00-0037013,Zach Wilson,QB,NYJ,Out,Concussion,,Did Not Participate In Practice
+2023,16,9227,00-0038389,Israel Abanikanda,RB,NYJ,Questionable,Ankle,,Limited Participation in Practice
+2023,16,11311,00-0038492,Jason Brownlee,WR,NYJ,,Ankle,,Full Participation in Practice
+2023,16,7525,00-0036912,DeVonta Smith,WR,PHI,,Knee,,Limited Participation in Practice
+2023,16,7528,00-0036893,Najee Harris,RB,PIT,,Knee,,Full Participation in Practice
+2023,16,7600,00-0036894,Pat Freiermuth,TE,PIT,,Knee,,Full Participation in Practice
+2023,16,8160,00-0038102,Kenny Pickett,QB,PIT,Out,Ankle,,Limited Participation in Practice
+2023,16,1373,00-0030565,Geno Smith,QB,SEA,,Groin,,Full Participation in Practice
+2023,16,5857,00-0035644,Noah Fant,TE,SEA,,Toe,,Full Participation in Practice
+2023,16,7612,00-0036620,D'Wayne Eskridge,WR,SEA,Out,Ribs,,Did Not Participate In Practice
+2023,16,8151,00-0038134,Kenneth Walker,RB,SEA,Questionable,Shoulder,,Limited Participation in Practice
+2023,16,5285,00-0034073,Ross Dwelley,TE,SF,Out,Ankle,,Did Not Participate In Practice
+2023,16,7049,00-0036259,Jauan Jennings,WR,SF,Out,Concussion,,Did Not Participate In Practice
+2023,16,7561,00-0036567,Elijah Mitchell,RB,SF,Questionable,Knee,,Limited Participation in Practice
+2023,16,4037,00-0033921,Chris Godwin,WR,TB,,Knee,Not injury related - resting p,Full Participation in Practice
+2023,16,9495,00-0038821,Rakim Jarrett,WR,TB,Out,Quadricep,,Full Participation in Practice
+2023,16,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,16,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,16,6181,00-0035259,Trevon Wesco,TE,TEN,Questionable,Shin,,Limited Participation in Practice
+2023,16,7496,00-0036182,Nick Westbrook-Ikhine,WR,TEN,,Hand,,Did Not Participate In Practice
+2023,16,8171,00-0037273,Kyle Philips,WR,TEN,Out,Hamstring,,Did Not Participate In Practice
+2023,16,8135,00-0037742,Treylon Burks,WR,TEN,,Illness,,Full Participation in Practice
+2023,16,8210,00-0037809,Chigoziem Okonkwo,TE,TEN,Questionable,Illness,,Did Not Participate In Practice
+2023,16,10212,00-0038589,Josh Whyle,TE,TEN,Questionable,Knee,,Full Participation in Practice
+2023,16,9999,00-0039152,Will Levis,QB,TEN,Questionable,Ankle,,Limited Participation in Practice
+2023,16,3312,00-0032975,Jonathan Williams,RB,WAS,,Concussion,,Did Not Participate In Practice
+2023,16,8154,00-0037746,Brian Robinson,RB,WAS,Out,Hamstring,,Did Not Participate In Practice
+2023,17,5849,00-0035228,Kyler Murray,QB,ARI,Questionable,Illness,,Limited Participation in Practice
+2023,17,5848,00-0035662,Marquise Brown,WR,ARI,Out,Heel,,Did Not Participate In Practice
+2023,17,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,17,2711,00-0031800,Taylor Heinicke,QB,ATL,,Ankle,,Full Participation in Practice
+2023,17,2078,00-0031235,Odell Beckham,WR,BAL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,17,9997,00-0039064,Zay Flowers,WR,BAL,Questionable,Calf,,Limited Participation in Practice
+2023,17,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2023,17,6039,00-0035537,Ty Johnson,RB,BUF,,Shoulder,,Full Participation in Practice
+2023,17,9489,00-0038590,Justin Shorter,WR,BUF,Questionable,Hamstring,,Full Participation in Practice
+2023,17,1689,00-0030035,Adam Thielen,WR,CAR,,Not injury related - resting player,,Did Not Participate In Practice
+2023,17,6151,00-0035243,Miles Sanders,RB,CAR,,Toe,,Full Participation in Practice
+2023,17,6970,00-0036438,Stephen Sullivan,TE,CAR,,Wrist,,Full Participation in Practice
+2023,17,7594,00-0036555,Chuba Hubbard,RB,CAR,,Hamstring,,Full Participation in Practice
+2023,17,7694,00-0037005,Tommy Tremble,TE,CAR,,Back,,Full Participation in Practice
+2023,17,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,17,4111,00-0033925,D'Onta Foreman,RB,CHI,,Not injury related - personal matter,,Full Participation in Practice
+2023,17,5323,00-0034279,Equanimeous St. Brown,WR,CHI,,Pectoral,,Full Participation in Practice
+2023,17,6826,00-0036290,Cole Kmet,TE,CHI,Questionable,Knee,,Limited Participation in Practice
+2023,17,7090,00-0036309,Darnell Mooney,WR,CHI,Out,Concussion,,Did Not Participate In Practice
+2023,17,4018,00-0033897,Joe Mixon,RB,CIN,,Ankle,,Limited Participation in Practice
+2023,17,6894,00-0035771,Mitchell Wilcox,TE,CIN,,Foot,,Full Participation in Practice
+2023,17,7564,00-0036900,Ja'Marr Chase,WR,CIN,Questionable,Shoulder,,Limited Participation in Practice
+2023,17,19,00-0026158,Joe Flacco,QB,CLE,,Calf,,Full Participation in Practice
+2023,17,1346,00-0030068,Marquise Goodwin,WR,CLE,Questionable,Knee,,Limited Participation in Practice
+2023,17,2309,00-0031544,Amari Cooper,WR,CLE,Questionable,Not injury related - resting player,Heel,Did Not Participate In Practice
+2023,17,4033,00-0033885,David Njoku,TE,CLE,,Not injury related - resting player,Knee,Full Participation in Practice
+2023,17,4098,00-0033923,Kareem Hunt,RB,CLE,,Groin,,Full Participation in Practice
+2023,17,8143,00-0037267,Jerome Ford,RB,CLE,,Wrist,,Full Participation in Practice
+2023,17,10862,00-0038583,Dorian Thompson-Robinson,QB,CLE,,Hip,,Did Not Participate In Practice
+2023,17,10444,00-0038979,Cedric Tillman,WR,CLE,,Knee,,Full Participation in Practice
+2023,17,2197,00-0031236,Brandin Cooks,WR,DAL,,Not injury related - resting player,,Limited Participation in Practice
+2023,17,7021,00-0036139,Rico Dowdle,RB,DAL,Out,Ankle,,Did Not Participate In Practice
+2023,17,11510,00-0038738,Hunter Luepke,RB,DAL,,Thigh,,Full Participation in Practice
+2023,17,3048,00-0031484,Chris Manhertz,TE,DEN,,Not injury related - resting player,,Full Participation in Practice
+2023,17,3391,00-0032450,Dwayne Washington,RB,DEN,Questionable,Illness,,Did Not Participate In Practice
+2023,17,4147,00-0033526,Samaje Perine,RB,DEN,,Not injury related - resting player,,Full Participation in Practice
+2023,17,5045,00-0034348,Courtland Sutton,WR,DEN,Out,Concussion,,Did Not Participate In Practice
+2023,17,6783,00-0036407,Jerry Jeudy,WR,DEN,Questionable,Illness,,Did Not Participate In Practice
+2023,17,8172,00-0037252,Greg Dulcich,TE,DEN,Out,Hamstring,Foot,Did Not Participate In Practice
+2023,17,9494,00-0038976,Marvin Mims,WR,DEN,Questionable,Hamstring,,Did Not Participate In Practice
+2023,17,5565,00-0034171,Jason Cabinda,RB,DET,,Knee,,Full Participation in Practice
+2023,17,7891,00-0036754,Brock Wright,TE,DET,Out,Hip,,Did Not Participate In Practice
+2023,17,4199,00-0033293,Aaron Jones,RB,GB,,Knee,Finger,Limited Participation in Practice
+2023,17,6828,00-0036265,A.J. Dillon,RB,GB,,Thumb,,Limited Participation in Practice
+2023,17,8167,00-0038124,Christian Watson,WR,GB,Doubtful,Hamstring,,Did Not Participate In Practice
+2023,17,9486,00-0038393,Dontayvion Wicks,WR,GB,Questionable,Chest,Ankle,Did Not Participate In Practice
+2023,17,11435,00-0038797,Emanuel Wilson,RB,GB,Doubtful,Shoulder,,Full Participation in Practice
+2023,17,9481,00-0039144,Luke Musgrave,TE,GB,Doubtful,kidney,,Limited Participation in Practice
+2023,17,10222,00-0039146,Jayden Reed,WR,GB,,Toe,Chest,Limited Participation in Practice
+2023,17,1352,00-0030431,Robert Woods,WR,HOU,,Not injury related - resting player,,Limited Participation in Practice
+2023,17,4234,00-0033591,Noah Brown,WR,HOU,,Knee,,Full Participation in Practice
+2023,17,6323,00-0034959,Andrew Beck,RB,HOU,Questionable,Calf,,Limited Participation in Practice
+2023,17,7569,00-0036554,Nico Collins,WR,HOU,,Calf,,Full Participation in Practice
+2023,17,9758,00-0039163,C.J. Stroud,QB,HOU,,Concussion,,Full Participation in Practice
+2023,17,6453,00-0035045,D.J. Montgomery,WR,IND,Questionable,Groin,,Full Participation in Practice
+2023,17,6845,00-0036251,Zack Moss,RB,IND,Out,Forearm,,Did Not Participate In Practice
+2023,17,6819,00-0036252,Michael Pittman,WR,IND,Questionable,Concussion,Shoulder,Full Participation in Practice
+2023,17,4080,00-0033891,Zay Jones,WR,JAX,Questionable,Knee,Hamstring,Limited Participation in Practice
+2023,17,4127,00-0033936,C.J. Beathard,QB,JAX,,left Shoulder,,Full Participation in Practice
+2023,17,7523,00-0036971,Trevor Lawrence,QB,JAX,Out,right Shoulder,,Did Not Participate In Practice
+2023,17,9480,00-0038935,Brenton Strange,TE,JAX,,Foot,,Limited Participation in Practice
+2023,17,5917,00-0035140,Mecole Hardman,WR,KC,Questionable,Thumb,,Full Participation in Practice
+2023,17,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,Questionable,Illness,,Did Not Participate In Practice
+2023,17,7606,00-0036913,Kadarius Toney,WR,KC,Out,Hip,,Did Not Participate In Practice
+2023,17,8205,00-0037197,Isiah Pacheco,RB,KC,Questionable,Concussion,Shoulder,Limited Participation in Practice
+2023,17,1479,00-0030279,Keenan Allen,WR,LAC,Out,Heel,,Did Not Participate In Practice
+2023,17,3258,00-0032394,Nick Vannett,TE,LAC,Questionable,Back,,Full Participation in Practice
+2023,17,7670,00-0036988,Josh Palmer,WR,LAC,Out,Concussion,,Did Not Participate In Practice
+2023,17,9493,00-0039075,Puka Nacua,WR,LAR,Questionable,Hip,,Did Not Participate In Practice
+2023,17,6075,00-0035562,Jesper Horsted,TE,LV,,Hamstring,,Did Not Participate In Practice
+2023,17,5850,00-0035700,Josh Jacobs,RB,LV,Doubtful,Quadricep,,Did Not Participate In Practice
+2023,17,7989,00-0036527,D.J. Turner,WR,LV,,Shoulder,,Limited Participation in Practice
+2023,17,9482,00-0039066,Michael Mayer,TE,LV,Out,Toe,,Did Not Participate In Practice
+2023,17,2749,00-0031687,Raheem Mostert,RB,MIA,Questionable,Knee,Ankle,Limited Participation in Practice
+2023,17,3423,00-0032688,Robbie Chosen,WR,MIA,,Concussion,,Full Participation in Practice
+2023,17,3321,00-0033040,Tyreek Hill,WR,MIA,,Ankle,,Full Participation in Practice
+2023,17,6768,00-0036212,Tua Tagovailoa,QB,MIA,,left Thumb,Quadricep,Full Participation in Practice
+2023,17,7526,00-0036613,Jaylen Waddle,WR,MIA,Out,Ankle,,Did Not Participate In Practice
+2023,17,9226,00-0039040,Devon Achane,RB,MIA,,Toe,,Full Participation in Practice
+2023,17,5987,00-0034972,Alexander Mattison,RB,MIN,,Ankle,,Full Participation in Practice
+2023,17,8180,00-0037291,Jalen Nailor,WR,MIN,Out,Concussion,,Did Not Participate In Practice
+2023,17,9756,00-0038994,Jordan Addison,WR,MIN,Questionable,Ankle,,Limited Participation in Practice
+2023,17,312,00-0026293,Matt Slater,WR,NE,Questionable,Hamstring,,Limited Participation in Practice
+2023,17,3164,00-0033045,Ezekiel Elliott,RB,NE,,Illness,,Did Not Participate In Practice
+2023,17,3214,00-0033090,Hunter Henry,TE,NE,Questionable,Knee,,Limited Participation in Practice
+2023,17,4040,00-0033857,JuJu Smith-Schuster,WR,NE,Out,Ankle,,Did Not Participate In Practice
+2023,17,9504,00-0038608,Kayshon Boutte,WR,NE,Out,Illness,,Did Not Participate In Practice
+2023,17,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Limited Participation in Practice
+2023,17,4035,00-0033906,Alvin Kamara,RB,NO,Questionable,Illness,,Did Not Participate In Practice
+2023,17,8144,00-0037239,Chris Olave,WR,NO,,Ankle,,Limited Participation in Practice
+2023,17,9757,00-0038551,Kendre Miller,RB,NO,Questionable,Ankle,,Limited Participation in Practice
+2023,17,2505,00-0031610,Darren Waller,TE,NYG,,Knee,,Full Participation in Practice
+2023,17,4866,00-0034844,Saquon Barkley,RB,NYG,,Elbow,,Full Participation in Practice
+2023,17,7106,00-0036145,Lawrence Cager,TE,NYG,Doubtful,Groin,,Limited Participation in Practice
+2023,17,8126,00-0038117,Wan'Dale Robinson,WR,NYG,Questionable,Quadricep,,Limited Participation in Practice
+2023,17,96,00-0023459,Aaron Rodgers,QB,NYJ,Out,Achilles,,Did Not Participate In Practice
+2023,17,2549,00-0032156,Trevor Siemian,QB,NYJ,,right Elbow,,Full Participation in Practice
+2023,17,5185,00-0034521,Allen Lazard,WR,NYJ,Questionable,Illness,,Did Not Participate In Practice
+2023,17,7538,00-0037013,Zach Wilson,QB,NYJ,Out,Concussion,,Did Not Participate In Practice
+2023,17,8145,00-0037805,Jeremy Ruckert,TE,NYJ,Out,Concussion,,Did Not Participate In Practice
+2023,17,9227,00-0038389,Israel Abanikanda,RB,NYJ,Questionable,Ankle,,Limited Participation in Practice
+2023,17,6843,00-0036423,Albert Okwuegbunam,TE,PHI,Questionable,Hamstring,,Limited Participation in Practice
+2023,17,7528,00-0036893,Najee Harris,RB,PIT,,Knee,,Full Participation in Practice
+2023,17,8160,00-0038102,Kenny Pickett,QB,PIT,Questionable,Ankle,,Limited Participation in Practice
+2023,17,2374,00-0032211,Tyler Lockett,WR,SEA,,Not injury related - resting player,,Limited Participation in Practice
+2023,17,5846,00-0035640,DK Metcalf,WR,SEA,Questionable,Back,,Did Not Participate In Practice
+2023,17,5857,00-0035644,Noah Fant,TE,SEA,,Knee,,Full Participation in Practice
+2023,17,7612,00-0036620,D'Wayne Eskridge,WR,SEA,Out,Ribs,,Did Not Participate In Practice
+2023,17,8151,00-0038134,Kenneth Walker,RB,SEA,Questionable,Shoulder,Illness,Limited Participation in Practice
+2023,17,9488,00-0038543,Jaxon Smith-Njigba,WR,SEA,,Knee,,Full Participation in Practice
+2023,17,10867,00-0038752,Jake Bobo,WR,SEA,,Knee,,Full Participation in Practice
+2023,17,4034,00-0033280,Christian McCaffrey,RB,SF,,Not injury related - resting player,,Did Not Participate In Practice
+2023,17,5285,00-0034073,Ross Dwelley,TE,SF,Out,Ankle,,Did Not Participate In Practice
+2023,17,5872,00-0035719,Deebo Samuel,WR,SF,,Neck,,Full Participation in Practice
+2023,17,7049,00-0036259,Jauan Jennings,WR,SF,Out,Concussion,,Did Not Participate In Practice
+2023,17,7561,00-0036567,Elijah Mitchell,RB,SF,,Knee,,Full Participation in Practice
+2023,17,8408,00-0037525,Jordan Mason,RB,SF,Questionable,Illness,,Did Not Participate In Practice
+2023,17,8176,00-0037828,Danny Gray,WR,SF,Questionable,Shoulder,,Full Participation in Practice
+2023,17,8183,00-0037834,Brock Purdy,QB,SF,,left Shoulder,,Full Participation in Practice
+2023,17,8484,00-0037311,Ko Kieft,TE,TB,Out,Shoulder,,Did Not Participate In Practice
+2023,17,9495,00-0038821,Rakim Jarrett,WR,TB,Out,Quadricep,,Full Participation in Practice
+2023,17,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,17,3269,00-0032398,Chris Moore,WR,TEN,,Ribs,,Limited Participation in Practice
+2023,17,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,17,6181,00-0035259,Trevon Wesco,TE,TEN,,Shin,,Full Participation in Practice
+2023,17,8171,00-0037273,Kyle Philips,WR,TEN,,Hamstring,,Full Participation in Practice
+2023,17,10212,00-0038589,Josh Whyle,TE,TEN,Questionable,Knee,,Limited Participation in Practice
+2023,17,11046,00-0038632,Colton Dowell,WR,TEN,,Hip,,Full Participation in Practice
+2023,17,9999,00-0039152,Will Levis,QB,TEN,,Ankle,,Full Participation in Practice
+2023,17,3257,00-0033119,Jacoby Brissett,QB,WAS,Questionable,Hamstring,,Limited Participation in Practice
+2023,17,8154,00-0037746,Brian Robinson,RB,WAS,,Hamstring,,Limited Participation in Practice
+2023,17,10219,00-0038611,Chris Rodriguez,RB,WAS,,Ankle,,Did Not Participate In Practice
+2023,18,4319,00-0033251,Zach Pascal,WR,ARI,Questionable,Hamstring,,Limited Participation in Practice
+2023,18,1535,00-0030578,Cordarrelle Patterson,RB,ATL,,Not injury related - resting player,,Did Not Participate In Practice
+2023,18,2711,00-0031800,Taylor Heinicke,QB,ATL,Questionable,Ankle,,Limited Participation in Practice
+2023,18,2078,00-0031235,Odell Beckham,WR,BAL,Out,Not injury related - resting player,coach decision,Did Not Participate In Practice
+2023,18,4881,00-0034796,Lamar Jackson,QB,BAL,Out,Not injury related - resting player,coach decision,Limited Participation in Practice
+2023,18,7595,00-0036630,Tylan Wallace,WR,BAL,Questionable,Knee,,Limited Participation in Practice
+2023,18,9997,00-0039064,Zay Flowers,WR,BAL,Doubtful,Calf,,Did Not Participate In Practice
+2023,18,2449,00-0031588,Stefon Diggs,WR,BUF,,Not injury related - resting player,,Did Not Participate In Practice
+2023,18,4984,00-0034857,Josh Allen,QB,BUF,,Neck,right Finger,Full Participation in Practice
+2023,18,4951,00-0034777,D.J. Chark,WR,CAR,,Foot,,Full Participation in Practice
+2023,18,6151,00-0035243,Miles Sanders,RB,CAR,,Illness,,Full Participation in Practice
+2023,18,7559,00-0036635,Ihmir Smith-Marsette,WR,CAR,,Hip,,Full Participation in Practice
+2023,18,9228,00-0039150,Bryce Young,QB,CAR,,Back,,Full Participation in Practice
+2023,18,111,00-0024243,Marcedes Lewis,TE,CHI,,Not injury related - resting player,,Did Not Participate In Practice
+2023,18,4983,00-0034827,D.J. Moore,WR,CHI,,Ankle,,Full Participation in Practice
+2023,18,6826,00-0036290,Cole Kmet,TE,CHI,Questionable,Knee,,Full Participation in Practice
+2023,18,7090,00-0036309,Darnell Mooney,WR,CHI,Out,Concussion,,Did Not Participate In Practice
+2023,18,7608,00-0036906,Khalil Herbert,RB,CHI,Questionable,Back,Not injury related - personal matter,Did Not Participate In Practice
+2023,18,11256,00-0038416,Tyson Bagent,QB,CHI,,Illness,,Full Participation in Practice
+2023,18,4018,00-0033897,Joe Mixon,RB,CIN,,Illness,,Full Participation in Practice
+2023,18,6111,00-0035100,Jake Browning,QB,CIN,,Foot,,Full Participation in Practice
+2023,18,6598,00-0035341,Trenton Irwin,WR,CIN,,Hamstring,,Full Participation in Practice
+2023,18,6801,00-0036410,Tee Higgins,WR,CIN,Doubtful,Hamstring,,Did Not Participate In Practice
+2023,18,7564,00-0036900,Ja'Marr Chase,WR,CIN,,Shoulder,,Full Participation in Practice
+2023,18,19,00-0026158,Joe Flacco,QB,CLE,,Calf,,Full Participation in Practice
+2023,18,1346,00-0030068,Marquise Goodwin,WR,CLE,Questionable,Knee,,Did Not Participate In Practice
+2023,18,2309,00-0031544,Amari Cooper,WR,CLE,Out,Not injury related - resting player,Heel,Did Not Participate In Practice
+2023,18,4033,00-0033885,David Njoku,TE,CLE,,Not injury related - resting player,"Knee, Illness",Limited Participation in Practice
+2023,18,4098,00-0033923,Kareem Hunt,RB,CLE,,Groin,,Full Participation in Practice
+2023,18,7596,00-0036980,Elijah Moore,WR,CLE,Questionable,Concussion,,Limited Participation in Practice
+2023,18,2197,00-0031236,Brandin Cooks,WR,DAL,,Not injury related - resting player,,Limited Participation in Practice
+2023,18,7021,00-0036139,Rico Dowdle,RB,DAL,,Ankle,,Full Participation in Practice
+2023,18,11510,00-0038738,Hunter Luepke,RB,DAL,,Thigh,,Full Participation in Practice
+2023,18,3048,00-0031484,Chris Manhertz,TE,DEN,Out,Illness,,Did Not Participate In Practice
+2023,18,4147,00-0033526,Samaje Perine,RB,DEN,,Not injury related - resting player,,Full Participation in Practice
+2023,18,5045,00-0034348,Courtland Sutton,WR,DEN,,Concussion,,Full Participation in Practice
+2023,18,9494,00-0038976,Marvin Mims,WR,DEN,,Hamstring,,Full Participation in Practice
+2023,18,7891,00-0036754,Brock Wright,TE,DET,Out,Hip,,Did Not Participate In Practice
+2023,18,8148,00-0037240,Jameson Williams,WR,DET,Out,Ankle,Illness,Did Not Participate In Practice
+2023,18,10859,00-0039065,Sam LaPorta,TE,DET,,Ankle,,Full Participation in Practice
+2023,18,4199,00-0033293,Aaron Jones,RB,GB,,Knee,Finger,Limited Participation in Practice
+2023,18,6828,00-0036265,A.J. Dillon,RB,GB,Out,Thumb,Neck,Did Not Participate In Practice
+2023,18,8167,00-0038124,Christian Watson,WR,GB,Questionable,Hamstring,,Did Not Participate In Practice
+2023,18,9486,00-0038393,Dontayvion Wicks,WR,GB,Questionable,Chest,,Full Participation in Practice
+2023,18,11435,00-0038797,Emanuel Wilson,RB,GB,Questionable,Shoulder,,Full Participation in Practice
+2023,18,9481,00-0039144,Luke Musgrave,TE,GB,Questionable,kidney,,Limited Participation in Practice
+2023,18,10222,00-0039146,Jayden Reed,WR,GB,Questionable,Chest,,Limited Participation in Practice
+2023,18,1352,00-0030431,Robert Woods,WR,HOU,Questionable,Hip,,Did Not Participate In Practice
+2023,18,4234,00-0033591,Noah Brown,WR,HOU,Out,Back,,Did Not Participate In Practice
+2023,18,6323,00-0034959,Andrew Beck,RB,HOU,Questionable,Calf,,Limited Participation in Practice
+2023,18,6845,00-0036251,Zack Moss,RB,IND,Questionable,Forearm,,Full Participation in Practice
+2023,18,4080,00-0033891,Zay Jones,WR,JAX,Questionable,Knee,Hamstring,Limited Participation in Practice
+2023,18,4127,00-0033936,C.J. Beathard,QB,JAX,,left Shoulder,,Full Participation in Practice
+2023,18,4950,00-0034775,Christian Kirk,WR,JAX,Questionable,Groin,,Limited Participation in Practice
+2023,18,7523,00-0036971,Trevor Lawrence,QB,JAX,Questionable,right Shoulder,left Finger,Limited Participation in Practice
+2023,18,1466,00-0030506,Travis Kelce,TE,KC,,Neck,,Limited Participation in Practice
+2023,18,2422,00-0032062,Blake Bell,TE,KC,,Finger,,Full Participation in Practice
+2023,18,4046,00-0033873,Patrick Mahomes,QB,KC,Doubtful,Ankle,,Full Participation in Practice
+2023,18,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,,Illness,,Full Participation in Practice
+2023,18,7828,00-0036637,Noah Gray,TE,KC,,Ribs,,Full Participation in Practice
+2023,18,7606,00-0036913,Kadarius Toney,WR,KC,Out,Hip,Ankle,Did Not Participate In Practice
+2023,18,8205,00-0037197,Isiah Pacheco,RB,KC,Questionable,Quadricep,Shoulder,Limited Participation in Practice
+2023,18,8140,00-0037216,Justyn Ross,WR,KC,,Illness,,Full Participation in Practice
+2023,18,10229,00-0039067,Rashee Rice,WR,KC,Out,Hamstring,,Did Not Participate In Practice
+2023,18,1479,00-0030279,Keenan Allen,WR,LAC,Out,Heel,,Did Not Participate In Practice
+2023,18,7670,00-0036988,Josh Palmer,WR,LAC,,Concussion,,Full Participation in Practice
+2023,18,8583,00-0037475,Stone Smartt,TE,LAC,Questionable,Shoulder,,Full Participation in Practice
+2023,18,421,00-0026498,Matthew Stafford,QB,LAR,Doubtful,Coach's decision,,Did Not Participate In Practice
+2023,18,3271,00-0033110,Tyler Higbee,TE,LAR,Doubtful,Shoulder,,Did Not Participate In Practice
+2023,18,4039,00-0033908,Cooper Kupp,WR,LAR,Doubtful,Coach's decision,,Full Participation in Practice
+2023,18,8150,00-0037840,Kyren Williams,RB,LAR,Doubtful,Coach's decision,,Full Participation in Practice
+2023,18,5850,00-0035700,Josh Jacobs,RB,LV,Out,Quadricep,,Did Not Participate In Practice
+2023,18,6202,00-0035726,Jakob Johnson,RB,LV,Questionable,Back,,Limited Participation in Practice
+2023,18,9482,00-0039066,Michael Mayer,TE,LV,Out,Toe,,Did Not Participate In Practice
+2023,18,2749,00-0031687,Raheem Mostert,RB,MIA,Questionable,Knee,Ankle,Limited Participation in Practice
+2023,18,3321,00-0033040,Tyreek Hill,WR,MIA,,Ankle,,Full Participation in Practice
+2023,18,5089,00-0034401,Mike White,QB,MIA,,right Shoulder,,Full Participation in Practice
+2023,18,6768,00-0036212,Tua Tagovailoa,QB,MIA,,left Shoulder,Quadricep,Full Participation in Practice
+2023,18,7526,00-0036613,Jaylen Waddle,WR,MIA,Questionable,Ankle,,Limited Participation in Practice
+2023,18,9226,00-0039040,Devon Achane,RB,MIA,,Toe,Ribs,Full Participation in Practice
+2023,18,8180,00-0037291,Jalen Nailor,WR,MIN,Out,Concussion,,Did Not Participate In Practice
+2023,18,8523,00-0037317,Nick Muse,TE,MIN,,Knee,,Full Participation in Practice
+2023,18,312,00-0026293,Matt Slater,WR,NE,Questionable,Hamstring,,Limited Participation in Practice
+2023,18,2319,00-0031547,DeVante Parker,WR,NE,Questionable,Ribs,,Limited Participation in Practice
+2023,18,3214,00-0033090,Hunter Henry,TE,NE,Out,Knee,,Did Not Participate In Practice
+2023,18,4443,00-0033439,Pharaoh Brown,TE,NE,Questionable,Ribs,,Limited Participation in Practice
+2023,18,8188,00-0038104,Tyquan Thornton,WR,NE,Questionable,Ankle,,Limited Participation in Practice
+2023,18,616,00-0027696,Jimmy Graham,TE,NO,,Not injury related - resting player,,Limited Participation in Practice
+2023,18,4035,00-0033906,Alvin Kamara,RB,NO,Questionable,Ankle,,Did Not Participate In Practice
+2023,18,7002,00-0036040,Juwan Johnson,TE,NO,Questionable,Chest,,Limited Participation in Practice
+2023,18,8144,00-0037239,Chris Olave,WR,NO,,Ankle,,Full Participation in Practice
+2023,18,9757,00-0038551,Kendre Miller,RB,NO,Questionable,Ankle,Illness,Did Not Participate In Practice
+2023,18,10863,00-0038612,A.T. Perry,WR,NO,Questionable,Illness,,Full Participation in Practice
+2023,18,827,00-0028118,Tyrod Taylor,QB,NYG,,Back,,Limited Participation in Practice
+2023,18,96,00-0023459,Aaron Rodgers,QB,NYJ,Out,Achilles,,Limited Participation in Practice
+2023,18,5185,00-0034521,Allen Lazard,WR,NYJ,,Illness,,Full Participation in Practice
+2023,18,7538,00-0037013,Zach Wilson,QB,NYJ,Out,Concussion,,Did Not Participate In Practice
+2023,18,8145,00-0037805,Jeremy Ruckert,TE,NYJ,Out,Concussion,,Did Not Participate In Practice
+2023,18,9227,00-0038389,Israel Abanikanda,RB,NYJ,,Ankle,,Full Participation in Practice
+2023,18,6790,00-0036275,D'Andre Swift,RB,PHI,Questionable,Illness,,Limited Participation in Practice
+2023,18,7525,00-0036912,DeVonta Smith,WR,PHI,Out,Ankle,,Did Not Participate In Practice
+2023,18,7528,00-0036893,Najee Harris,RB,PIT,,Knee,,Full Participation in Practice
+2023,18,8160,00-0038102,Kenny Pickett,QB,PIT,,Ankle,,Full Participation in Practice
+2023,18,2374,00-0032211,Tyler Lockett,WR,SEA,,Toe,,Full Participation in Practice
+2023,18,8151,00-0038134,Kenneth Walker,RB,SEA,,Shoulder,,Full Participation in Practice
+2023,18,10216,00-0038636,Kenny McIntosh,RB,SEA,Out,Thumb,,Did Not Participate In Practice
+2023,18,1379,00-0029892,Kyle Juszczyk,RB,SF,Questionable,Illness,,"
+    "
+2023,18,4034,00-0033280,Christian McCaffrey,RB,SF,Out,Calf,,Did Not Participate In Practice
+2023,18,5285,00-0034073,Ross Dwelley,TE,SF,Out,Ankle,,Did Not Participate In Practice
+2023,18,5096,00-0034407,Ray-Ray McCloud,WR,SF,Questionable,Rib,,Full Participation in Practice
+2023,18,7049,00-0036259,Jauan Jennings,WR,SF,Questionable,Concussion,,Limited Participation in Practice
+2023,18,7561,00-0036567,Elijah Mitchell,RB,SF,,Illness,,Full Participation in Practice
+2023,18,8176,00-0037828,Danny Gray,WR,SF,Questionable,Shoulder,,Full Participation in Practice
+2023,18,4892,00-0034855,Baker Mayfield,QB,TB,Questionable,Ribs,,Full Participation in Practice
+2023,18,8484,00-0037311,Ko Kieft,TE,TB,Questionable,Shoulder,,Full Participation in Practice
+2023,18,9495,00-0038821,Rakim Jarrett,WR,TB,Questionable,Quadricep,,Full Participation in Practice
+2023,18,9492,00-0039052,Trey Palmer,WR,TB,Questionable,Hip,,Limited Participation in Practice
+2023,18,1426,00-0030564,DeAndre Hopkins,WR,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,18,3198,00-0032764,Derrick Henry,RB,TEN,,Not injury related - resting player,,Full Participation in Practice
+2023,18,5171,00-0034193,Kevin Rader,TE,TEN,Questionable,Hip,,Full Participation in Practice
+2023,18,11046,00-0038632,Colton Dowell,WR,TEN,Out,Knee,,Did Not Participate In Practice
+2023,18,9999,00-0039152,Will Levis,QB,TEN,Questionable,Foot,,Limited Participation in Practice
+2023,18,3257,00-0033119,Jacoby Brissett,QB,WAS,,Hamstring,,Full Participation in Practice
+2023,18,4082,00-0033282,Curtis Samuel,WR,WAS,,Hamstring,,Full Participation in Practice

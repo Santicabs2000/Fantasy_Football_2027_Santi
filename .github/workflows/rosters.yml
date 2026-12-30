@@ -15,6 +15,7 @@ on:
       - scripts/weather.py
       - scripts/skip_games.py
       - scripts/expert_ranks.py
+      - scripts/advanced_stats.py
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
 
@@ -64,6 +65,12 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/expert_ranks.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Adds to the player games saved above.
+      - name: Save the advanced stats
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/advanced_stats.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Saves whatever worked. Pull request checks skip this step, so they
       # never change any files.

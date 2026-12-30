@@ -17,7 +17,7 @@ Its companion is the [data guide](data-guide.md), which lists every source, tabl
 
 ### Scripts
 
-The daily run uses the first six, in this order, because later ones read what earlier ones saved.
+The daily run uses the first seven, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -27,6 +27,7 @@ The daily run uses the first six, in this order, because later ones read what ea
 | `weather.py` | Saves each game's weather and marks steady rain |
 | `skip_games.py` | Lists the games the rankings should skip |
 | `expert_ranks.py` | Saves the experts' newest rest-of-season ranks |
+| `advanced_stats.py` | Saves every advanced stat we could get for free, and Next Gen season averages |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
 | `check_docs.py` | Checks that these two documents match the data and scripts |
@@ -57,6 +58,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [10](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/10) | Dec 29, 2026 | These two documents and the check that keeps them current |
 | [11](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/11) | Dec 29, 2026 | NFL playoff games left out of player games and injury reports |
 | [12](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/12) | Dec 29, 2026 | Expert ranks for 2026 |
+| [13](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/13) | Dec 29, 2026 | Advanced stats for 2026 |
 
 Dates are US Central time.
 
@@ -203,6 +205,38 @@ The test results quoted below came from one-off analyses done while building. Th
 | WR | 0.52 | 0.38 |
 | TE | 0.43 | 0.31 |
 
+### Advanced stats
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| V1 | Save every stat we can get now, and choose later which ones the rankings use | A wide net first. What's useful gets decided with testing. | Santi |
+| V2 | They get their own file, with the same rows as player games | Player games stays small enough to read | Default |
+| V3 | A stat a source doesn't have stays blank, not 0 | Otherwise a missing drop count would look like perfect hands | Default |
+| V4 | "Deep" means 20 or more yards downfield | A common cutoff | Default |
+| V5 | A play is "successful" if it raised the team's expected points | It's nflverse's own definition, and accounts for down and distance | Default |
+| V6 | "Stuffed" means no gain or a loss. Kneel-downs are left out, and scrambles count as runs. | A kneel-down isn't a real run | Default |
+| V7 | Two-point tries are left out of the stats we count ourselves | Box scores leave them out too | Default |
+| V8 | A "stacked box" is 8 or more defenders near the line | The NFL's own Next Gen Stats uses 8 | Default |
+| V9 | Expected points use this league's scoring | So they compare directly with his real points | Default |
+| V10 | Next Gen season averages are saved beside the weekly numbers | Weekly separation is missing for over half of WR games | Default |
+
+**Checked when built:** FTN's targets matched the box score for every player in every charted game. Average expected points came to 8.7 a game, against 8.6 actually scored. Drops were also compared with a second source, Pro Football Reference: 591 against 592 in the games both had.
+
+**Which ones say something about the player?** A stat that's similar from one year to the next is more likely skill or role, and one that jumps around is mostly luck. On this scale 1 is identical and 0 is no link, 2022 to 2026.
+
+| Stat | Year to year |
+|---|---|
+| WR target depth | 0.75 |
+| WR target share | 0.70 |
+| WR separation | 0.63 |
+| WR yards after the catch over expected | 0.33 |
+| RB yards before contact | 0.21 |
+| Drops | 0.14 |
+| RB fumbles per touch | 0.14 |
+| RB broken tackles per run | 0.10 |
+| RB yards after contact | 0.05 |
+| RB rushing yards over expected | 0.05 |
+
 ## Changed or dropped
 
 | Earlier idea | What happened |
@@ -221,7 +255,8 @@ The test results quoted below came from one-off analyses done while building. Th
 - **First automatic run:** it was due Dec 30, 2026 at 3:30 AM Eastern, after this page was written. Saving files on the schedule hadn't been proven yet.
 - **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
 - **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
-- **Still to add:** receiver roles, earlier seasons, advanced stats and goal-line touches.
+- **Broken tackles and yards before or after contact:** left out until Santi decides. The only free source we found is Pro Football Reference, whose terms restrict using its data to build databases or tools. The snap counts we already use also come from there, through nflverse.
+- **Still to add:** receiver roles, earlier seasons and goal-line touches.
 
 ## Keeping these documents current
 

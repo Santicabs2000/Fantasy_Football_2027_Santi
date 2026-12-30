@@ -104,12 +104,12 @@ A case is one back in one season. A job he won tended to last, which supports th
 
 A jump or drop in the numbers isn't enough by itself. Each call is labeled with its kind, so the two can be checked separately later.
 
-- Each call is one row in `data/game_calls.csv`: the back, the games that count, the kind of reason, the reason and the date. The script stops if the kind or the reason is missing. A call covers every game from one week onward, and can add earlier weeks that fit too.
-- Both parts of the formula use those games for his workload and his share of the team's work. Team scoring still uses the full season.
+- Each call is one row in `data/game_calls.csv`: the back, the games that count, the kind of reason, the reason and the date. The script stops if the kind or the reason is missing. A call covers every game from one week onward, and can add earlier weeks that fit too, including weeks from the season before.
+- Both parts of the formula use those games for his workload and his share of the team's work. His share always comes from what his team did in those same games. Team scoring still uses this season, because that's the offense he plays in now.
 - The ranking marks him with "yes" in `your_call`, and shows his score and rank without the call.
 - **A call ends by itself** once he has 5 healthy games since the change, because the normal rule has caught up by then. A call that depends on a teammate being out also ends when that teammate is no longer listed as out or on injured reserve. If the teammate leaves the team instead, it carries on. To end one sooner, delete its row.
 
-**Example:** Sean Tucker had 4 carries or fewer in Weeks 12 and 14, then became Tampa Bay's lead back in Week 15 while Bucky Irving and Kenny Gainwell were out. Counting only his games from Week 15 on takes his workload from 15.1 to 31.2. The call ends when Irving is back.
+**Example:** Sean Tucker had 4 carries or fewer in Weeks 12 and 14, then became Tampa Bay's lead back in Week 15 while Bucky Irving and Kenny Gainwell were out. His call counts his games from Week 15 on, plus Weeks 11 and 12 of 2025, when he led the team's backs in carries. That takes his workload from 15.1 to 25.2. The call ends when Irving is back.
 
 **When a call is about a split,** both backs are judged on the same games. Derrick Henry's call is an eyeball test, so Justice Hill is scored on Week 15 onward too.
 
@@ -207,10 +207,13 @@ The likely reason is that a team's quality already shows up in the other two par
 | F22 | Santi can call which games count for one back, if there's a compelling reason | The reason is a known change in his situation, or Santi's eyeball test. A change in the numbers isn't a reason by itself. The normal rule stays for everyone else. | Santi |
 | F23 | A call ends after 5 healthy games since the change, or when the teammate it depends on is back | The last 5 games have caught up by then, and a fill-in role ends when the starter returns | Default |
 | F24 | The script suggests backs using the cutoffs [above](#when-something-big-changes) | They keep the list short. Other cutoffs would work too. | Default |
-| F25 | The ranking lists backs who are on an active roster and in the newest expert ranks, and leaves out injured reserve | A gap needs both ranks. Backs who are only out this week stay in, with their status shown. | Default |
+| F25 | The ranking lists backs who are on an active roster and in the newest expert ranks, and leaves out injured reserve | A gap needs both ranks. A back on injured reserve comes back into the ranking when his team activates him. | Default |
 | F26 | If a call is about how two teammates split the work, both are judged on the same games | Otherwise the comparison mixes different weeks | Default |
 | F27 | An expected TD counts as 10 carries | A TD is worth 6 points and an average carry 0.62. See [the test](#the-parts). | Agreed |
 | F28 | A back needs at least 3 healthy games to be ranked, unless Santi has made a call on him | One game can mislead. Isiah Pacheco's only healthy game came while Jahmyr Gibbs was out. Leaving Pacheco out was Santi's call; Claude picked the cutoff of 3. | Default |
+| F29 | Backs who can't return this season are left out | They can't help anyone | Santi |
+| F30 | A back listed as Out stays in until only the championship week, Week 17, is left | Before that he could still return. Sleeper gives his status but not a return date, so a back ruled out for the season stays in until his team puts him on injured reserve. | Default |
+| F31 | A call that uses last season's games still uses this season's team scoring | It should reflect the offense he plays in now | Default |
 
 ## How we test
 
@@ -236,7 +239,7 @@ These are for later. Nothing is built, and none of them changes a back's score. 
 - **TD regression flag:** mark backs we expect to score more, or fewer, touchdowns than they have been. In past seasons, backs who had scored at least 0.25 TDs a game *more* than expected dropped from 1.05 to 0.60 (111 cases). Those at least 0.25 *below* rose from 0.27 to 0.49 (188 cases), though not all the way to the 0.68 we expected. A case is one back at one point in a season. The cutoff for the flag isn't decided.
 - **Fill-in label:** mark a back whose lead back is out, with the lead back's expected return date. Return dates aren't in our data yet, so they need a source.
 - **Workload trend:** show how his workload has moved over his last 3 games.
-- **Players who are out:** mark them, or list them separately. The saved ranking keeps backs who are out this week in their usual place.
+- **Players who are out:** mark them, or list them separately. Before Week 17, the saved ranking keeps backs who are out in their usual place.
 - **Moving a player by eye:** let Santi move a back up or down without changing his score, so the data stays clean.
 - **Change label:** mark a back whose quarterback or line has just changed. Claude suggested it, and Santi agreed.
 

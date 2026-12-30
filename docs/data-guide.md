@@ -622,6 +622,7 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `name` | Player name |
 | `from_week` | Count his games from this week onward |
 | `earlier_weeks` | Earlier weeks that count too, split by spaces, such as `5 6 7`; blank if none |
+| `last_season_weeks` | Weeks from the season before that count too, split by spaces; blank if none |
 | `while_out` | Sleeper's number for the teammate whose return ends the call; blank if it doesn't depend on one |
 | `kind` | `situation change` or `eyeball test` |
 | `reason` | Why the call was made; required |
@@ -645,7 +646,7 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `nfl_team` | The team he plays for now |
 | `injury_status` | Sleeper's status when the script ran; blank if none |
 | `healthy_games` | His healthy games this season; at least 3 unless Santi made a call on him, and under 5 means the score is less reliable |
-| `weeks_used` | The weeks that counted |
+| `weeks_used` | The weeks that counted; one from the season before shows its year, such as `2025-11` |
 | `workload` | Carries plus 1.9 times targets, per game |
 | `expected_tds` | Touchdowns we'd expect per game |
 | `score` | Workload plus 10 times expected touchdowns |

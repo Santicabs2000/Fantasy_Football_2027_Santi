@@ -105,7 +105,7 @@ These mean the same thing wherever they appear. Each table below still lists all
 **Files:** `data/player_games_<season>.csv`
 **Source:** nflverse, with the league's scoring rules from Sleeper. **Script:** `scripts/stats.py`
 
-**One row is** one QB, RB, WR or TE in one NFL game he played in. A game he missed has no row, so it isn't counted as a zero.
+**One row is** one QB, RB, WR or TE in one regular-season NFL game he played in. A game he missed has no row, so it isn't counted as a zero.
 
 | Column | Meaning |
 |---|---|
@@ -152,7 +152,7 @@ These mean the same thing wherever they appear. Each table below still lists all
 **Files:** `data/injury_reports_<season>.csv`
 **Source:** nflverse. **Script:** `scripts/stats.py`
 
-**One row is** one QB, RB, WR or TE on his team's official injury report for one week.
+**One row is** one QB, RB, WR or TE on his team's official injury report for one regular-season week.
 
 | Column | Meaning |
 |---|---|

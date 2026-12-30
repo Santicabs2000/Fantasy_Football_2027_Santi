@@ -18,6 +18,8 @@ on:
       - scripts/advanced_stats.py
       - scripts/receiver_roles.py
       - scripts/bailout_points.py
+      - scripts/rb_ranking.py
+      - data/game_calls.csv
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
 
@@ -85,6 +87,13 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/bailout_points.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Uses the stats, skipped games and expert ranks saved above, plus Santi's
+      # calls in data/game_calls.csv.
+      - name: Rank the running backs
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/rb_ranking.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Saves whatever worked. Pull request checks skip this step, so they
       # never change any files.

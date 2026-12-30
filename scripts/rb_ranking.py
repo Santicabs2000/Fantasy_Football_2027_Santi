@@ -10,10 +10,10 @@ Every back is judged on his last 5 healthy games, unless Santi made a call in
 data/game_calls.csv for a compelling reason. The script also prints backs who may
 be worth a call. It never makes one itself.
 
-It isn't part of the daily run. It only ranks the current season, because the
-injury statuses it reads are today's.
+It only ranks the current season, because the injury statuses it reads are
+today's.
 
-Run it with: python scripts/rb_ranking.py
+Run it with: python scripts/rb_ranking.py (after the other daily scripts)
 """
 
 import csv
@@ -78,7 +78,12 @@ def read_calls(season, statuses):
             raise SystemExit(f"{who}'s call waits on player {mate}, who isn't on the player list.")
         row["from_week"] = int(row["from_week"])
         row["earlier"] = {int(week) for week in row["earlier_weeks"].split()}
-        row["over"] = bool(mate) and not is_out(statuses[mate]["injury_status"])
+        # A teammate who was released or traded isn't coming back.
+        row["over"] = (
+            bool(mate) and row["player_id"] in statuses
+            and statuses[mate]["nfl_team"] == statuses[row["player_id"]]["nfl_team"]
+            and not is_out(statuses[mate]["injury_status"])
+        )
         calls[row["player_id"]] = row
     return calls
 
@@ -194,10 +199,6 @@ def main():
             "player_id": player_id, "gsis_id": healthy[-1]["gsis_id"], "name": now["name"],
             "team": now["nfl_team"], "status": now["injury_status"], "healthy": healthy,
         })
-    unknown = calls.keys() - {back["player_id"] for back in everyone}
-    if unknown:
-        raise SystemExit(f"No games found for these calls: {sorted(unknown)}.")
-
     backs, too_few = [], []
     for back in everyone:
         if back["status"] in LONG_OUT or back["gsis_id"] not in active or back["player_id"] not in experts:

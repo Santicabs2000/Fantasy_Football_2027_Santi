@@ -4,7 +4,7 @@ How the running back rankings work: each part, and every assumption behind it, w
 
 Its companions are the [data guide](data-guide.md), which explains the columns used here, and the [build guide](build-guide.md), which covers how the data was built.
 
-**Status on Dec 30, 2026:** both parts are settled, and so is how much each one counts. `scripts/rb_ranking.py` builds the ranking and saves it in `data/rb_ranking_<season>.csv`.
+**Status on Dec 30, 2026:** both parts are settled, and so is how much each one counts. `scripts/rb_ranking.py` builds the ranking and saves it in `data/rb_ranking_<season>.csv`, every day at 3:30 AM Eastern.
 
 ## What it predicts
 
@@ -107,7 +107,7 @@ A jump or drop in the numbers isn't enough by itself. Each call is labeled with 
 - Each call is one row in `data/game_calls.csv`: the back, the games that count, the kind of reason, the reason and the date. The script stops if the kind or the reason is missing. A call covers every game from one week onward, and can add earlier weeks that fit too.
 - Both parts of the formula use those games for his workload and his share of the team's work. Team scoring still uses the full season.
 - The ranking marks him with "yes" in `your_call`, and shows his score and rank without the call.
-- **A call ends by itself** once he has 5 healthy games since the change, because the normal rule has caught up by then. A call that depends on a teammate being out also ends when that teammate is no longer listed as out or on injured reserve. To end one sooner, delete its row.
+- **A call ends by itself** once he has 5 healthy games since the change, because the normal rule has caught up by then. A call that depends on a teammate being out also ends when that teammate is no longer listed as out or on injured reserve. If the teammate leaves the team instead, it carries on. To end one sooner, delete its row.
 
 **Example:** Sean Tucker had 4 carries or fewer in Weeks 12 and 14, then became Tampa Bay's lead back in Week 15 while Bucky Irving and Kenny Gainwell were out. Counting only his games from Week 15 on takes his workload from 15.1 to 31.2. The call ends when Irving is back.
 
@@ -226,7 +226,6 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 
 ## Still open
 
-- Whether the ranking joins the daily run. For now it only updates when someone runs the script.
 - What to do early in a season, before a back has 5 games: use only the new season, or reach back into the last one.
 - Whether the formula misses something for regular starters. Points per game without touchdowns scored 0.59 over the full season, a little better than workload.
 

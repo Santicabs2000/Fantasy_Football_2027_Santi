@@ -33,7 +33,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [Receiver roles](#receiver-roles) | One WR in one NFL game | Rebuilds the season from Week 1 | After games are played |
 | [Bailout points](#bailout-points) | One player in one NFL game | Rebuilds the season from Week 1 | After games are played |
 | [Game calls](#game-calls) | One of Santi's calls on which games count | Nothing; it's typed in | When Santi makes or ends a call |
-| [RB ranking](#rb-ranking) | One running back | Nothing; the script is run by hand | When someone runs it |
+| [RB ranking](#rb-ranking) | One running back | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
 

@@ -535,3 +535,7 @@ season,week,processed_central,type,transaction_id,player_id,name,position,from_r
 2026,16,2026-12-24 16:05:38,free_agent,1441948989376204800,13269,Fernando Mendoza,QB,11,Santicabs,,
 2026,16,2026-12-25 10:08:38,free_agent,1442221533274574848,11435,Emanuel Wilson,RB,11,Santicabs,,
 2026,16,2026-12-25 10:08:38,free_agent,1442221533274574848,13414,Kaelon Black,RB,,,11,Santicabs
+2026,16,2026-12-30 02:06:15,waiver,1442893730913751040,12520,Xavier Restrepo,WR,11,Santicabs,,
+2026,16,2026-12-30 02:06:15,waiver,1442893730913751040,13301,Antonio Williams,WR,,,11,Santicabs
+2026,16,2026-12-30 02:06:15,waiver,1443347629546143744,12517,Colston Loveland,TE,,,4,CoolUnderFire10
+2026,16,2026-12-30 02:06:15,waiver,1443347629546143744,7600,Pat Freiermuth,TE,4,CoolUnderFire10,,

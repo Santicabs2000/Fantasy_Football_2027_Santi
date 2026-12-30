@@ -62,6 +62,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [13](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/13) | Dec 29, 2026 | Advanced stats for 2026 |
 | [14](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/14) | Dec 29, 2026 | Receiver roles for 2026 |
 | [15](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/15) | Dec 29, 2026 | Each player's age |
+| [16](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/16) | Dec 29, 2026 | Seasons 2020 to 2025 |
 
 Dates are US Central time.
 
@@ -193,6 +194,7 @@ The next-season numbers leave out players who missed most of that season. The sa
 | S12 | A later pass, run or target means he came back | The play-by-play doesn't always note a return | Default |
 | S13 | A player hurt in a rain game is listed once, as left hurt | Both reasons lead to the same test | Default |
 | S14 | The latest week can still change | Some signs only appear in the next injury report | Default |
+| S15 | The COVID list isn't an injury | In 2020 and 2021, players went on a reserve list for the virus. We read nflverse's code R59 as that list, because it only appears in those two seasons. | Default |
 
 **What isn't proven:** removing left-hurt games didn't clearly improve predictions, and the samples were small. The case for it is fairness. Keeping the good ones raised medians by less than 0.1 points (2022 to 2026).
 
@@ -283,6 +285,26 @@ The 25% was picked using this same list, so it may do a little worse on other se
 
 **What isn't proven:** a separate formula for each role didn't predict players' later medians better. It missed by 3.46 points, against 3.43 for one formula (2018 to 2026). Which to use gets decided when the rankings are built.
 
+### Earlier seasons
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| H1 | 2020 to 2025 are loaded | Six seasons to test formulas on, and the free expert ranks start in 2020 | Agreed |
+| H2 | Player rankings will use only 2025 and 2026; older seasons are for testing | Santi doubts a player who was irrelevant for two years comes back. Of 858 relevant player-seasons from 2021 to 2026, 29 were a comeback like that. | Santi |
+| H3 | Older seasons use this league's 2026 scoring | Points then compare fairly across seasons | Default |
+| H4 | They follow the same rules and cutoffs as 2026 | A test only counts if the data is built the same way | Default |
+| H5 | They were loaded once and aren't in the daily run | Finished seasons rarely change. A later correction would be missed. | Default |
+| H6 | A player's position is his current one on Sleeper, if he's on its list | The same rule as 2026 (P6). A player who changed positions shows his new one in old seasons. | Default |
+
+**To load one again,** run each script with the year after it, such as `python3 scripts/stats.py 2025`, in this order: `stats.py`, `weather.py`, `skip_games.py`, `advanced_stats.py`, `receiver_roles.py`. Expert ranks are the exception: the older ones came from DynastyProcess's archive with a one-off script that isn't saved here.
+
+**Checked when built:** every season has all its games and no duplicates. FTN's targets add up to the box score's in every season it covers. Changing the scripts left every 2026 table the same.
+
+**Things to know when testing:**
+
+- **Slot receivers were tagged more often in older seasons.** The NFL tagged a WR as slot in 29% of games in 2020 and 17% in 2026. The 25% cutoff was only checked on 2026.
+- **Before 2024, some left-hurt games may be wrong.** Without a note saying a player returned, one who came back but never touched the ball looks like he stayed out.
+
 ## Changed or dropped
 
 | Earlier idea | What happened |
@@ -301,8 +323,7 @@ The 25% was picked using this same list, so it may do a little worse on other se
 - **First automatic run:** it was due Dec 30, 2026 at 3:30 AM Eastern, after this page was written. Saving files on the schedule hadn't been proven yet.
 - **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
 - **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
-- **How many earlier seasons to load:** Santi wants the rankings to use only 2025 and 2026. Whether to also load older seasons, only for testing the formulas, isn't decided.
-- **Still to add:** earlier seasons and goal-line touches.
+- **Still to add:** goal-line touches.
 
 ## Keeping these documents current
 

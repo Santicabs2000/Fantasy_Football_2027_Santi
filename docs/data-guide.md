@@ -34,6 +34,24 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
 
+### Which seasons we have
+
+Current rosters, daily copies, the player list, weekly rosters and moves cover this league in 2026 only. The other tables have a file for **each season from 2020 to 2026**.
+
+The daily run only updates the current season. 2020 to 2025 were loaded once, on Dec 29, 2026, and don't change. Some things are missing in those older files:
+
+| What's missing | Seasons |
+|---|---|
+| All `ftn_` stats, which start in 2022 | 2020 and 2021 |
+| Expert ranks before Week 2 | 2022, 2023 and 2025 |
+| Expert ranks before Week 4 | 2024 |
+| Expert ranks after Week 16 | 2020 |
+| Play-by-play notes saying a hurt player returned, which start in 2024 | 2020 to 2023 |
+| Next Gen numbers for one game, Bears at Packers in Week 2 | 2022 |
+| Bills at Bengals in Week 17, which was called off | 2022 |
+
+The NFL played 17 weeks in 2020 and 18 since.
+
 ## Sources
 
 All of them are free and need no password.
@@ -286,7 +304,7 @@ These mean the same thing wherever they appear. Each table below still lists all
 **Files:** `data/expert_ranks_<season>.csv`
 **Source:** FantasyPros expert consensus ranks, collected by DynastyProcess. **Script:** `scripts/expert_ranks.py`
 
-**One row is** one QB, RB, WR or TE in one weekly set of rest-of-season ranks, for full PPR. There is one set per week, starting Sep 11, 2026.
+**One row is** one QB, RB, WR or TE in one weekly set of rest-of-season ranks, for full PPR. There is usually one set per week. The 2026 sets start on Sep 11.
 
 | Column | Meaning |
 |---|---|
@@ -470,7 +488,7 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 **Files:** `data/next_gen_season_<season>.csv`
 **Source:** NFL Next Gen Stats, through nflverse. **Script:** `scripts/advanced_stats.py`
 
-**One row is** one player's average for the season so far. Only players with enough chances are listed: 84 WRs, 36 TEs, 47 RBs and 41 QBs as of Dec 29, 2026. Columns for another role are blank, such as separation for a QB.
+**One row is** one player's average for the season so far. A finished season shows his full-season average. Only players with enough chances are listed: in 2026, 84 WRs, 36 TEs, 47 RBs and 41 QBs as of Dec 29, 2026. Columns for another role are blank, such as separation for a QB.
 
 | Column | Meaning |
 |---|---|
@@ -541,4 +559,4 @@ The [League standings](https://github.com/Santicabs2000/Fantasy_Football_2027_Sa
 
 ## Not in the data yet
 
-Seasons before 2026 and goal-line touches. Each one gets added here when it's built.
+Goal-line touches. They get added here when they're built.

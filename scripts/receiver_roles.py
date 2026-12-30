@@ -10,13 +10,14 @@ Each row uses only the games up to that week, so a test of an old week never
 sees the future. A player's newest row is his current role.
 
 Run it with: python scripts/receiver_roles.py (after scripts/stats.py)
+For an earlier season: python scripts/receiver_roles.py 2025
 """
 
 from collections import Counter, defaultdict
 
 from rosters import DATA, save_season
 from skip_games import read_saved
-from sleeper import LEAGUE_ID, fetch
+from sleeper import chosen_season
 from stats import nflverse, number, regular_season, tidy
 
 LINED_UP = {"SLOT_WR": "slot", "WR": "outside"}  # the NFL's weekly tag, in our words
@@ -64,7 +65,7 @@ def build(games, tags):
 
 
 def main():
-    season = fetch(f"league/{LEAGUE_ID}")["season"]
+    season = chosen_season()
     rosters = regular_season(nflverse(f"weekly_rosters/roster_weekly_{season}.csv"), "game_type")
     tags = {(int(r["week"]), r["gsis_id"]): r["ngs_position"] for r in rosters if r["gsis_id"]}
     rows = build(read_saved(f"player_games_{season}.csv"), tags)

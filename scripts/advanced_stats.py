@@ -13,6 +13,7 @@ A blank means the source has nothing for that player and game, or hasn't
 published it yet. A 0 means it was counted and there were none.
 
 Run it with: python scripts/advanced_stats.py (after scripts/stats.py)
+For an earlier season: python scripts/advanced_stats.py 2025
 """
 
 import csv
@@ -24,7 +25,7 @@ from collections import defaultdict
 
 from rosters import DATA, POSITIONS, save, save_season
 from skip_games import read_plays, read_saved
-from sleeper import LEAGUE_ID, fetch
+from sleeper import LEAGUE_ID, chosen_season, fetch
 from stats import NFLVERSE, TEAM_CODES, nflverse, number, tidy
 
 OPPORTUNITY = "https://github.com/ffverse/ffopportunity/releases/download/latest-data"
@@ -76,6 +77,7 @@ FTN_COLUMNS = [
     "ftn_dropbacks", *FTN_FLAGS["ftn_dropbacks"], "ftn_first_read_passes", "ftn_blitzed_dropbacks",
 ]
 STACKED_BOX = 8
+FTN_START = 2022  # the first season FTN charted
 
 PFR = {  # file: {our column: their column}
     "rec": {
@@ -265,11 +267,11 @@ def expected_points(row, scoring):
 
 def main():
     league = fetch(f"league/{LEAGUE_ID}")
-    season = league["season"]
+    season = chosen_season()
     games = read_saved(f"player_games_{season}.csv")
 
     box = {(r["game_id"], r["player_id"]): r for r in nflverse(f"stats_player/stats_player_week_{season}.csv")}
-    charting = nflverse(f"ftn_charting/ftn_charting_{season}.csv")
+    charting = nflverse(f"ftn_charting/ftn_charting_{season}.csv") if int(season) >= FTN_START else []
     charted = {(r["nflverse_game_id"], int(float(r["nflverse_play_id"]))): r for r in charting}
     charted_games = {game for game, _ in charted}
     plays = count_plays(season, charted)

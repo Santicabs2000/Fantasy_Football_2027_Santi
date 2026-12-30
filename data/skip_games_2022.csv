@@ -1,0 +1,330 @@
+season,week,game_id,player_id,gsis_id,name,position,nfl_team,reason,offense_snap_pct,usual_snap_pct,league_points,usual_points,injury_sign,remove
+2022,1,2022_01_BAL_NYJ,2460,00-0032134,C.J. Uzomah,TE,NYJ,left hurt,0.27,0.55,0.00,3.70,new on the next injury report,yes
+2022,1,2022_01_BUF_LA,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_CLE_CAR,627,00-0027691,Andre Roberts,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_CLE_CAR,8143,00-0037267,Jerome Ford,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_DEN_SEA,8475,00-0037272,Montrell Washington,WR,DEN,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_GB_MIN,7540,00-0036991,Amari Rodgers,WR,GB,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_GB_MIN,6798,00-0036387,Jalen Reagor,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_GB_MIN,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_KC_ARI,7087,00-0035924,Jonathan Ward,RB,ARI,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_LV_LAC,1479,00-0030279,Keenan Allen,WR,LAC,left hurt,0.33,0.84,10.60,16.60,new on the next injury report,yes
+2022,1,2022_01_NYG_TEN,7529,00-0036569,Gary Brightwell,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_NYG_TEN,8126,00-0038117,Wan'Dale Robinson,WR,NYG,left hurt,0.15,0.69,1.50,11.00,new on the next injury report,yes
+2022,1,2022_01_NYG_TEN,5123,00-0034164,Trenton Cannon,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_PHI_DET,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_PIT_CIN,6801,00-0036410,Tee Higgins,WR,CIN,left hurt,0.26,0.83,4.70,14.30,"hurt in the play-by-play, didn't return",yes
+2022,1,2022_01_PIT_CIN,6156,00-0035217,Benny Snell,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_SF_CHI,8408,00-0037525,Jordan Mason,RB,SF,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_TB_DAL,7021,00-0036139,Rico Dowdle,RB,DAL,no offensive snaps,0,,0.00,,,yes
+2022,1,2022_01_TB_DAL,4037,00-0033921,Chris Godwin Jr.,WR,TB,left hurt,0.31,0.89,6.50,13.90,"on the injury report, missed the next game",yes
+2022,2,2022_02_ARI_LV,4137,00-0033553,James Conner,RB,ARI,left hurt,0.21,0.74,7.10,15.25,new on the next injury report,yes
+2022,2,2022_02_CHI_GB,7559,00-0036635,Ihmir Smith-Marsette,WR,CHI,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_CHI_GB,8189,00-0037087,Trestan Ebner,RB,CHI,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_CHI_GB,8167,00-0038124,Christian Watson,WR,GB,left hurt,0.32,0.66,3.90,9.30,new on the next injury report,yes
+2022,2,2022_02_CIN_DAL,4218,00-0033292,Trent Taylor,WR,CIN,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_HOU_DEN,6783,00-0036407,Jerry Jeudy,WR,DEN,left hurt,0.14,0.87,2.20,14.95,"hurt in the play-by-play, didn't return",yes
+2022,2,2022_02_IND_JAX,5007,00-0034366,Keke Coutee,WR,IND,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_MIA_BAL,8732,00-0037185,Raleigh Webb,WR,BAL,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_MIN_PHI,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_MIN_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_NE_PIT,5965,00-0035703,Miles Boykin,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_NYJ_CLE,8143,00-0037267,Jerome Ford,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_SEA_SF,8408,00-0037525,Jordan Mason,RB,SF,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_TB_NO,1386,00-0030456,Giovani Bernard,RB,TB,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_TEN_BUF,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2022,2,2022_02_WAS_DET,5131,00-0034440,Justin Jackson,RB,DET,no offensive snaps,0,,0.00,,,yes
+2022,3,2022_03_ATL_SEA,8151,00-0038134,Kenneth Walker III,RB,SEA,left hurt,0.13,0.70,6.30,13.30,new on the next injury report,yes
+2022,3,2022_03_DET_MIN,5131,00-0034440,Justin Jackson,RB,DET,no offensive snaps,0,,0.00,,,yes
+2022,3,2022_03_DET_MIN,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2022,3,2022_03_HOU_CHI,5199,00-0034297,Byron Pringle,WR,CHI,left hurt,0.03,0.46,2.10,1.85,on injured reserve the next week,no
+2022,3,2022_03_HOU_CHI,5892,00-0035685,David Montgomery,RB,CHI,left hurt,0.17,0.68,1.10,10.40,"hurt in the play-by-play, didn't return",yes
+2022,3,2022_03_LA_ARI,830,00-0027942,A.J. Green,WR,ARI,left hurt,0.34,0.58,0.00,3.00,"hurt in the play-by-play, didn't return",yes
+2022,3,2022_03_LA_ARI,7703,00-0036918,Jacob Harris,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2022,3,2022_03_LV_TEN,2359,00-0032104,Ameer Abdullah,RB,LV,no offensive snaps,0,,0.00,,,yes
+2022,3,2022_03_LV_TEN,6075,00-0035562,Jesper Horsted,TE,LV,no offensive snaps,0,,0.00,,,yes
+2022,3,2022_03_NO_CAR,3391,00-0032450,Dwayne Washington,RB,NO,no offensive snaps,0,,0.00,,,yes
+2022,3,2022_03_PHI_WAS,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,3,2022_03_PIT_CLE,3582,00-0032355,Chester Rogers,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2022,3,2022_03_PIT_CLE,8143,00-0037267,Jerome Ford,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,3,2022_03_PIT_CLE,5965,00-0035703,Miles Boykin,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_CHI_NYG,8223,00-0037745,Velus Jones Jr.,RB,CHI,no offensive snaps,0,,-2.00,,,yes
+2022,4,2022_04_CLE_ATL,8143,00-0037267,Jerome Ford,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_JAX_PHI,1067,00-0029293,Marvin Jones,WR,JAX,steady rain,0.91,0.66,0.00,7.80,,yes
+2022,4,2022_04_JAX_PHI,3048,00-0031484,Chris Manhertz,TE,JAX,steady rain,0.3,0.37,1.00,0.00,,no
+2022,4,2022_04_JAX_PHI,4198,00-0033572,Jamal Agnew,WR,JAX,steady rain,0.38,0.14,21.00,2.25,,no
+2022,4,2022_04_JAX_PHI,4066,00-0033881,Evan Engram,TE,JAX,steady rain,0.74,0.78,2.60,9.85,,yes
+2022,4,2022_04_JAX_PHI,4741,00-0034011,Dan Arnold,TE,JAX,steady rain,0.13,0.14,3.60,1.50,,no
+2022,4,2022_04_JAX_PHI,4950,00-0034775,Christian Kirk,WR,JAX,steady rain,0.94,0.90,8.30,15.80,,yes
+2022,4,2022_04_JAX_PHI,6996,00-0035806,JaMycal Hasty,RB,JAX,steady rain,0.06,0.22,4.20,1.30,,no
+2022,4,2022_04_JAX_PHI,6955,00-0035831,James Robinson,RB,JAX,steady rain,0.47,0.41,2.90,6.20,,yes
+2022,4,2022_04_JAX_PHI,8013,00-0036497,Tim Jones,WR,JAX,steady rain,0.55,0.08,0.00,0.00,,no
+2022,4,2022_04_JAX_PHI,7523,00-0036971,Trevor Lawrence,QB,JAX,steady rain,1,1.00,6.66,18.38,,yes
+2022,4,2022_04_JAX_PHI,7543,00-0036973,Travis Etienne,RB,JAX,steady rain,0.51,0.63,3.20,11.60,,yes
+2022,4,2022_04_JAX_PHI,4319,00-0033251,Zach Pascal,WR,PHI,steady rain,0.24,0.30,0.00,1.65,,yes
+2022,4,2022_04_JAX_PHI,5022,00-0034351,Dallas Goedert,TE,PHI,steady rain,0.9,0.94,12.20,10.60,,no
+2022,4,2022_04_JAX_PHI,6151,00-0035243,Miles Sanders,RB,PHI,steady rain,0.67,0.55,29.60,10.00,,no
+2022,4,2022_04_JAX_PHI,5859,00-0035676,A.J. Brown,WR,PHI,steady rain,0.85,0.86,14.50,16.65,,yes
+2022,4,2022_04_JAX_PHI,6927,00-0036271,Quez Watkins,WR,PHI,steady rain,0.6,0.56,0.00,4.70,,yes
+2022,4,2022_04_JAX_PHI,6904,00-0036389,Jalen Hurts,QB,PHI,steady rain,1,1.00,16.96,27.63,,yes
+2022,4,2022_04_JAX_PHI,7946,00-0036741,Jack Stoll,TE,PHI,steady rain,0.4,0.43,0.00,0.70,,yes
+2022,4,2022_04_JAX_PHI,7525,00-0036912,DeVonta Smith,WR,PHI,steady rain,0.87,0.93,4.70,15.20,,yes
+2022,4,2022_04_JAX_PHI,7567,00-0036919,Kenny Gainwell,RB,PHI,steady rain,0.27,0.27,8.70,3.10,,no
+2022,4,2022_04_JAX_PHI,8177,00-0037086,Grant Calcaterra,TE,PHI,steady rain,0.13,0.21,0.00,0.00,,no
+2022,4,2022_04_JAX_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_LAC_HOU,4718,00-0033854,Dare Ogunbowale,RB,HOU,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_LAC_HOU,5032,00-0034364,Jordan Akins,TE,HOU,left hurt,0.35,0.50,5.30,6.35,"hurt in the play-by-play, didn't return",yes
+2022,4,2022_04_LA_SF,7771,00-0036860,Jake Funk,RB,LAR,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_LA_SF,4152,00-0033951,Marlon Mack,RB,SF,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_LA_SF,5781,00-0034867,Malik Turner,WR,SF,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_MIA_CIN,6768,00-0036212,Tua Tagovailoa,QB,MIA,left hurt,0.39,1.00,3.40,15.95,"hurt in the play-by-play, didn't return",yes
+2022,4,2022_04_MIN_NO,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_NE_GB,6963,00-0035973,Patrick Taylor,RB,GB,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_NE_GB,7540,00-0036991,Amari Rodgers,WR,GB,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_NE_GB,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_NYJ_PIT,6039,00-0035537,Ty Johnson,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_NYJ_PIT,6156,00-0035217,Benny Snell,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2022,4,2022_04_TEN_IND,8123,00-0037617,Hassan Haskins,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_CHI_MIN,7357,00-0035976,Dan Chisena,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_CHI_MIN,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_CHI_MIN,8230,00-0037276,Ty Chandler,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_CIN_BAL,7794,00-0036857,Chris Evans,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_DAL_LA,5001,00-0034383,Dalton Schultz,TE,DAL,left hurt,0.18,0.85,0.00,8.60,"on the injury report, missed the next game",yes
+2022,5,2022_05_DET_NE,2325,00-0031549,Nelson Agholor,WR,NE,left hurt,0.12,0.56,0.00,3.70,new on the next injury report,yes
+2022,5,2022_05_HOU_JAX,4718,00-0033854,Dare Ogunbowale,RB,HOU,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_LAC_CLE,3582,00-0032355,Chester Rogers,WR,CLE,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_LV_KC,2505,00-0031610,Darren Waller,TE,LV,left hurt,0.13,0.62,0.00,10.85,"on the injury report, missed the next game",yes
+2022,5,2022_05_LV_KC,2359,00-0032104,Ameer Abdullah,RB,LV,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_MIA_NYJ,2152,00-0031237,Teddy Bridgewater,QB,MIA,left hurt,0.01,0.61,0.00,10.93,new on the next injury report,yes
+2022,5,2022_05_MIA_NYJ,6039,00-0035537,Ty Johnson,RB,NYJ,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_NYG_GB,8167,00-0038124,Christian Watson,WR,GB,left hurt,0.29,0.66,0.80,9.30,new on the next injury report,yes
+2022,5,2022_05_PHI_ARI,4137,00-0033553,James Conner,RB,ARI,left hurt,0.35,0.74,7.30,15.25,new on the next injury report,yes
+2022,5,2022_05_PHI_ARI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_PIT_BUF,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_PIT_BUF,7600,00-0036894,Pat Freiermuth,TE,PIT,left hurt,0.49,0.71,3.20,10.60,"hurt in the play-by-play, didn't return",yes
+2022,5,2022_05_SEA_NO,8144,00-0037239,Chris Olave,WR,NO,left hurt,0.4,0.69,15.40,11.10,"hurt in the play-by-play, didn't return",no
+2022,5,2022_05_SEA_NO,4985,00-0034750,Rashaad Penny,RB,SEA,left hurt,0.29,0.69,5.40,8.30,"hurt in the play-by-play, didn't return",yes
+2022,5,2022_05_SEA_NO,6293,00-0035304,Cullen Gillaspia,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_SF_CAR,8255,00-0037429,Raheem Blackshear,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_SF_CAR,5781,00-0034867,Malik Turner,WR,SF,no offensive snaps,0,,0.00,,,yes
+2022,5,2022_05_TEN_WAS,3312,00-0032975,Jonathan Williams,RB,WAS,no offensive snaps,0,,0.00,,,yes
+2022,6,2022_06_ARI_SEA,6293,00-0035304,Cullen Gillaspia,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2022,6,2022_06_CAR_LA,8255,00-0037429,Raheem Blackshear,RB,CAR,no offensive snaps,0,,0.00,,,yes
+2022,6,2022_06_CIN_NO,6869,00-0036422,Adam Trautman,TE,NO,left hurt,0.22,0.65,1.80,2.65,new on the next injury report,yes
+2022,6,2022_06_DAL_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,6,2022_06_DEN_LAC,7032,00-0036439,Tyrie Cleveland,WR,DEN,no offensive snaps,0,,0.00,,,yes
+2022,6,2022_06_JAX_IND,5007,00-0034366,Keke Coutee,WR,IND,no offensive snaps,0,,0.00,,,yes
+2022,6,2022_06_MIN_MIA,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2022,6,2022_06_NE_CLE,3582,00-0032355,Chester Rogers,WR,CLE,no offensive snaps,0,,-2.00,,,yes
+2022,6,2022_06_NE_CLE,6850,00-0036232,Harrison Bryant,TE,CLE,left hurt,0.36,0.51,4.80,3.20,"hurt in the play-by-play, didn't return",no
+2022,6,2022_06_NE_CLE,4454,00-0033307,Kendrick Bourne,WR,NE,left hurt,0.06,0.47,2.70,4.20,new on the next injury report,yes
+2022,6,2022_06_TB_PIT,6402,00-0034928,Steven Sims,WR,PIT,left hurt,0.09,0.41,-0.50,2.70,new on the next injury report,yes
+2022,6,2022_06_TB_PIT,6699,00-0035645,Gunner Olszewski,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2022,6,2022_06_TB_PIT,7713,00-0036877,Jaelon Darden,WR,TB,no offensive snaps,0,,0.00,,,yes
+2022,7,2022_07_ATL_CIN,7794,00-0036857,Chris Evans,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2022,7,2022_07_CLE_BAL,6694,00-0035628,D'Ernest Johnson,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,7,2022_07_HOU_LV,1034,00-0029239,Brandon Bolden,RB,LV,no offensive snaps,0,,0.00,,,yes
+2022,7,2022_07_NYG_JAX,8225,00-0038115,Daniel Bellinger,TE,NYG,left hurt,0.34,0.74,2.30,7.20,"hurt in the play-by-play, didn't return",yes
+2022,7,2022_07_NYJ_DEN,4036,00-0033871,Corey Davis,WR,NYJ,left hurt,0.22,0.78,0.00,6.50,new on the next injury report,yes
+2022,7,2022_07_NYJ_DEN,8155,00-0038120,Breece Hall,RB,NYJ,left hurt,0.2,0.58,13.20,15.50,"hurt in the play-by-play, didn't return",yes
+2022,7,2022_07_PIT_MIA,6156,00-0035217,Benny Snell,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2022,7,2022_07_SEA_LAC,1479,00-0030279,Keenan Allen,WR,LAC,left hurt,0.32,0.84,3.10,16.60,"on the injury report, missed the next game",yes
+2022,7,2022_07_SEA_LAC,5846,00-0035640,DK Metcalf,WR,SEA,left hurt,0.28,0.89,2.20,14.90,new on the next injury report,yes
+2022,8,2022_08_ARI_MIN,8221,00-0037299,Keaontay Ingram,RB,ARI,no offensive snaps,0,,0.00,,,yes
+2022,8,2022_08_ARI_MIN,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2022,8,2022_08_BAL_TB,5012,00-0034753,Mark Andrews,TE,BAL,left hurt,0.13,0.90,6.30,10.60,"on the injury report, missed the next game",yes
+2022,8,2022_08_BAL_TB,7571,00-0036550,Rashod Bateman,WR,BAL,left hurt,0.17,0.61,0.00,8.20,on injured reserve the next week,yes
+2022,8,2022_08_BAL_TB,7713,00-0036877,Jaelon Darden,WR,TB,no offensive snaps,0,,0.00,,,yes
+2022,8,2022_08_CIN_CLE,7609,00-0036654,Demetric Felton,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,8,2022_08_GB_BUF,6963,00-0035973,Patrick Taylor,RB,GB,no offensive snaps,0,,0.00,,,yes
+2022,8,2022_08_GB_BUF,8167,00-0038124,Christian Watson,WR,GB,left hurt,0.09,0.66,2.20,9.30,"hurt in the play-by-play, didn't return",yes
+2022,8,2022_08_MIA_DET,5131,00-0034440,Justin Jackson,RB,DET,no offensive snaps,0,,0.00,,,yes
+2022,8,2022_08_NE_NYJ,2319,00-0031547,DeVante Parker,WR,NE,left hurt,0.01,0.83,0.00,7.10,new on the next injury report,yes
+2022,8,2022_08_NE_NYJ,8116,00-0038098,Pierre Strong,RB,NE,no offensive snaps,0,,0.00,,,yes
+2022,8,2022_08_NYG_SEA,5137,00-0034286,Richie James,WR,NYG,left hurt,0.06,0.62,-4.00,9.15,new on the next injury report,yes
+2022,8,2022_08_NYG_SEA,6293,00-0035304,Cullen Gillaspia,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2022,8,2022_08_PIT_PHI,6699,00-0035645,Gunner Olszewski,WR,PIT,no offensive snaps,0,,0.00,,,yes
+2022,8,2022_08_WAS_IND,5007,00-0034366,Keke Coutee,WR,IND,no offensive snaps,0,,0.00,,,yes
+2022,9,2022_09_GB_DET,4878,00-0034052,Brandon Zylstra,WR,DET,no offensive snaps,0,,0.00,,,yes
+2022,9,2022_09_GB_DET,8121,00-0037816,Romeo Doubs,WR,GB,left hurt,0.01,0.71,2.80,6.35,new on the next injury report,yes
+2022,9,2022_09_IND_NE,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2022,9,2022_09_IND_NE,8116,00-0038098,Pierre Strong,RB,NE,no offensive snaps,0,,0.00,,,yes
+2022,9,2022_09_LA_TB,7713,00-0036877,Jaelon Darden,WR,TB,no offensive snaps,0,,0.00,,,yes
+2022,9,2022_09_LV_JAX,4622,00-0033681,Keelan Cole,WR,LV,left hurt,0.15,0.48,0.00,1.50,new on the next injury report,yes
+2022,9,2022_09_LV_JAX,7989,00-0036527,DJ Turner,WR,LV,no offensive snaps,0,,0.00,,,yes
+2022,9,2022_09_MIN_WAS,7357,00-0035976,Dan Chisena,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2022,9,2022_09_MIN_WAS,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2022,9,2022_09_SEA_ARI,5970,00-0035500,Greg Dortch,WR,ARI,left hurt,0.08,0.53,1.30,5.50,new on the next injury report,yes
+2022,9,2022_09_SEA_ARI,6293,00-0035304,Cullen Gillaspia,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2022,9,2022_09_TEN_KC,4491,00-0033481,Marcus Kemp,WR,KC,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_ARI_LA,1339,00-0030061,Zach Ertz,TE,ARI,left hurt,0.13,0.88,2.20,13.40,"hurt in the play-by-play, didn't return",yes
+2022,10,2022_10_ARI_LA,4039,00-0033908,Cooper Kupp,WR,LAR,left hurt,0.67,0.99,2.90,26.05,"hurt in the play-by-play, didn't return",yes
+2022,10,2022_10_ARI_LA,6834,00-0035787,Jared Pinkney,TE,LAR,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_ARI_LA,6853,00-0036415,Van Jefferson,WR,LAR,left hurt,0.28,0.94,11.70,6.50,"hurt in the play-by-play, came back briefly",no
+2022,10,2022_10_CLE_MIA,8143,00-0037267,Jerome Ford,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_CLE_MIA,2749,00-0031687,Raheem Mostert,RB,MIA,left hurt,0.28,0.61,18.70,8.10,new on the next injury report,no
+2022,10,2022_10_DAL_GB,6002,00-0035273,Qadree Ollison,RB,DAL,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_DEN_TEN,6783,00-0036407,Jerry Jeudy,WR,DEN,left hurt,0.01,0.87,0.00,14.95,"hurt in the play-by-play, didn't return",yes
+2022,10,2022_10_DEN_TEN,4344,00-0033367,C.J. Board,WR,TEN,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_HOU_NYG,7529,00-0036569,Gary Brightwell,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_JAX_KC,4040,00-0033857,JuJu Smith-Schuster,WR,KC,left hurt,0.38,0.74,5.30,9.60,"hurt in the play-by-play, didn't return",yes
+2022,10,2022_10_LAC_SF,4089,00-0033895,Gerald Everett,TE,LAC,left hurt,0.17,0.62,4.30,8.60,new on the next injury report,yes
+2022,10,2022_10_MIN_BUF,6798,00-0036387,Jalen Reagor,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_MIN_BUF,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_MIN_BUF,8180,00-0037291,Jalen Nailor,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_NO_PIT,6156,00-0035217,Benny Snell,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_SEA_TB,6931,00-0036425,DeeJay Dallas,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_SEA_TB,7612,00-0036620,Dee Eskridge,WR,SEA,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_SEA_TB,3969,00-0033856,Leonard Fournette,RB,TB,left hurt,0.29,0.61,11.80,12.00,new on the next injury report,yes
+2022,10,2022_10_SEA_TB,7713,00-0036877,Jaelon Darden,WR,TB,no offensive snaps,0,,0.00,,,yes
+2022,10,2022_10_WAS_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_CHI_ATL,7809,00-0036950,Avery Williams,RB,ATL,no offensive snaps,0,,-2.00,,,yes
+2022,11,2022_11_CHI_ATL,7553,00-0036970,Kyle Pitts,TE,ATL,left hurt,0.44,0.75,7.30,4.70,"hurt in the play-by-play, didn't return",no
+2022,11,2022_11_CIN_PIT,4018,00-0033897,Joe Mixon,RB,CIN,left hurt,0.21,0.70,9.20,16.80,new on the next injury report,yes
+2022,11,2022_11_CLE_BUF,6694,00-0035628,D'Ernest Johnson,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_CLE_BUF,8143,00-0037267,Jerome Ford,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_DET_NYG,4951,00-0034777,DJ Chark,WR,DET,left hurt,0.16,0.75,0.00,8.60,new on the next injury report,yes
+2022,11,2022_11_DET_NYG,5137,00-0034286,Richie James,WR,NYG,left hurt,0.22,0.62,13.80,8.10,new on the next injury report,no
+2022,11,2022_11_KC_LAC,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,left hurt,0.08,0.40,0.90,9.20,on injured reserve the next week,yes
+2022,11,2022_11_KC_LAC,4068,00-0033536,Mike Williams,WR,LAC,left hurt,0.09,0.86,2.50,14.00,"on the injury report, missed the next game",yes
+2022,11,2022_11_LA_NO,7703,00-0036918,Jacob Harris,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_LV_DEN,6075,00-0035562,Jesper Horsted,TE,LV,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_LV_DEN,7989,00-0036527,DJ Turner,WR,LV,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_LV_DEN,8423,00-0037329,Brittain Brown,RB,LV,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_NYJ_NE,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_NYJ_NE,8116,00-0038098,Pierre Strong,RB,NE,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_PHI_IND,5007,00-0034366,Keke Coutee,WR,IND,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_PHI_IND,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_SF_ARI,4651,00-0033725,Corey Clement,RB,ARI,no offensive snaps,0,,0.00,,,yes
+2022,11,2022_11_SF_ARI,7601,00-0036936,Rondale Moore,WR,ARI,left hurt,0.03,0.91,-0.60,13.10,new on the next injury report,yes
+2022,11,2022_11_TEN_GB,4344,00-0033367,C.J. Board,WR,TEN,no offensive snaps,0,,0.00,,,yes
+2022,12,2022_12_ATL_WAS,3433,00-0032543,Alex Erickson,WR,WAS,no offensive snaps,0,,0.00,,,yes
+2022,12,2022_12_BAL_JAX,7543,00-0036973,Travis Etienne,RB,JAX,left hurt,0.08,0.63,0.30,11.60,new on the next injury report,yes
+2022,12,2022_12_CHI_NYJ,1425,00-0030108,Ryan Griffin,TE,CHI,steady rain,0.04,0.18,0.00,0.00,,no
+2022,12,2022_12_CHI_NYJ,5323,00-0034279,Equanimeous St. Brown,WR,CHI,steady rain,0.4,0.62,1.70,4.00,,yes
+2022,12,2022_12_CHI_NYJ,5199,00-0034297,Byron Pringle,WR,CHI,steady rain,0.54,0.36,9.20,1.80,,no
+2022,12,2022_12_CHI_NYJ,4992,00-0034860,Dante Pettis,WR,CHI,steady rain,0.4,0.56,2.20,2.35,,yes
+2022,12,2022_12_CHI_NYJ,6379,00-0035099,Khari Blasingame,RB,CHI,steady rain,0.18,0.18,0.00,0.00,,no
+2022,12,2022_12_CHI_NYJ,6181,00-0035259,Trevon Wesco,TE,CHI,steady rain,0.23,0.24,1.30,0.00,,no
+2022,12,2022_12_CHI_NYJ,5892,00-0035685,David Montgomery,RB,CHI,steady rain,0.68,0.68,14.30,9.00,,no
+2022,12,2022_12_CHI_NYJ,6826,00-0036290,Cole Kmet,TE,CHI,steady rain,1,0.94,5.70,7.10,,yes
+2022,12,2022_12_CHI_NYJ,7064,00-0036297,Darrynton Evans,RB,CHI,steady rain,0.32,0.25,7.70,0.90,,no
+2022,12,2022_12_CHI_NYJ,7090,00-0036309,Darnell Mooney,WR,CHI,left hurt,0.32,0.87,0.00,9.70,"hurt in the play-by-play, didn't return",yes
+2022,12,2022_12_CHI_NYJ,6886,00-0036326,Chase Claypool,WR,CHI,steady rain,0.67,0.77,7.10,6.20,,no
+2022,12,2022_12_CHI_NYJ,8189,00-0037087,Trestan Ebner,RB,CHI,steady rain,0.02,0.08,0.00,0.00,,no
+2022,12,2022_12_CHI_NYJ,8223,00-0037745,Velus Jones Jr.,RB,CHI,steady rain,0.21,0.18,0.60,1.05,,yes
+2022,12,2022_12_CHI_NYJ,2460,00-0032134,C.J. Uzomah,TE,NYJ,steady rain,0.76,0.52,4.70,3.45,,no
+2022,12,2022_12_CHI_NYJ,4036,00-0033871,Corey Davis,WR,NYJ,steady rain,0.68,0.78,1.90,6.50,,yes
+2022,12,2022_12_CHI_NYJ,5133,00-0034270,Tyler Conklin,TE,NYJ,steady rain,0.79,0.74,8.00,6.80,,no
+2022,12,2022_12_CHI_NYJ,5089,00-0034401,Mike White,QB,NYJ,steady rain,1,1.00,24.80,10.72,,no
+2022,12,2022_12_CHI_NYJ,5121,00-0034419,Braxton Berrios,WR,NYJ,steady rain,0.25,0.24,2.30,2.90,,yes
+2022,12,2022_12_CHI_NYJ,6039,00-0035537,Ty Johnson,RB,NYJ,steady rain,0.24,0.24,14.80,1.55,,no
+2022,12,2022_12_CHI_NYJ,6849,00-0036255,Denzel Mims,WR,NYJ,steady rain,0.29,0.41,2.10,2.20,,yes
+2022,12,2022_12_CHI_NYJ,7607,00-0036924,Michael Carter,RB,NYJ,steady rain,0.3,0.50,5.60,5.70,,yes
+2022,12,2022_12_CHI_NYJ,7596,00-0036980,Elijah Moore,WR,NYJ,steady rain,0.35,0.70,14.00,3.70,,no
+2022,12,2022_12_CHI_NYJ,8122,00-0037157,Bam Knight,RB,NYJ,steady rain,0.48,0.44,13.30,4.35,,no
+2022,12,2022_12_CHI_NYJ,8146,00-0037740,Garrett Wilson,WR,NYJ,steady rain,0.83,0.88,26.40,10.60,,no
+2022,12,2022_12_CHI_NYJ,8145,00-0037805,Jeremy Ruckert,TE,NYJ,steady rain,0.03,0.18,0.00,0.00,,no
+2022,12,2022_12_CIN_TEN,4344,00-0033367,C.J. Board,WR,TEN,no offensive snaps,0,,0.00,,,yes
+2022,12,2022_12_DEN_CAR,7603,00-0036572,Shi Smith,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2022,12,2022_12_GB_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,12,2022_12_LAC_ARI,3278,00-0033111,Pharoh Cooper,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2022,12,2022_12_LA_KC,7703,00-0036918,Jacob Harris,WR,LAR,no offensive snaps,0,,1.60,,,yes
+2022,12,2022_12_LV_SEA,6075,00-0035562,Jesper Horsted,TE,LV,no offensive snaps,0,,0.00,,,yes
+2022,12,2022_12_NE_MIN,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,6.00,,,yes
+2022,12,2022_12_NE_MIN,8180,00-0037291,Jalen Nailor,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2022,12,2022_12_NE_MIN,5947,00-0034960,Jakobi Meyers,WR,NE,left hurt,0.29,0.82,9.20,11.40,new on the next injury report,yes
+2022,12,2022_12_NE_MIN,8116,00-0038098,Pierre Strong,RB,NE,no offensive snaps,0,,0.00,,,yes
+2022,12,2022_12_PIT_IND,7528,00-0036893,Najee Harris,RB,PIT,left hurt,0.29,0.68,10.90,12.95,new on the next injury report,yes
+2022,12,2022_12_TB_CLE,8143,00-0037267,Jerome Ford,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,12,2022_12_TB_CLE,7713,00-0036877,Jaelon Darden,WR,TB,no offensive snaps,0,,0.00,,,yes
+2022,13,2022_13_BUF_NE,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2022,13,2022_13_CLE_HOU,8118,00-0037257,David Bell,WR,CLE,left hurt,0.05,0.52,0.00,2.30,new on the next injury report,yes
+2022,13,2022_13_DEN_BAL,2474,00-0031598,Nick Boyle,TE,BAL,no offensive snaps,0,,0.00,,,yes
+2022,13,2022_13_DEN_BAL,4881,00-0034796,Lamar Jackson,QB,BAL,left hurt,0.14,1.00,1.34,17.52,"on the injury report, missed the next game",yes
+2022,13,2022_13_DEN_BAL,5045,00-0034348,Courtland Sutton,WR,DEN,left hurt,0.43,0.93,0.00,12.35,new on the next injury report,yes
+2022,13,2022_13_GB_CHI,5878,00-0035624,N'Keal Harry,WR,CHI,left hurt,0.1,0.43,5.90,2.05,new on the next injury report,no
+2022,13,2022_13_KC_CIN,4973,00-0034830,Hayden Hurst,TE,CIN,left hurt,0.13,0.68,3.20,8.35,new on the next injury report,yes
+2022,13,2022_13_MIA_SF,1837,00-0031345,Jimmy Garoppolo,QB,SF,left hurt,0.1,1.00,2.24,16.99,"on the injury report, missed the next game",yes
+2022,13,2022_13_NO_TB,7713,00-0036877,Jaelon Darden,WR,TB,no offensive snaps,0,,0.00,,,yes
+2022,13,2022_13_PIT_ATL,7809,00-0036950,Avery Williams,RB,ATL,no offensive snaps,0,,0.00,,,yes
+2022,13,2022_13_SEA_LA,8151,00-0038134,Kenneth Walker III,RB,SEA,left hurt,0.21,0.70,3.60,13.30,new on the next injury report,yes
+2022,13,2022_13_TEN_PHI,8135,00-0037742,Treylon Burks,WR,TEN,left hurt,0.18,0.66,9.50,7.20,"hurt in the play-by-play, didn't return",no
+2022,13,2022_13_WAS_NYG,7529,00-0036569,Gary Brightwell,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2022,13,2022_13_WAS_NYG,3433,00-0032543,Alex Erickson,WR,WAS,no offensive snaps,0,,0.00,,,yes
+2022,14,2022_14_BAL_PIT,8160,00-0038102,Kenny Pickett,QB,PIT,left hurt,0.15,1.00,1.60,13.28,new on the next injury report,yes
+2022,14,2022_14_CAR_SEA,5220,00-0034614,Godwin Igwebuike,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2022,14,2022_14_CLE_CIN,3225,00-0033009,Tyler Boyd,WR,CIN,left hurt,0.03,0.76,0.00,10.00,new on the next injury report,yes
+2022,14,2022_14_CLE_CIN,8143,00-0037267,Jerome Ford,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,14,2022_14_HOU_DAL,8110,00-0038041,Jake Ferguson,TE,DAL,left hurt,0.11,0.47,0.00,1.70,new on the next injury report,yes
+2022,14,2022_14_LV_LA,8745,00-0037055,Lance McCutcheon,WR,LAR,no offensive snaps,0,,0.00,,,yes
+2022,14,2022_14_MIA_LAC,5284,00-0034115,Jeff Wilson,RB,MIA,left hurt,0.16,0.59,2.60,11.00,new on the next injury report,yes
+2022,14,2022_14_MIN_DET,8180,00-0037291,Jalen Nailor,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2022,14,2022_14_NE_ARI,3278,00-0033111,Pharoh Cooper,WR,ARI,no offensive snaps,0,,0.00,,,yes
+2022,14,2022_14_NE_ARI,5849,00-0035228,Kyler Murray,QB,ARI,left hurt,0.04,1.00,0.66,19.81,"hurt in the play-by-play, didn't return",yes
+2022,14,2022_14_NE_ARI,2319,00-0031547,DeVante Parker,WR,NE,left hurt,0.1,0.83,4.40,6.85,new on the next injury report,yes
+2022,14,2022_14_NE_ARI,7611,00-0036875,Rhamondre Stevenson,RB,NE,left hurt,0.22,0.70,3.00,15.10,"hurt in the play-by-play, came back briefly",yes
+2022,14,2022_14_NE_ARI,8732,00-0037185,Raleigh Webb,WR,NE,no offensive snaps,0,,0.00,,,yes
+2022,14,2022_14_NYJ_BUF,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2022,14,2022_14_NYJ_BUF,4036,00-0033871,Corey Davis,WR,NYJ,left hurt,0.12,0.78,2.50,6.50,"hurt in the play-by-play, didn't return",yes
+2022,14,2022_14_NYJ_BUF,7597,00-0036510,Kenny Yeboah,TE,NYJ,no offensive snaps,0,,0.00,,,yes
+2022,14,2022_14_TB_SF,8253,00-0037487,Deven Thompkins,WR,TB,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_ARI_DEN,533,00-0027688,Colt McCoy,QB,ARI,left hurt,0.54,0.96,2.32,11.24,"hurt in the play-by-play, didn't return",yes
+2022,15,2022_15_ARI_DEN,5970,00-0035500,Greg Dortch,WR,ARI,left hurt,0.09,0.53,0.00,5.50,new on the next injury report,yes
+2022,15,2022_15_BAL_CLE,8143,00-0037267,Jerome Ford,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_CIN_TB,6144,00-0035291,Trayveon Williams,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_CIN_TB,7794,00-0036857,Chris Evans,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_CIN_TB,1386,00-0030456,Giovani Bernard,RB,TB,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_CIN_TB,6885,00-0036450,Ke'Shawn Vaughn,RB,TB,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_DET_NYJ,6849,00-0036255,Denzel Mims,WR,NYJ,left hurt,0.1,0.41,2.30,2.10,"hurt in the play-by-play, didn't return",no
+2022,15,2022_15_IND_MIN,6813,00-0036223,Jonathan Taylor,RB,IND,left hurt,0.03,0.76,2.30,14.40,on injured reserve the next week,yes
+2022,15,2022_15_IND_MIN,7720,00-0036842,Kene Nwangwu,RB,MIN,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_MIA_BUF,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_NE_LV,1034,00-0029239,Brandon Bolden,RB,LV,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_NE_LV,8732,00-0037185,Raleigh Webb,WR,NE,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_NYG_WAS,7529,00-0036569,Gary Brightwell,RB,NYG,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_NYG_WAS,7751,00-0036671,Dax Milne,WR,WAS,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_PHI_CHI,5323,00-0034279,Equanimeous St. Brown,WR,CHI,left hurt,0.05,0.62,3.00,4.00,"hurt in the play-by-play, didn't return",yes
+2022,15,2022_15_PHI_CHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_SF_SEA,5220,00-0034614,Godwin Igwebuike,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2022,15,2022_15_TEN_LAC,7436,00-0036176,Mason Kinsey,WR,TEN,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_ATL_BAL,6957,00-0036133,James Proche,WR,BAL,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_BUF_CHI,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_CIN_NE,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_CIN_NE,3214,00-0033090,Hunter Henry,TE,NE,left hurt,0.05,0.82,0.00,3.65,new on the next injury report,yes
+2022,16,2022_16_DET_CAR,7603,00-0036572,Shi Smith,WR,CAR,left hurt,0.21,0.51,2.70,2.70,new on the next injury report,no
+2022,16,2022_16_HOU_TEN,8227,00-0037277,Teagan Quitoriano,TE,HOU,left hurt,0.27,0.66,0.00,2.00,new on the next injury report,yes
+2022,16,2022_16_HOU_TEN,7087,00-0035924,Jonathan Ward,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_HOU_TEN,8254,00-0037594,Julius Chestnut,RB,TEN,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_JAX_NYJ,5121,00-0034419,Braxton Berrios,WR,NYJ,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_LV_PIT,6156,00-0035217,Benny Snell,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_NO_CLE,8143,00-0037267,Jerome Ford,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_NYG_MIN,6798,00-0036387,Jalen Reagor,WR,MIN,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_PHI_DAL,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_SEA_KC,5220,00-0034614,Godwin Igwebuike,RB,SEA,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_TB_ARI,1386,00-0030456,Giovani Bernard,RB,TB,no offensive snaps,0,,0.00,,,yes
+2022,16,2022_16_WAS_SF,8408,00-0037525,Jordan Mason,RB,SF,no offensive snaps,0,,0.00,,,yes
+2022,17,2022_17_ARI_ATL,3423,00-0032688,Robbie Chosen,WR,ARI,left hurt,0.23,0.46,2.30,0.60,new on the next injury report,no
+2022,17,2022_17_CAR_TB,627,00-0027691,Andre Roberts,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2022,17,2022_17_CLE_WAS,6694,00-0035628,D'Ernest Johnson,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,17,2022_17_CLE_WAS,7751,00-0036671,Dax Milne,WR,WAS,no offensive snaps,0,,0.00,,,yes
+2022,17,2022_17_CLE_WAS,7537,00-0036755,Jaret Patterson,RB,WAS,no offensive snaps,0,,0.00,,,yes
+2022,17,2022_17_DAL_TEN,6002,00-0035273,Qadree Ollison,RB,DAL,no offensive snaps,0,,0.00,,,yes
+2022,17,2022_17_DEN_KC,4152,00-0033951,Marlon Mack,RB,DEN,no offensive snaps,0,,0.00,,,yes
+2022,17,2022_17_NO_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,17,2022_17_SF_LV,8250,00-0037524,Tay Martin,WR,SF,no offensive snaps,0,,0.00,,,yes
+2022,18,2022_18_BAL_CIN,4218,00-0033292,Trent Taylor,WR,CIN,no offensive snaps,0,,0.00,,,yes
+2022,18,2022_18_BAL_CIN,6144,00-0035291,Trayveon Williams,RB,CIN,no offensive snaps,0,,0.00,,,yes
+2022,18,2022_18_CAR_NO,627,00-0027691,Andre Roberts,WR,CAR,no offensive snaps,0,,0.00,,,yes
+2022,18,2022_18_CLE_PIT,8143,00-0037267,Jerome Ford,RB,CLE,no offensive snaps,0,,0.00,,,yes
+2022,18,2022_18_CLE_PIT,6156,00-0035217,Benny Snell,RB,PIT,no offensive snaps,0,,0.00,,,yes
+2022,18,2022_18_DAL_WAS,8917,00-0037801,KaVontae Turpin,WR,DAL,no offensive snaps,0,,-2.00,,,yes
+2022,18,2022_18_HOU_IND,5007,00-0034366,Keke Coutee,WR,IND,no offensive snaps,0,,0.00,,,yes
+2022,18,2022_18_KC_LV,1034,00-0029239,Brandon Bolden,RB,LV,no offensive snaps,0,,0.00,,,yes
+2022,18,2022_18_LAC_DEN,4068,00-0033536,Mike Williams,WR,LAC,left hurt,0.37,0.86,7.20,14.00,"hurt in the play-by-play, didn't return",yes
+2022,18,2022_18_MIN_CHI,4029,00-0033893,Dalvin Cook,RB,MIN,left hurt,0.34,0.77,2.70,13.60,"hurt in the play-by-play, came back briefly",yes
+2022,18,2022_18_NE_BUF,886,00-0028063,Taiwan Jones,RB,BUF,no offensive snaps,0,,-2.00,,,yes
+2022,18,2022_18_NE_BUF,312,00-0026293,Matthew Slater,WR,NE,no offensive snaps,0,,0.00,,,yes
+2022,18,2022_18_NYG_PHI,5137,00-0034286,Richie James,WR,NYG,no offensive snaps,0,,0.00,,,yes
+2022,18,2022_18_NYG_PHI,8414,00-0037132,Britain Covey,WR,PHI,no offensive snaps,0,,0.00,,,yes
+2022,18,2022_18_TEN_JAX,8254,00-0037594,Julius Chestnut,RB,TEN,no offensive snaps,0,,0.00,,,yes

@@ -4,6 +4,7 @@ Sleeper's API is free, read-only and needs no password.
 """
 
 import json
+import sys
 import urllib.request
 
 # A new season gets a new league ID, so update this each year.
@@ -18,6 +19,15 @@ def fetch(path, allow_empty=False):
     if not data and not allow_empty:
         raise SystemExit(f"Sleeper returned nothing for {path}. Check LEAGUE_ID.")
     return data
+
+
+def current_season():
+    return fetch(f"league/{LEAGUE_ID}")["season"]
+
+
+def chosen_season():
+    """The season typed after the script's name, such as 2025, or the league's."""
+    return sys.argv[1] if len(sys.argv) > 1 else current_season()
 
 
 def team_and_manager(roster, managers):

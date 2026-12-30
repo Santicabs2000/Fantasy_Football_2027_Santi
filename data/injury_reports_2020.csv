@@ -1,0 +1,1746 @@
+season,week,player_id,gsis_id,name,position,nfl_team,game_status,injury,second_injury,practice
+2020,1,223,00-0022921,Larry Fitzgerald,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,1,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,1,2360,00-0031558,Maxx Williams,TE,ARI,,Ankle,,Full Participation in Practice
+2020,1,5962,00-0035287,KeeSean Johnson,WR,ARI,,Not Injury Related,,Did Not Participate In Practice
+2020,1,947,00-0027944,Julio Jones,WR,ATL,,Hamstring,,Limited Participation in Practice
+2020,1,2315,00-0032241,Todd Gurley,RB,ATL,,Not Injury Related,,Did Not Participate In Practice
+2020,1,5110,00-0034411,Russell Gage,WR,ATL,,Groin,,Full Participation in Practice
+2020,1,6271,00-0035208,Olamide Zaccheaus,WR,ATL,,Hamstring,,Limited Participation in Practice
+2020,1,3269,00-0032398,Chris Moore,WR,BAL,Out,Finger,,Did Not Participate In Practice
+2020,1,5995,00-0034975,Justice Hill,RB,BAL,Out,Thigh,,Did Not Participate In Practice
+2020,1,886,00-0028063,Taiwan Jones,RB,BUF,,Knee,,Full Participation in Practice
+2020,1,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,1,4082,00-0033282,Curtis Samuel,WR,CAR,,Hamstring,,Full Participation in Practice
+2020,1,4878,00-0034052,Brandon Zylstra,WR,CAR,,Calf,,Full Participation in Practice
+2020,1,5123,00-0034164,Trenton Cannon,RB,CAR,,Shoulder,,Full Participation in Practice
+2020,1,4995,00-0034365,Ian Thomas,TE,CAR,,Toe,,Full Participation in Practice
+2020,1,1535,00-0030578,Cordarrelle Patterson,WR,CHI,Questionable,Knee,,Full Participation in Practice
+2020,1,5111,00-0034426,Javon Wims,WR,CHI,Questionable,Achilles,,Full Participation in Practice
+2020,1,5892,00-0035685,David Montgomery,RB,CHI,Questionable,Groin,,Full Participation in Practice
+2020,1,2309,00-0031544,Amari Cooper,WR,DAL,,Hamstring,,Full Participation in Practice
+2020,1,5045,00-0034348,Courtland Sutton,WR,DEN,Questionable,Shoulder,,Did Not Participate In Practice
+2020,1,6805,00-0036412,K.J. Hamler,WR,DEN,Questionable,Hamstring,,Limited Participation in Practice
+2020,1,6843,00-0036423,Albert Okwuegbunam,TE,DEN,,Ankle,,Full Participation in Practice
+2020,1,491,00-0026035,Danny Amendola,WR,DET,Questionable,Hamstring,,Limited Participation in Practice
+2020,1,4131,00-0033932,Kenny Golladay,WR,DET,Doubtful,Hamstring,,Did Not Participate In Practice
+2020,1,6846,00-0036008,Hunter Bryant,TE,DET,Out,Hamstring,,Did Not Participate In Practice
+2020,1,6790,00-0036275,D'Andre Swift,RB,DET,,Hip,,Full Participation in Practice
+2020,1,111,00-0024243,Marcedes Lewis,TE,GB,,Not Injury Related,,Full Participation in Practice
+2020,1,2197,00-0031236,Brandin Cooks,WR,HOU,Questionable,Quadricep,,Limited Participation in Practice
+2020,1,6293,00-0035304,Cullen Gillaspia,RB,HOU,Questionable,Hamstring,,Limited Participation in Practice
+2020,1,1110,00-0029608,T.Y. Hilton,WR,IND,,Rest,,Did Not Participate In Practice
+2020,1,6985,00-0036228,Dezmon Patmon,WR,IND,,Knee,,Full Participation in Practice
+2020,1,1388,00-0030549,Tyler Eifert,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,1,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,1,6068,00-0035184,Devine Ozigbo,RB,JAX,,Hamstring,,Did Not Participate In Practice
+2020,1,7131,00-0036250,Tyler Davis,TE,JAX,Out,Knee,,Did Not Participate In Practice
+2020,1,1466,00-0030506,Travis Kelce,TE,KC,,Knee,,Full Participation in Practice
+2020,1,5549,00-0034301,Darrel Williams,RB,KC,,Hamstring,,Full Participation in Practice
+2020,1,5277,00-0034319,Deon Yelder,TE,KC,,Groin,,Full Participation in Practice
+2020,1,827,00-0028118,Tyrod Taylor,QB,LAC,,Calf,,Full Participation in Practice
+2020,1,868,00-0028142,Virgil Green,TE,LAC,Questionable,Quadricep,,Full Participation in Practice
+2020,1,4068,00-0033536,Mike Williams,WR,LAC,Questionable,Shoulder,,Limited Participation in Practice
+2020,1,5916,00-0035664,Darrell Henderson,RB,LAR,,Hamstring,,Full Participation in Practice
+2020,1,23,00-0022127,Jason Witten,TE,LV,,Not Injury Related,,Did Not Participate In Practice
+2020,1,2325,00-0031549,Nelson Agholor,WR,LV,,Groin,,Full Participation in Practice
+2020,1,5985,00-0034981,Foster Moreau,TE,LV,,Knee,,Full Participation in Practice
+2020,1,6870,00-0036365,Bryan Edwards,WR,LV,,Knee,,Full Participation in Practice
+2020,1,2319,00-0031547,DeVante Parker,WR,MIA,,Hamstring,,Full Participation in Practice
+2020,1,4993,00-0034829,Mike Gesicki,TE,MIA,,Glute,,Full Participation in Practice
+2020,1,6148,00-0035350,Preston Williams,WR,MIA,,Knee,,Full Participation in Practice
+2020,1,6768,00-0036212,Tua Tagovailoa,QB,MIA,,Hip,,Full Participation in Practice
+2020,1,344,00-0027150,Julian Edelman,WR,NE,,Knee,,Limited Participation in Practice
+2020,1,5878,00-0035624,N'Keal Harry,WR,NE,Questionable,Shoulder,,Full Participation in Practice
+2020,1,6699,00-0035645,Gunner Olszewski,WR,NE,Out,Foot,,Did Not Participate In Practice
+2020,1,7082,00-0036225,Dalton Keene,TE,NE,Questionable,Neck,,Limited Participation in Practice
+2020,1,642,00-0027891,Golden Tate,WR,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2020,1,1642,00-0030443,Levine Toilolo,TE,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2020,1,232,00-0023500,Frank Gore,RB,NYJ,,Not Injury Related,,Full Participation in Practice
+2020,1,19,00-0026158,Joe Flacco,QB,NYJ,Out,Neck,,Limited Participation in Practice
+2020,1,2410,00-0031941,Jamison Crowder,WR,NYJ,,Hamstring,,Full Participation in Practice
+2020,1,2331,00-0032054,Breshad Perriman,WR,NYJ,,Knee,,Full Participation in Practice
+2020,1,6849,00-0036255,Denzel Mims,WR,NYJ,Out,Hamstrings,,Did Not Participate In Practice
+2020,1,6908,00-0036269,La'Mical Perine,RB,NYJ,Out,Ankle,,Did Not Participate In Practice
+2020,1,1149,00-0029137,Alshon Jeffery,WR,PHI,Out,Foot,,Did Not Participate In Practice
+2020,1,4651,00-0033725,Corey Clement,RB,PHI,,Quadricep,,Full Participation in Practice
+2020,1,6151,00-0035243,Miles Sanders,RB,PHI,Out,Hamstring,,Limited Participation in Practice
+2020,1,6798,00-0036387,Jalen Reagor,WR,PHI,,Shoulder,,Full Participation in Practice
+2020,1,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Did Not Participate In Practice
+2020,1,5937,00-0035216,Diontae Johnson,WR,PIT,,Foot,,Full Participation in Practice
+2020,1,1373,00-0030565,Geno Smith,QB,SEA,,Back,,Full Participation in Practice
+2020,1,2334,00-0032208,Phillip Dorsett,WR,SEA,Questionable,Foot,,Did Not Participate In Practice
+2020,1,5010,00-0034159,Will Dissly,TE,SEA,,Achilles,,Limited Participation in Practice
+2020,1,2378,00-0032058,Tevin Coleman,RB,SF,,Not Injury Related,,Did Not Participate In Practice
+2020,1,5872,00-0035719,Deebo Samuel,WR,SF,Out,Foot,,Did Not Participate In Practice
+2020,1,6803,00-0036261,Brandon Aiyuk,WR,SF,Questionable,Hamstring,,Limited Participation in Practice
+2020,1,2216,00-0031408,Mike Evans,WR,TB,Doubtful,Hamstring,,Limited Participation in Practice
+2020,1,4036,00-0033871,Corey Davis,WR,TEN,Questionable,Hamstring,,Full Participation in Practice
+2020,1,7064,00-0036297,Darrynton Evans,RB,TEN,Out,Hamstring,,Limited Participation in Practice
+2020,1,6906,00-0036340,Antonio Gandy-Golden,WR,WAS,,Concussion,,Full Participation in Practice
+2020,2,223,00-0022921,Larry Fitzgerald,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,2,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,2,2360,00-0031558,Maxx Williams,TE,ARI,Out,Ankle,,Did Not Participate In Practice
+2020,2,947,00-0027944,Julio Jones,WR,ATL,,Hamstring,,Limited Participation in Practice
+2020,2,2315,00-0032241,Todd Gurley,RB,ATL,,Not Injury Related,,Did Not Participate In Practice
+2020,2,3269,00-0032398,Chris Moore,WR,BAL,Out,Finger,,Did Not Participate In Practice
+2020,2,5995,00-0034975,Justice Hill,RB,BAL,Questionable,Thigh,,Full Participation in Practice
+2020,2,2238,00-0031051,John Brown,WR,BUF,,Foot,,Full Participation in Practice
+2020,2,4197,00-0033466,Isaiah McKenzie,WR,BUF,,Hamstring,,Full Participation in Practice
+2020,2,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,2,3278,00-0033111,Pharoh Cooper,WR,CAR,,Ribs,,Full Participation in Practice
+2020,2,695,00-0025396,Ted Ginn,WR,CHI,,Not Injury Related,,Full Participation in Practice
+2020,2,616,00-0027696,Jimmy Graham,TE,CHI,,Not Injury Related,,Full Participation in Practice
+2020,2,1825,00-0031382,Jarvis Landry,WR,CLE,Questionable,Hip,,Limited Participation in Practice
+2020,2,2309,00-0031544,Amari Cooper,WR,DAL,,Foot,,Full Participation in Practice
+2020,2,4151,00-0033564,Jake Butt,TE,DEN,,Hand,,Full Participation in Practice
+2020,2,5170,00-0034109,Phillip Lindsay,RB,DEN,Out,Foot,,Did Not Participate In Practice
+2020,2,5045,00-0034348,Courtland Sutton,WR,DEN,Questionable,Shoulder,,Limited Participation in Practice
+2020,2,6805,00-0036412,K.J. Hamler,WR,DEN,,Hamstring,,Full Participation in Practice
+2020,2,6843,00-0036423,Albert Okwuegbunam,TE,DEN,,Hip,,Full Participation in Practice
+2020,2,7032,00-0036439,Tyrie Cleveland,WR,DEN,Questionable,Hip,,Limited Participation in Practice
+2020,2,4131,00-0033932,Kenny Golladay,WR,DET,Out,Hamstring,,Did Not Participate In Practice
+2020,2,6846,00-0036008,Hunter Bryant,TE,DET,Out,Hamstring,,Limited Participation in Practice
+2020,2,111,00-0024243,Marcedes Lewis,TE,GB,,Not Injury Related,,Full Participation in Practice
+2020,2,5323,00-0034279,Equanimeous St. Brown,WR,GB,Out,Knee,,Did Not Participate In Practice
+2020,2,7050,00-0036332,Josiah Deguara,TE,GB,Questionable,Shin,Ankle,Did Not Participate In Practice
+2020,2,2197,00-0031236,Brandin Cooks,WR,HOU,Questionable,Quadricep,,Limited Participation in Practice
+2020,2,2382,00-0032257,Duke Johnson,RB,HOU,Questionable,Ankle,,Limited Participation in Practice
+2020,2,3157,00-0033127,Will Fuller,WR,HOU,,Not Injury Related,,Did Not Participate In Practice
+2020,2,6293,00-0035304,Cullen Gillaspia,RB,HOU,,Hamstring,,Full Participation in Practice
+2020,2,1110,00-0029608,T.Y. Hilton,WR,IND,,Rest,,Did Not Participate In Practice
+2020,2,1706,00-0030181,Jack Doyle,TE,IND,Out,Ankle,Knee,Did Not Participate In Practice
+2020,2,4319,00-0033251,Zach Pascal,WR,IND,Questionable,Ankle,,Full Participation in Practice
+2020,2,6819,00-0036252,Michael Pittman,WR,IND,Questionable,Toe,,Did Not Participate In Practice
+2020,2,1388,00-0030549,Tyler Eifert,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,2,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,2,7131,00-0036250,Tyler Davis,TE,JAX,Out,Knee,,Did Not Participate In Practice
+2020,2,5549,00-0034301,Darrel Williams,RB,KC,,Hamstring,,Full Participation in Practice
+2020,2,827,00-0028118,Tyrod Taylor,QB,LAC,,Ribs,,Full Participation in Practice
+2020,2,4068,00-0033536,Mike Williams,WR,LAC,,Shoulder,,Full Participation in Practice
+2020,2,5131,00-0034440,Justin Jackson,RB,LAC,Doubtful,Quadricep,,Did Not Participate In Practice
+2020,2,6074,00-0035329,Donald Parham,TE,LAC,,Illness,,Full Participation in Practice
+2020,2,4089,00-0033895,Gerald Everett,TE,LAR,Questionable,Back,,Full Participation in Practice
+2020,2,23,00-0022127,Jason Witten,TE,LV,,Not Injury Related,,Did Not Participate In Practice
+2020,2,5850,00-0035700,Josh Jacobs,RB,LV,,Ankle,,Full Participation in Practice
+2020,2,6789,00-0036357,Henry Ruggs,WR,LV,Questionable,Knee,,Limited Participation in Practice
+2020,2,2319,00-0031547,DeVante Parker,WR,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2020,2,3342,00-0032791,Jakeem Grant,WR,MIA,,Calf,,Limited Participation in Practice
+2020,2,6148,00-0035350,Preston Williams,WR,MIA,,Knee,,Full Participation in Practice
+2020,2,6088,00-0035006,Olabisi Johnson,WR,MIN,,Knee,,Full Participation in Practice
+2020,2,312,00-0026293,Matt Slater,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,2,344,00-0027150,Julian Edelman,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,2,5878,00-0035624,N'Keal Harry,WR,NE,Questionable,Shoulder,,Limited Participation in Practice
+2020,2,7082,00-0036225,Dalton Keene,TE,NE,Questionable,Neck,,Limited Participation in Practice
+2020,2,538,00-0027685,Emmanuel Sanders,WR,NO,,Not Injury Related,,Did Not Participate In Practice
+2020,2,3199,00-0032765,Michael Thomas,WR,NO,Out,Ankle,,Did Not Participate In Practice
+2020,2,642,00-0027891,Golden Tate,WR,NYG,Questionable,Hamstring,,Limited Participation in Practice
+2020,2,232,00-0023500,Frank Gore,RB,NYJ,,Not Injury Related,,Full Participation in Practice
+2020,2,19,00-0026158,Joe Flacco,QB,NYJ,Out,Neck,,Limited Participation in Practice
+2020,2,2410,00-0031941,Jamison Crowder,WR,NYJ,Out,Hamstring,,Did Not Participate In Practice
+2020,2,2751,00-0032098,Daniel Brown,WR,NYJ,,Hamstring,,Full Participation in Practice
+2020,2,4994,00-0034799,Kalen Ballage,RB,NYJ,,Hamstring,,Full Participation in Practice
+2020,2,6908,00-0036269,La'Mical Perine,RB,NYJ,Questionable,Ankle,,Limited Participation in Practice
+2020,2,147,00-0026189,DeSean Jackson,WR,PHI,,Not Injury Related,,Full Participation in Practice
+2020,2,1149,00-0029137,Alshon Jeffery,WR,PHI,Out,Foot,,Did Not Participate In Practice
+2020,2,6151,00-0035243,Miles Sanders,RB,PHI,,Hamstring,,Full Participation in Practice
+2020,2,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Full Participation in Practice
+2020,2,4137,00-0033553,James Conner,RB,PIT,,Ankle,,Full Participation in Practice
+2020,2,4040,00-0033857,JuJu Smith-Schuster,WR,PIT,,Knee,,Full Participation in Practice
+2020,2,5937,00-0035216,Diontae Johnson,WR,PIT,,Toe,,Full Participation in Practice
+2020,2,2334,00-0032208,Phillip Dorsett,WR,SEA,Questionable,Foot,,Did Not Participate In Practice
+2020,2,5010,00-0034159,Will Dissly,TE,SEA,,Achilles,,Limited Participation in Practice
+2020,2,4217,00-0033288,George Kittle,TE,SF,Out,Knee,,Did Not Participate In Practice
+2020,2,5137,00-0034286,Richie James,WR,SF,,Hamstring,,Did Not Participate In Practice
+2020,2,6803,00-0036261,Brandon Aiyuk,WR,SF,,Hamstring,,Full Participation in Practice
+2020,2,2216,00-0031408,Mike Evans,WR,TB,,Hamstring,,Full Participation in Practice
+2020,2,4468,00-0033421,Antony Auclair,TE,TB,Out,Calf,,Did Not Participate In Practice
+2020,2,4037,00-0033921,Chris Godwin,WR,TB,Doubtful,Concussion,,Limited Participation in Practice
+2020,2,4036,00-0033871,Corey Davis,WR,TEN,,Hamstring,,Full Participation in Practice
+2020,2,5859,00-0035676,A.J. Brown,WR,TEN,Out,Knee,,Did Not Participate In Practice
+2020,2,7064,00-0036297,Darrynton Evans,RB,TEN,Out,Hamstring,,Did Not Participate In Practice
+2020,3,223,00-0022921,Larry Fitzgerald,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,3,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,3,4950,00-0034775,Christian Kirk,WR,ARI,Out,Groin,,Did Not Participate In Practice
+2020,3,947,00-0027944,Julio Jones,WR,ATL,Questionable,Hamstring,,Did Not Participate In Practice
+2020,3,963,00-0028042,Luke Stocker,TE,ATL,,Hip,,Limited Participation in Practice
+2020,3,2315,00-0032241,Todd Gurley,RB,ATL,,Not Injury Related,,Did Not Participate In Practice
+2020,3,3269,00-0032398,Chris Moore,WR,BAL,Questionable,Finger,,Limited Participation in Practice
+2020,3,5995,00-0034975,Justice Hill,RB,BAL,,Hamstring,,Full Participation in Practice
+2020,3,1144,00-0029000,Cole Beasley,WR,BUF,,Hip,Thumb,Full Participation in Practice
+2020,3,2238,00-0031051,John Brown,WR,BUF,,Foot,,Full Participation in Practice
+2020,3,5906,00-0035689,Dawson Knox,TE,BUF,Out,Concussion,,Did Not Participate In Practice
+2020,3,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,3,6845,00-0036251,Zack Moss,RB,BUF,Out,Toe,,Did Not Participate In Practice
+2020,3,695,00-0025396,Ted Ginn,WR,CHI,,Not Injury Related,,Full Participation in Practice
+2020,3,616,00-0027696,Jimmy Graham,TE,CHI,,Not Injury Related,,Full Participation in Practice
+2020,3,1992,00-0031428,Allen Robinson,WR,CHI,,Knee,,Full Participation in Practice
+2020,3,5013,00-0034353,Anthony Miller,WR,CHI,,Calf,,Full Participation in Practice
+2020,3,6826,00-0036290,Cole Kmet,TE,CHI,,Shoulder,,Full Participation in Practice
+2020,3,7090,00-0036309,Darnell Mooney,WR,CHI,,Quadricep,,Full Participation in Practice
+2020,3,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,,Full Participation in Practice
+2020,3,6451,00-0035039,Stephen Carlson,TE,CLE,,Shoulder,,Full Participation in Practice
+2020,3,4151,00-0033564,Jake Butt,TE,DEN,,Hand,,Full Participation in Practice
+2020,3,5170,00-0034109,Phillip Lindsay,RB,DEN,Doubtful,Foot,,Limited Participation in Practice
+2020,3,5854,00-0035704,Drew Lock,QB,DEN,Out,right Shoulder,,Did Not Participate In Practice
+2020,3,6783,00-0036407,Jerry Jeudy,WR,DEN,Questionable,Ribs,,Full Participation in Practice
+2020,3,6843,00-0036423,Albert Okwuegbunam,TE,DEN,,Hip,,Full Participation in Practice
+2020,3,7032,00-0036439,Tyrie Cleveland,WR,DEN,,Hip,,Full Participation in Practice
+2020,3,4131,00-0033932,Kenny Golladay,WR,DET,Questionable,Hamstring,,Limited Participation in Practice
+2020,3,6846,00-0036008,Hunter Bryant,TE,DET,Out,Hamstring,,Did Not Participate In Practice
+2020,3,111,00-0024243,Marcedes Lewis,TE,GB,,Not Injury Related,,Full Participation in Practice
+2020,3,2133,00-0031381,Davante Adams,WR,GB,Doubtful,Hamstring,,Did Not Participate In Practice
+2020,3,7050,00-0036332,Josiah Deguara,TE,GB,Doubtful,Ankle,,Did Not Participate In Practice
+2020,3,928,00-0028002,Randall Cobb,WR,HOU,,Not Injury Related,,Did Not Participate In Practice
+2020,3,1555,00-0030085,Kenny Stills,WR,HOU,Questionable,Illness,,Limited Participation in Practice
+2020,3,2197,00-0031236,Brandin Cooks,WR,HOU,,Quadricep,,Full Participation in Practice
+2020,3,2382,00-0032257,Duke Johnson,RB,HOU,Questionable,Ankle,,Limited Participation in Practice
+2020,3,6293,00-0035304,Cullen Gillaspia,RB,HOU,,Concussion,,Full Participation in Practice
+2020,3,1110,00-0029608,T.Y. Hilton,WR,IND,,Rest,,Did Not Participate In Practice
+2020,3,1706,00-0030181,Jack Doyle,TE,IND,Questionable,Knee,,Full Participation in Practice
+2020,3,4951,00-0034777,D.J. Chark,WR,JAX,Questionable,Chest,Back,Did Not Participate In Practice
+2020,3,7131,00-0036250,Tyler Davis,TE,JAX,,Knee,,Full Participation in Practice
+2020,3,1817,00-0031325,Sammy Watkins,WR,KC,Questionable,Concussion,Neck,Full Participation in Practice
+2020,3,5549,00-0034301,Darrel Williams,RB,KC,,Ankle,,Full Participation in Practice
+2020,3,827,00-0028118,Tyrod Taylor,QB,LAC,Out,Ribs,Chest,Did Not Participate In Practice
+2020,3,3214,00-0033090,Hunter Henry,TE,LAC,,Ankle,,Full Participation in Practice
+2020,3,5131,00-0034440,Justin Jackson,RB,LAC,Doubtful,Quadricep,,Did Not Participate In Practice
+2020,3,2588,00-0031806,Malcolm Brown,RB,LAR,,Finger,,Full Participation in Practice
+2020,3,6938,00-0036414,Cam Akers,RB,LAR,Out,Ribs,,Did Not Participate In Practice
+2020,3,2505,00-0031610,Darren Waller,TE,LV,Questionable,Knee,,Limited Participation in Practice
+2020,3,5955,00-0034983,Hunter Renfrow,WR,LV,,Ankle,,Full Participation in Practice
+2020,3,5850,00-0035700,Josh Jacobs,RB,LV,Questionable,Hip,,Limited Participation in Practice
+2020,3,6789,00-0036357,Henry Ruggs,WR,LV,Out,Knee,Hamstring,Did Not Participate In Practice
+2020,3,6870,00-0036365,Bryan Edwards,WR,LV,,Foot,,Limited Participation in Practice
+2020,3,2319,00-0031547,DeVante Parker,WR,MIA,,Hamstring,,Full Participation in Practice
+2020,3,3342,00-0032791,Jakeem Grant,WR,MIA,,Shoulder,,Full Participation in Practice
+2020,3,4455,00-0033308,Matt Breida,RB,MIA,,Ankle,,Full Participation in Practice
+2020,3,5209,00-0034208,Mike Boone,RB,MIN,Questionable,Concussion,,Full Participation in Practice
+2020,3,344,00-0027150,Julian Edelman,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,3,1848,00-0031062,James White,RB,NE,Out,Not Injury Related,,Did Not Participate In Practice
+2020,3,5878,00-0035624,N'Keal Harry,WR,NE,Questionable,Ankle,,Limited Participation in Practice
+2020,3,2399,00-0032200,Ty Montgomery,RB,NO,Questionable,Hamstring,,Limited Participation in Practice
+2020,3,3199,00-0032765,Michael Thomas,WR,NO,Out,Ankle,,Did Not Participate In Practice
+2020,3,232,00-0023500,Frank Gore,RB,NYJ,,Not Injury Related,,Full Participation in Practice
+2020,3,19,00-0026158,Joe Flacco,QB,NYJ,,Neck,,Full Participation in Practice
+2020,3,1329,00-0028237,Chris Hogan,WR,NYJ,,Rib,,Full Participation in Practice
+2020,3,2410,00-0031941,Jamison Crowder,WR,NYJ,Out,Hamstring,,Did Not Participate In Practice
+2020,3,2331,00-0032054,Breshad Perriman,WR,NYJ,Out,Ankle,,Did Not Participate In Practice
+2020,3,5121,00-0034419,Braxton Berrios,WR,NYJ,Questionable,Hamstring,,Limited Participation in Practice
+2020,3,4994,00-0034799,Kalen Ballage,RB,NYJ,,Rib,,Full Participation in Practice
+2020,3,6908,00-0036269,La'Mical Perine,RB,NYJ,,Ankle,,Full Participation in Practice
+2020,3,147,00-0026189,DeSean Jackson,WR,PHI,,Not Injury Related,,Full Participation in Practice
+2020,3,1149,00-0029137,Alshon Jeffery,WR,PHI,Out,Foot,,Limited Participation in Practice
+2020,3,4651,00-0033725,Corey Clement,RB,PHI,,Illness,,Full Participation in Practice
+2020,3,6798,00-0036387,Jalen Reagor,WR,PHI,Out,Thumb,,Did Not Participate In Practice
+2020,3,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Full Participation in Practice
+2020,3,4040,00-0033857,JuJu Smith-Schuster,WR,PIT,,Knee,,Full Participation in Practice
+2020,3,5937,00-0035216,Diontae Johnson,WR,PIT,,Toe,,Full Participation in Practice
+2020,3,58,00-0025418,Greg Olsen,TE,SEA,,Heel,,Full Participation in Practice
+2020,3,2374,00-0032211,Tyler Lockett,WR,SEA,,Not Injury Related,,Full Participation in Practice
+2020,3,4273,00-0033594,Chris Carson,RB,SEA,,Not Injury Related,,Full Participation in Practice
+2020,3,5010,00-0034159,Will Dissly,TE,SEA,,Achilles,,Limited Participation in Practice
+2020,3,5846,00-0035640,DK Metcalf,WR,SEA,,Not Injury Related,,Full Participation in Practice
+2020,3,1837,00-0031345,Jimmy Garoppolo,QB,SF,Out,Ankle,,Did Not Participate In Practice
+2020,3,2749,00-0031687,Raheem Mostert,RB,SF,Out,Knee,,Did Not Participate In Practice
+2020,3,2378,00-0032058,Tevin Coleman,RB,SF,Out,Knee,,Did Not Participate In Practice
+2020,3,4217,00-0033288,George Kittle,TE,SF,Out,Knee,,Limited Participation in Practice
+2020,3,4037,00-0033921,Chris Godwin,WR,TB,,Concussion,,Full Participation in Practice
+2020,3,5374,00-0034386,Justin Watson,WR,TB,Out,Shoulder,,Did Not Participate In Practice
+2020,3,6290,00-0035298,Scott Miller,WR,TB,,Hip,Groin,Limited Participation in Practice
+2020,3,4144,00-0033858,Jonnu Smith,TE,TEN,,Ankle,,Full Participation in Practice
+2020,3,5859,00-0035676,A.J. Brown,WR,TEN,Out,Knee,,Did Not Participate In Practice
+2020,3,7064,00-0036297,Darrynton Evans,RB,TEN,,Hamstring,,Full Participation in Practice
+2020,3,6402,00-0034928,Steven Sims,WR,WAS,Questionable,Toe,,Full Participation in Practice
+2020,4,223,00-0022921,Larry Fitzgerald,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,4,1426,00-0030564,DeAndre Hopkins,WR,ARI,Questionable,Ankle,,Did Not Participate In Practice
+2020,4,4950,00-0034775,Christian Kirk,WR,ARI,Questionable,Groin,,Limited Participation in Practice
+2020,4,947,00-0027944,Julio Jones,WR,ATL,Questionable,Hamstring,,Limited Participation in Practice
+2020,4,2315,00-0032241,Todd Gurley,RB,ATL,,Not Injury Related,,Did Not Participate In Practice
+2020,4,5110,00-0034411,Russell Gage,WR,ATL,,Concussion,,Full Participation in Practice
+2020,4,4981,00-0034837,Calvin Ridley,WR,ATL,Questionable,Ankle,,Limited Participation in Practice
+2020,4,3269,00-0032398,Chris Moore,WR,BAL,Questionable,Finger,Thigh,Did Not Participate In Practice
+2020,4,5995,00-0034975,Justice Hill,RB,BAL,Questionable,Thigh,,Full Participation in Practice
+2020,4,2238,00-0031051,John Brown,WR,BUF,,Calf,,Full Participation in Practice
+2020,4,5906,00-0035689,Dawson Knox,TE,BUF,,Concussion,,Full Participation in Practice
+2020,4,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,4,6845,00-0036251,Zack Moss,RB,BUF,Questionable,Toe,,Limited Participation in Practice
+2020,4,4082,00-0033282,Curtis Samuel,WR,CAR,,Elbow,,Full Participation in Practice
+2020,4,695,00-0025396,Ted Ginn,WR,CHI,,Not Injury Related,,Full Participation in Practice
+2020,4,616,00-0027696,Jimmy Graham,TE,CHI,,Not Injury Related,,Full Participation in Practice
+2020,4,5892,00-0035685,David Montgomery,RB,CHI,,Wrist,,Full Participation in Practice
+2020,4,830,00-0027942,A.J. Green,WR,CIN,,Not Injury Related,,Full Participation in Practice
+2020,4,2078,00-0031235,Odell Beckham,WR,CLE,,Back,,Full Participation in Practice
+2020,4,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,,Full Participation in Practice
+2020,4,4098,00-0033923,Kareem Hunt,RB,CLE,Questionable,Groin,,Limited Participation in Practice
+2020,4,6451,00-0035039,Stephen Carlson,TE,CLE,,Shoulder,,Full Participation in Practice
+2020,4,5170,00-0034109,Phillip Lindsay,RB,DEN,Questionable,Foot,,Limited Participation in Practice
+2020,4,5854,00-0035704,Drew Lock,QB,DEN,Out,right Shoulder,,Did Not Participate In Practice
+2020,4,6846,00-0036008,Hunter Bryant,TE,DET,Questionable,Hamstring,,Limited Participation in Practice
+2020,4,111,00-0024243,Marcedes Lewis,TE,GB,Doubtful,Knee,,Did Not Participate In Practice
+2020,4,2133,00-0031381,Davante Adams,WR,GB,Questionable,Hamstring,,Limited Participation in Practice
+2020,4,3280,00-0032404,Tyler Ervin,RB,GB,Questionable,Wrist,,Full Participation in Practice
+2020,4,5185,00-0034521,Allen Lazard,WR,GB,Out,Core,,Did Not Participate In Practice
+2020,4,6804,00-0036264,Jordan Love,QB,GB,,Illness,,Full Participation in Practice
+2020,4,7050,00-0036332,Josiah Deguara,TE,GB,Questionable,Ankle,,Limited Participation in Practice
+2020,4,2382,00-0032257,Duke Johnson,RB,HOU,,Ankle,,Full Participation in Practice
+2020,4,3157,00-0033127,Will Fuller,WR,HOU,,Hamstring,,Full Participation in Practice
+2020,4,6293,00-0035304,Cullen Gillaspia,RB,HOU,Questionable,Hamstring,,Limited Participation in Practice
+2020,4,1110,00-0029608,T.Y. Hilton,WR,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,4,5347,00-0034367,Nyheim Hines,RB,IND,,Shoulder,,Full Participation in Practice
+2020,4,6819,00-0036252,Michael Pittman,WR,IND,Out,Calf,,Did Not Participate In Practice
+2020,4,1388,00-0030549,Tyler Eifert,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,4,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,4,4951,00-0034777,D.J. Chark,WR,JAX,,Chest,Back,Full Participation in Practice
+2020,4,6814,00-0036268,Laviska Shenault,WR,JAX,,Hamstring,,Limited Participation in Practice
+2020,4,3321,00-0033040,Tyreek Hill,WR,KC,,Heel,,Full Participation in Practice
+2020,4,827,00-0028118,Tyrod Taylor,QB,LAC,Out,Ribs,Chest,Did Not Participate In Practice
+2020,4,4068,00-0033536,Mike Williams,WR,LAC,Out,Hamstring,,Did Not Participate In Practice
+2020,4,5131,00-0034440,Justin Jackson,RB,LAC,,Quadricep,,Full Participation in Practice
+2020,4,4171,00-0033943,Josh Reynolds,WR,LAR,,Illness,,Full Participation in Practice
+2020,4,6938,00-0036414,Cam Akers,RB,LAR,Out,Ribs,,Did Not Participate In Practice
+2020,4,2505,00-0031610,Darren Waller,TE,LV,,Knee,,Full Participation in Practice
+2020,4,5197,00-0034660,Rico Gafford,WR,LV,Doubtful,Hamstring,,Did Not Participate In Practice
+2020,4,6109,00-0035125,Alec Ingold,RB,LV,,Ankle,Quadricep,Full Participation in Practice
+2020,4,5850,00-0035700,Josh Jacobs,RB,LV,,Hip,Knee,Full Participation in Practice
+2020,4,6789,00-0036357,Henry Ruggs,WR,LV,Doubtful,Knee,Hamstring,Did Not Participate In Practice
+2020,4,6870,00-0036365,Bryan Edwards,WR,LV,Out,Foot,Ankle,Did Not Participate In Practice
+2020,4,6768,00-0036212,Tua Tagovailoa,QB,MIA,Questionable,Illness,,Limited Participation in Practice
+2020,4,344,00-0027150,Julian Edelman,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,4,4962,00-0034845,Sony Michel,RB,NE,Questionable,Quadricep,,Limited Participation in Practice
+2020,4,367,00-0027061,Jared Cook,TE,NO,Out,Groin,,Did Not Participate In Practice
+2020,4,3199,00-0032765,Michael Thomas,WR,NO,Out,Ankle,,Limited Participation in Practice
+2020,4,1329,00-0028237,Chris Hogan,WR,NYJ,Questionable,Ribs,Knee,Limited Participation in Practice
+2020,4,2410,00-0031941,Jamison Crowder,WR,NYJ,Questionable,Hamstring,,Limited Participation in Practice
+2020,4,2331,00-0032054,Breshad Perriman,WR,NYJ,Out,Ankle,,Did Not Participate In Practice
+2020,4,4994,00-0034799,Kalen Ballage,RB,NYJ,,Ribs,,Full Participation in Practice
+2020,4,6181,00-0035259,Trevon Wesco,TE,NYJ,,Thumb,Hand,Full Participation in Practice
+2020,4,147,00-0026189,DeSean Jackson,WR,PHI,Out,Hamstring,,Did Not Participate In Practice
+2020,4,1149,00-0029137,Alshon Jeffery,WR,PHI,Out,Foot,,Limited Participation in Practice
+2020,4,6151,00-0035243,Miles Sanders,RB,PHI,,Glute,,Full Participation in Practice
+2020,4,5863,00-0035246,J.J. Arcega-Whiteside,WR,PHI,Doubtful,Calf,,Limited Participation in Practice
+2020,4,7086,00-0036398,John Hightower,WR,PHI,,Illness,,Full Participation in Practice
+2020,4,58,00-0025418,Greg Olsen,TE,SEA,,Not Injury Related,,Full Participation in Practice
+2020,4,2257,00-0031045,Carlos Hyde,RB,SEA,Questionable,Shoulder,,Limited Participation in Practice
+2020,4,2374,00-0032211,Tyler Lockett,WR,SEA,,Not Injury Related,,Full Participation in Practice
+2020,4,4274,00-0033589,David Moore,WR,SEA,,Ankle,,Full Participation in Practice
+2020,4,4273,00-0033594,Chris Carson,RB,SEA,Questionable,Knee,,Full Participation in Practice
+2020,4,5010,00-0034159,Will Dissly,TE,SEA,,Achilles,,Full Participation in Practice
+2020,4,5846,00-0035640,DK Metcalf,WR,SEA,,Not Injury Related,,Full Participation in Practice
+2020,4,1500,00-0030472,Jordan Reed,TE,SF,Out,Knee,,Did Not Participate In Practice
+2020,4,1837,00-0031345,Jimmy Garoppolo,QB,SF,Out,Ankle,,Did Not Participate In Practice
+2020,4,2161,00-0031376,Jerick McKinnon,RB,SF,,Ribs,,Full Participation in Practice
+2020,4,2749,00-0031687,Raheem Mostert,RB,SF,Out,Knee,,Did Not Participate In Practice
+2020,4,4217,00-0033288,George Kittle,TE,SF,,Knee,,Full Participation in Practice
+2020,4,3969,00-0033856,Leonard Fournette,RB,TB,Out,Ankle,,Did Not Participate In Practice
+2020,4,4037,00-0033921,Chris Godwin,WR,TB,Out,Hamstring,,Did Not Participate In Practice
+2020,4,5374,00-0034386,Justin Watson,WR,TB,,Shoulder,,Full Participation in Practice
+2020,4,6290,00-0035298,Scott Miller,WR,TB,Questionable,Hip,Groin,Full Participation in Practice
+2020,4,2291,00-0028411,Dontrelle Inman,WR,WAS,,Wrist,,Full Participation in Practice
+2020,4,6402,00-0034928,Steven Sims,WR,WAS,Out,Toe,,Did Not Participate In Practice
+2020,4,5889,00-0035256,Bryce Love,RB,WAS,,Knee,,Did Not Participate In Practice
+2020,4,5927,00-0035659,Terry McLaurin,WR,WAS,Questionable,Thigh,,Did Not Participate In Practice
+2020,5,223,00-0022921,Larry Fitzgerald,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,5,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,5,3242,00-0033118,Kenyan Drake,RB,ARI,,Chest,,Full Participation in Practice
+2020,5,4323,00-0033258,Darrell Daniels,TE,ARI,Questionable,Thigh,,Full Participation in Practice
+2020,5,947,00-0027944,Julio Jones,WR,ATL,Questionable,Hamstring,,Did Not Participate In Practice
+2020,5,2315,00-0032241,Todd Gurley,RB,ATL,,Not Injury Related,,Did Not Participate In Practice
+2020,5,5754,00-0034788,Jaeden Graham,TE,ATL,,Shoulder,,Full Participation in Practice
+2020,5,4981,00-0034837,Calvin Ridley,WR,ATL,,Thigh,Knee,Limited Participation in Practice
+2020,5,956,00-0027966,Mark Ingram,RB,BAL,,Not Injury Related,,Did Not Participate In Practice
+2020,5,2474,00-0031598,Nick Boyle,TE,BAL,Questionable,Thigh,,Full Participation in Practice
+2020,5,3269,00-0032398,Chris Moore,WR,BAL,Questionable,Thigh,Finger,Limited Participation in Practice
+2020,5,5012,00-0034753,Mark Andrews,TE,BAL,Questionable,Thigh,,Limited Participation in Practice
+2020,5,4881,00-0034796,Lamar Jackson,QB,BAL,Questionable,Knee,Illness,Full Participation in Practice
+2020,5,5848,00-0035662,Marquise Brown,WR,BAL,Questionable,Knee,,Full Participation in Practice
+2020,5,627,00-0027691,Andre Roberts,WR,BUF,Questionable,Ankle,,Limited Participation in Practice
+2020,5,1144,00-0029000,Cole Beasley,WR,BUF,,Foot,,Full Participation in Practice
+2020,5,2238,00-0031051,John Brown,WR,BUF,Questionable,Knee,,Limited Participation in Practice
+2020,5,4984,00-0034857,Josh Allen,QB,BUF,,left Shoulder,,Full Participation in Practice
+2020,5,6822,00-0036197,Jake Fromm,QB,BUF,Questionable,Not Injury Related,,Limited Participation in Practice
+2020,5,6845,00-0036251,Zack Moss,RB,BUF,Questionable,Toe,,Full Participation in Practice
+2020,5,3048,00-0031484,Chris Manhertz,TE,CAR,,Ankle,,Full Participation in Practice
+2020,5,4647,00-0033720,Colin Thompson,TE,CAR,,Hip,,Full Participation in Practice
+2020,5,7090,00-0036309,Darnell Mooney,WR,CHI,Questionable,Shoulder,,Full Participation in Practice
+2020,5,4038,00-0033460,John Ross,WR,CIN,Doubtful,Illness,,Did Not Participate In Practice
+2020,5,4018,00-0033897,Joe Mixon,RB,CIN,Questionable,Shin,,Limited Participation in Practice
+2020,5,2078,00-0031235,Odell Beckham,WR,CLE,,Toe,,Full Participation in Practice
+2020,5,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,,Full Participation in Practice
+2020,5,3332,00-0032956,Andy Janovich,RB,CLE,,Hip,,Full Participation in Practice
+2020,5,4098,00-0033923,Kareem Hunt,RB,CLE,,Groin,,Full Participation in Practice
+2020,5,6451,00-0035039,Stephen Carlson,TE,CLE,,Shoulder,,Full Participation in Practice
+2020,5,928,00-0028002,Randall Cobb,WR,HOU,,Not Injury Related,,Did Not Participate In Practice
+2020,5,5032,00-0034364,Jordan Akins,TE,HOU,Questionable,Ankle,Concussion,Limited Participation in Practice
+2020,5,5271,00-0034449,Buddy Howell,RB,HOU,Questionable,Hamstring,,Limited Participation in Practice
+2020,5,6293,00-0035304,Cullen Gillaspia,RB,HOU,,Hamstring,,Full Participation in Practice
+2020,5,1110,00-0029608,T.Y. Hilton,WR,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,5,1793,00-0030710,Trey Burton,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,5,1388,00-0030549,Tyler Eifert,TE,JAX,,Neck,,Full Participation in Practice
+2020,5,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,5,6814,00-0036268,Laviska Shenault,WR,JAX,,Hamstring,,Limited Participation in Practice
+2020,5,3321,00-0033040,Tyreek Hill,WR,KC,,Heel,,Full Participation in Practice
+2020,5,5917,00-0035140,Mecole Hardman,WR,KC,,Hamstring,,Full Participation in Practice
+2020,5,827,00-0028118,Tyrod Taylor,QB,LAC,Out,Ribs,Chest,Limited Participation in Practice
+2020,5,4068,00-0033536,Mike Williams,WR,LAC,Questionable,Hamstring,,Limited Participation in Practice
+2020,5,4663,00-0033699,Austin Ekeler,RB,LAC,,Hamstring,,Did Not Participate In Practice
+2020,5,6938,00-0036414,Cam Akers,RB,LAR,,Ribs,,Full Participation in Practice
+2020,5,23,00-0022127,Jason Witten,TE,LV,,Not Injury Related,,Did Not Participate In Practice
+2020,5,2505,00-0031610,Darren Waller,TE,LV,,Knee,,Limited Participation in Practice
+2020,5,3868,00-0033025,Jalen Richard,RB,LV,,Ankle,,Full Participation in Practice
+2020,5,5197,00-0034660,Rico Gafford,WR,LV,Questionable,Hamstring,,Full Participation in Practice
+2020,5,6109,00-0035125,Alec Ingold,RB,LV,,Thumb,,Full Participation in Practice
+2020,5,5850,00-0035700,Josh Jacobs,RB,LV,,Hip,,Full Participation in Practice
+2020,5,6789,00-0036357,Henry Ruggs,WR,LV,Questionable,Knee,Hamstring,Full Participation in Practice
+2020,5,6870,00-0036365,Bryan Edwards,WR,LV,Out,Ankle,Foot,Did Not Participate In Practice
+2020,5,2319,00-0031547,DeVante Parker,WR,MIA,,Ankle,,Full Participation in Practice
+2020,5,3342,00-0032791,Jakeem Grant,WR,MIA,Questionable,Illness,,Did Not Participate In Practice
+2020,5,5008,00-0034798,Durham Smythe,TE,MIA,Out,Knee,,Did Not Participate In Practice
+2020,5,7109,00-0036245,Malcolm Perry,RB,MIA,,Illness,,Full Participation in Practice
+2020,5,1689,00-0030035,Adam Thielen,WR,MIN,,Shoulder,,Full Participation in Practice
+2020,5,7357,00-0035976,Dan Chisena,WR,MIN,,Knee,,Full Participation in Practice
+2020,5,7066,00-0036345,K.J. Osborn,WR,MIN,Out,Hamstring,,Did Not Participate In Practice
+2020,5,367,00-0027061,Jared Cook,TE,NO,Questionable,Groin,,Limited Participation in Practice
+2020,5,3199,00-0032765,Michael Thomas,WR,NO,Questionable,Ankle,,Limited Participation in Practice
+2020,5,6234,00-0035215,Deonte Harty,WR,NO,Out,Hamstring,,Did Not Participate In Practice
+2020,5,232,00-0023500,Frank Gore,RB,NYJ,,Not Injury Related,,Full Participation in Practice
+2020,5,1329,00-0028237,Chris Hogan,WR,NYJ,Questionable,Ribs,Knee,Limited Participation in Practice
+2020,5,2410,00-0031941,Jamison Crowder,WR,NYJ,,Hamstring,,Full Participation in Practice
+2020,5,2331,00-0032054,Breshad Perriman,WR,NYJ,Doubtful,Ankle,,Did Not Participate In Practice
+2020,5,4943,00-0034869,Sam Darnold,QB,NYJ,Out,right Shoulder,,Did Not Participate In Practice
+2020,5,147,00-0026189,DeSean Jackson,WR,PHI,Out,Hamstring,,Limited Participation in Practice
+2020,5,1149,00-0029137,Alshon Jeffery,WR,PHI,Out,Illness,Foot,Did Not Participate In Practice
+2020,5,5863,00-0035246,J.J. Arcega-Whiteside,WR,PHI,,Calf,,Full Participation in Practice
+2020,5,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Full Participation in Practice
+2020,5,3354,00-0032897,Derek Watt,RB,PIT,Out,Hamstring,,Did Not Participate In Practice
+2020,5,4040,00-0033857,JuJu Smith-Schuster,WR,PIT,,Knee,,Full Participation in Practice
+2020,5,5937,00-0035216,Diontae Johnson,WR,PIT,,Toe,,Full Participation in Practice
+2020,5,58,00-0025418,Greg Olsen,TE,SEA,,Resting Veteran,,Full Participation in Practice
+2020,5,2257,00-0031045,Carlos Hyde,RB,SEA,Questionable,Shoulder,,Limited Participation in Practice
+2020,5,2374,00-0032211,Tyler Lockett,WR,SEA,,Load Management,,Full Participation in Practice
+2020,5,4274,00-0033589,David Moore,WR,SEA,,Foot,,Full Participation in Practice
+2020,5,4273,00-0033594,Chris Carson,RB,SEA,,Knee,,Full Participation in Practice
+2020,5,5010,00-0034159,Will Dissly,TE,SEA,,Achilles,,Full Participation in Practice
+2020,5,5846,00-0035640,DK Metcalf,WR,SEA,,Load Management,,Full Participation in Practice
+2020,5,1837,00-0031345,Jimmy Garoppolo,QB,SF,,Ankle,,Full Participation in Practice
+2020,5,2749,00-0031687,Raheem Mostert,RB,SF,Questionable,Knee,,Limited Participation in Practice
+2020,5,4218,00-0033292,Trent Taylor,WR,SF,,Ankle,,Full Participation in Practice
+2020,5,4992,00-0034860,Dante Pettis,WR,SF,,Knee,,Full Participation in Practice
+2020,5,5872,00-0035719,Deebo Samuel,WR,SF,Questionable,Illness,,Did Not Participate In Practice
+2020,5,676,00-0027029,LeSean McCoy,RB,TB,Out,Ankle,,Did Not Participate In Practice
+2020,5,515,00-0027656,Rob Gronkowski,TE,TB,,Shoulder,,Full Participation in Practice
+2020,5,2216,00-0031408,Mike Evans,WR,TB,Questionable,Ankle,,Did Not Participate In Practice
+2020,5,3969,00-0033856,Leonard Fournette,RB,TB,Doubtful,Ankle,,Did Not Participate In Practice
+2020,5,4055,00-0033879,O.J. Howard,TE,TB,,Achilles,,Did Not Participate In Practice
+2020,5,4037,00-0033921,Chris Godwin,WR,TB,Out,Hamstring,,Did Not Participate In Practice
+2020,5,5374,00-0034386,Justin Watson,WR,TB,Out,Chest,,Did Not Participate In Practice
+2020,5,6290,00-0035298,Scott Miller,WR,TB,Questionable,Hip,Groin,Limited Participation in Practice
+2020,5,5859,00-0035676,A.J. Brown,WR,TEN,Questionable,Knee,,Full Participation in Practice
+2020,5,7064,00-0036297,Darrynton Evans,RB,TEN,,Hamstring,,Full Participation in Practice
+2020,5,2291,00-0028411,Dontrelle Inman,WR,WAS,,Foot,,Full Participation in Practice
+2020,5,5233,00-0034169,Marcus Baugh,TE,WAS,Out,Not Injury Related,,Did Not Participate In Practice
+2020,5,6402,00-0034928,Steven Sims,WR,WAS,,Toe,,Did Not Participate In Practice
+2020,5,5927,00-0035659,Terry McLaurin,WR,WAS,,Thigh,,Full Participation in Practice
+2020,6,947,00-0027944,Julio Jones,WR,ATL,,Hamstring,,Limited Participation in Practice
+2020,6,5110,00-0034411,Russell Gage,WR,ATL,,Shoulder,,Limited Participation in Practice
+2020,6,4973,00-0034830,Hayden Hurst,TE,ATL,,Back,,Limited Participation in Practice
+2020,6,956,00-0027966,Mark Ingram,RB,BAL,,Not Injury Related,,Did Not Participate In Practice
+2020,6,3269,00-0032398,Chris Moore,WR,BAL,Questionable,Finger,Thigh,Full Participation in Practice
+2020,6,5965,00-0035703,Miles Boykin,WR,BAL,Questionable,Thigh,,Limited Participation in Practice
+2020,6,2238,00-0031051,John Brown,WR,BUF,Questionable,Knee,,Limited Participation in Practice
+2020,6,4984,00-0034857,Josh Allen,QB,BUF,,left Shoulder,,Full Participation in Practice
+2020,6,5906,00-0035689,Dawson Knox,TE,BUF,Out,Calf,,Did Not Participate In Practice
+2020,6,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,6,6845,00-0036251,Zack Moss,RB,BUF,,Toe,,Full Participation in Practice
+2020,6,3278,00-0033111,Pharoh Cooper,WR,CAR,,Neck,,Full Participation in Practice
+2020,6,4082,00-0033282,Curtis Samuel,WR,CAR,Questionable,Knee,,Limited Participation in Practice
+2020,6,695,00-0025396,Ted Ginn,WR,CHI,,Not Injury Related,,Full Participation in Practice
+2020,6,616,00-0027696,Jimmy Graham,TE,CHI,,Not Injury Related,,Full Participation in Practice
+2020,6,830,00-0027942,A.J. Green,WR,CIN,,Hamstring,,Full Participation in Practice
+2020,6,1386,00-0030456,Giovani Bernard,RB,CIN,,Groin,,Full Participation in Practice
+2020,6,4018,00-0033897,Joe Mixon,RB,CIN,,Not Injury Related,,Full Participation in Practice
+2020,6,5130,00-0034686,Auden Tate,WR,CIN,Doubtful,Shoulder,,Limited Participation in Practice
+2020,6,2078,00-0031235,Odell Beckham,WR,CLE,Questionable,Illness,,Did Not Participate In Practice
+2020,6,1825,00-0031382,Jarvis Landry,WR,CLE,Questionable,Hip,Rib,Limited Participation in Practice
+2020,6,4098,00-0033923,Kareem Hunt,RB,CLE,,Thigh,,Full Participation in Practice
+2020,6,4892,00-0034855,Baker Mayfield,QB,CLE,Questionable,Chest,,Full Participation in Practice
+2020,6,2422,00-0032062,Blake Bell,TE,DAL,,Knee,,Full Participation in Practice
+2020,6,2320,00-0032144,Melvin Gordon,RB,DEN,Questionable,Illness,,Did Not Participate In Practice
+2020,6,5170,00-0034109,Phillip Lindsay,RB,DEN,,Foot,,Full Participation in Practice
+2020,6,5857,00-0035644,Noah Fant,TE,DEN,Questionable,Ankle,,Limited Participation in Practice
+2020,6,5854,00-0035704,Drew Lock,QB,DEN,Questionable,right Shoulder,,Full Participation in Practice
+2020,6,6805,00-0036412,K.J. Hamler,WR,DEN,Out,Hamstring,,Did Not Participate In Practice
+2020,6,184,00-0025394,Adrian Peterson,RB,DET,,Illness,,Full Participation in Practice
+2020,6,6846,00-0036008,Hunter Bryant,TE,DET,,Concussion,Hamstring,Did Not Participate In Practice
+2020,6,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Limited Participation in Practice
+2020,6,2133,00-0031381,Davante Adams,WR,GB,,Hamstring,,Full Participation in Practice
+2020,6,3280,00-0032404,Tyler Ervin,RB,GB,Out,Wrist,,Did Not Participate In Practice
+2020,6,5032,00-0034364,Jordan Akins,TE,HOU,Questionable,Ankle,Concussion,Limited Participation in Practice
+2020,6,5007,00-0034366,Keke Coutee,WR,HOU,,Not Injury Related,,Did Not Participate In Practice
+2020,6,5271,00-0034449,Buddy Howell,RB,HOU,Questionable,Hamstring,,Limited Participation in Practice
+2020,6,1110,00-0029608,T.Y. Hilton,WR,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,6,1793,00-0030710,Trey Burton,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,6,4054,00-0033217,Mo Alie-Cox,TE,IND,Out,Knee,,Did Not Participate In Practice
+2020,6,5100,00-0034400,Jordan Wilkins,RB,IND,Questionable,Calf,,Did Not Participate In Practice
+2020,6,6823,00-0036226,Jacob Eason,QB,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,6,1388,00-0030549,Tyler Eifert,TE,JAX,Questionable,Neck,,Limited Participation in Practice
+2020,6,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,6,4951,00-0034777,D.J. Chark,WR,JAX,Questionable,Ankle,,Limited Participation in Practice
+2020,6,6814,00-0036268,Laviska Shenault,WR,JAX,,Hamstring,,Full Participation in Practice
+2020,6,1817,00-0031325,Sammy Watkins,WR,KC,Out,Hamstring,,Did Not Participate In Practice
+2020,6,3321,00-0033040,Tyreek Hill,WR,KC,,Heel,,Full Participation in Practice
+2020,6,5465,00-0034192,Nick Keizer,TE,KC,,Shoulder,,Full Participation in Practice
+2020,6,5917,00-0035140,Mecole Hardman,WR,KC,,Ankle,,Full Participation in Practice
+2020,6,2319,00-0031547,DeVante Parker,WR,MIA,,Ankle,,Full Participation in Practice
+2020,6,5008,00-0034798,Durham Smythe,TE,MIA,Questionable,Knee,,Limited Participation in Practice
+2020,6,3832,00-0032918,C.J. Ham,RB,MIN,,Shoulder,,Full Participation in Practice
+2020,6,4029,00-0033893,Dalvin Cook,RB,MIN,Out,Groin,,Did Not Participate In Practice
+2020,6,7066,00-0036345,K.J. Osborn,WR,MIN,Out,Hamstring,,Did Not Participate In Practice
+2020,6,344,00-0027150,Julian Edelman,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,6,6149,00-0035535,Darius Slayton,WR,NYG,Questionable,Foot,,Limited Participation in Practice
+2020,6,232,00-0023500,Frank Gore,RB,NYJ,,Not Injury Related,,Full Participation in Practice
+2020,6,2331,00-0032054,Breshad Perriman,WR,NYJ,Questionable,Ankle,,Limited Participation in Practice
+2020,6,4943,00-0034869,Sam Darnold,QB,NYJ,Doubtful,right Shoulder,,Did Not Participate In Practice
+2020,6,147,00-0026189,DeSean Jackson,WR,PHI,Out,Hamstring,,Limited Participation in Practice
+2020,6,1149,00-0029137,Alshon Jeffery,WR,PHI,Out,Foot,,Limited Participation in Practice
+2020,6,2146,00-0031384,Richard Rodgers,TE,PHI,,Neck,,Full Participation in Practice
+2020,6,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Full Participation in Practice
+2020,6,2118,00-0031387,Eric Ebron,TE,PIT,,Hand,,Full Participation in Practice
+2020,6,3354,00-0032897,Derek Watt,RB,PIT,,Hamstring,,Full Participation in Practice
+2020,6,4040,00-0033857,JuJu Smith-Schuster,WR,PIT,,Knee,,Full Participation in Practice
+2020,6,5937,00-0035216,Diontae Johnson,WR,PIT,Out,Back,,Did Not Participate In Practice
+2020,6,1837,00-0031345,Jimmy Garoppolo,QB,SF,,Ankle,,Full Participation in Practice
+2020,6,5284,00-0034115,Jeffery Wilson,RB,SF,Questionable,Calf,,Did Not Participate In Practice
+2020,6,676,00-0027029,LeSean McCoy,RB,TB,,Ankle,,Full Participation in Practice
+2020,6,515,00-0027656,Rob Gronkowski,TE,TB,,Shoulder,,Full Participation in Practice
+2020,6,2216,00-0031408,Mike Evans,WR,TB,,Ankle,,Limited Participation in Practice
+2020,6,3969,00-0033856,Leonard Fournette,RB,TB,Questionable,Ankle,,Limited Participation in Practice
+2020,6,4037,00-0033921,Chris Godwin,WR,TB,,Hamstring,,Full Participation in Practice
+2020,6,5374,00-0034386,Justin Watson,WR,TB,,Chest,,Full Participation in Practice
+2020,6,6290,00-0035298,Scott Miller,WR,TB,,Hip,Groin,Limited Participation in Practice
+2020,6,4144,00-0033858,Jonnu Smith,TE,TEN,,Quadricep,,Full Participation in Practice
+2020,6,4219,00-0033955,Jeremy McNichols,RB,TEN,,Ribs,,Full Participation in Practice
+2020,6,5859,00-0035676,A.J. Brown,WR,TEN,,Knee,,Full Participation in Practice
+2020,6,7496,00-0036182,Nick Westbrook-Ikhine,WR,TEN,,Hamstring,,Full Participation in Practice
+2020,6,7064,00-0036297,Darrynton Evans,RB,TEN,,Hamstring,,Did Not Participate In Practice
+2020,6,5127,00-0034577,Kyle Allen,QB,WAS,,left Shoulder,,Full Participation in Practice
+2020,6,5845,00-0035232,Dwayne Haskins,QB,WAS,,Illness,,Full Participation in Practice
+2020,6,6945,00-0036328,Antonio Gibson,RB,WAS,,Toe,,Full Participation in Practice
+2020,7,1426,00-0030564,DeAndre Hopkins,WR,ARI,Questionable,Ankle,,Limited Participation in Practice
+2020,7,947,00-0027944,Julio Jones,WR,ATL,,Hamstring,,Limited Participation in Practice
+2020,7,2315,00-0032241,Todd Gurley,RB,ATL,,Not Injury Related,,Did Not Participate In Practice
+2020,7,5110,00-0034411,Russell Gage,WR,ATL,,Shoulder,,Full Participation in Practice
+2020,7,5695,00-0034646,Brandon Powell,WR,ATL,,Elbow,,Full Participation in Practice
+2020,7,4981,00-0034837,Calvin Ridley,WR,ATL,,Elbow,,Limited Participation in Practice
+2020,7,2238,00-0031051,John Brown,WR,BUF,Out,Knee,,Did Not Participate In Practice
+2020,7,2390,00-0032214,Tyler Kroft,TE,BUF,,Not Injury Related,,Did Not Participate In Practice
+2020,7,4984,00-0034857,Josh Allen,QB,BUF,,left Shoulder,,Full Participation in Practice
+2020,7,5906,00-0035689,Dawson Knox,TE,BUF,Out,Calf,,Did Not Participate In Practice
+2020,7,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,7,2431,00-0032063,Mike Davis,RB,CAR,,Ankle,,Full Participation in Practice
+2020,7,4082,00-0033282,Curtis Samuel,WR,CAR,Questionable,Knee,,Limited Participation in Practice
+2020,7,5123,00-0034164,Trenton Cannon,RB,CAR,,Neck,,Full Participation in Practice
+2020,7,695,00-0025396,Ted Ginn,WR,CHI,,Not Injury Related,,Full Participation in Practice
+2020,7,616,00-0027696,Jimmy Graham,TE,CHI,,Not Injury Related,,Full Participation in Practice
+2020,7,5111,00-0034426,Javon Wims,WR,CHI,,Ankle,,Full Participation in Practice
+2020,7,830,00-0027942,A.J. Green,WR,CIN,,Not Injury Related,,Full Participation in Practice
+2020,7,4038,00-0033460,John Ross,WR,CIN,Questionable,Illness,,Did Not Participate In Practice
+2020,7,4018,00-0033897,Joe Mixon,RB,CIN,Out,Foot,,Did Not Participate In Practice
+2020,7,5130,00-0034686,Auden Tate,WR,CIN,,Shoulder,,Full Participation in Practice
+2020,7,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,Ribs,Limited Participation in Practice
+2020,7,3202,00-0032392,Austin Hooper,TE,CLE,Out,Illness,,Did Not Participate In Practice
+2020,7,4033,00-0033885,David Njoku,TE,CLE,,Shoulder,,Full Participation in Practice
+2020,7,4098,00-0033923,Kareem Hunt,RB,CLE,,Ribs,,Full Participation in Practice
+2020,7,4892,00-0034855,Baker Mayfield,QB,CLE,,Chest,,Full Participation in Practice
+2020,7,5828,00-0031319,Diontae Spencer,WR,DEN,Out,Shoulder,,Did Not Participate In Practice
+2020,7,4151,00-0033564,Jake Butt,TE,DEN,Questionable,Hamstring,,Did Not Participate In Practice
+2020,7,6323,00-0034959,Andrew Beck,RB,DEN,Questionable,Hamstring,,Did Not Participate In Practice
+2020,7,5857,00-0035644,Noah Fant,TE,DEN,,Ankle,,Full Participation in Practice
+2020,7,6805,00-0036412,K.J. Hamler,WR,DEN,,Hamstring,,Full Participation in Practice
+2020,7,491,00-0026035,Danny Amendola,WR,DET,,Foot,,Full Participation in Practice
+2020,7,1067,00-0029293,Marvin Jones,WR,DET,,Knee,,Full Participation in Practice
+2020,7,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Limited Participation in Practice
+2020,7,3280,00-0032404,Tyler Ervin,RB,GB,Out,Wrist,,Did Not Participate In Practice
+2020,7,4199,00-0033293,Aaron Jones,RB,GB,Questionable,Calf,,Did Not Participate In Practice
+2020,7,4602,00-0033757,Robert Tonyan,TE,GB,Questionable,Ankle,,Limited Participation in Practice
+2020,7,5323,00-0034279,Equanimeous St. Brown,WR,GB,,Knee,,Limited Participation in Practice
+2020,7,5032,00-0034364,Jordan Akins,TE,HOU,Questionable,Ankle,Concussion,Did Not Participate In Practice
+2020,7,5271,00-0034449,Buddy Howell,RB,HOU,,Hamstring,,Full Participation in Practice
+2020,7,1388,00-0030549,Tyler Eifert,TE,JAX,Out,Neck,,Did Not Participate In Practice
+2020,7,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,7,4951,00-0034777,D.J. Chark,WR,JAX,,Ankle,,Limited Participation in Practice
+2020,7,6814,00-0036268,Laviska Shenault,WR,JAX,,Hamstring,,Limited Participation in Practice
+2020,7,1817,00-0031325,Sammy Watkins,WR,KC,Out,Hamstring,,Did Not Participate In Practice
+2020,7,5465,00-0034192,Nick Keizer,TE,KC,,Shoulder,,Full Participation in Practice
+2020,7,5549,00-0034301,Darrel Williams,RB,KC,,Shoulder,,Full Participation in Practice
+2020,7,827,00-0028118,Tyrod Taylor,QB,LAC,Questionable,Ribs,,Full Participation in Practice
+2020,7,1479,00-0030279,Keenan Allen,WR,LAC,,Back,,Full Participation in Practice
+2020,7,5131,00-0034440,Justin Jackson,RB,LAC,Questionable,Knee,,Full Participation in Practice
+2020,7,6866,00-0036382,K.J. Hill,WR,LAC,Questionable,Hip,,Limited Participation in Practice
+2020,7,1352,00-0030431,Robert Woods,WR,LAR,,Groin,,Limited Participation in Practice
+2020,7,3271,00-0033110,Tyler Higbee,TE,LAR,Questionable,Hand,,Limited Participation in Practice
+2020,7,5916,00-0035664,Darrell Henderson,RB,LAR,,Thigh,,Full Participation in Practice
+2020,7,5197,00-0034660,Rico Gafford,WR,LV,,Hamstring,,Full Participation in Practice
+2020,7,6870,00-0036365,Bryan Edwards,WR,LV,Out,Foot,Ankle,Did Not Participate In Practice
+2020,7,344,00-0027150,Julian Edelman,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,7,1848,00-0031062,James White,RB,NE,,Not Injury Related,,Did Not Participate In Practice
+2020,7,2003,00-0030670,Bennie Fowler,WR,NO,,Shoulder,,Did Not Participate In Practice
+2020,7,3199,00-0032765,Michael Thomas,WR,NO,Out,Ankle,Hamstring,Did Not Participate In Practice
+2020,7,6234,00-0035215,Deonte Harty,WR,NO,,Hamstring,,Full Participation in Practice
+2020,7,788,00-0028087,Dion Lewis,RB,NYG,,Hand,,Full Participation in Practice
+2020,7,4344,00-0033367,C.J. Board,WR,NYG,Out,Concussion,,Did Not Participate In Practice
+2020,7,6149,00-0035535,Darius Slayton,WR,NYG,,Foot,,Limited Participation in Practice
+2020,7,232,00-0023500,Frank Gore,RB,NYJ,,Not Injury Related,,Full Participation in Practice
+2020,7,2410,00-0031941,Jamison Crowder,WR,NYJ,Questionable,Groin,,Limited Participation in Practice
+2020,7,2331,00-0032054,Breshad Perriman,WR,NYJ,,Ankle,Knee,Full Participation in Practice
+2020,7,5121,00-0034419,Braxton Berrios,WR,NYJ,,Quadricep,,Full Participation in Practice
+2020,7,4943,00-0034869,Sam Darnold,QB,NYJ,Questionable,right Shoulder,,Limited Participation in Practice
+2020,7,147,00-0026189,DeSean Jackson,WR,PHI,,Hamstring,,Full Participation in Practice
+2020,7,1149,00-0029137,Alshon Jeffery,WR,PHI,Out,Calf,Foot,Did Not Participate In Practice
+2020,7,1339,00-0030061,Zach Ertz,TE,PHI,Out,Ankle,,Did Not Participate In Practice
+2020,7,6151,00-0035243,Miles Sanders,RB,PHI,Out,Knee,,Did Not Participate In Practice
+2020,7,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Full Participation in Practice
+2020,7,3354,00-0032897,Derek Watt,RB,PIT,Out,Hamstring,,Did Not Participate In Practice
+2020,7,4040,00-0033857,JuJu Smith-Schuster,WR,PIT,,Knee,,Full Participation in Practice
+2020,7,5937,00-0035216,Diontae Johnson,WR,PIT,,Back,,Full Participation in Practice
+2020,7,815,00-0028292,Nick Bellore,RB,SEA,,Not Injury Related,,Did Not Participate In Practice
+2020,7,2257,00-0031045,Carlos Hyde,RB,SEA,,Shoulder,Toe,Full Participation in Practice
+2020,7,2374,00-0032211,Tyler Lockett,WR,SEA,,Not Injury Related,,Full Participation in Practice
+2020,7,5010,00-0034159,Will Dissly,TE,SEA,,Achilles,,Full Participation in Practice
+2020,7,5846,00-0035640,DK Metcalf,WR,SEA,,Not Injury Related,,Full Participation in Practice
+2020,7,2749,00-0031687,Raheem Mostert,RB,SF,Out,Ankle,,Did Not Participate In Practice
+2020,7,5284,00-0034115,Jeffery Wilson,RB,SF,Questionable,Calf,,Limited Participation in Practice
+2020,7,167,00-0019596,Tom Brady,QB,TB,,Not Injury Related,,Full Participation in Practice
+2020,7,515,00-0027656,Rob Gronkowski,TE,TB,,Shoulder,,Full Participation in Practice
+2020,7,2216,00-0031408,Mike Evans,WR,TB,,Ankle,,Full Participation in Practice
+2020,7,3969,00-0033856,Leonard Fournette,RB,TB,,Ankle,,Full Participation in Practice
+2020,7,4037,00-0033921,Chris Godwin,WR,TB,,Hamstring,,Limited Participation in Practice
+2020,7,6290,00-0035298,Scott Miller,WR,TB,,Hip,Groin,Limited Participation in Practice
+2020,7,2446,00-0031585,MyCole Pruitt,TE,TEN,,Illness,,Full Participation in Practice
+2020,7,4144,00-0033858,Jonnu Smith,TE,TEN,,Ankle,,Full Participation in Practice
+2020,7,5859,00-0035676,A.J. Brown,WR,TEN,,Knee,,Full Participation in Practice
+2020,7,2251,00-0031260,Logan Thomas,TE,WAS,,Neck,,Full Participation in Practice
+2020,7,5250,00-0034510,Robert Foster,WR,WAS,Out,Not Injury Related,,"
+    "
+2020,7,7407,00-0036142,Isaiah Wright,WR,WAS,Out,Shoulder,,Did Not Participate In Practice
+2020,7,6906,00-0036340,Antonio Gandy-Golden,WR,WAS,Out,Hamstring,,Did Not Participate In Practice
+2020,8,947,00-0027944,Julio Jones,WR,ATL,,Hip,,Full Participation in Practice
+2020,8,5110,00-0034411,Russell Gage,WR,ATL,,Knee,,Limited Participation in Practice
+2020,8,956,00-0027966,Mark Ingram,RB,BAL,Doubtful,Ankle,,Did Not Participate In Practice
+2020,8,1169,00-0029665,Robert Griffin,QB,BAL,,Not Injury Related,,Did Not Participate In Practice
+2020,8,2238,00-0031051,John Brown,WR,BUF,,Knee,,Full Participation in Practice
+2020,8,4197,00-0033466,Isaiah McKenzie,WR,BUF,,Ankle,,Full Participation in Practice
+2020,8,4984,00-0034857,Josh Allen,QB,BUF,,left Shoulder,,Full Participation in Practice
+2020,8,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,8,695,00-0025396,Ted Ginn,WR,CHI,,Not Injury Related,,Full Participation in Practice
+2020,8,616,00-0027696,Jimmy Graham,TE,CHI,,Not Injury Related,,Full Participation in Practice
+2020,8,1535,00-0030578,Cordarrelle Patterson,WR,CHI,Questionable,Quadricep,,Limited Participation in Practice
+2020,8,1992,00-0031428,Allen Robinson,WR,CHI,,Concussion,,Did Not Participate In Practice
+2020,8,6826,00-0036290,Cole Kmet,TE,CHI,,Back,,Full Participation in Practice
+2020,8,830,00-0027942,A.J. Green,WR,CIN,,Not Injury Related,,Full Participation in Practice
+2020,8,4362,00-0033338,Cethan Carter,TE,CIN,,Shoulder,,Full Participation in Practice
+2020,8,4038,00-0033460,John Ross,WR,CIN,Doubtful,Illness,,Did Not Participate In Practice
+2020,8,4018,00-0033897,Joe Mixon,RB,CIN,Out,Foot,,Did Not Participate In Practice
+2020,8,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,Ribs,Full Participation in Practice
+2020,8,3202,00-0032392,Austin Hooper,TE,CLE,Out,Abdomen,,Did Not Participate In Practice
+2020,8,4033,00-0033885,David Njoku,TE,CLE,,Knee,,Full Participation in Practice
+2020,8,4098,00-0033923,Kareem Hunt,RB,CLE,,Ribs,,Full Participation in Practice
+2020,8,829,00-0027973,Andy Dalton,QB,DAL,Out,Concussion,,Did Not Participate In Practice
+2020,8,5828,00-0031319,Diontae Spencer,WR,DEN,Out,Shoulder,,Did Not Participate In Practice
+2020,8,4351,00-0033375,Tim Patrick,WR,DEN,Questionable,Hamstring,,Did Not Participate In Practice
+2020,8,4151,00-0033564,Jake Butt,TE,DEN,Questionable,Hamstring,,Limited Participation in Practice
+2020,8,5170,00-0034109,Phillip Lindsay,RB,DEN,Questionable,Concussion,,Limited Participation in Practice
+2020,8,6323,00-0034959,Andrew Beck,RB,DEN,Out,Hamstring,,Did Not Participate In Practice
+2020,8,5857,00-0035644,Noah Fant,TE,DEN,,Ankle,,Full Participation in Practice
+2020,8,6783,00-0036407,Jerry Jeudy,WR,DEN,,Shoulder,,Full Participation in Practice
+2020,8,184,00-0025394,Adrian Peterson,RB,DET,,Abdomen,,Full Participation in Practice
+2020,8,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Limited Participation in Practice
+2020,8,3280,00-0032404,Tyler Ervin,RB,GB,Questionable,Wrist,,Limited Participation in Practice
+2020,8,4199,00-0033293,Aaron Jones,RB,GB,Out,Calf,,Did Not Participate In Practice
+2020,8,4602,00-0033757,Robert Tonyan,TE,GB,,Ankle,Knee,Full Participation in Practice
+2020,8,5323,00-0034279,Equanimeous St. Brown,WR,GB,,Knee,,Limited Participation in Practice
+2020,8,6231,00-0035161,John Lovett,QB,GB,Questionable,Knee,,Limited Participation in Practice
+2020,8,1110,00-0029608,T.Y. Hilton,WR,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,8,1706,00-0030181,Jack Doyle,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,8,1793,00-0030710,Trey Burton,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,8,4054,00-0033217,Mo Alie-Cox,TE,IND,Questionable,Knee,,Limited Participation in Practice
+2020,8,1817,00-0031325,Sammy Watkins,WR,KC,Out,Hamstring,,Did Not Participate In Practice
+2020,8,5549,00-0034301,Darrel Williams,RB,KC,,Shoulder,,Full Participation in Practice
+2020,8,827,00-0028118,Tyrod Taylor,QB,LAC,Questionable,Ribs,,Full Participation in Practice
+2020,8,868,00-0028142,Virgil Green,TE,LAC,,Ankle,,Did Not Participate In Practice
+2020,8,5131,00-0034440,Justin Jackson,RB,LAC,,Knee,,Full Participation in Practice
+2020,8,6185,00-0035282,Easton Stick,QB,LAC,,Not Injury Related,,Full Participation in Practice
+2020,8,7318,00-0035908,Gabe Nabers,RB,LAC,,Ankle,,Full Participation in Practice
+2020,8,6866,00-0036382,K.J. Hill,WR,LAC,,Hip,,Full Participation in Practice
+2020,8,3271,00-0033110,Tyler Higbee,TE,LAR,Questionable,Hand,,Limited Participation in Practice
+2020,8,4089,00-0033895,Gerald Everett,TE,LAR,,Illness,,Full Participation in Practice
+2020,8,7009,00-0035934,Trishton Jackson,WR,LAR,,Illness,,Full Participation in Practice
+2020,8,5850,00-0035700,Josh Jacobs,RB,LV,,Knee,,Limited Participation in Practice
+2020,8,6870,00-0036365,Bryan Edwards,WR,LV,Questionable,Foot,Ankle,Limited Participation in Practice
+2020,8,2319,00-0031547,DeVante Parker,WR,MIA,,Groin,,Full Participation in Practice
+2020,8,3342,00-0032791,Jakeem Grant,WR,MIA,,Illness,,Full Participation in Practice
+2020,8,4085,00-0033896,Adam Shaheen,TE,MIA,Questionable,Shoulder,,Limited Participation in Practice
+2020,8,6909,00-0036364,Lynn Bowden,RB,MIA,,Not Injury Related,,Did Not Participate In Practice
+2020,8,1689,00-0030035,Adam Thielen,WR,MIN,,Shoulder,,Full Participation in Practice
+2020,8,4029,00-0033893,Dalvin Cook,RB,MIN,Questionable,Groin,,Full Participation in Practice
+2020,8,7357,00-0035976,Dan Chisena,WR,MIN,Out,Hip,,Did Not Participate In Practice
+2020,8,344,00-0027150,Julian Edelman,WR,NE,Out,Knee,,Did Not Participate In Practice
+2020,8,5878,00-0035624,N'Keal Harry,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2020,8,5890,00-0035657,Damien Harris,RB,NE,Questionable,Ankle,,Limited Participation in Practice
+2020,8,7082,00-0036225,Dalton Keene,TE,NE,Questionable,Knee,,Limited Participation in Practice
+2020,8,3199,00-0032765,Michael Thomas,WR,NO,Out,Ankle,Hamstring,Limited Participation in Practice
+2020,8,6989,00-0036219,Marquez Callaway,WR,NO,Out,Ankle,,Limited Participation in Practice
+2020,8,2168,00-0031285,Devonta Freeman,RB,NYG,Out,Ankle,,Did Not Participate In Practice
+2020,8,3200,00-0032385,Sterling Shepard,WR,NYG,,Shoulder,Toe,Limited Participation in Practice
+2020,8,4344,00-0033367,C.J. Board,WR,NYG,Questionable,Concussion,,Full Participation in Practice
+2020,8,232,00-0023500,Frank Gore,RB,NYJ,Questionable,Not Injury Related,Hand,Limited Participation in Practice
+2020,8,2410,00-0031941,Jamison Crowder,WR,NYJ,Doubtful,Groin,,Did Not Participate In Practice
+2020,8,2331,00-0032054,Breshad Perriman,WR,NYJ,Out,Concussion,,Did Not Participate In Practice
+2020,8,4943,00-0034869,Sam Darnold,QB,NYJ,,right Shoulder,,Full Participation in Practice
+2020,8,6181,00-0035259,Trevon Wesco,TE,NYJ,,Hand,,Full Participation in Practice
+2020,8,1149,00-0029137,Alshon Jeffery,WR,PHI,Out,Calf,,Did Not Participate In Practice
+2020,8,6151,00-0035243,Miles Sanders,RB,PHI,Out,Knee,,Did Not Participate In Practice
+2020,8,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Full Participation in Practice
+2020,8,2118,00-0031387,Eric Ebron,TE,PIT,,Elbow,,Full Participation in Practice
+2020,8,3354,00-0032897,Derek Watt,RB,PIT,Questionable,Hamstring,,Limited Participation in Practice
+2020,8,4040,00-0033857,JuJu Smith-Schuster,WR,PIT,,Knee,,Full Participation in Practice
+2020,8,5937,00-0035216,Diontae Johnson,WR,PIT,,Toe,,Full Participation in Practice
+2020,8,2257,00-0031045,Carlos Hyde,RB,SEA,Doubtful,Hamstring,,Did Not Participate In Practice
+2020,8,2374,00-0032211,Tyler Lockett,WR,SEA,,Not Injury Related,,Full Participation in Practice
+2020,8,4273,00-0033594,Chris Carson,RB,SEA,Questionable,Foot,,Did Not Participate In Practice
+2020,8,6012,00-0035594,Travis Homer,RB,SEA,Questionable,Knee,,Limited Participation in Practice
+2020,8,5846,00-0035640,DK Metcalf,WR,SEA,,Not Injury Related,,Full Participation in Practice
+2020,8,7135,00-0036247,Freddie Swain,WR,SEA,,Hamstring,,Full Participation in Practice
+2020,8,6931,00-0036425,DeeJay Dallas,RB,SEA,,Forearm,,Full Participation in Practice
+2020,8,5284,00-0034115,Jeffery Wilson,RB,SF,Out,Ankle,,Did Not Participate In Practice
+2020,8,5137,00-0034286,Richie James,WR,SF,Doubtful,Ankle,,Did Not Participate In Practice
+2020,8,5872,00-0035719,Deebo Samuel,WR,SF,Out,Hamstring,,Did Not Participate In Practice
+2020,8,515,00-0027656,Rob Gronkowski,TE,TB,,Shoulder,,Full Participation in Practice
+2020,8,4037,00-0033921,Chris Godwin,WR,TB,Out,Finger,,Did Not Participate In Practice
+2020,8,6290,00-0035298,Scott Miller,WR,TB,,Hip,Groin,Full Participation in Practice
+2020,8,5859,00-0035676,A.J. Brown,WR,TEN,,Knee,,Full Participation in Practice
+2020,9,223,00-0022921,Larry Fitzgerald,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,9,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,9,3242,00-0033118,Kenyan Drake,RB,ARI,Out,Ankle,,Did Not Participate In Practice
+2020,9,2315,00-0032241,Todd Gurley,RB,ATL,,Not Injury Related,,Did Not Participate In Practice
+2020,9,5110,00-0034411,Russell Gage,WR,ATL,,Shoulder,Knee,Full Participation in Practice
+2020,9,5754,00-0034788,Jaeden Graham,TE,ATL,,Knee,,Full Participation in Practice
+2020,9,4981,00-0034837,Calvin Ridley,WR,ATL,Questionable,Foot,,Did Not Participate In Practice
+2020,9,956,00-0027966,Mark Ingram,RB,BAL,Doubtful,Ankle,,Did Not Participate In Practice
+2020,9,3269,00-0032398,Chris Moore,WR,BAL,Doubtful,Thigh,,Did Not Participate In Practice
+2020,9,6847,00-0036331,Devin Duvernay,WR,BAL,Questionable,Thigh,,Limited Participation in Practice
+2020,9,886,00-0028063,Taiwan Jones,RB,BUF,Out,Hamstring,,Did Not Participate In Practice
+2020,9,2238,00-0031051,John Brown,WR,BUF,,Knee,,Full Participation in Practice
+2020,9,2341,00-0032209,T.J. Yeldon,RB,BUF,Out,Back,,Did Not Participate In Practice
+2020,9,4984,00-0034857,Josh Allen,QB,BUF,,left Shoulder,,Full Participation in Practice
+2020,9,5906,00-0035689,Dawson Knox,TE,BUF,Questionable,Calf,,Limited Participation in Practice
+2020,9,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,9,2152,00-0031237,Teddy Bridgewater,QB,CAR,,Neck,,Full Participation in Practice
+2020,9,3048,00-0031484,Chris Manhertz,TE,CAR,,Shoulder,,Full Participation in Practice
+2020,9,616,00-0027696,Jimmy Graham,TE,CHI,,Knee,Hamstring,Full Participation in Practice
+2020,9,3976,00-0033869,Mitchell Trubisky,QB,CHI,Out,right Shoulder,,Did Not Participate In Practice
+2020,9,5013,00-0034353,Anthony Miller,WR,CHI,,Toe,,Limited Participation in Practice
+2020,9,6826,00-0036290,Cole Kmet,TE,CHI,Questionable,Groin,,Limited Participation in Practice
+2020,9,3164,00-0033045,Ezekiel Elliott,RB,DAL,Questionable,Hamstring,,Limited Participation in Practice
+2020,9,5828,00-0031319,Diontae Spencer,WR,DEN,Doubtful,Shoulder,,Did Not Participate In Practice
+2020,9,3258,00-0032394,Nick Vannett,TE,DEN,Questionable,Foot,,Limited Participation in Practice
+2020,9,4351,00-0033375,Tim Patrick,WR,DEN,Questionable,Hamstring,,Limited Participation in Practice
+2020,9,5170,00-0034109,Phillip Lindsay,RB,DEN,Questionable,Foot,,Limited Participation in Practice
+2020,9,4198,00-0033572,Jamal Agnew,WR,DET,Out,Ribs,,Did Not Participate In Practice
+2020,9,4131,00-0033932,Kenny Golladay,WR,DET,Out,Hip,,Did Not Participate In Practice
+2020,9,5844,00-0035229,T.J. Hockenson,TE,DET,,Toe,,Full Participation in Practice
+2020,9,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Limited Participation in Practice
+2020,9,3280,00-0032404,Tyler Ervin,RB,GB,,Wrist,,Full Participation in Practice
+2020,9,4199,00-0033293,Aaron Jones,RB,GB,Questionable,Calf,,Limited Participation in Practice
+2020,9,4149,00-0033948,Jamaal Williams,RB,GB,,Not Injury Related,,Did Not Participate In Practice
+2020,9,5323,00-0034279,Equanimeous St. Brown,WR,GB,,Knee,,Limited Participation in Practice
+2020,9,6231,00-0035161,John Lovett,QB,GB,,Knee,,Limited Participation in Practice
+2020,9,928,00-0028002,Randall Cobb,WR,HOU,,Illness,,Full Participation in Practice
+2020,9,5032,00-0034364,Jordan Akins,TE,HOU,,Ankle,Concussion,Full Participation in Practice
+2020,9,1110,00-0029608,T.Y. Hilton,WR,IND,Doubtful,Groin,,Did Not Participate In Practice
+2020,9,1793,00-0030710,Trey Burton,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,9,3445,00-0032980,Marcus Johnson,WR,IND,Questionable,Knee,,Full Participation in Practice
+2020,9,4054,00-0033217,Mo Alie-Cox,TE,IND,Questionable,Knee,,Limited Participation in Practice
+2020,9,5100,00-0034400,Jordan Wilkins,RB,IND,,Groin,,Full Participation in Practice
+2020,9,6427,00-0035021,Ashton Dulin,WR,IND,Out,Knee,,Did Not Participate In Practice
+2020,9,6813,00-0036223,Jonathan Taylor,RB,IND,,Ankle,,Full Participation in Practice
+2020,9,6819,00-0036252,Michael Pittman,WR,IND,,Not Injury Related,,Full Participation in Practice
+2020,9,1388,00-0030549,Tyler Eifert,TE,JAX,,Neck,,Full Participation in Practice
+2020,9,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,9,4622,00-0033681,Keelan Cole,WR,JAX,,Back,,Limited Participation in Practice
+2020,9,6068,00-0035184,Devine Ozigbo,RB,JAX,Out,Hamstring,,Did Not Participate In Practice
+2020,9,6011,00-0035289,Gardner Minshew,QB,JAX,Out,right Thumb,,Did Not Participate In Practice
+2020,9,1817,00-0031325,Sammy Watkins,WR,KC,Questionable,Hamstring,,Limited Participation in Practice
+2020,9,827,00-0028118,Tyrod Taylor,QB,LAC,,Ribs,,Full Participation in Practice
+2020,9,1479,00-0030279,Keenan Allen,WR,LAC,Questionable,Illness,,"
+    "
+2020,9,3934,00-0033164,Troymaine Pope,RB,LAC,Doubtful,Concussion,,Did Not Participate In Practice
+2020,9,5131,00-0034440,Justin Jackson,RB,LAC,,Knee,,Full Participation in Practice
+2020,9,6797,00-0036355,Justin Herbert,QB,LAC,,right Shoulder,,Full Participation in Practice
+2020,9,5850,00-0035700,Josh Jacobs,RB,LV,Questionable,Knee,Illness,Limited Participation in Practice
+2020,9,6870,00-0036365,Bryan Edwards,WR,LV,,Foot,Ankle,Full Participation in Practice
+2020,9,4455,00-0033308,Matt Breida,RB,MIA,Out,Hamstring,,Did Not Participate In Practice
+2020,9,4085,00-0033896,Adam Shaheen,TE,MIA,,Shoulder,,Full Participation in Practice
+2020,9,5980,00-0035311,Myles Gaskin,RB,MIA,,Knee,,Did Not Participate In Practice
+2020,9,6311,00-0035342,Patrick Laird,RB,MIA,,Ankle,,Full Participation in Practice
+2020,9,1689,00-0030035,Adam Thielen,WR,MIN,,Shoulder,,Full Participation in Practice
+2020,9,3832,00-0032918,C.J. Ham,RB,MIN,,Shoulder,,Full Participation in Practice
+2020,9,7357,00-0035976,Dan Chisena,WR,MIN,,Hip,,Full Participation in Practice
+2020,9,5094,00-0034439,Ryan Izzo,TE,NE,Questionable,Hamstring,,Limited Participation in Practice
+2020,9,5878,00-0035624,N'Keal Harry,WR,NE,Out,Concussion,,Did Not Participate In Practice
+2020,9,5890,00-0035657,Damien Harris,RB,NE,Questionable,Ankle,,Limited Participation in Practice
+2020,9,6973,00-0036096,J.J. Taylor,RB,NE,Out,Illness,,Did Not Participate In Practice
+2020,9,7082,00-0036225,Dalton Keene,TE,NE,Questionable,Knee,,Limited Participation in Practice
+2020,9,289,00-0020531,Drew Brees,QB,NO,,right Shoulder,,Full Participation in Practice
+2020,9,2399,00-0032200,Ty Montgomery,RB,NO,,Hamstring,,Full Participation in Practice
+2020,9,3199,00-0032765,Michael Thomas,WR,NO,Questionable,Ankle,Hamstring,Limited Participation in Practice
+2020,9,4035,00-0033906,Alvin Kamara,RB,NO,,Foot,,Full Participation in Practice
+2020,9,6989,00-0036219,Marquez Callaway,WR,NO,,Ankle,,Full Participation in Practice
+2020,9,642,00-0027891,Golden Tate,WR,NYG,,Not Injury Related,,Full Participation in Practice
+2020,9,2168,00-0031285,Devonta Freeman,RB,NYG,Out,Ankle,,Limited Participation in Practice
+2020,9,3200,00-0032385,Sterling Shepard,WR,NYG,,Shoulder,Toe,Limited Participation in Practice
+2020,9,232,00-0023500,Frank Gore,RB,NYJ,,Hand,Not Injury Related,Full Participation in Practice
+2020,9,2410,00-0031941,Jamison Crowder,WR,NYJ,Questionable,Groin,,Limited Participation in Practice
+2020,9,2331,00-0032054,Breshad Perriman,WR,NYJ,,Concussion,,Full Participation in Practice
+2020,9,5260,00-0034631,Vyncint Smith,WR,NYJ,Doubtful,Groin,,Did Not Participate In Practice
+2020,9,4943,00-0034869,Sam Darnold,QB,NYJ,Doubtful,right Shoulder,,Did Not Participate In Practice
+2020,9,6181,00-0035259,Trevon Wesco,TE,NYJ,Out,Ankle,,Did Not Participate In Practice
+2020,9,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Full Participation in Practice
+2020,9,1587,00-0030470,Vance McDonald,TE,PIT,Questionable,Illness,,Did Not Participate In Practice
+2020,9,58,00-0025418,Greg Olsen,TE,SEA,,Foot,,Full Participation in Practice
+2020,9,2257,00-0031045,Carlos Hyde,RB,SEA,Out,Hamstring,,Did Not Participate In Practice
+2020,9,2374,00-0032211,Tyler Lockett,WR,SEA,,Not Injury Related,,Full Participation in Practice
+2020,9,4274,00-0033589,David Moore,WR,SEA,,Ankle,Back,Limited Participation in Practice
+2020,9,4273,00-0033594,Chris Carson,RB,SEA,Out,Foot,,Did Not Participate In Practice
+2020,9,6012,00-0035594,Travis Homer,RB,SEA,,Knee,,Limited Participation in Practice
+2020,9,5846,00-0035640,DK Metcalf,WR,SEA,,Not Injury Related,,Full Participation in Practice
+2020,9,6931,00-0036425,DeeJay Dallas,RB,SEA,,Forearm,Wrist,Full Participation in Practice
+2020,9,1837,00-0031345,Jimmy Garoppolo,QB,SF,Out,Ankle,,Did Not Participate In Practice
+2020,9,2378,00-0032058,Tevin Coleman,RB,SF,Out,Knee,,Did Not Participate In Practice
+2020,9,4217,00-0033288,George Kittle,TE,SF,Out,Foot,,Did Not Participate In Practice
+2020,9,5137,00-0034286,Richie James,WR,SF,Questionable,Ankle,,Limited Participation in Practice
+2020,9,4992,00-0034860,Dante Pettis,WR,SF,,Shoulder,,Did Not Participate In Practice
+2020,9,5872,00-0035719,Deebo Samuel,WR,SF,Out,Hamstring,,Did Not Participate In Practice
+2020,9,6803,00-0036261,Brandon Aiyuk,WR,SF,Out,Not Injury Related,,"
+    "
+2020,9,4037,00-0033921,Chris Godwin,WR,TB,Questionable,Finger,,Full Participation in Practice
+2020,9,6290,00-0035298,Scott Miller,WR,TB,,Hip,Groin,Full Participation in Practice
+2020,9,2822,00-0032009,Adam Humphries,WR,TEN,Out,Concussion,,Did Not Participate In Practice
+2020,9,5859,00-0035676,A.J. Brown,WR,TEN,,Knee,,Full Participation in Practice
+2020,9,2291,00-0028411,Dontrelle Inman,WR,WAS,Doubtful,Hamstring,,Did Not Participate In Practice
+2020,9,2251,00-0031260,Logan Thomas,TE,WAS,,Ankle,,Full Participation in Practice
+2020,9,7407,00-0036142,Isaiah Wright,WR,WAS,,Shoulder,,Full Participation in Practice
+2020,10,223,00-0022921,Larry Fitzgerald,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,10,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,10,2360,00-0031558,Maxx Williams,TE,ARI,Questionable,Ankle,,Limited Participation in Practice
+2020,10,3242,00-0033118,Kenyan Drake,RB,ARI,Questionable,Ankle,,Limited Participation in Practice
+2020,10,6778,00-0035752,Chris Streveler,QB,ARI,,Illness,,Full Participation in Practice
+2020,10,956,00-0027966,Mark Ingram,RB,BAL,Questionable,Ankle,,Full Participation in Practice
+2020,10,886,00-0028063,Taiwan Jones,RB,BUF,Out,Hamstring,,Did Not Participate In Practice
+2020,10,2238,00-0031051,John Brown,WR,BUF,,Knee,,Full Participation in Practice
+2020,10,2341,00-0032209,T.J. Yeldon,RB,BUF,,Back,,Full Participation in Practice
+2020,10,4984,00-0034857,Josh Allen,QB,BUF,,left Shoulder,,Full Participation in Practice
+2020,10,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,10,2431,00-0032063,Mike Davis,RB,CAR,,Toe,,Full Participation in Practice
+2020,10,4034,00-0033280,Christian McCaffrey,RB,CAR,Out,Shoulder,,Did Not Participate In Practice
+2020,10,4995,00-0034365,Ian Thomas,TE,CAR,,Not Injury Related,,Did Not Participate In Practice
+2020,10,5162,00-0034578,Reggie Bonnafon,RB,CAR,Out,Ankle,,Did Not Participate In Practice
+2020,10,616,00-0027696,Jimmy Graham,TE,CHI,,Not Injury Related,,Full Participation in Practice
+2020,10,1992,00-0031428,Allen Robinson,WR,CHI,Questionable,Knee,,Limited Participation in Practice
+2020,10,3976,00-0033869,Mitchell Trubisky,QB,CHI,Out,right Shoulder,,Did Not Participate In Practice
+2020,10,5892,00-0035685,David Montgomery,RB,CHI,Out,Concussion,,Did Not Participate In Practice
+2020,10,6826,00-0036290,Cole Kmet,TE,CHI,Questionable,Groin,,Limited Participation in Practice
+2020,10,4038,00-0033460,John Ross,WR,CIN,Out,Foot,,Did Not Participate In Practice
+2020,10,4147,00-0033526,Samaje Perine,RB,CIN,,Knee,,Full Participation in Practice
+2020,10,4018,00-0033897,Joe Mixon,RB,CIN,Doubtful,Foot,,Did Not Participate In Practice
+2020,10,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,,Full Participation in Practice
+2020,10,3202,00-0032392,Austin Hooper,TE,CLE,,Abdomen,,Full Participation in Practice
+2020,10,5828,00-0031319,Diontae Spencer,WR,DEN,Questionable,Shoulder,,Full Participation in Practice
+2020,10,4351,00-0033375,Tim Patrick,WR,DEN,,Hamstring,,Full Participation in Practice
+2020,10,5857,00-0035644,Noah Fant,TE,DEN,,Ankle,,Full Participation in Practice
+2020,10,6783,00-0036407,Jerry Jeudy,WR,DEN,Questionable,Shoulder,,Limited Participation in Practice
+2020,10,421,00-0026498,Matthew Stafford,QB,DET,,Neck,,Full Participation in Practice
+2020,10,4198,00-0033572,Jamal Agnew,WR,DET,Questionable,Ribs,,Limited Participation in Practice
+2020,10,4131,00-0033932,Kenny Golladay,WR,DET,Out,Hip,,Did Not Participate In Practice
+2020,10,5844,00-0035229,T.J. Hockenson,TE,DET,Questionable,Toe,,Limited Participation in Practice
+2020,10,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Full Participation in Practice
+2020,10,3280,00-0032404,Tyler Ervin,RB,GB,,Wrist,,Full Participation in Practice
+2020,10,4199,00-0033293,Aaron Jones,RB,GB,,Calf,,Full Participation in Practice
+2020,10,4602,00-0033757,Robert Tonyan,TE,GB,Questionable,Ankle,,Did Not Participate In Practice
+2020,10,5323,00-0034279,Equanimeous St. Brown,WR,GB,Questionable,Knee,,Limited Participation in Practice
+2020,10,6231,00-0035161,John Lovett,QB,GB,Out,Knee,,Did Not Participate In Practice
+2020,10,6519,00-0035181,Darrius Shepherd,WR,GB,Questionable,Shoulder,,Limited Participation in Practice
+2020,10,208,00-0021206,Josh McCown,QB,HOU,Out,Not Injury Related,,"
+    "
+2020,10,2391,00-0032187,David Johnson,RB,HOU,Out,Concussion,,Did Not Participate In Practice
+2020,10,1110,00-0029608,T.Y. Hilton,WR,IND,,Groin,,Full Participation in Practice
+2020,10,1706,00-0030181,Jack Doyle,TE,IND,Out,Concussion,,Did Not Participate In Practice
+2020,10,4054,00-0033217,Mo Alie-Cox,TE,IND,Questionable,Knee,,Full Participation in Practice
+2020,10,1388,00-0030549,Tyler Eifert,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,10,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,10,4951,00-0034777,D.J. Chark,WR,JAX,,Illness,,Full Participation in Practice
+2020,10,6068,00-0035184,Devine Ozigbo,RB,JAX,Out,Hamstring,,Did Not Participate In Practice
+2020,10,6011,00-0035289,Gardner Minshew,QB,JAX,Out,right Thumb,,Did Not Participate In Practice
+2020,10,6814,00-0036268,Laviska Shenault,WR,JAX,Out,Hamstring,,Did Not Participate In Practice
+2020,10,3496,00-0032725,Stephen Anderson,TE,LAC,,Foot,,Full Participation in Practice
+2020,10,3934,00-0033164,Troymaine Pope,RB,LAC,Questionable,Neck,,Full Participation in Practice
+2020,10,5131,00-0034440,Justin Jackson,RB,LAC,Out,Knee,,Did Not Participate In Practice
+2020,10,4039,00-0033908,Cooper Kupp,WR,LAR,,Oblique,,Full Participation in Practice
+2020,10,5916,00-0035664,Darrell Henderson,RB,LAR,,Quadricep,,Full Participation in Practice
+2020,10,2505,00-0031610,Darren Waller,TE,LV,,Back,,Full Participation in Practice
+2020,10,6109,00-0035125,Alec Ingold,RB,LV,,Ribs,,Full Participation in Practice
+2020,10,6870,00-0036365,Bryan Edwards,WR,LV,,Ankle,,Full Participation in Practice
+2020,10,4455,00-0033308,Matt Breida,RB,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2020,10,4085,00-0033896,Adam Shaheen,TE,MIA,,Shoulder,,Full Participation in Practice
+2020,10,5008,00-0034798,Durham Smythe,TE,MIA,Questionable,Concussion,,Full Participation in Practice
+2020,10,6311,00-0035342,Patrick Laird,RB,MIA,,Ankle,,Full Participation in Practice
+2020,10,1689,00-0030035,Adam Thielen,WR,MIN,,Shoulder,,Full Participation in Practice
+2020,10,3832,00-0032918,C.J. Ham,RB,MIN,,Shoulder,,Full Participation in Practice
+2020,10,6126,00-0034970,Irv Smith,TE,MIN,Out,Groin,,Did Not Participate In Practice
+2020,10,5094,00-0034439,Ryan Izzo,TE,NE,Questionable,Hamstring,,Limited Participation in Practice
+2020,10,5878,00-0035624,N'Keal Harry,WR,NE,Questionable,Concussion,,Limited Participation in Practice
+2020,10,5890,00-0035657,Damien Harris,RB,NE,Questionable,Ankle,Chest,Limited Participation in Practice
+2020,10,6973,00-0036096,J.J. Taylor,RB,NE,,Illness,,Limited Participation in Practice
+2020,10,289,00-0020531,Drew Brees,QB,NO,,right Shoulder,,Limited Participation in Practice
+2020,10,3391,00-0032450,Dwayne Washington,RB,NO,Questionable,Back,,Did Not Participate In Practice
+2020,10,3199,00-0032765,Michael Thomas,WR,NO,,Ankle,Hamstring,Full Participation in Practice
+2020,10,642,00-0027891,Golden Tate,WR,NYG,Questionable,Knee,,Limited Participation in Practice
+2020,10,2168,00-0031285,Devonta Freeman,RB,NYG,Out,Ankle,,Did Not Participate In Practice
+2020,10,3200,00-0032385,Sterling Shepard,WR,NYG,,Toe,Hip,Limited Participation in Practice
+2020,10,6146,00-0034988,Kaden Smith,TE,NYG,,Concussion,,Full Participation in Practice
+2020,10,1149,00-0029137,Alshon Jeffery,WR,PHI,,Calf,,Full Participation in Practice
+2020,10,6151,00-0035243,Miles Sanders,RB,PHI,,Knee,,Full Participation in Practice
+2020,10,2118,00-0031387,Eric Ebron,TE,PIT,,Not Injury Related,,Full Participation in Practice
+2020,10,3354,00-0032897,Derek Watt,RB,PIT,,Hamstring,,Full Participation in Practice
+2020,10,4040,00-0033857,JuJu Smith-Schuster,WR,PIT,,Knee,,Full Participation in Practice
+2020,10,6878,00-0036336,Anthony McFarland,RB,PIT,Questionable,Illness,,Did Not Participate In Practice
+2020,10,58,00-0025418,Greg Olsen,TE,SEA,,Foot,,Full Participation in Practice
+2020,10,1373,00-0030565,Geno Smith,QB,SEA,,Knee,,Full Participation in Practice
+2020,10,2257,00-0031045,Carlos Hyde,RB,SEA,Questionable,Hamstring,,Limited Participation in Practice
+2020,10,4273,00-0033594,Chris Carson,RB,SEA,Questionable,Foot,,Did Not Participate In Practice
+2020,10,5902,00-0035022,Penny Hart,WR,SEA,Questionable,Knee,,Did Not Participate In Practice
+2020,10,6012,00-0035594,Travis Homer,RB,SEA,,Knee,,Limited Participation in Practice
+2020,10,7135,00-0036247,Freddie Swain,WR,SEA,Questionable,Foot,,Did Not Participate In Practice
+2020,10,6931,00-0036425,DeeJay Dallas,RB,SEA,,Forearm,Wrist,Full Participation in Practice
+2020,10,2378,00-0032058,Tevin Coleman,RB,SF,Out,Knee,,Did Not Participate In Practice
+2020,10,4218,00-0033292,Trent Taylor,WR,SF,Questionable,Back,,Full Participation in Practice
+2020,10,4854,00-0034054,River Cracraft,WR,SF,Questionable,Quadricep,,Limited Participation in Practice
+2020,10,5872,00-0035719,Deebo Samuel,WR,SF,Out,Hamstring,,Did Not Participate In Practice
+2020,10,515,00-0027656,Rob Gronkowski,TE,TB,,Not Injury Related,,Full Participation in Practice
+2020,10,3852,00-0033006,Jaydon Mickens,WR,TB,Questionable,Not Injury Related,,Did Not Participate In Practice
+2020,10,4037,00-0033921,Chris Godwin,WR,TB,,Finger,,Full Participation in Practice
+2020,10,6290,00-0035298,Scott Miller,WR,TB,,Hip,Groin,Full Participation in Practice
+2020,10,6960,00-0036427,Tyler Johnson,WR,TB,,Not Injury Related,,Limited Participation in Practice
+2020,10,2446,00-0031585,MyCole Pruitt,TE,TEN,Out,Knee,Ankle,Did Not Participate In Practice
+2020,10,2822,00-0032009,Adam Humphries,WR,TEN,Out,Concussion,,Did Not Participate In Practice
+2020,10,4036,00-0033871,Corey Davis,WR,TEN,,Not Injury Related,,Did Not Participate In Practice
+2020,10,5859,00-0035676,A.J. Brown,WR,TEN,,Knee,,Full Participation in Practice
+2020,10,2291,00-0028411,Dontrelle Inman,WR,WAS,Out,Hamstring,,Limited Participation in Practice
+2020,10,5275,00-0034207,Jeff Badet,WR,WAS,Questionable,Hamstring,,Full Participation in Practice
+2020,10,5127,00-0034577,Kyle Allen,QB,WAS,Out,Ankle,,Did Not Participate In Practice
+2020,10,6945,00-0036328,Antonio Gibson,RB,WAS,,Shoulder,,Full Participation in Practice
+2020,11,223,00-0022921,Larry Fitzgerald,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,11,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,11,2360,00-0031558,Maxx Williams,TE,ARI,Questionable,Ankle,,Limited Participation in Practice
+2020,11,3242,00-0033118,Kenyan Drake,RB,ARI,,Ankle,,Full Participation in Practice
+2020,11,4323,00-0033258,Darrell Daniels,TE,ARI,Questionable,Ankle,,Did Not Participate In Practice
+2020,11,2315,00-0032241,Todd Gurley,RB,ATL,,Not Injury Related,,Did Not Participate In Practice
+2020,11,5754,00-0034788,Jaeden Graham,TE,ATL,,Knee,Toe,Full Participation in Practice
+2020,11,4981,00-0034837,Calvin Ridley,WR,ATL,,Foot,,Limited Participation in Practice
+2020,11,6271,00-0035208,Olamide Zaccheaus,WR,ATL,,Knee,,Limited Participation in Practice
+2020,11,956,00-0027966,Mark Ingram,RB,BAL,,Not Injury Related,,Did Not Participate In Practice
+2020,11,5974,00-0035146,Trace McSorley,QB,BAL,,Not Injury Related,,Did Not Participate In Practice
+2020,11,2152,00-0031237,Teddy Bridgewater,QB,CAR,Questionable,Knee,,Limited Participation in Practice
+2020,11,3048,00-0031484,Chris Manhertz,TE,CAR,Questionable,Shoulder,,Limited Participation in Practice
+2020,11,2431,00-0032063,Mike Davis,RB,CAR,,Thumb,,Full Participation in Practice
+2020,11,4034,00-0033280,Christian McCaffrey,RB,CAR,Out,Shoulder,,Did Not Participate In Practice
+2020,11,830,00-0027942,A.J. Green,WR,CIN,,Not Injury Related,,Full Participation in Practice
+2020,11,3652,00-0033114,Mike Thomas,WR,CIN,Questionable,Hamstring,,Limited Participation in Practice
+2020,11,4018,00-0033897,Joe Mixon,RB,CIN,Out,Foot,,Did Not Participate In Practice
+2020,11,6801,00-0036410,Tee Higgins,WR,CIN,,Illness,,Full Participation in Practice
+2020,11,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,,Full Participation in Practice
+2020,11,829,00-0027973,Andy Dalton,QB,DAL,,Concussion,,Full Participation in Practice
+2020,11,3164,00-0033045,Ezekiel Elliott,RB,DAL,,Hamstring,,Full Participation in Practice
+2020,11,5857,00-0035644,Noah Fant,TE,DEN,Questionable,Ribs,,Full Participation in Practice
+2020,11,5854,00-0035704,Drew Lock,QB,DEN,Questionable,Ribs,,Limited Participation in Practice
+2020,11,6783,00-0036407,Jerry Jeudy,WR,DEN,,Ankle,,Full Participation in Practice
+2020,11,491,00-0026035,Danny Amendola,WR,DET,Out,Hip,,Did Not Participate In Practice
+2020,11,421,00-0026498,Matthew Stafford,QB,DET,Questionable,right Thumb,,Limited Participation in Practice
+2020,11,1067,00-0029293,Marvin Jones,WR,DET,,Knee,,Full Participation in Practice
+2020,11,4198,00-0033572,Jamal Agnew,WR,DET,,Ribs,,Full Participation in Practice
+2020,11,4131,00-0033932,Kenny Golladay,WR,DET,Out,Hip,,Did Not Participate In Practice
+2020,11,5844,00-0035229,T.J. Hockenson,TE,DET,,Toe,,Full Participation in Practice
+2020,11,6790,00-0036275,D'Andre Swift,RB,DET,Out,Concussion,,Did Not Participate In Practice
+2020,11,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Full Participation in Practice
+2020,11,2133,00-0031381,Davante Adams,WR,GB,,Ankle,,Limited Participation in Practice
+2020,11,3280,00-0032404,Tyler Ervin,RB,GB,Out,Wrist,Ribs,Did Not Participate In Practice
+2020,11,4602,00-0033757,Robert Tonyan,TE,GB,,Ankle,,Full Participation in Practice
+2020,11,5323,00-0034279,Equanimeous St. Brown,WR,GB,Questionable,Knee,,Limited Participation in Practice
+2020,11,5185,00-0034521,Allen Lazard,WR,GB,Questionable,Core,,Limited Participation in Practice
+2020,11,6519,00-0035181,Darrius Shepherd,WR,GB,Questionable,Shoulder,,Full Participation in Practice
+2020,11,1555,00-0030085,Kenny Stills,WR,HOU,Questionable,Back,,Limited Participation in Practice
+2020,11,2382,00-0032257,Duke Johnson,RB,HOU,,Illness,,Full Participation in Practice
+2020,11,6293,00-0035304,Cullen Gillaspia,RB,HOU,Questionable,Back,,Limited Participation in Practice
+2020,11,1110,00-0029608,T.Y. Hilton,WR,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,11,1706,00-0030181,Jack Doyle,TE,IND,Questionable,Concussion,,Full Participation in Practice
+2020,11,1793,00-0030710,Trey Burton,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,11,4054,00-0033217,Mo Alie-Cox,TE,IND,,Knee,,Did Not Participate In Practice
+2020,11,7404,00-0036005,Noah Togiai,TE,IND,Questionable,Knee,,Did Not Participate In Practice
+2020,11,1388,00-0030549,Tyler Eifert,TE,JAX,,Shoulder,,Full Participation in Practice
+2020,11,2476,00-0031951,James O'Shaughnessy,TE,JAX,Out,Knee,,Did Not Participate In Practice
+2020,11,6068,00-0035184,Devine Ozigbo,RB,JAX,,Hamstring,,Full Participation in Practice
+2020,11,6011,00-0035289,Gardner Minshew,QB,JAX,Questionable,right Thumb,,Limited Participation in Practice
+2020,11,6955,00-0035831,James Robinson,RB,JAX,,Shoulder,,Full Participation in Practice
+2020,11,6857,00-0036254,Collin Johnson,WR,JAX,Questionable,Hamstring,,Limited Participation in Practice
+2020,11,6814,00-0036268,Laviska Shenault,WR,JAX,Out,Hamstring,,Did Not Participate In Practice
+2020,11,1817,00-0031325,Sammy Watkins,WR,KC,Questionable,Hamstring,Calf,Limited Participation in Practice
+2020,11,5549,00-0034301,Darrel Williams,RB,KC,,Illness,,Full Participation in Practice
+2020,11,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,,Illness,,Full Participation in Practice
+2020,11,827,00-0028118,Tyrod Taylor,QB,LAC,Questionable,Ribs,,Full Participation in Practice
+2020,11,2505,00-0031610,Darren Waller,TE,LV,,Back,,Full Participation in Practice
+2020,11,3868,00-0033025,Jalen Richard,RB,LV,Questionable,Chest,,Did Not Participate In Practice
+2020,11,6109,00-0035125,Alec Ingold,RB,LV,,Ribs,,Limited Participation in Practice
+2020,11,4455,00-0033308,Matt Breida,RB,MIA,,Hamstring,,Full Participation in Practice
+2020,11,5008,00-0034798,Durham Smythe,TE,MIA,,Knee,,Full Participation in Practice
+2020,11,6768,00-0036212,Tua Tagovailoa,QB,MIA,,Foot,,Full Participation in Practice
+2020,11,3832,00-0032918,C.J. Ham,RB,MIN,,Not Injury Related,,Did Not Participate In Practice
+2020,11,6126,00-0034970,Irv Smith,TE,MIN,Questionable,Groin,,Limited Participation in Practice
+2020,11,312,00-0026293,Matt Slater,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,11,5094,00-0034439,Ryan Izzo,TE,NE,Questionable,Hamstring,Hand,Limited Participation in Practice
+2020,11,5878,00-0035624,N'Keal Harry,WR,NE,Questionable,Shoulder,,Limited Participation in Practice
+2020,11,5890,00-0035657,Damien Harris,RB,NE,Questionable,Ankle,Chest,Limited Participation in Practice
+2020,11,6973,00-0036096,J.J. Taylor,RB,NE,Out,Not Injury Related,,"
+    "
+2020,11,289,00-0020531,Drew Brees,QB,NO,,right Shoulder,Ribs,Did Not Participate In Practice
+2020,11,1777,00-0030216,Josh Hill,TE,NO,Out,Concussion,,Did Not Participate In Practice
+2020,11,3391,00-0032450,Dwayne Washington,RB,NO,Out,Back,,Did Not Participate In Practice
+2020,11,4035,00-0033906,Alvin Kamara,RB,NO,,Foot,,Full Participation in Practice
+2020,11,5026,00-0034765,Tre'Quan Smith,WR,NO,,Concussion,,Full Participation in Practice
+2020,11,232,00-0023500,Frank Gore,RB,NYJ,,Not Injury Related,,Full Participation in Practice
+2020,11,2331,00-0032054,Breshad Perriman,WR,NYJ,,Shoulder,,Full Participation in Practice
+2020,11,5260,00-0034631,Vyncint Smith,WR,NYJ,,Groin,,Full Participation in Practice
+2020,11,4943,00-0034869,Sam Darnold,QB,NYJ,Doubtful,right Shoulder,,Did Not Participate In Practice
+2020,11,4651,00-0033725,Corey Clement,RB,PHI,,Illness,,Did Not Participate In Practice
+2020,11,5863,00-0035246,J.J. Arcega-Whiteside,WR,PHI,,Illness,,Did Not Participate In Practice
+2020,11,7086,00-0036398,John Hightower,WR,PHI,,Illness,,Full Participation in Practice
+2020,11,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Full Participation in Practice
+2020,11,4696,00-0033838,Trey Edmunds,RB,PIT,Out,Hamstring,,Did Not Participate In Practice
+2020,11,4040,00-0033857,JuJu Smith-Schuster,WR,PIT,,Not Injury Related,,Full Participation in Practice
+2020,11,5107,00-0034331,Jaylen Samuels,RB,PIT,Out,Quadricep,,Did Not Participate In Practice
+2020,11,6878,00-0036336,Anthony McFarland,RB,PIT,,Illness,,Full Participation in Practice
+2020,11,58,00-0025418,Greg Olsen,TE,SEA,,Foot,,Full Participation in Practice
+2020,11,2257,00-0031045,Carlos Hyde,RB,SEA,,Hamstring,,Full Participation in Practice
+2020,11,2374,00-0032211,Tyler Lockett,WR,SEA,Questionable,Knee,,Limited Participation in Practice
+2020,11,4273,00-0033594,Chris Carson,RB,SEA,Questionable,Foot,,Did Not Participate In Practice
+2020,11,5902,00-0035022,Penny Hart,WR,SEA,,Knee,,Full Participation in Practice
+2020,11,6012,00-0035594,Travis Homer,RB,SEA,Doubtful,Knee,Thumb,Did Not Participate In Practice
+2020,11,7135,00-0036247,Freddie Swain,WR,SEA,,Foot,,Full Participation in Practice
+2020,11,515,00-0027656,Rob Gronkowski,TE,TB,,Not Injury Related,,Full Participation in Practice
+2020,11,4037,00-0033921,Chris Godwin,WR,TB,,Finger,,Full Participation in Practice
+2020,11,5409,00-0034613,Tanner Hudson,TE,TB,Out,Not Injury Related,,Did Not Participate In Practice
+2020,11,6290,00-0035298,Scott Miller,WR,TB,,Hip,Groin,Full Participation in Practice
+2020,11,2114,00-0031209,Senorise Perry,RB,TEN,,Knee,,Full Participation in Practice
+2020,11,2446,00-0031585,MyCole Pruitt,TE,TEN,Out,Knee,,Did Not Participate In Practice
+2020,11,2822,00-0032009,Adam Humphries,WR,TEN,Out,Concussion,,Did Not Participate In Practice
+2020,11,4036,00-0033871,Corey Davis,WR,TEN,,Not Injury Related,,Full Participation in Practice
+2020,11,5859,00-0035676,A.J. Brown,WR,TEN,,Knee,,Full Participation in Practice
+2020,11,2291,00-0028411,Dontrelle Inman,WR,WAS,Questionable,Hamstring,,Full Participation in Practice
+2020,11,7407,00-0036142,Isaiah Wright,WR,WAS,Questionable,Illness,,Did Not Participate In Practice
+2020,12,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Illness,,Full Participation in Practice
+2020,12,2360,00-0031558,Maxx Williams,TE,ARI,,Illness,,Full Participation in Practice
+2020,12,4323,00-0033258,Darrell Daniels,TE,ARI,Out,Ankle,,Did Not Participate In Practice
+2020,12,5849,00-0035228,Kyler Murray,QB,ARI,,right Shoulder,,Full Participation in Practice
+2020,12,947,00-0027944,Julio Jones,WR,ATL,Questionable,Hamstring,,Did Not Participate In Practice
+2020,12,963,00-0028042,Luke Stocker,TE,ATL,,Foot,,Full Participation in Practice
+2020,12,2315,00-0032241,Todd Gurley,RB,ATL,Out,Knee,,Did Not Participate In Practice
+2020,12,4973,00-0034830,Hayden Hurst,TE,ATL,Questionable,Ankle,,Limited Participation in Practice
+2020,12,4981,00-0034837,Calvin Ridley,WR,ATL,,Foot,,Limited Participation in Practice
+2020,12,6002,00-0035273,Qadree Ollison,RB,ATL,,Illness,,Did Not Participate In Practice
+2020,12,1603,00-0030089,Luke Willson,TE,BAL,Questionable,Illness,,"
+    "
+2020,12,5012,00-0034753,Mark Andrews,TE,BAL,Questionable,Thigh,,Limited Participation in Practice
+2020,12,886,00-0028063,Taiwan Jones,RB,BUF,,Hamstring,,Full Participation in Practice
+2020,12,812,00-0028097,Lee Smith,TE,BUF,,Illness,,Did Not Participate In Practice
+2020,12,2238,00-0031051,John Brown,WR,BUF,Out,Ankle,,Did Not Participate In Practice
+2020,12,5906,00-0035689,Dawson Knox,TE,BUF,,Hamstring,,Full Participation in Practice
+2020,12,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,12,2152,00-0031237,Teddy Bridgewater,QB,CAR,,Knee,,Full Participation in Practice
+2020,12,4034,00-0033280,Christian McCaffrey,RB,CAR,Questionable,Shoulder,,Limited Participation in Practice
+2020,12,4226,00-0033296,Alex Armah,RB,CAR,,Ankle,,Full Participation in Practice
+2020,12,4878,00-0034052,Brandon Zylstra,WR,CAR,Questionable,Shoulder,,Full Participation in Practice
+2020,12,4983,00-0034827,D.J. Moore,WR,CAR,,Shoulder,,Full Participation in Practice
+2020,12,616,00-0027696,Jimmy Graham,TE,CHI,,Not Injury Related,,Full Participation in Practice
+2020,12,1029,00-0029567,Nick Foles,QB,CHI,Doubtful,Hip,,Did Not Participate In Practice
+2020,12,1535,00-0030578,Cordarrelle Patterson,WR,CHI,,Calf,,Full Participation in Practice
+2020,12,3976,00-0033869,Mitchell Trubisky,QB,CHI,,right Shoulder,,Full Participation in Practice
+2020,12,5892,00-0035685,David Montgomery,RB,CHI,,Concussion,,Full Participation in Practice
+2020,12,830,00-0027942,A.J. Green,WR,CIN,,Not Injury Related,,Full Participation in Practice
+2020,12,1386,00-0030456,Giovani Bernard,RB,CIN,Questionable,Concussion,,Full Participation in Practice
+2020,12,3652,00-0033114,Mike Thomas,WR,CIN,Doubtful,Hamstring,,Did Not Participate In Practice
+2020,12,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,,Full Participation in Practice
+2020,12,4125,00-0033911,Taywan Taylor,WR,CLE,,Not Injury Related,,Full Participation in Practice
+2020,12,5536,00-0034253,Dontrell Hilliard,RB,CLE,,Not Injury Related,,Full Participation in Practice
+2020,12,2422,00-0032062,Blake Bell,TE,DAL,,Back,,Full Participation in Practice
+2020,12,3164,00-0033045,Ezekiel Elliott,RB,DAL,,Hamstring,,Full Participation in Practice
+2020,12,5857,00-0035644,Noah Fant,TE,DEN,,Ribs,,Full Participation in Practice
+2020,12,5854,00-0035704,Drew Lock,QB,DEN,,Ribs,,Full Participation in Practice
+2020,12,6783,00-0036407,Jerry Jeudy,WR,DEN,Questionable,Achilles,Ankle,Limited Participation in Practice
+2020,12,491,00-0026035,Danny Amendola,WR,DET,Out,Hip,,Did Not Participate In Practice
+2020,12,421,00-0026498,Matthew Stafford,QB,DET,,right Thumb,,Full Participation in Practice
+2020,12,3895,00-0033094,Marvin Hall,WR,DET,,Toe,,Full Participation in Practice
+2020,12,4131,00-0033932,Kenny Golladay,WR,DET,Out,Hip,,Did Not Participate In Practice
+2020,12,5844,00-0035229,T.J. Hockenson,TE,DET,,Shoulder,,Full Participation in Practice
+2020,12,6790,00-0036275,D'Andre Swift,RB,DET,Questionable,Concussion,,Limited Participation in Practice
+2020,12,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Limited Participation in Practice
+2020,12,2133,00-0031381,Davante Adams,WR,GB,,Ankle,,Limited Participation in Practice
+2020,12,3280,00-0032404,Tyler Ervin,RB,GB,Questionable,Wrist,Ribs,Limited Participation in Practice
+2020,12,4602,00-0033757,Robert Tonyan,TE,GB,,Ankle,,Full Participation in Practice
+2020,12,5086,00-0034272,Marquez Valdes-Scantling,WR,GB,Questionable,Achilles,,Did Not Participate In Practice
+2020,12,5323,00-0034279,Equanimeous St. Brown,WR,GB,Questionable,Knee,,Limited Participation in Practice
+2020,12,5185,00-0034521,Allen Lazard,WR,GB,,Core,,Limited Participation in Practice
+2020,12,6519,00-0035181,Darrius Shepherd,WR,GB,,Shoulder,,Full Participation in Practice
+2020,12,208,00-0021206,Josh McCown,QB,HOU,Out,Illness,,Did Not Participate In Practice
+2020,12,928,00-0028002,Randall Cobb,WR,HOU,,Toe,,Did Not Participate In Practice
+2020,12,1555,00-0030085,Kenny Stills,WR,HOU,Out,Quadricep,,Limited Participation in Practice
+2020,12,6293,00-0035304,Cullen Gillaspia,RB,HOU,Out,Back,,Did Not Participate In Practice
+2020,12,331,00-0022942,Philip Rivers,QB,IND,Questionable,Toe,,Limited Participation in Practice
+2020,12,4319,00-0033251,Zach Pascal,WR,IND,Questionable,Knee,Foot,Limited Participation in Practice
+2020,12,7404,00-0036005,Noah Togiai,TE,IND,,Knee,,Full Participation in Practice
+2020,12,6813,00-0036223,Jonathan Taylor,RB,IND,,Not Injury Related,,Limited Participation in Practice
+2020,12,1388,00-0030549,Tyler Eifert,TE,JAX,,Concussion,,Full Participation in Practice
+2020,12,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Knee,Not Injury Related,Full Participation in Practice
+2020,12,2381,00-0032128,Chris Conley,WR,JAX,Out,Hip,,Did Not Participate In Practice
+2020,12,4718,00-0033854,Dare Ogunbowale,RB,JAX,Questionable,Hand,,Full Participation in Practice
+2020,12,4951,00-0034777,D.J. Chark,WR,JAX,Out,Ribs,,Did Not Participate In Practice
+2020,12,6011,00-0035289,Gardner Minshew,QB,JAX,Questionable,right Thumb,,Limited Participation in Practice
+2020,12,6814,00-0036268,Laviska Shenault,WR,JAX,,Hamstring,,Full Participation in Practice
+2020,12,1466,00-0030506,Travis Kelce,TE,KC,,Pectoral,,Full Participation in Practice
+2020,12,1817,00-0031325,Sammy Watkins,WR,KC,,Calf,Hamstring,Full Participation in Practice
+2020,12,4994,00-0034799,Kalen Ballage,RB,LAC,Questionable,Ankle,Calf,Limited Participation in Practice
+2020,12,3271,00-0033110,Tyler Higbee,TE,LAR,Questionable,Elbow,,Did Not Participate In Practice
+2020,12,2325,00-0031549,Nelson Agholor,WR,LV,,Knee,,Full Participation in Practice
+2020,12,3868,00-0033025,Jalen Richard,RB,LV,,Chest,,Full Participation in Practice
+2020,12,6109,00-0035125,Alec Ingold,RB,LV,,Ribs,,Limited Participation in Practice
+2020,12,5850,00-0035700,Josh Jacobs,RB,LV,,Hip,,Limited Participation in Practice
+2020,12,3342,00-0032791,Jakeem Grant,WR,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2020,12,6918,00-0036020,Salvon Ahmed,RB,MIA,Out,Shoulder,,Did Not Participate In Practice
+2020,12,6768,00-0036212,Tua Tagovailoa,QB,MIA,Questionable,left Thumb,,Limited Participation in Practice
+2020,12,6126,00-0034970,Irv Smith,TE,MIN,Doubtful,Groin,Back,Did Not Participate In Practice
+2020,12,312,00-0026293,Matt Slater,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,12,1387,00-0030288,Rex Burkhead,RB,NE,Out,Knee,,Did Not Participate In Practice
+2020,12,5094,00-0034439,Ryan Izzo,TE,NE,Questionable,Hamstring,Hand,Limited Participation in Practice
+2020,12,5878,00-0035624,N'Keal Harry,WR,NE,Questionable,Shoulder,,Limited Participation in Practice
+2020,12,6973,00-0036096,J.J. Taylor,RB,NE,Questionable,Quadricep,,Limited Participation in Practice
+2020,12,1777,00-0030216,Josh Hill,TE,NO,,Concussion,,Full Participation in Practice
+2020,12,2399,00-0032200,Ty Montgomery,RB,NO,Out,Hamstring,,Did Not Participate In Practice
+2020,12,3391,00-0032450,Dwayne Washington,RB,NO,,Back,,Full Participation in Practice
+2020,12,3199,00-0032765,Michael Thomas,WR,NO,,Ankle,,Limited Participation in Practice
+2020,12,4035,00-0033906,Alvin Kamara,RB,NO,,Foot,,Limited Participation in Practice
+2020,12,6234,00-0035215,Deonte Harty,WR,NO,Questionable,Neck,,Did Not Participate In Practice
+2020,12,3200,00-0032385,Sterling Shepard,WR,NYG,,Hip,Toe,Limited Participation in Practice
+2020,12,232,00-0023500,Frank Gore,RB,NYJ,,Not Injury Related,,Full Participation in Practice
+2020,12,2331,00-0032054,Breshad Perriman,WR,NYJ,,Shoulder,,Full Participation in Practice
+2020,12,5009,00-0034766,Christopher Herndon,TE,NYJ,,Back,,Full Participation in Practice
+2020,12,4943,00-0034869,Sam Darnold,QB,NYJ,,right Shoulder,,Full Participation in Practice
+2020,12,5122,00-0034414,Boston Scott,RB,PHI,,Abdomen,,Full Participation in Practice
+2020,12,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,Quadricep,Full Participation in Practice
+2020,12,2118,00-0031387,Eric Ebron,TE,PIT,,Not Injury Related,,Full Participation in Practice
+2020,12,4696,00-0033838,Trey Edmunds,RB,PIT,,Hamstring,,Did Not Participate In Practice
+2020,12,4040,00-0033857,JuJu Smith-Schuster,WR,PIT,,Foot,,Full Participation in Practice
+2020,12,5107,00-0034331,Jaylen Samuels,RB,PIT,Out,Quadricep,,Did Not Participate In Practice
+2020,12,2257,00-0031045,Carlos Hyde,RB,SEA,,Hamstring,,Full Participation in Practice
+2020,12,2374,00-0032211,Tyler Lockett,WR,SEA,,Knee,,Full Participation in Practice
+2020,12,4274,00-0033589,David Moore,WR,SEA,Questionable,Hip,,Limited Participation in Practice
+2020,12,4273,00-0033594,Chris Carson,RB,SEA,,Foot,,Full Participation in Practice
+2020,12,6012,00-0035594,Travis Homer,RB,SEA,Out,Wrist,Knee,Did Not Participate In Practice
+2020,12,7135,00-0036247,Freddie Swain,WR,SEA,Questionable,Foot,Not Injury Related,Did Not Participate In Practice
+2020,12,1500,00-0030472,Jordan Reed,TE,SF,Questionable,Illness,,Did Not Participate In Practice
+2020,12,2378,00-0032058,Tevin Coleman,RB,SF,Out,Knee,,Limited Participation in Practice
+2020,12,5872,00-0035719,Deebo Samuel,WR,SF,,Hamstring,,Full Participation in Practice
+2020,12,4037,00-0033921,Chris Godwin,WR,TB,,Finger,,Full Participation in Practice
+2020,12,5409,00-0034613,Tanner Hudson,TE,TB,Out,Not Injury Related,,Did Not Participate In Practice
+2020,12,2446,00-0031585,MyCole Pruitt,TE,TEN,Out,Knee,,Limited Participation in Practice
+2020,12,2822,00-0032009,Adam Humphries,WR,TEN,Out,Concussion,,Limited Participation in Practice
+2020,12,4144,00-0033858,Jonnu Smith,TE,TEN,,Ankle,,Full Participation in Practice
+2020,12,5859,00-0035676,A.J. Brown,WR,TEN,,Knee,,Full Participation in Practice
+2020,12,2291,00-0028411,Dontrelle Inman,WR,WAS,,Hamstring,,Full Participation in Practice
+2020,12,5927,00-0035659,Terry McLaurin,WR,WAS,Questionable,Ankle,,Full Participation in Practice
+2020,12,6945,00-0036328,Antonio Gibson,RB,WAS,,Ankle,,Full Participation in Practice
+2020,13,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,13,4741,00-0034011,Dan Arnold,TE,ARI,,Knee,,Full Participation in Practice
+2020,13,5849,00-0035228,Kyler Murray,QB,ARI,,right Shoulder,,Full Participation in Practice
+2020,13,947,00-0027944,Julio Jones,WR,ATL,Questionable,Hamstring,,Limited Participation in Practice
+2020,13,2073,00-0030968,Keith Smith,RB,ATL,,Knee,,Full Participation in Practice
+2020,13,2315,00-0032241,Todd Gurley,RB,ATL,Questionable,Knee,,Limited Participation in Practice
+2020,13,5695,00-0034646,Brandon Powell,WR,ATL,,Toe,,Limited Participation in Practice
+2020,13,4973,00-0034830,Hayden Hurst,TE,ATL,,Ankle,,Limited Participation in Practice
+2020,13,4981,00-0034837,Calvin Ridley,WR,ATL,,Foot,Ankle,Limited Participation in Practice
+2020,13,1169,00-0029665,Robert Griffin,QB,BAL,,Thigh,,Did Not Participate In Practice
+2020,13,886,00-0028063,Taiwan Jones,RB,BUF,,Hamstring,,Full Participation in Practice
+2020,13,4984,00-0034857,Josh Allen,QB,BUF,,Knee,Ankle,Full Participation in Practice
+2020,13,7204,00-0036187,Reggie Gilliam,RB,BUF,,Hamstring,,Full Participation in Practice
+2020,13,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,13,616,00-0027696,Jimmy Graham,TE,CHI,,Not Injury Related,,Full Participation in Practice
+2020,13,1029,00-0029567,Nick Foles,QB,CHI,Questionable,Hip,,Full Participation in Practice
+2020,13,1992,00-0031428,Allen Robinson,WR,CHI,Questionable,Knee,,Limited Participation in Practice
+2020,13,7090,00-0036309,Darnell Mooney,WR,CHI,Questionable,Knee,,Did Not Participate In Practice
+2020,13,830,00-0027942,A.J. Green,WR,CIN,,Not Injury Related,,Full Participation in Practice
+2020,13,3652,00-0033114,Mike Thomas,WR,CIN,Questionable,Hamstring,,Full Participation in Practice
+2020,13,5130,00-0034686,Auden Tate,WR,CIN,,Shoulder,,Did Not Participate In Practice
+2020,13,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,,Full Participation in Practice
+2020,13,4125,00-0033911,Taywan Taylor,WR,CLE,Out,Neck,,Did Not Participate In Practice
+2020,13,4098,00-0033923,Kareem Hunt,RB,CLE,,Thigh,,Full Participation in Practice
+2020,13,5773,00-0034854,KhaDarel Hodge,WR,CLE,Out,Hamstring,,Did Not Participate In Practice
+2020,13,5170,00-0034109,Phillip Lindsay,RB,DEN,Questionable,Knee,,Full Participation in Practice
+2020,13,6783,00-0036407,Jerry Jeudy,WR,DEN,Questionable,Ankle,,Full Participation in Practice
+2020,13,491,00-0026035,Danny Amendola,WR,DET,,Hip,,Full Participation in Practice
+2020,13,421,00-0026498,Matthew Stafford,QB,DET,Questionable,right Thumb,,Limited Participation in Practice
+2020,13,3312,00-0032975,Jonathan Williams,RB,DET,Questionable,Hip,,"
+    "
+2020,13,4131,00-0033932,Kenny Golladay,WR,DET,Out,Hip,,Did Not Participate In Practice
+2020,13,6846,00-0036008,Hunter Bryant,TE,DET,,Concussion,,Full Participation in Practice
+2020,13,6790,00-0036275,D'Andre Swift,RB,DET,Questionable,Illness,,Did Not Participate In Practice
+2020,13,6895,00-0036277,Quintez Cephus,WR,DET,,Not Injury Related,,Full Participation in Practice
+2020,13,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Full Participation in Practice
+2020,13,3280,00-0032404,Tyler Ervin,RB,GB,Questionable,Ribs,,Limited Participation in Practice
+2020,13,5323,00-0034279,Equanimeous St. Brown,WR,GB,,Knee,,Limited Participation in Practice
+2020,13,5185,00-0034521,Allen Lazard,WR,GB,,Core,,Limited Participation in Practice
+2020,13,3204,00-0032393,C.J. Prosise,RB,HOU,Out,Illness,,Did Not Participate In Practice
+2020,13,6293,00-0035304,Cullen Gillaspia,RB,HOU,Out,Back,,Did Not Participate In Practice
+2020,13,331,00-0022942,Philip Rivers,QB,IND,,Toe,,Full Participation in Practice
+2020,13,1110,00-0029608,T.Y. Hilton,WR,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,13,1706,00-0030181,Jack Doyle,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,13,1793,00-0030710,Trey Burton,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,13,4054,00-0033217,Mo Alie-Cox,TE,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,13,4319,00-0033251,Zach Pascal,WR,IND,,Knee,,Full Participation in Practice
+2020,13,5100,00-0034400,Jordan Wilkins,RB,IND,,Ribs,,Full Participation in Practice
+2020,13,7404,00-0036005,Noah Togiai,TE,IND,Questionable,Knee,,Limited Participation in Practice
+2020,13,1388,00-0030549,Tyler Eifert,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,13,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,13,2381,00-0032128,Chris Conley,WR,JAX,Questionable,Hip,,Limited Participation in Practice
+2020,13,4718,00-0033854,Dare Ogunbowale,RB,JAX,,Hand,,Full Participation in Practice
+2020,13,4951,00-0034777,D.J. Chark,WR,JAX,,Ribs,,Full Participation in Practice
+2020,13,7288,00-0035823,Ben Ellefson,TE,JAX,Out,Knee,,Did Not Participate In Practice
+2020,13,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,Questionable,Illness,,Did Not Participate In Practice
+2020,13,3934,00-0033164,Troymaine Pope,RB,LAC,Questionable,Neck,,"
+    "
+2020,13,4068,00-0033536,Mike Williams,WR,LAC,,Not Injury Related,,Full Participation in Practice
+2020,13,4994,00-0034799,Kalen Ballage,RB,LAC,Questionable,Ankle,,Full Participation in Practice
+2020,13,6913,00-0036377,Joe Reed,WR,LAC,Questionable,Ribs,,Did Not Participate In Practice
+2020,13,2325,00-0031549,Nelson Agholor,WR,LV,,Ankle,,Limited Participation in Practice
+2020,13,3209,00-0032972,Devontae Booker,RB,LV,,Back,,Full Participation in Practice
+2020,13,3868,00-0033025,Jalen Richard,RB,LV,,Chest,,Full Participation in Practice
+2020,13,6109,00-0035125,Alec Ingold,RB,LV,,Ribs,,Full Participation in Practice
+2020,13,5850,00-0035700,Josh Jacobs,RB,LV,Out,Ankle,,Did Not Participate In Practice
+2020,13,3300,00-0032940,DeAndre Washington,RB,MIA,Doubtful,Hamstring,,Limited Participation in Practice
+2020,13,4085,00-0033896,Adam Shaheen,TE,MIA,,Foot,,Full Participation in Practice
+2020,13,6918,00-0036020,Salvon Ahmed,RB,MIA,Doubtful,Shoulder,,Limited Participation in Practice
+2020,13,6768,00-0036212,Tua Tagovailoa,QB,MIA,Questionable,left Thumb,,Limited Participation in Practice
+2020,13,7109,00-0036245,Malcolm Perry,RB,MIA,Questionable,Chest,,Limited Participation in Practice
+2020,13,4029,00-0033893,Dalvin Cook,RB,MIN,,Ankle,,Full Participation in Practice
+2020,13,6126,00-0034970,Irv Smith,TE,MIN,Out,Back,,Did Not Participate In Practice
+2020,13,5987,00-0034972,Alexander Mattison,RB,MIN,Out,Illness,,"
+    "
+2020,13,312,00-0026293,Matt Slater,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,13,954,00-0027939,Cam Newton,QB,NE,Questionable,Abdomen,,Limited Participation in Practice
+2020,13,5094,00-0034439,Ryan Izzo,TE,NE,Questionable,Hamstring,Hand,Limited Participation in Practice
+2020,13,6202,00-0035726,Jakob Johnson,RB,NE,Questionable,Knee,,Limited Participation in Practice
+2020,13,6973,00-0036096,J.J. Taylor,RB,NE,Questionable,Quadricep,,Limited Participation in Practice
+2020,13,2399,00-0032200,Ty Montgomery,RB,NO,Out,Hamstring,,Did Not Participate In Practice
+2020,13,3199,00-0032765,Michael Thomas,WR,NO,,Ankle,,Full Participation in Practice
+2020,13,4035,00-0033906,Alvin Kamara,RB,NO,,Foot,,Full Participation in Practice
+2020,13,6234,00-0035215,Deonte Harty,WR,NO,Questionable,Neck,,Did Not Participate In Practice
+2020,13,6989,00-0036219,Marquez Callaway,WR,NO,Out,Knee,,Did Not Participate In Practice
+2020,13,3200,00-0032385,Sterling Shepard,WR,NYG,,Toe,Shoulder,Limited Participation in Practice
+2020,13,6149,00-0035535,Darius Slayton,WR,NYG,,Shoulder,Foot,Limited Participation in Practice
+2020,13,5870,00-0035710,Daniel Jones,QB,NYG,Doubtful,Hamstring,,Limited Participation in Practice
+2020,13,232,00-0023500,Frank Gore,RB,NYJ,,Not Injury Related,,Full Participation in Practice
+2020,13,2331,00-0032054,Breshad Perriman,WR,NYJ,,Shoulder,,Full Participation in Practice
+2020,13,4943,00-0034869,Sam Darnold,QB,NYJ,,right Shoulder,,Full Participation in Practice
+2020,13,1339,00-0030061,Zach Ertz,TE,PHI,,Ankle,,Full Participation in Practice
+2020,13,6927,00-0036271,Quez Watkins,WR,PHI,Out,Illness,,"
+    "
+2020,13,138,00-0022924,Ben Roethlisberger,QB,PIT,Questionable,Not Injury Related,Knee,Did Not Participate In Practice
+2020,13,2118,00-0031387,Eric Ebron,TE,PIT,,Not Injury Related,,Full Participation in Practice
+2020,13,5107,00-0034331,Jaylen Samuels,RB,PIT,,Quadricep,,Full Participation in Practice
+2020,13,2257,00-0031045,Carlos Hyde,RB,SEA,Questionable,Toe,,Limited Participation in Practice
+2020,13,2374,00-0032211,Tyler Lockett,WR,SEA,,Knee,,Full Participation in Practice
+2020,13,4421,00-0033387,Jacob Hollister,TE,SEA,,Knee,Neck,Full Participation in Practice
+2020,13,4274,00-0033589,David Moore,WR,SEA,,Hip,,Full Participation in Practice
+2020,13,4273,00-0033594,Chris Carson,RB,SEA,,Foot,,Full Participation in Practice
+2020,13,6012,00-0035594,Travis Homer,RB,SEA,Doubtful,Wrist,Knee,Did Not Participate In Practice
+2020,13,7135,00-0036247,Freddie Swain,WR,SEA,,Foot,,Full Participation in Practice
+2020,13,5872,00-0035719,Deebo Samuel,WR,SF,,Hamstring,,Full Participation in Practice
+2020,13,6803,00-0036261,Brandon Aiyuk,WR,SF,,Not Injury Related,,Full Participation in Practice
+2020,13,2446,00-0031585,MyCole Pruitt,TE,TEN,,Knee,,Full Participation in Practice
+2020,13,2822,00-0032009,Adam Humphries,WR,TEN,,Concussion,,Full Participation in Practice
+2020,13,4435,00-0033455,Anthony Firkser,TE,TEN,,Not Injury Related,,Full Participation in Practice
+2020,13,4144,00-0033858,Jonnu Smith,TE,TEN,Out,Knee,,Did Not Participate In Practice
+2020,13,4111,00-0033925,D'Onta Foreman,RB,TEN,,Knee,,Full Participation in Practice
+2020,13,6379,00-0035099,Khari Blasingame,RB,TEN,,Shoulder,,Full Participation in Practice
+2020,13,5859,00-0035676,A.J. Brown,WR,TEN,,Hip,,Full Participation in Practice
+2020,13,5927,00-0035659,Terry McLaurin,WR,WAS,Questionable,Ankle,,Full Participation in Practice
+2020,14,1426,00-0030564,DeAndre Hopkins,WR,ARI,Questionable,Neck,Back,Limited Participation in Practice
+2020,14,3242,00-0033118,Kenyan Drake,RB,ARI,Questionable,Hip,,Limited Participation in Practice
+2020,14,947,00-0027944,Julio Jones,WR,ATL,Out,Hamstring,,Did Not Participate In Practice
+2020,14,2073,00-0030968,Keith Smith,RB,ATL,,Neck,,Full Participation in Practice
+2020,14,2315,00-0032241,Todd Gurley,RB,ATL,,Knee,,Did Not Participate In Practice
+2020,14,5004,00-0034378,Ito Smith,RB,ATL,,Neck,,Full Participation in Practice
+2020,14,4973,00-0034830,Hayden Hurst,TE,ATL,,Ankle,,Limited Participation in Practice
+2020,14,956,00-0027966,Mark Ingram,RB,BAL,,Not Injury Related,,Did Not Participate In Practice
+2020,14,1603,00-0030089,Luke Willson,TE,BAL,Questionable,Hip,,Did Not Participate In Practice
+2020,14,627,00-0027691,Andre Roberts,WR,BUF,,Achilles,,Full Participation in Practice
+2020,14,4984,00-0034857,Josh Allen,QB,BUF,,Knee,Ankle,Full Participation in Practice
+2020,14,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,14,4034,00-0033280,Christian McCaffrey,RB,CAR,Doubtful,Shoulder,Thigh,Did Not Participate In Practice
+2020,14,4082,00-0033282,Curtis Samuel,WR,CAR,,Not Injury Related,,Full Participation in Practice
+2020,14,4995,00-0034365,Ian Thomas,TE,CAR,Questionable,Knee,,Full Participation in Practice
+2020,14,7101,00-0035957,Rodney Smith,RB,CAR,,Thigh,,Full Participation in Practice
+2020,14,616,00-0027696,Jimmy Graham,TE,CHI,,Not Injury Related,,Full Participation in Practice
+2020,14,1992,00-0031428,Allen Robinson,WR,CHI,,Knee,,Full Participation in Practice
+2020,14,3695,00-0032986,J.P. Holtz,TE,CHI,Questionable,Shoulder,Knee,Limited Participation in Practice
+2020,14,7090,00-0036309,Darnell Mooney,WR,CHI,,Not Injury Related,,Did Not Participate In Practice
+2020,14,830,00-0027942,A.J. Green,WR,CIN,,Not Injury Related,,Full Participation in Practice
+2020,14,3357,00-0032434,Brandon Allen,QB,CIN,,Chest,,Full Participation in Practice
+2020,14,6001,00-0035631,Drew Sample,TE,CIN,,Not Injury Related,,Full Participation in Practice
+2020,14,6801,00-0036410,Tee Higgins,WR,CIN,Questionable,Hamstring,,Limited Participation in Practice
+2020,14,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,,Full Participation in Practice
+2020,14,3202,00-0032392,Austin Hooper,TE,CLE,Questionable,Neck,,Did Not Participate In Practice
+2020,14,5773,00-0034854,KhaDarel Hodge,WR,CLE,Out,Hamstring,,Did Not Participate In Practice
+2020,14,3164,00-0033045,Ezekiel Elliott,RB,DAL,Questionable,Calf,,Limited Participation in Practice
+2020,14,5170,00-0034109,Phillip Lindsay,RB,DEN,,Knee,,Full Participation in Practice
+2020,14,5854,00-0035704,Drew Lock,QB,DEN,,Back,,Full Participation in Practice
+2020,14,6783,00-0036407,Jerry Jeudy,WR,DEN,,Ankle,,Full Participation in Practice
+2020,14,7032,00-0036439,Tyrie Cleveland,WR,DEN,Questionable,Illness,,Did Not Participate In Practice
+2020,14,421,00-0026498,Matthew Stafford,QB,DET,Questionable,right Thumb,,Limited Participation in Practice
+2020,14,4131,00-0033932,Kenny Golladay,WR,DET,Out,Hip,,Did Not Participate In Practice
+2020,14,5068,00-0034349,Kerryon Johnson,RB,DET,,Knee,,Full Participation in Practice
+2020,14,6790,00-0036275,D'Andre Swift,RB,DET,Questionable,Illness,,Full Participation in Practice
+2020,14,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Full Participation in Practice
+2020,14,5323,00-0034279,Equanimeous St. Brown,WR,GB,Questionable,Knee,Concussion,Full Participation in Practice
+2020,14,5185,00-0034521,Allen Lazard,WR,GB,,Core,,Limited Participation in Practice
+2020,14,6239,00-0035480,Malik Taylor,WR,GB,Questionable,Hamstring,,Did Not Participate In Practice
+2020,14,6139,00-0035671,Jace Sternberger,TE,GB,Out,Concussion,,Did Not Participate In Practice
+2020,14,2197,00-0031236,Brandin Cooks,WR,HOU,Questionable,Foot,Neck,Limited Participation in Practice
+2020,14,1895,00-0031288,AJ McCarron,QB,HOU,Questionable,Not Injury Related,,Did Not Participate In Practice
+2020,14,2391,00-0032187,David Johnson,RB,HOU,,Not Injury Related,,Did Not Participate In Practice
+2020,14,2382,00-0032257,Duke Johnson,RB,HOU,,Illness,,Full Participation in Practice
+2020,14,3204,00-0032393,C.J. Prosise,RB,HOU,,Illness,,Full Participation in Practice
+2020,14,4443,00-0033439,Pharaoh Brown,TE,HOU,Out,Concussion,,Did Not Participate In Practice
+2020,14,5007,00-0034366,Keke Coutee,WR,HOU,Questionable,Knee,,Full Participation in Practice
+2020,14,331,00-0022942,Philip Rivers,QB,IND,,Toe,,Full Participation in Practice
+2020,14,1110,00-0029608,T.Y. Hilton,WR,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,14,1706,00-0030181,Jack Doyle,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,14,1793,00-0030710,Trey Burton,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,14,4054,00-0033217,Mo Alie-Cox,TE,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,14,1388,00-0030549,Tyler Eifert,TE,JAX,Questionable,Shoulder,Shoulder,Limited Participation in Practice
+2020,14,6955,00-0035831,James Robinson,RB,JAX,,Knee,,Limited Participation in Practice
+2020,14,7466,00-0035835,Nathan Cottrell,RB,JAX,,Knee,,Full Participation in Practice
+2020,14,6814,00-0036268,Laviska Shenault,WR,JAX,,Thumb,,Full Participation in Practice
+2020,14,3321,00-0033040,Tyreek Hill,WR,KC,,Illness,,Full Participation in Practice
+2020,14,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,,Illness,,Full Participation in Practice
+2020,14,3934,00-0033164,Troymaine Pope,RB,LAC,Questionable,Neck,,Limited Participation in Practice
+2020,14,7045,00-0036370,Joshua Kelley,RB,LAC,,Foot,,Full Participation in Practice
+2020,14,6913,00-0036377,Joe Reed,WR,LAC,Questionable,Ribs,,Limited Participation in Practice
+2020,14,6938,00-0036414,Cam Akers,RB,LAR,,Shoulder,,Full Participation in Practice
+2020,14,2325,00-0031549,Nelson Agholor,WR,LV,,Ankle,,Full Participation in Practice
+2020,14,3209,00-0032972,Devontae Booker,RB,LV,,Back,,Full Participation in Practice
+2020,14,4080,00-0033891,Zay Jones,WR,LV,,Ankle,,Limited Participation in Practice
+2020,14,5850,00-0035700,Josh Jacobs,RB,LV,Questionable,Ankle,,Limited Participation in Practice
+2020,14,3342,00-0032791,Jakeem Grant,WR,MIA,,Back,,Full Participation in Practice
+2020,14,3300,00-0032940,DeAndre Washington,RB,MIA,,Hamstring,,Full Participation in Practice
+2020,14,4085,00-0033896,Adam Shaheen,TE,MIA,,Foot,,Full Participation in Practice
+2020,14,5980,00-0035311,Myles Gaskin,RB,MIA,,Knee,,Full Participation in Practice
+2020,14,6918,00-0036020,Salvon Ahmed,RB,MIA,Out,Shoulder,,Did Not Participate In Practice
+2020,14,6768,00-0036212,Tua Tagovailoa,QB,MIA,,left Thumb,,Full Participation in Practice
+2020,14,7109,00-0036245,Malcolm Perry,RB,MIA,,Chest,,Full Participation in Practice
+2020,14,943,00-0027981,Kyle Rudolph,TE,MIN,Doubtful,Foot,,Did Not Participate In Practice
+2020,14,5570,00-0034309,Chad Beebe,WR,MIN,,Not Injury Related,,Did Not Participate In Practice
+2020,14,6126,00-0034970,Irv Smith,TE,MIN,Questionable,Back,,Limited Participation in Practice
+2020,14,5987,00-0034972,Alexander Mattison,RB,MIN,Out,Illness,,Did Not Participate In Practice
+2020,14,312,00-0026293,Matt Slater,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,14,954,00-0027939,Cam Newton,QB,NE,Questionable,Abdomen,,Limited Participation in Practice
+2020,14,5094,00-0034439,Ryan Izzo,TE,NE,Questionable,Hamstring,"Hand, Neck",Limited Participation in Practice
+2020,14,6202,00-0035726,Jakob Johnson,RB,NE,Questionable,Knee,,Limited Participation in Practice
+2020,14,6973,00-0036096,J.J. Taylor,RB,NE,Questionable,Quadricep,,Limited Participation in Practice
+2020,14,1476,00-0030513,Latavius Murray,RB,NO,,Knee,,Full Participation in Practice
+2020,14,2399,00-0032200,Ty Montgomery,RB,NO,,Hamstring,,Full Participation in Practice
+2020,14,3199,00-0032765,Michael Thomas,WR,NO,,Ankle,,Full Participation in Practice
+2020,14,6234,00-0035215,Deonte Harty,WR,NO,Questionable,Neck,,Full Participation in Practice
+2020,14,5870,00-0035710,Daniel Jones,QB,NYG,Questionable,Hamstring,,Full Participation in Practice
+2020,14,232,00-0023500,Frank Gore,RB,NYJ,Questionable,Concussion,Not Injury Related,Full Participation in Practice
+2020,14,2410,00-0031941,Jamison Crowder,WR,NYJ,Questionable,Calf,,Did Not Participate In Practice
+2020,14,2331,00-0032054,Breshad Perriman,WR,NYJ,,Shoulder,,Full Participation in Practice
+2020,14,5136,00-0034457,Josh Adams,RB,NYJ,,Calf,,Full Participation in Practice
+2020,14,6039,00-0035537,Ty Johnson,RB,NYJ,,Knee,,Full Participation in Practice
+2020,14,6849,00-0036255,Denzel Mims,WR,NYJ,Out,Not Injury Related,,Did Not Participate In Practice
+2020,14,1149,00-0029137,Alshon Jeffery,WR,PHI,,Calf,,Full Participation in Practice
+2020,14,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Full Participation in Practice
+2020,14,6886,00-0036326,Chase Claypool,WR,PIT,,Illness,,Full Participation in Practice
+2020,14,2257,00-0031045,Carlos Hyde,RB,SEA,,Toe,,Full Participation in Practice
+2020,14,2374,00-0032211,Tyler Lockett,WR,SEA,,Hip,,Full Participation in Practice
+2020,14,4421,00-0033387,Jacob Hollister,TE,SEA,,Knee,,Full Participation in Practice
+2020,14,4273,00-0033594,Chris Carson,RB,SEA,,Foot,,Full Participation in Practice
+2020,14,6012,00-0035594,Travis Homer,RB,SEA,Doubtful,Knee,,Did Not Participate In Practice
+2020,14,7135,00-0036247,Freddie Swain,WR,SEA,,Foot,,Full Participation in Practice
+2020,14,5872,00-0035719,Deebo Samuel,WR,SF,,Foot,,Full Participation in Practice
+2020,14,515,00-0027656,Rob Gronkowski,TE,TB,,Not Injury Related,,Full Participation in Practice
+2020,14,2214,00-0031273,Cameron Brate,TE,TB,Questionable,Illness,,"
+    "
+2020,14,2216,00-0031408,Mike Evans,WR,TB,,Hamstring,,Full Participation in Practice
+2020,14,4037,00-0033921,Chris Godwin,WR,TB,,Finger,,Full Participation in Practice
+2020,14,4144,00-0033858,Jonnu Smith,TE,TEN,,Knee,,Full Participation in Practice
+2020,14,5859,00-0035676,A.J. Brown,WR,TEN,,Ankle,,Full Participation in Practice
+2020,14,7064,00-0036297,Darrynton Evans,RB,TEN,,Hamstring,,Full Participation in Practice
+2020,14,5927,00-0035659,Terry McLaurin,WR,WAS,,Ankle,,Full Participation in Practice
+2020,14,6945,00-0036328,Antonio Gibson,RB,WAS,Out,Toe,,Did Not Participate In Practice
+2020,15,223,00-0022921,Larry Fitzgerald,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,15,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,15,5000,00-0034681,Chase Edmonds,RB,ARI,Questionable,Ankle,,Limited Participation in Practice
+2020,15,7087,00-0035924,Jonathan Ward,RB,ARI,,Shoulder,,Full Participation in Practice
+2020,15,947,00-0027944,Julio Jones,WR,ATL,Out,Hamstring,,Did Not Participate In Practice
+2020,15,2073,00-0030968,Keith Smith,RB,ATL,,Neck,,Full Participation in Practice
+2020,15,2315,00-0032241,Todd Gurley,RB,ATL,,Not Injury Related,,Did Not Participate In Practice
+2020,15,4981,00-0034837,Calvin Ridley,WR,ATL,,Foot,,Limited Participation in Practice
+2020,15,956,00-0027966,Mark Ingram,RB,BAL,,Not Injury Related,,Did Not Participate In Practice
+2020,15,1603,00-0030089,Luke Willson,TE,BAL,Questionable,Hip,,Full Participation in Practice
+2020,15,812,00-0028097,Lee Smith,TE,BUF,Questionable,Knee,,Limited Participation in Practice
+2020,15,4984,00-0034857,Josh Allen,QB,BUF,,Knee,Ankle,Full Participation in Practice
+2020,15,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,15,4034,00-0033280,Christian McCaffrey,RB,CAR,Doubtful,Thigh,,Did Not Participate In Practice
+2020,15,4082,00-0033282,Curtis Samuel,WR,CAR,Questionable,Hamstring,,Limited Participation in Practice
+2020,15,4995,00-0034365,Ian Thomas,TE,CAR,,Abdomen,,Full Participation in Practice
+2020,15,4983,00-0034827,D.J. Moore,WR,CAR,,Not Injury Related,,Limited Participation in Practice
+2020,15,616,00-0027696,Jimmy Graham,TE,CHI,Questionable,Hip,,Limited Participation in Practice
+2020,15,3695,00-0032986,J.P. Holtz,TE,CHI,,Shoulder,Knee,Full Participation in Practice
+2020,15,7090,00-0036309,Darnell Mooney,WR,CHI,,Knee,,Full Participation in Practice
+2020,15,830,00-0027942,A.J. Green,WR,CIN,,Not Injury Related,,Full Participation in Practice
+2020,15,3357,00-0032434,Brandon Allen,QB,CIN,Out,Knee,,Did Not Participate In Practice
+2020,15,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,,Full Participation in Practice
+2020,15,3202,00-0032392,Austin Hooper,TE,CLE,Questionable,Neck,,Full Participation in Practice
+2020,15,4033,00-0033885,David Njoku,TE,CLE,Questionable,Knee,,Did Not Participate In Practice
+2020,15,5773,00-0034854,KhaDarel Hodge,WR,CLE,Questionable,Hamstring,,Limited Participation in Practice
+2020,15,3164,00-0033045,Ezekiel Elliott,RB,DAL,Questionable,Calf,,Did Not Participate In Practice
+2020,15,2320,00-0032144,Melvin Gordon,RB,DEN,Questionable,Shoulder,,Limited Participation in Practice
+2020,15,5170,00-0034109,Phillip Lindsay,RB,DEN,Questionable,Hip,,Limited Participation in Practice
+2020,15,5857,00-0035644,Noah Fant,TE,DEN,,Illness,,Full Participation in Practice
+2020,15,6783,00-0036407,Jerry Jeudy,WR,DEN,,Ankle,,Full Participation in Practice
+2020,15,184,00-0025394,Adrian Peterson,RB,DET,,Forearm,,Full Participation in Practice
+2020,15,421,00-0026498,Matthew Stafford,QB,DET,Questionable,Rib,right Thumb,Limited Participation in Practice
+2020,15,4131,00-0033932,Kenny Golladay,WR,DET,Out,Hip,,Did Not Participate In Practice
+2020,15,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Limited Participation in Practice
+2020,15,5323,00-0034279,Equanimeous St. Brown,WR,GB,,Knee,,Limited Participation in Practice
+2020,15,5185,00-0034521,Allen Lazard,WR,GB,,Core,Foot,Limited Participation in Practice
+2020,15,6239,00-0035480,Malik Taylor,WR,GB,Questionable,Hamstring,,Limited Participation in Practice
+2020,15,6139,00-0035671,Jace Sternberger,TE,GB,Out,Concussion,,Did Not Participate In Practice
+2020,15,2197,00-0031236,Brandin Cooks,WR,HOU,,Neck,,Full Participation in Practice
+2020,15,2391,00-0032187,David Johnson,RB,HOU,,Not Injury Related,,Full Participation in Practice
+2020,15,2382,00-0032257,Duke Johnson,RB,HOU,Questionable,Neck,,Did Not Participate In Practice
+2020,15,3204,00-0032393,C.J. Prosise,RB,HOU,Questionable,Ankle,,Did Not Participate In Practice
+2020,15,4443,00-0033439,Pharaoh Brown,TE,HOU,,Concussion,,Full Participation in Practice
+2020,15,331,00-0022942,Philip Rivers,QB,IND,,Toe,,Full Participation in Practice
+2020,15,1110,00-0029608,T.Y. Hilton,WR,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,15,1706,00-0030181,Jack Doyle,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,15,1793,00-0030710,Trey Burton,TE,IND,,Knee,,Full Participation in Practice
+2020,15,4054,00-0033217,Mo Alie-Cox,TE,IND,Questionable,Knee,,Limited Participation in Practice
+2020,15,1388,00-0030549,Tyler Eifert,TE,JAX,,Quadricep,,Limited Participation in Practice
+2020,15,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,15,6955,00-0035831,James Robinson,RB,JAX,,Knee,,Full Participation in Practice
+2020,15,3321,00-0033040,Tyreek Hill,WR,KC,,Hamstring,,Full Participation in Practice
+2020,15,4531,00-0033611,Ricky Seals-Jones,TE,KC,,Illness,,Full Participation in Practice
+2020,15,5465,00-0034192,Nick Keizer,TE,KC,,Ankle,Knee,Full Participation in Practice
+2020,15,6178,00-0035148,Darwin Thompson,RB,KC,Out,Illness,,Did Not Participate In Practice
+2020,15,1479,00-0030279,Keenan Allen,WR,LAC,Questionable,Hamstring,,Limited Participation in Practice
+2020,15,3214,00-0033090,Hunter Henry,TE,LAC,,Hip,,Full Participation in Practice
+2020,15,3934,00-0033164,Troymaine Pope,RB,LAC,,Neck,,Full Participation in Practice
+2020,15,4068,00-0033536,Mike Williams,WR,LAC,Questionable,Back,,Limited Participation in Practice
+2020,15,4663,00-0033699,Austin Ekeler,RB,LAC,Questionable,Quadricep,,Limited Participation in Practice
+2020,15,6913,00-0036377,Joe Reed,WR,LAC,,Ribs,,Full Participation in Practice
+2020,15,1352,00-0030431,Robert Woods,WR,LAR,,Thigh,,Full Participation in Practice
+2020,15,6387,00-0035621,Nsimba Webster,WR,LAR,,Not Injury Related,,Full Participation in Practice
+2020,15,2325,00-0031549,Nelson Agholor,WR,LV,,Ankle,,Full Participation in Practice
+2020,15,4080,00-0033891,Zay Jones,WR,LV,,Ankle,,Full Participation in Practice
+2020,15,5850,00-0035700,Josh Jacobs,RB,LV,,Ankle,,Limited Participation in Practice
+2020,15,6870,00-0036365,Bryan Edwards,WR,LV,,Not Injury Related,,Full Participation in Practice
+2020,15,2319,00-0031547,DeVante Parker,WR,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2020,15,3342,00-0032791,Jakeem Grant,WR,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2020,15,5310,00-0034772,Antonio Callaway,WR,MIA,,Not Injury Related,,Did Not Participate In Practice
+2020,15,4993,00-0034829,Mike Gesicki,TE,MIA,Questionable,Shoulder,,Limited Participation in Practice
+2020,15,6918,00-0036020,Salvon Ahmed,RB,MIA,Questionable,Shoulder,,Limited Participation in Practice
+2020,15,6768,00-0036212,Tua Tagovailoa,QB,MIA,,Ankle,,Full Participation in Practice
+2020,15,943,00-0027981,Kyle Rudolph,TE,MIN,Out,Foot,,Did Not Participate In Practice
+2020,15,3832,00-0032918,C.J. Ham,RB,MIN,,Quadricep,,Full Participation in Practice
+2020,15,5987,00-0034972,Alexander Mattison,RB,MIN,Questionable,Illness,,Full Participation in Practice
+2020,15,312,00-0026293,Matt Slater,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,15,1848,00-0031062,James White,RB,NE,Questionable,Foot,,Limited Participation in Practice
+2020,15,1971,00-0031339,Donte Moncrief,WR,NE,Questionable,Thigh,,Limited Participation in Practice
+2020,15,5890,00-0035657,Damien Harris,RB,NE,Questionable,Ankle,,Limited Participation in Practice
+2020,15,6973,00-0036096,J.J. Taylor,RB,NE,Questionable,Quadricep,,Limited Participation in Practice
+2020,15,3199,00-0032765,Michael Thomas,WR,NO,Out,Ankle,,Did Not Participate In Practice
+2020,15,3614,00-0032881,Tommylee Lewis,WR,NO,,Illness,,Did Not Participate In Practice
+2020,15,6234,00-0035215,Deonte Harty,WR,NO,Questionable,Neck,,Limited Participation in Practice
+2020,15,4066,00-0033881,Evan Engram,TE,NYG,Questionable,Calf,,Limited Participation in Practice
+2020,15,6146,00-0034988,Kaden Smith,TE,NYG,Questionable,Knee,,Limited Participation in Practice
+2020,15,5870,00-0035710,Daniel Jones,QB,NYG,Questionable,Hamstring,Ankle,Limited Participation in Practice
+2020,15,232,00-0023500,Frank Gore,RB,NYJ,,Not Injury Related,,Full Participation in Practice
+2020,15,2410,00-0031941,Jamison Crowder,WR,NYJ,Questionable,Calf,,Limited Participation in Practice
+2020,15,2331,00-0032054,Breshad Perriman,WR,NYJ,,Shoulder,,Full Participation in Practice
+2020,15,4943,00-0034869,Sam Darnold,QB,NYJ,,Ankle,,Full Participation in Practice
+2020,15,7107,00-0036278,Jason Huntley,RB,PHI,Out,Illness,,"
+    "
+2020,15,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Full Participation in Practice
+2020,15,4137,00-0033553,James Conner,RB,PIT,Questionable,Quadricep,,Limited Participation in Practice
+2020,15,2257,00-0031045,Carlos Hyde,RB,SEA,,Toe,,Full Participation in Practice
+2020,15,4273,00-0033594,Chris Carson,RB,SEA,,Foot,,Full Participation in Practice
+2020,15,5010,00-0034159,Will Dissly,TE,SEA,,Shoulder,,Full Participation in Practice
+2020,15,6012,00-0035594,Travis Homer,RB,SEA,Out,Knee,,Did Not Participate In Practice
+2020,15,5846,00-0035640,DK Metcalf,WR,SEA,,Ankle,,Full Participation in Practice
+2020,15,6865,00-0036244,Colby Parkinson,TE,SEA,,Ankle,,Full Participation in Practice
+2020,15,7135,00-0036247,Freddie Swain,WR,SEA,,Shoulder,,Full Participation in Practice
+2020,15,2749,00-0031687,Raheem Mostert,RB,SF,,Ankle,,Full Participation in Practice
+2020,15,5872,00-0035719,Deebo Samuel,WR,SF,Out,Hamstring,,Did Not Participate In Practice
+2020,15,515,00-0027656,Rob Gronkowski,TE,TB,,Not Injury Related,,Full Participation in Practice
+2020,15,5052,00-0034816,Ronald Jones,RB,TB,,Finger,,Did Not Participate In Practice
+2020,15,2545,00-0032141,Geoff Swaim,TE,TEN,Questionable,Ankle,,Limited Participation in Practice
+2020,15,3198,00-0032764,Derrick Henry,RB,TEN,,Not Injury Related,,Full Participation in Practice
+2020,15,5859,00-0035676,A.J. Brown,WR,TEN,,Ankle,,Full Participation in Practice
+2020,15,268,00-0023436,Alex Smith,QB,WAS,Out,Calf,,Did Not Participate In Practice
+2020,15,3594,00-0032741,Peyton Barber,RB,WAS,,Ankle,,Full Participation in Practice
+2020,15,6945,00-0036328,Antonio Gibson,RB,WAS,Doubtful,Toe,,Limited Participation in Practice
+2020,16,223,00-0022921,Larry Fitzgerald,WR,ARI,Questionable,Groin,,Limited Participation in Practice
+2020,16,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Not Injury Related,,Full Participation in Practice
+2020,16,2360,00-0031558,Maxx Williams,TE,ARI,Questionable,Ankle,,Did Not Participate In Practice
+2020,16,4323,00-0033258,Darrell Daniels,TE,ARI,Questionable,Hamstring,,Limited Participation in Practice
+2020,16,4741,00-0034011,Dan Arnold,TE,ARI,Questionable,Back,,Limited Participation in Practice
+2020,16,5000,00-0034681,Chase Edmonds,RB,ARI,Questionable,Ankle,Knee,Limited Participation in Practice
+2020,16,947,00-0027944,Julio Jones,WR,ATL,Out,Hamstring,,Did Not Participate In Practice
+2020,16,2315,00-0032241,Todd Gurley,RB,ATL,,Not Injury Related,,Did Not Participate In Practice
+2020,16,5695,00-0034646,Brandon Powell,WR,ATL,Questionable,Foot,,Limited Participation in Practice
+2020,16,5754,00-0034788,Jaeden Graham,TE,ATL,,Neck,,Full Participation in Practice
+2020,16,574,00-0027902,Dez Bryant,WR,BAL,Questionable,Thigh,,Full Participation in Practice
+2020,16,956,00-0027966,Mark Ingram,RB,BAL,,Not Injury Related,,Did Not Participate In Practice
+2020,16,4353,00-0033376,Patrick Ricard,RB,BAL,Questionable,Knee,,Full Participation in Practice
+2020,16,5848,00-0035662,Marquise Brown,WR,BAL,Questionable,Knee,,Full Participation in Practice
+2020,16,627,00-0027691,Andre Roberts,WR,BUF,,Back,,Full Participation in Practice
+2020,16,2449,00-0031588,Stefon Diggs,WR,BUF,,Foot,,Full Participation in Practice
+2020,16,4984,00-0034857,Josh Allen,QB,BUF,,Knee,Ankle,Full Participation in Practice
+2020,16,7204,00-0036187,Reggie Gilliam,RB,BUF,Out,Knee,Hamstring,Did Not Participate In Practice
+2020,16,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,16,4034,00-0033280,Christian McCaffrey,RB,CAR,Doubtful,Thigh,,Did Not Participate In Practice
+2020,16,4082,00-0033282,Curtis Samuel,WR,CAR,,Hamstring,,Full Participation in Practice
+2020,16,1619,00-0030155,Demetrius Harris,TE,CHI,Doubtful,Foot,,Limited Participation in Practice
+2020,16,1535,00-0030578,Cordarrelle Patterson,WR,CHI,Questionable,Knee,,Did Not Participate In Practice
+2020,16,1992,00-0031428,Allen Robinson,WR,CHI,Questionable,Hamstring,,Limited Participation in Practice
+2020,16,830,00-0027942,A.J. Green,WR,CIN,,Not Injury Related,,Full Participation in Practice
+2020,16,3357,00-0032434,Brandon Allen,QB,CIN,,Knee,,Full Participation in Practice
+2020,16,3225,00-0033009,Tyler Boyd,WR,CIN,Out,Concussion,,Did Not Participate In Practice
+2020,16,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,,Full Participation in Practice
+2020,16,5773,00-0034854,KhaDarel Hodge,WR,CLE,,Hamstring,,Full Participation in Practice
+2020,16,6694,00-0035628,D'Ernest Johnson,RB,CLE,,Groin,,Full Participation in Practice
+2020,16,2422,00-0032062,Blake Bell,TE,DAL,Questionable,Illness,,Did Not Participate In Practice
+2020,16,3164,00-0033045,Ezekiel Elliott,RB,DAL,Questionable,Calf,,Limited Participation in Practice
+2020,16,5038,00-0034764,Michael Gallup,WR,DAL,,Hip,,Full Participation in Practice
+2020,16,5170,00-0034109,Phillip Lindsay,RB,DEN,Out,Hip,Knee,Did Not Participate In Practice
+2020,16,5046,00-0034838,Royce Freeman,RB,DEN,Questionable,Hip,,Limited Participation in Practice
+2020,16,421,00-0026498,Matthew Stafford,QB,DET,Questionable,Rib,right Thumb,Limited Participation in Practice
+2020,16,4131,00-0033932,Kenny Golladay,WR,DET,Out,Hip,,Did Not Participate In Practice
+2020,16,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Full Participation in Practice
+2020,16,4199,00-0033293,Aaron Jones,RB,GB,,Toe,,Limited Participation in Practice
+2020,16,4149,00-0033948,Jamaal Williams,RB,GB,Doubtful,Quadricep,,Did Not Participate In Practice
+2020,16,5323,00-0034279,Equanimeous St. Brown,WR,GB,,Knee,,Limited Participation in Practice
+2020,16,5185,00-0034521,Allen Lazard,WR,GB,,Core,Wrist,Limited Participation in Practice
+2020,16,6239,00-0035480,Malik Taylor,WR,GB,,Hamstring,,Full Participation in Practice
+2020,16,6139,00-0035671,Jace Sternberger,TE,GB,Out,Concussion,Illness,Did Not Participate In Practice
+2020,16,2382,00-0032257,Duke Johnson,RB,HOU,Out,Neck,,Did Not Participate In Practice
+2020,16,3204,00-0032393,C.J. Prosise,RB,HOU,,Ankle,,Full Participation in Practice
+2020,16,4443,00-0033439,Pharaoh Brown,TE,HOU,,Ankle,,Full Participation in Practice
+2020,16,5007,00-0034366,Keke Coutee,WR,HOU,,Foot,,Full Participation in Practice
+2020,16,331,00-0022942,Philip Rivers,QB,IND,,Toe,,Full Participation in Practice
+2020,16,1110,00-0029608,T.Y. Hilton,WR,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,16,1706,00-0030181,Jack Doyle,TE,IND,,Quadricep,,Full Participation in Practice
+2020,16,1793,00-0030710,Trey Burton,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,16,3445,00-0032980,Marcus Johnson,WR,IND,Out,Quadricep,,Did Not Participate In Practice
+2020,16,4054,00-0033217,Mo Alie-Cox,TE,IND,,Knee,,Did Not Participate In Practice
+2020,16,6955,00-0035831,James Robinson,RB,JAX,Questionable,Ankle,,Did Not Participate In Practice
+2020,16,7466,00-0035835,Nathan Cottrell,RB,JAX,,Hip,,Limited Participation in Practice
+2020,16,6857,00-0036254,Collin Johnson,WR,JAX,Out,Hamstring,,Did Not Participate In Practice
+2020,16,1408,00-0030496,Le'Veon Bell,RB,KC,,Knee,,Full Participation in Practice
+2020,16,3321,00-0033040,Tyreek Hill,WR,KC,Questionable,Hamstring,,Limited Participation in Practice
+2020,16,5465,00-0034192,Nick Keizer,TE,KC,,Shoulder,,Full Participation in Practice
+2020,16,6178,00-0035148,Darwin Thompson,RB,KC,,Illness,,Full Participation in Practice
+2020,16,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,Out,Ankle,,Did Not Participate In Practice
+2020,16,1479,00-0030279,Keenan Allen,WR,LAC,Questionable,Hamstring,,Limited Participation in Practice
+2020,16,3214,00-0033090,Hunter Henry,TE,LAC,,Illness,,Did Not Participate In Practice
+2020,16,7318,00-0035908,Gabe Nabers,RB,LAC,,Ankle,,Full Participation in Practice
+2020,16,6913,00-0036377,Joe Reed,WR,LAC,,Ribs,,Full Participation in Practice
+2020,16,3271,00-0033110,Tyler Higbee,TE,LAR,,Not Injury Related,,Did Not Participate In Practice
+2020,16,6938,00-0036414,Cam Akers,RB,LAR,Out,Ankle,,Did Not Participate In Practice
+2020,16,2028,00-0031280,Derek Carr,QB,LV,,Groin,,Full Participation in Practice
+2020,16,3868,00-0033025,Jalen Richard,RB,LV,,Chest,,Full Participation in Practice
+2020,16,5955,00-0034983,Hunter Renfrow,WR,LV,,Concussion,,Full Participation in Practice
+2020,16,6109,00-0035125,Alec Ingold,RB,LV,,Knee,,Full Participation in Practice
+2020,16,5850,00-0035700,Josh Jacobs,RB,LV,,Knee,,Full Participation in Practice
+2020,16,2319,00-0031547,DeVante Parker,WR,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2020,16,3342,00-0032791,Jakeem Grant,WR,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2020,16,4993,00-0034829,Mike Gesicki,TE,MIA,Questionable,Shoulder,,Limited Participation in Practice
+2020,16,943,00-0027981,Kyle Rudolph,TE,MIN,Out,Foot,,Did Not Participate In Practice
+2020,16,3832,00-0032918,C.J. Ham,RB,MIN,Questionable,Quadricep,,Limited Participation in Practice
+2020,16,5987,00-0034972,Alexander Mattison,RB,MIN,Out,Concussion,,Did Not Participate In Practice
+2020,16,312,00-0026293,Matt Slater,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,16,1971,00-0031339,Donte Moncrief,WR,NE,Questionable,Thigh,,Limited Participation in Practice
+2020,16,5117,00-0034420,Jordan Thomas,TE,NE,Out,Not Injury Related,,Did Not Participate In Practice
+2020,16,5890,00-0035657,Damien Harris,RB,NE,Questionable,Ankle,,Limited Participation in Practice
+2020,16,6973,00-0036096,J.J. Taylor,RB,NE,Questionable,Quadricep,,Limited Participation in Practice
+2020,16,5026,00-0034765,Tre'Quan Smith,WR,NO,Out,Ankle,,Did Not Participate In Practice
+2020,16,642,00-0027891,Golden Tate,WR,NYG,Out,Calf,,Did Not Participate In Practice
+2020,16,4066,00-0033881,Evan Engram,TE,NYG,,Calf,,Full Participation in Practice
+2020,16,5870,00-0035710,Daniel Jones,QB,NYG,Questionable,Hamstring,Ankle,Limited Participation in Practice
+2020,16,232,00-0023500,Frank Gore,RB,NYJ,,Not Injury Related,,Full Participation in Practice
+2020,16,2410,00-0031941,Jamison Crowder,WR,NYJ,,Calf,Thigh,Full Participation in Practice
+2020,16,6557,00-0035510,Jeff Smith,WR,NYJ,Questionable,Shoulder,,Limited Participation in Practice
+2020,16,6039,00-0035537,Ty Johnson,RB,NYJ,,Hip,,Full Participation in Practice
+2020,16,6849,00-0036255,Denzel Mims,WR,NYJ,,Foot,,Full Participation in Practice
+2020,16,2146,00-0031384,Richard Rodgers,TE,PHI,Out,Ankle,,Did Not Participate In Practice
+2020,16,7107,00-0036278,Jason Huntley,RB,PHI,,Illness,,Full Participation in Practice
+2020,16,6798,00-0036387,Jalen Reagor,WR,PHI,,Ankle,,Full Participation in Practice
+2020,16,138,00-0022924,Ben Roethlisberger,QB,PIT,,Not Injury Related,,Full Participation in Practice
+2020,16,2118,00-0031387,Eric Ebron,TE,PIT,,Back,,Full Participation in Practice
+2020,16,3354,00-0032897,Derek Watt,RB,PIT,,Concussion,,Full Participation in Practice
+2020,16,4137,00-0033553,James Conner,RB,PIT,,Quadricep,,Full Participation in Practice
+2020,16,6878,00-0036336,Anthony McFarland,RB,PIT,Questionable,Illness,,Did Not Participate In Practice
+2020,16,2257,00-0031045,Carlos Hyde,RB,SEA,,Toe,,Full Participation in Practice
+2020,16,4273,00-0033594,Chris Carson,RB,SEA,,Foot,,Full Participation in Practice
+2020,16,5846,00-0035640,DK Metcalf,WR,SEA,,Not Injury Related,,Limited Participation in Practice
+2020,16,7135,00-0036247,Freddie Swain,WR,SEA,,Shoulder,,Full Participation in Practice
+2020,16,6931,00-0036425,DeeJay Dallas,RB,SEA,Out,Ankle,,Did Not Participate In Practice
+2020,16,2749,00-0031687,Raheem Mostert,RB,SF,Out,Ankle,,Did Not Participate In Practice
+2020,16,4464,00-0033319,Nick Mullens,QB,SF,Out,right Elbow,,Did Not Participate In Practice
+2020,16,5137,00-0034286,Richie James,WR,SF,,Ankle,,Full Participation in Practice
+2020,16,5872,00-0035719,Deebo Samuel,WR,SF,Out,Hamstring,,Did Not Participate In Practice
+2020,16,167,00-0019596,Tom Brady,QB,TB,,Not Injury Related,,Full Participation in Practice
+2020,16,2545,00-0032141,Geoff Swaim,TE,TEN,,Ankle,,Full Participation in Practice
+2020,16,3634,00-0032464,Kalif Raymond,WR,TEN,,Not Injury Related,,Full Participation in Practice
+2020,16,3198,00-0032764,Derrick Henry,RB,TEN,,Not Injury Related,,Full Participation in Practice
+2020,16,4144,00-0033858,Jonnu Smith,TE,TEN,,Knee,,Full Participation in Practice
+2020,16,5859,00-0035676,A.J. Brown,WR,TEN,,Ankle,,Full Participation in Practice
+2020,16,268,00-0023436,Alex Smith,QB,WAS,Questionable,Calf,,Full Participation in Practice
+2020,16,5927,00-0035659,Terry McLaurin,WR,WAS,Doubtful,Ankle,,Did Not Participate In Practice
+2020,16,6945,00-0036328,Antonio Gibson,RB,WAS,Questionable,Toe,,Limited Participation in Practice
+2020,17,223,00-0022921,Larry Fitzgerald,WR,ARI,Questionable,Groin,,Did Not Participate In Practice
+2020,17,1426,00-0030564,DeAndre Hopkins,WR,ARI,,Hip,,Full Participation in Practice
+2020,17,2360,00-0031558,Maxx Williams,TE,ARI,Questionable,Ankle,,Limited Participation in Practice
+2020,17,4323,00-0033258,Darrell Daniels,TE,ARI,Questionable,Hamstring,,Limited Participation in Practice
+2020,17,4741,00-0034011,Dan Arnold,TE,ARI,,Back,,Full Participation in Practice
+2020,17,5000,00-0034681,Chase Edmonds,RB,ARI,Questionable,Hip,,Did Not Participate In Practice
+2020,17,5849,00-0035228,Kyler Murray,QB,ARI,,Lower Leg,,Full Participation in Practice
+2020,17,7087,00-0035924,Jonathan Ward,RB,ARI,,Ankle,,Full Participation in Practice
+2020,17,947,00-0027944,Julio Jones,WR,ATL,Out,Hamstring,,Did Not Participate In Practice
+2020,17,963,00-0028042,Luke Stocker,TE,ATL,,Elbow,,Limited Participation in Practice
+2020,17,5004,00-0034378,Ito Smith,RB,ATL,,Rib,,Limited Participation in Practice
+2020,17,5695,00-0034646,Brandon Powell,WR,ATL,Out,Foot,,Did Not Participate In Practice
+2020,17,956,00-0027966,Mark Ingram,RB,BAL,Questionable,Illness,,Full Participation in Practice
+2020,17,1911,00-0030663,Willie Snead,WR,BAL,Questionable,Ankle,,Did Not Participate In Practice
+2020,17,5248,00-0034184,Gus Edwards,RB,BAL,Questionable,Back,,Limited Participation in Practice
+2020,17,1144,00-0029000,Cole Beasley,WR,BUF,Out,Knee,,Did Not Participate In Practice
+2020,17,2238,00-0031051,John Brown,WR,BUF,,Not Injury Related,,Full Participation in Practice
+2020,17,7204,00-0036187,Reggie Gilliam,RB,BUF,Out,Knee,Hamstring,Did Not Participate In Practice
+2020,17,6822,00-0036197,Jake Fromm,QB,BUF,,Not Injury Related,,Limited Participation in Practice
+2020,17,2431,00-0032063,Mike Davis,RB,CAR,Doubtful,Ankle,,Did Not Participate In Practice
+2020,17,3423,00-0032688,Robby Anderson,WR,CAR,,Groin,,Full Participation in Practice
+2020,17,4034,00-0033280,Christian McCaffrey,RB,CAR,Doubtful,Thigh,,Did Not Participate In Practice
+2020,17,4226,00-0033296,Alex Armah,RB,CAR,,Thigh,,Full Participation in Practice
+2020,17,616,00-0027696,Jimmy Graham,TE,CHI,,Not Injury Related,,Full Participation in Practice
+2020,17,1619,00-0030155,Demetrius Harris,TE,CHI,Questionable,Foot,,Limited Participation in Practice
+2020,17,1535,00-0030578,Cordarrelle Patterson,WR,CHI,Questionable,Knee,,Full Participation in Practice
+2020,17,1992,00-0031428,Allen Robinson,WR,CHI,,Hamstring,,Limited Participation in Practice
+2020,17,2750,00-0031763,DeAndre Carter,WR,CHI,,Shoulder,,Full Participation in Practice
+2020,17,6826,00-0036290,Cole Kmet,TE,CHI,Questionable,Shoulder,,Limited Participation in Practice
+2020,17,830,00-0027942,A.J. Green,WR,CIN,,Not Injury Related,,Full Participation in Practice
+2020,17,3225,00-0033009,Tyler Boyd,WR,CIN,,Concussion,,Full Participation in Practice
+2020,17,6801,00-0036410,Tee Higgins,WR,CIN,,Hamstring,,Full Participation in Practice
+2020,17,1825,00-0031382,Jarvis Landry,WR,CLE,,Hip,,Full Participation in Practice
+2020,17,7143,00-0036384,Ben DiNucci,QB,DAL,,right Wrist,,Full Participation in Practice
+2020,17,6959,00-0035912,LeVante Bellamy,RB,DEN,Questionable,Ankle,,Full Participation in Practice
+2020,17,6805,00-0036412,K.J. Hamler,WR,DEN,Out,Concussion,,Did Not Participate In Practice
+2020,17,491,00-0026035,Danny Amendola,WR,DET,,Not Injury Related,,Full Participation in Practice
+2020,17,421,00-0026498,Matthew Stafford,QB,DET,Questionable,right Thumb,"Rib, Ankle",Limited Participation in Practice
+2020,17,4131,00-0033932,Kenny Golladay,WR,DET,Out,Hip,,Did Not Participate In Practice
+2020,17,111,00-0024243,Marcedes Lewis,TE,GB,,Knee,,Full Participation in Practice
+2020,17,4149,00-0033948,Jamaal Williams,RB,GB,,Quadricep,,Full Participation in Practice
+2020,17,5323,00-0034279,Equanimeous St. Brown,WR,GB,,Knee,,Limited Participation in Practice
+2020,17,5185,00-0034521,Allen Lazard,WR,GB,,Core,Wrist,Limited Participation in Practice
+2020,17,6139,00-0035671,Jace Sternberger,TE,GB,,Concussion,,Full Participation in Practice
+2020,17,2382,00-0032257,Duke Johnson,RB,HOU,Questionable,Neck,,Limited Participation in Practice
+2020,17,5007,00-0034366,Keke Coutee,WR,HOU,,Foot,,Full Participation in Practice
+2020,17,331,00-0022942,Philip Rivers,QB,IND,,Toe,,Full Participation in Practice
+2020,17,1110,00-0029608,T.Y. Hilton,WR,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,17,1706,00-0030181,Jack Doyle,TE,IND,,Quadricep,,Full Participation in Practice
+2020,17,1793,00-0030710,Trey Burton,TE,IND,,Not Injury Related,,Full Participation in Practice
+2020,17,3445,00-0032980,Marcus Johnson,WR,IND,,Quadricep,,Full Participation in Practice
+2020,17,4054,00-0033217,Mo Alie-Cox,TE,IND,,Not Injury Related,,Did Not Participate In Practice
+2020,17,6819,00-0036252,Michael Pittman,WR,IND,Questionable,Concussion,,Full Participation in Practice
+2020,17,2476,00-0031951,James O'Shaughnessy,TE,JAX,,Not Injury Related,,Full Participation in Practice
+2020,17,4951,00-0034777,D.J. Chark,WR,JAX,Out,Shin,,Did Not Participate In Practice
+2020,17,6955,00-0035831,James Robinson,RB,JAX,Out,Ankle,,Did Not Participate In Practice
+2020,17,7466,00-0035835,Nathan Cottrell,RB,JAX,Questionable,Hip,,Limited Participation in Practice
+2020,17,6857,00-0036254,Collin Johnson,WR,JAX,Out,Hamstring,,Did Not Participate In Practice
+2020,17,1408,00-0030496,Le'Veon Bell,RB,KC,Questionable,Knee,,Limited Participation in Practice
+2020,17,1817,00-0031325,Sammy Watkins,WR,KC,Out,Calf,,Did Not Participate In Practice
+2020,17,3321,00-0033040,Tyreek Hill,WR,KC,Out,Hamstring,,Did Not Participate In Practice
+2020,17,6820,00-0036360,Clyde Edwards-Helaire,RB,KC,Out,Ankle,,Did Not Participate In Practice
+2020,17,1479,00-0030279,Keenan Allen,WR,LAC,,Hamstring,,Did Not Participate In Practice
+2020,17,6074,00-0035329,Donald Parham,TE,LAC,,Illness,,Full Participation in Practice
+2020,17,6421,00-0035414,Jalen Guyton,WR,LAC,,Hamstring,,Full Participation in Practice
+2020,17,2588,00-0031806,Malcolm Brown,RB,LAR,,Shoulder,,Full Participation in Practice
+2020,17,3163,00-0033106,Jared Goff,QB,LAR,Out,Thumb,,Did Not Participate In Practice
+2020,17,6938,00-0036414,Cam Akers,RB,LAR,Questionable,Ankle,,Limited Participation in Practice
+2020,17,5955,00-0034983,Hunter Renfrow,WR,LV,,Ankle,,Full Participation in Practice
+2020,17,2319,00-0031547,DeVante Parker,WR,MIA,Questionable,Hamstring,,Limited Participation in Practice
+2020,17,3342,00-0032791,Jakeem Grant,WR,MIA,Questionable,Ankle,,Limited Participation in Practice
+2020,17,4993,00-0034829,Mike Gesicki,TE,MIA,,Shoulder,,Full Participation in Practice
+2020,17,3832,00-0032918,C.J. Ham,RB,MIN,,Quadricep,,Full Participation in Practice
+2020,17,4029,00-0033893,Dalvin Cook,RB,MIN,Out,Not Injury Related,,Did Not Participate In Practice
+2020,17,5987,00-0034972,Alexander Mattison,RB,MIN,,Concussion,,Full Participation in Practice
+2020,17,312,00-0026293,Matt Slater,WR,NE,Questionable,Knee,,Limited Participation in Practice
+2020,17,1971,00-0031339,Donte Moncrief,WR,NE,Questionable,Thigh,,Limited Participation in Practice
+2020,17,5890,00-0035657,Damien Harris,RB,NE,Out,Ankle,,Did Not Participate In Practice
+2020,17,1777,00-0030216,Josh Hill,TE,NO,Out,Hand,,Did Not Participate In Practice
+2020,17,1476,00-0030513,Latavius Murray,RB,NO,,Quadricep,,Full Participation in Practice
+2020,17,642,00-0027891,Golden Tate,WR,NYG,Doubtful,Calf,,Did Not Participate In Practice
+2020,17,3200,00-0032385,Sterling Shepard,WR,NYG,,Rib,,Limited Participation in Practice
+2020,17,3803,00-0032813,Elijhaa Penny,RB,NYG,Out,Illness,,Did Not Participate In Practice
+2020,17,4066,00-0033881,Evan Engram,TE,NYG,,Calf,,Limited Participation in Practice
+2020,17,5870,00-0035710,Daniel Jones,QB,NYG,,Hamstring,,Full Participation in Practice
+2020,17,232,00-0023500,Frank Gore,RB,NYJ,,Chest,,Did Not Participate In Practice
+2020,17,6557,00-0035510,Jeff Smith,WR,NYJ,Questionable,Shoulder,,Limited Participation in Practice
+2020,17,6039,00-0035537,Ty Johnson,RB,NYJ,,Hip,,Full Participation in Practice
+2020,17,147,00-0026189,DeSean Jackson,WR,PHI,Out,Ankle,,Did Not Participate In Practice
+2020,17,1149,00-0029137,Alshon Jeffery,WR,PHI,,Not Injury Related,,Did Not Participate In Practice
+2020,17,2146,00-0031384,Richard Rodgers,TE,PHI,Out,Ankle,,Did Not Participate In Practice
+2020,17,5022,00-0034351,Dallas Goedert,TE,PHI,Out,Calf,,Did Not Participate In Practice
+2020,17,6151,00-0035243,Miles Sanders,RB,PHI,Out,Knee,,Did Not Participate In Practice
+2020,17,6927,00-0036271,Quez Watkins,WR,PHI,,Rib,,Full Participation in Practice
+2020,17,138,00-0022924,Ben Roethlisberger,QB,PIT,Out,Not Injury Related,,Did Not Participate In Practice
+2020,17,5937,00-0035216,Diontae Johnson,WR,PIT,,Illness,,Did Not Participate In Practice
+2020,17,58,00-0025418,Greg Olsen,TE,SEA,Questionable,Foot,,Limited Participation in Practice
+2020,17,2257,00-0031045,Carlos Hyde,RB,SEA,Questionable,Illness,,Did Not Participate In Practice
+2020,17,4273,00-0033594,Chris Carson,RB,SEA,,Foot,,Full Participation in Practice
+2020,17,4985,00-0034750,Rashaad Penny,RB,SEA,,Knee,,Full Participation in Practice
+2020,17,7135,00-0036247,Freddie Swain,WR,SEA,,Shoulder,,Full Participation in Practice
+2020,17,6931,00-0036425,DeeJay Dallas,RB,SEA,Out,Ankle,,Did Not Participate In Practice
+2020,17,5872,00-0035719,Deebo Samuel,WR,SF,Out,Hamstring,,Did Not Participate In Practice
+2020,17,6803,00-0036261,Brandon Aiyuk,WR,SF,Out,Ankle,,Did Not Participate In Practice
+2020,17,7075,00-0036429,Charlie Woerner,TE,SF,,Not Injury Related,,Full Participation in Practice
+2020,17,167,00-0019596,Tom Brady,QB,TB,,Not Injury Related,,Full Participation in Practice
+2020,17,676,00-0027029,LeSean McCoy,RB,TB,Questionable,Not Injury Related,,"
+    "
+2020,17,515,00-0027656,Rob Gronkowski,TE,TB,,Not Injury Related,,Full Participation in Practice
+2020,17,3969,00-0033856,Leonard Fournette,RB,TB,,Abdomen,,Full Participation in Practice
+2020,17,5052,00-0034816,Ronald Jones,RB,TB,,Finger,,Full Participation in Practice
+2020,17,3198,00-0032764,Derrick Henry,RB,TEN,,Not Injury Related,,Full Participation in Practice
+2020,17,4036,00-0033871,Corey Davis,WR,TEN,,Not Injury Related,,Full Participation in Practice
+2020,17,6379,00-0035099,Khari Blasingame,RB,TEN,Questionable,Ankle,,Limited Participation in Practice
+2020,17,5859,00-0035676,A.J. Brown,WR,TEN,,Ankle,,Did Not Participate In Practice
+2020,17,268,00-0023436,Alex Smith,QB,WAS,Questionable,Calf,,Limited Participation in Practice
+2020,17,5927,00-0035659,Terry McLaurin,WR,WAS,Questionable,Ankle,,Did Not Participate In Practice
+2020,17,6945,00-0036328,Antonio Gibson,RB,WAS,Questionable,Toe,,Did Not Participate In Practice

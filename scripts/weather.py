@@ -17,7 +17,6 @@ For an earlier season: python scripts/weather.py 2025
 
 import csv
 import io
-import sys
 import urllib.error
 import urllib.request
 from collections import defaultdict
@@ -26,7 +25,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from rosters import DATA, save_season
-from sleeper import LEAGUE_ID, fetch
+from sleeper import chosen_season
 from stats import TEAM_CODES, nflverse, number, tidy
 
 NOAA = "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year"
@@ -151,7 +150,7 @@ def load_saved(path):
 
 
 def main():
-    season = sys.argv[1] if len(sys.argv) > 1 else fetch(f"league/{LEAGUE_ID}")["season"]
+    season = chosen_season()
     path = DATA / f"game_weather_{season}.csv"
     games = [
         g for g in nflverse("schedules/games.csv")

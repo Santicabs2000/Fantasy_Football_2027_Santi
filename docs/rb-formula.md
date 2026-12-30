@@ -14,7 +14,7 @@ A back's **median weekly score for the rest of the season**, in this league's sc
 
 | Part | What it covers | Status |
 |---|---|---|
-| 1. Workload | How much the back is used | Definition settled, except [which games count](#still-open) |
+| 1. Workload | How much the back is used | Settled |
 | 2. TD adjustor | His touchdown chances | Not started |
 | 3. Team quality | Blocking and quarterback play around him | Not started |
 
@@ -24,11 +24,11 @@ How much each part counts in the final score isn't decided.
 
 ## Part 1: Workload
 
-> **Workload = carries per game + 1.9 × targets per game**
+> **Workload = carries per game + 1.9 × targets per game, over his last 5 healthy games**
 
-**Example:** a back with 15 carries and 4 targets a game has a workload of 15 + 1.9 × 4 = 22.6.
+**Example:** a back who averaged 15 carries and 4 targets over those games has a workload of 15 + 1.9 × 4 = 22.6.
 
-**Where the numbers come from:** `carries` and `targets` in `data/player_games_<season>.csv`. Games marked yes in the `remove` column of `data/skip_games_<season>.csv` are left out.
+**Where the numbers come from:** `carries` and `targets` in `data/player_games_<season>.csv`. A healthy game is one he played that isn't marked yes in the `remove` column of `data/skip_games_<season>.csv`. Games he missed have no row, so they're passed over.
 
 ### Why a target counts 1.9
 
@@ -49,7 +49,34 @@ In points, a target is worth about 2.5 carries, and that barely changed from sea
 | 2.5 | 0.567 |
 | 3 | 0.557 |
 
+Those scores use full-season averages. With the last 5 games the answer is the same: 1.9 and 2 tie for the best score.
+
 [How ranking scores work](#how-we-test) is explained below.
+
+### Why the last 5 healthy games
+
+**This is Santi's judgment call.** A full-season average is slow to notice that a back has won or lost a job. His example is Blake Corum, who took over as the Rams' lead back during 2026: his workload ranks 34th over the full season and 12th over his last 5.
+
+The tests didn't favor it, but the gaps are small enough to be chance:
+
+| Games used | After Weeks 4, 7 and 10 | After Weeks 7 to 13 |
+|---|---|---|
+| Full season | 0.586 | 0.565 |
+| Last 3 | 0.546 | 0.526 |
+| **Last 5** | **0.572** | **0.548** |
+| Half full season, half last 5 | 0.585 | 0.568 |
+| Last 5 only if his workload changed by 25% or more, otherwise full season | 0.571 | 0.543 |
+
+This test also included backs in the top 48 over their last 5 games, so new starters weren't missed. That's why its scores are a little higher than the ones above.
+
+**The main risk is a back who is only filling in.** When a workload jumped by 5 or more, what happened next depended on why:
+
+| Why it jumped | Cases | Before | Last 5 | Rest of season |
+|---|---|---|---|---|
+| He passed a lead back who was still playing | 26 | 11.5 | 19.8 | 19.4 |
+| The lead back was mostly out | 49 | 8.6 | 19.3 | 14.7 |
+
+A case is one back in one season. A job he won tended to last, which supports the choice. A job he borrowed often didn't, so the last 5 games will rate some fill-ins too high.
 
 ## Assumptions
 
@@ -71,6 +98,8 @@ In points, a target is worth about 2.5 carries, and that barely changed from sea
 | F8 | Workload counts touches, not his share of the team's touches | The two ranked backs equally well, and touches are easier to follow | Default |
 | F9 | A game is skipped only if the games-to-skip list says to remove it | It keeps one rule across the project. He can have left hurt and still have the game count, if he scored at or above his usual. | Default |
 | F10 | Games without the team's usual quarterback count in full for now | Leaving them out didn't rank backs better on workload (0.561 against 0.562). Counting them less, which Santi prefers, hasn't been tested. | Default |
+| F11 | Workload uses his last 5 healthy games | It notices a new starter sooner. See [why](#why-the-last-5-healthy-games). | Santi |
+| F12 | A back with fewer than 5 healthy games uses the ones he has | Leaving him out would hide rookies and backs returning from injury. With so few games, his number is less reliable. | Default |
 
 ## How we test
 
@@ -86,33 +115,10 @@ Differences of about 0.01 are too small to trust. The tests are one-off analyses
 
 ## Still open
 
-### Which games count toward workload
-
-Santi prefers a back's **last 5 healthy games**, because a full-season average is slow to notice a new starter. His example is Blake Corum, who took over as the Rams' lead back during 2026. **This isn't decided yet.**
-
-| Games used | After Weeks 4, 7 and 10 | After Weeks 7 to 13 |
-|---|---|---|
-| Full season | 0.586 | 0.565 |
-| Last 3 | 0.546 | 0.526 |
-| Last 5 | 0.572 | 0.548 |
-| Half full season, half last 5 | 0.585 | 0.568 |
-| Last 5 only if his workload changed by 25% or more, otherwise full season | 0.571 | 0.543 |
-
-This test also included backs in the top 48 over their last 5 games, so new starters weren't missed. That's why its scores are a little higher than the ones above.
-
-**When a back's workload jumps by 5 or more,** what happens next depends on why:
-
-| Why it jumped | Cases | Before | Last 5 | Rest of season |
-|---|---|---|---|---|
-| He passed a lead back who was still playing | 26 | 11.5 | 19.8 | 19.4 |
-| The lead back was mostly out | 49 | 8.6 | 19.3 | 14.7 |
-
-A case is one back in one season. So a job he won tends to last, and a job he borrowed often doesn't. In the first group, though, using the last 5 games didn't clearly predict his *points* better than the full season, and 26 cases is a small number.
-
-### Other questions
-
 - How the TD adjustor and team quality work, and how much each part counts.
-- Whether the formula misses something for regular starters. Points per game without touchdowns scored 0.59, a little better than workload.
+- What to do early in a season, before a back has 5 games: use only the new season, or reach back into the last one.
+- Whether to add a "filling in" label for a back whose lead back is out. It wouldn't change his score. This is an idea Santi hasn't approved.
+- Whether the formula misses something for regular starters. Points per game without touchdowns scored 0.59 over the full season, a little better than workload.
 
 ## Changed or dropped
 
@@ -122,6 +128,8 @@ A case is one back in one season. So a job he won tends to last, and a job he bo
 | Efficiency as a talent part | Replaced by F3 |
 | Leave out carries from inside the 5-yard line | Replaced by F5 |
 | A target counts as 2 carries, or 2.24 before that | Replaced by F6 |
+| Average over the full season | Replaced by F11 |
+| Half full season, half last 5 games | Claude suggested it; Santi chose F11 |
 
 ## Keeping this document current
 

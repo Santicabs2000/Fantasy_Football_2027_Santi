@@ -3,6 +3,7 @@
 data/player_games_2026.csv    one row per QB, RB, WR and TE for each game he played
 data/injury_reports_2026.csv  one row per QB, RB, WR and TE on each weekly report
 
+Only the regular season is saved, not the NFL playoffs.
 Each season has its own files, so a new season never replaces an old one.
 
 The numbers come from nflverse, a free public source. Fantasy points use the
@@ -73,6 +74,11 @@ def nflverse(path):
     if not rows:
         raise SystemExit(f"nflverse returned an empty {path}.")
     return rows
+
+
+def regular_season(rows, column):
+    """Leave out NFL playoff games. The league's season ends before they start."""
+    return [row for row in rows if row[column] == "REG"]
 
 
 def number(value):
@@ -212,9 +218,9 @@ def main():
     league = fetch(f"league/{LEAGUE_ID}")
     season = league["season"]
     weekly_rosters = nflverse(f"weekly_rosters/roster_weekly_{season}.csv")
-    stats = nflverse(f"stats_player/stats_player_week_{season}.csv")
-    snaps = nflverse(f"snap_counts/snap_counts_{season}.csv")
-    injuries = nflverse(f"injuries/injuries_{season}.csv")
+    stats = regular_season(nflverse(f"stats_player/stats_player_week_{season}.csv"), "season_type")
+    snaps = regular_season(nflverse(f"snap_counts/snap_counts_{season}.csv"), "game_type")
+    injuries = regular_season(nflverse(f"injuries/injuries_{season}.csv"), "game_type")
     players = nflverse("players/players.csv")
 
     ids = PlayerIds(weekly_rosters)

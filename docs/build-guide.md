@@ -54,6 +54,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [8](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/8) | Dec 29, 2026 | Games a player left hurt or never played on offense |
 | [9](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/9) | Dec 29, 2026 | Rain games judged like left-hurt games, in one list |
 | [10](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/10) | Dec 29, 2026 | These two documents and the check that keeps them current |
+| [11](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/11) | Dec 29, 2026 | NFL playoff games left out of player games and injury reports |
 
 Dates are US Central time.
 
@@ -114,6 +115,7 @@ The test results quoted below came from one-off analyses done while building. Th
 | P8 | A blank snap count stays blank | It isn't known to be 0. Usually it isn't published yet. | Default |
 | P9 | Sleeper's team codes are used everywhere | nflverse calls the Rams LA, and Sleeper calls them LAR | Default |
 | P10 | If the game report lists no injury, the practice report's injury is used | It fills blanks for players who were expected to play | Default |
+| P11 | Only the NFL regular season is saved, not the playoffs | The fantasy league is over by then, and playoff games would shift players' medians | Default |
 
 ### Weather
 
@@ -187,7 +189,6 @@ The test results quoted below came from one-off analyses done while building. Th
 
 ## Open questions and known gaps
 
-- **NFL playoff games:** `stats.py` has no filter for them. When the NFL playoffs start, those games will enter player games and could shift a player's "usual". The weather table covers the regular season only.
 - **Week 18:** it's after the league's championship, and many starters rest. For now it counts like any other week.
 - **First automatic run:** it was due Dec 30, 2026 at 3:30 AM Eastern, after this page was written. Saving files on the schedule hadn't been proven yet.
 - **Expert ranks:** how to use them isn't decided.

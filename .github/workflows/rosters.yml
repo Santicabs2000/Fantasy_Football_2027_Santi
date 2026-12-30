@@ -17,6 +17,7 @@ on:
       - scripts/expert_ranks.py
       - scripts/advanced_stats.py
       - scripts/receiver_roles.py
+      - scripts/bailout_points.py
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
 
@@ -78,6 +79,12 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/receiver_roles.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Splits the player games saved above into where the points came from.
+      - name: Save the bailout points
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/bailout_points.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Saves whatever worked. Pull request checks skip this step, so they
       # never change any files.

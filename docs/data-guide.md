@@ -31,6 +31,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [Advanced stats](#advanced-stats) | One player in one NFL game | Rebuilds the season from Week 1 | After games are played; some sources take a few days |
 | [Next Gen season averages](#next-gen-season-averages) | One player's season so far | Replaces the file | After games are played |
 | [Receiver roles](#receiver-roles) | One WR in one NFL game | Rebuilds the season from Week 1 | After games are played |
+| [Bailout points](#bailout-points) | One player in one NFL game | Rebuilds the season from Week 1 | After games are played |
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
 
@@ -64,7 +65,7 @@ All of them are free and need no password.
 | nflverse injuries | The NFL's weekly injury reports | Daily during the season | `stats.py` |
 | nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py` |
 | nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `stats.py`, `weather.py`, `expert_ranks.py` |
-| nflverse play-by-play | Notes such as "was injured during the play", who touched the ball, and how each play went | After each group of games during the season | `skip_games.py`, `advanced_stats.py` |
+| nflverse play-by-play | Notes such as "was injured during the play", who touched the ball, and how each play went | After each group of games during the season | `skip_games.py`, `advanced_stats.py`, `bailout_points.py` |
 | [NOAA hourly records](https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly) | Rain, wind and temperature at airports (US government) | We've seen it run 2 to 3 days behind | `weather.py` |
 | [DynastyProcess](https://github.com/dynastyprocess/data) | [FantasyPros](https://www.fantasypros.com) expert consensus ranks, and links between ID systems | Fridays during the season | `expert_ranks.py` |
 | [NFL Next Gen Stats](https://nextgenstats.nfl.com) | Player tracking, such as separation, through nflverse | Every night during the season | `advanced_stats.py` |
@@ -577,6 +578,33 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `role` | slot, deep or outside; blank if the NFL hasn't tagged him yet |
 
 **Good to know:** this is a sorting by role, not an exact slot percentage, which no free source we can save here provides. Receivers who split their time, such as Ladd McConkey, can land in outside. Early in the season, roles rest on very few games.
+
+### Bailout points
+
+**Files:** `data/bailout_points_<season>.csv`
+**Source:** nflverse play-by-play and our player games, with the league's scoring rules from Sleeper. **Script:** `scripts/bailout_points.py`
+
+**One row is** one player in one game, with exactly the same rows as [player games](#player-games). It shows how much of his score came from touchdowns, the 4th quarter and overtime.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `week` | NFL week |
+| `game_id` | The game |
+| `player_id` | Sleeper's player number; blank for a few little-used players |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `position` | QB, RB, WR or TE |
+| `nfl_team` | His team in that game |
+| `opponent` | The other team |
+| `league_points` | All his fantasy points in that game |
+| `td_points` | Points from touchdowns alone, such as 6 for a rushing touchdown |
+| `td_points_inside_5` | The part of that from plays that started 5 yards or less from the end zone |
+| `fourth_quarter_points` | Everything he scored in the 4th quarter |
+| `comeback_points` | The part of that from plays that started with his team behind by 9 or more |
+| `overtime_points` | Everything he scored in overtime |
+
+**Good to know:** the columns overlap, so don't add them up. A touchdown in overtime counts in both `td_points` and `overtime_points`. The 4th quarter and overtime columns can be negative, because of interceptions and lost fumbles. No game is marked as a bailout here.
 
 ## Printed, not saved
 

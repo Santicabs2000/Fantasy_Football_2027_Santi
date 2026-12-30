@@ -63,6 +63,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [14](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/14) | Dec 29, 2026 | Receiver roles for 2026 |
 | [15](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/15) | Dec 29, 2026 | Each player's age |
 | [16](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/16) | Dec 29, 2026 | Seasons 2020 to 2025 |
+| [17](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/17) | Dec 29, 2026 | Goal-line touches, 2020 to 2026 |
 
 Dates are US Central time.
 
@@ -238,8 +239,16 @@ The next-season numbers leave out players who missed most of that season. The sa
 | V9 | Expected points use this league's scoring | So they compare directly with his real points | Default |
 | V10 | Next Gen season averages are saved beside the weekly numbers | Weekly separation is missing for over half of WR games | Default |
 | V11 | Pro Football Reference stats are saved here, in the public repository | It's the only free source we found for broken tackles and yards before or after contact. Its terms restrict using its data to build databases or tools, so this is a gray area Santi knows about. If it objects, take the `pfr_` columns out. | Santi |
+| V12 | Chances near the end zone are saved | Santi wants goal-line touches in the RB formula. How much they count gets decided later. | Santi |
+| V13 | They're counted from 20, 10 and 5 yards out | Three cutoffs let testing pick one. The 20 is what people call the red zone. | Default |
+| V14 | Quarterback runs count in the team's goal-line total | A QB who runs it in himself takes those chances from the RB | Default |
+| V15 | Each player's row also has his team's total | It's needed to work out his share | Default |
 
 **Checked when built:** FTN's targets matched the box score for every player in every charted game. Average expected points came to 8.7 a game, against 8.6 actually scored. The two sources for drops, FTN and Pro Football Reference, counted 591 and 592 in the games both had. Yards before and after contact add up to total rushing yards.
+
+Runs from inside the 5 matched a separate count of the play-by-play in every season.
+
+**What goal-line runs are worth:** a run from inside the 5 scored a touchdown about 42% of the time, 2020 to 2026. An RB's share of them carries over somewhat from the first half of a season to the second (0.40 on the scale below). That's about the same as his rushing touchdowns per game (0.38).
 
 **Which ones say something about the player?** A stat that's similar from one year to the next is more likely skill or role, and one that jumps around is mostly luck. On this scale 1 is identical and 0 is no link, 2022 to 2026.
 
@@ -323,7 +332,6 @@ The 25% was picked using this same list, so it may do a little worse on other se
 - **First automatic run:** it was due Dec 30, 2026 at 3:30 AM Eastern, after this page was written. Saving files on the schedule hadn't been proven yet.
 - **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
 - **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
-- **Still to add:** goal-line touches.
 
 ## Keeping these documents current
 

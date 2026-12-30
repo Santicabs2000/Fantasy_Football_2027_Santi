@@ -50,6 +50,13 @@ PLAY_COUNTS = [
     "deep_attempts", "hits_taken",
 ]
 DEEP = 20  # yards downfield
+# Chances close to the end zone, by how many yards away the play started.
+ZONES = (20, 10, 5)
+CLOSE_COUNTS = [f"inside_{yards}_{kind}" for kind in ("carries", "targets", "attempts") for yards in ZONES]
+CLOSE_COUNTS.append("end_zone_targets")
+CLOSE_TDS = [f"inside_{yards}_{kind}_tds" for kind in ("rushing", "receiving") for yards in ZONES]
+# The whole team's count in that game, to work out his share.
+TEAM_COUNTS = [f"team_{c}" for c in CLOSE_COUNTS if not c.endswith("attempts")]
 
 # FTN charts each play. Counted here for each player.
 FTN_FLAGS = {  # plays charted: {our column: FTN's column}
@@ -77,6 +84,7 @@ FTN_COLUMNS = [
     "ftn_dropbacks", *FTN_FLAGS["ftn_dropbacks"], "ftn_first_read_passes", "ftn_blitzed_dropbacks",
 ]
 STACKED_BOX = 8
+NFLVERSE_CODES = {ours: theirs for theirs, ours in TEAM_CODES.items()}
 FTN_START = 2022  # the first season FTN charted
 
 PFR = {  # file: {our column: their column}
@@ -164,7 +172,7 @@ def columns_of(groups):
 
 
 COLUMNS = [
-    *KEYS, *BOX_COUNTS, *BOX_RATES, *PLAY_COUNTS, *columns_of(PFR), *columns_of(NEXT_GEN),
+    *KEYS, *BOX_COUNTS, *BOX_RATES, *PLAY_COUNTS, *CLOSE_COUNTS, *CLOSE_TDS, *TEAM_COUNTS, *columns_of(PFR), *columns_of(NEXT_GEN),
     *FTN_COLUMNS, *ESPN, "exp_points", *EXPECTED_SCORING, *EXPECTED,
 ]
 SEASON_COLUMNS = [
@@ -202,7 +210,10 @@ def yes(text):
 
 
 def count_plays(season, charted):
-    """Add up play-by-play and FTN charting for each player and game."""
+    """Add up play-by-play and FTN charting for each player and game.
+
+    Team totals sit beside the players, under the team's code.
+    """
     totals = defaultdict(lambda: defaultdict(float))
     for play in read_plays(season):
         if play["season_type"] != "REG" or yes(play["two_point_attempt"]):
@@ -220,11 +231,24 @@ def count_plays(season, charted):
                     total[ours] += yes(chart[theirs])
             return total
 
+        def credit_close(player, kind, touchdown=None):
+            """Count a chance near the end zone, and its touchdown if he scored."""
+            for yards in ZONES:
+                if number(play["yardline_100"]) <= yards:
+                    totals[game, player][f"inside_{yards}_{kind}"] += 1
+                    totals[game, play["posteam"]][f"team_inside_{yards}_{kind}"] += 1
+                    if touchdown and play["td_player_id"] == player:
+                        totals[game, player][f"inside_{yards}_{touchdown}_tds"] += 1
+
         receiver, rusher = play["receiver_player_id"], play["rusher_player_id"]
         passer = rusher if yes(play["qb_scramble"]) else play["passer_player_id"]
         is_pass = yes(play["pass_attempt"]) and not yes(play["sack"])
         if is_pass and receiver not in ("", "NA"):
             total = credit(receiver, "ftn_targets")
+            credit_close(receiver, "targets", "receiving")
+            if air >= number(play["yardline_100"]):  # the ball reached the end zone
+                total["end_zone_targets"] += 1
+                totals[game, play["posteam"]]["team_end_zone_targets"] += 1
             caught = yes(play["complete_pass"])
             total["deep_targets"] += air >= DEEP
             total["targets_behind_line"] += air < 0
@@ -238,12 +262,15 @@ def count_plays(season, charted):
                 total["ftn_first_read_targets"] += chart["read_thrown"] == "1"
         if yes(play["rush_attempt"]) and rusher not in ("", "NA") and not yes(play["qb_kneel"]):
             total = credit(rusher, "ftn_carries") if not yes(play["qb_scramble"]) else totals[game, rusher]
+            credit_close(rusher, "carries", "rushing")
             total["successful_carries"] += success
             total["stuffed_carries"] += number(play["rushing_yards"]) <= 0
             if chart and not yes(play["qb_scramble"]):
                 box = number(chart["n_defense_box"])
                 total["ftn_box_defenders_faced"] += box
                 total["ftn_stacked_box_carries"] += box >= STACKED_BOX
+        if is_pass and play["passer_player_id"] not in ("", "NA"):
+            credit_close(play["passer_player_id"], "attempts")
         if yes(play["qb_dropback"]) and play["play_type"] != "no_play" and passer not in ("", "NA"):
             total = credit(passer, "ftn_dropbacks")
             total["dropbacks"] += 1
@@ -311,11 +338,13 @@ def main():
     for game in games:
         key = game["game_id"], game["gsis_id"]
         line, counted = box.get(key, {}), plays.get(key, {})
+        team = plays.get((key[0], NFLVERSE_CODES.get(game["nfl_team"], game["nfl_team"])), {})
         rows.append({
             **{column: game[column] for column in KEYS},
             **{c: tidy(number(line.get(c))) for c in BOX_COUNTS},
             **{c: value(line.get(c)) for c in BOX_RATES},
-            **{c: tidy(counted.get(c, 0)) if key[0] in played else "" for c in PLAY_COUNTS},
+            **{c: tidy(counted.get(c, 0)) if key[0] in played else "" for c in PLAY_COUNTS + CLOSE_COUNTS + CLOSE_TDS},
+            **{c: tidy(team.get(c, 0)) if key[0] in played else "" for c in TEAM_COUNTS},
             **{c: tidy(counted.get(c, 0)) if key[0] in charted_games else "" for c in FTN_COLUMNS},
             **by_week.get((int(game["week"]), key[1]), {}),
             **extra.get(key, {}),

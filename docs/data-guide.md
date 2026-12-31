@@ -38,7 +38,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [RB handcuffs](#rb-handcuffs) | One backup running back | Replaces the season's file | After new stats, injury statuses, roster moves or calls |
 | [WR ranking](#wr-ranking) | One wide receiver | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
 | [Manual reviews](#manual-reviews) | One player flagged for one reason | Replaces the season's file | After new stats, injury statuses, calls or teammate news |
-| [Teammate news](#teammate-news) | One report on an absent player | Nothing; Claude's news check updates it, about 5 AM Eastern | When there's news and Santi merges it |
+| [Teammate news](#teammate-news) | One report on an absent player | Nothing; Claude's daily news check will update it from a week before the 2027 season | Not until then |
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
 
@@ -81,7 +81,7 @@ All of them are free and need no password.
 | [FTN](https://ftnfantasy.com) | Hand-charted plays, such as drops, through nflverse | Several times a day, once FTN has charted a game. On Dec 29 only Monday's game was missing. | `advanced_stats.py` |
 | ESPN | Quarterback rating (QBR), through nflverse | Not listed on nflverse's schedule page | `advanced_stats.py` |
 | [ffopportunity](https://github.com/ffverse/ffopportunity) | What an average player would do with the same chances | It had every 2026 game on Dec 29 | `advanced_stats.py` |
-| News sites, each named and linked in its row | A few words on how long an injured player is out | Read by Claude, once a day | `manual_reviews.py`, through `teammate_news.csv` |
+| News sites, each named and linked in its row | A few words on how long an injured player is out | Read by Claude; daily from a week before the 2027 season | `manual_reviews.py`, through `teammate_news.csv` |
 
 **Credit:** `pfr_` stats are from Pro Football Reference, through nflverse. Charting is FTN Data via nflverse, and expected stats are from ffopportunity by ffverse. FTN and ffopportunity data are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and we changed them by adding plays up by player and rescoring points for this league. That license also covers the `ftn_` and `exp_` columns here.
 

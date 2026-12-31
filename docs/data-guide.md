@@ -6,7 +6,7 @@ Its companion is the [build guide](build-guide.md), which covers how the project
 
 ## How refreshing works
 
-Everything refreshes in one run, **every day at 3:30 AM Eastern**. GitHub starts one of its own computers, runs the scripts, and saves whatever changed. It can start late, sometimes by most of an hour.
+Everything refreshes in one run, **every day at 3:30 AM Eastern**. GitHub starts one of its own computers, runs the scripts, and saves whatever changed. It can start late, sometimes by most of an hour. The exceptions are [game calls](#game-calls) and [teammate news](#teammate-news), which are typed in.
 
 - **To update sooner,** open [Update league data](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/actions/workflows/rosters.yml) and press **Run workflow**.
 - **If part of a run fails,** that page shows a red X. The table that failed keeps its last good version, and the others still save.
@@ -36,12 +36,15 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [Game calls](#game-calls) | One of Santi's calls on which games count | Nothing; it's typed in | When Santi makes or ends a call |
 | [RB ranking](#rb-ranking) | One running back | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
 | [RB handcuffs](#rb-handcuffs) | One backup running back | Replaces the season's file | After new stats, injury statuses, roster moves or calls |
+| [WR ranking](#wr-ranking) | One wide receiver | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
+| [Manual reviews](#manual-reviews) | One player flagged for one reason | Replaces the season's file | After new stats, injury statuses, calls or teammate news |
+| [Teammate news](#teammate-news) | One report on an absent player | Nothing; it's typed in | When a report is added |
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
 
 ### Which seasons we have
 
-Current rosters, daily copies, the player list, weekly rosters, moves, practice reports, game calls, the RB ranking and the RB handcuffs cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
+Current rosters, daily copies, the player list, weekly rosters, moves, practice reports, game calls, the RB ranking, the RB handcuffs, the WR ranking, the manual reviews and the teammate news cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
 
 The daily run only updates the current season. 2020 to 2025 were loaded once, on Dec 29, 2026, and don't change. Some things are missing in those older files:
 
@@ -67,7 +70,7 @@ All of them are free and need no password.
 | nflverse player stats | Box-score stats | After each group of games during the season. NFL corrections are usually in by Thursday. | `stats.py`, `advanced_stats.py` |
 | nflverse snap counts | Plays each player was on the field for (originally from Pro Football Reference) | Several times a day during the season | `stats.py` |
 | nflverse injuries | The NFL's weekly injury reports | Daily during the season | `stats.py` |
-| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py`, `rb_ranking.py`, `rb_handcuffs.py`, `practice_reports.py` |
+| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py`, `rb_ranking.py`, `rb_handcuffs.py`, `wr_ranking.py`, `practice_reports.py` |
 | nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `stats.py`, `weather.py`, `expert_ranks.py`, `practice_reports.py` |
 | nflverse play-by-play | Notes such as "was injured during the play", who touched the ball, and how each play went | After each group of games during the season | `skip_games.py`, `advanced_stats.py`, `bailout_points.py`, `rb_handcuffs.py` |
 | [practice-report-archive](https://github.com/russellkt/practice-report-archive) | Who practiced on each day, copied from the NFL's injury page | Evenings, Wednesday to Saturday, during the season. Some days are missing. | `practice_reports.py` |
@@ -78,6 +81,7 @@ All of them are free and need no password.
 | [FTN](https://ftnfantasy.com) | Hand-charted plays, such as drops, through nflverse | Several times a day, once FTN has charted a game. On Dec 29 only Monday's game was missing. | `advanced_stats.py` |
 | ESPN | Quarterback rating (QBR), through nflverse | Not listed on nflverse's schedule page | `advanced_stats.py` |
 | [ffopportunity](https://github.com/ffverse/ffopportunity) | What an average player would do with the same chances | It had every 2026 game on Dec 29 | `advanced_stats.py` |
+| News sites, each named and linked in its row | A few words on how long an injured player is out | Read by hand | `manual_reviews.py`, through `teammate_news.csv` |
 
 **Credit:** `pfr_` stats are from Pro Football Reference, through nflverse. Charting is FTN Data via nflverse, and expected stats are from ffopportunity by ffverse. FTN and ffopportunity data are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and we changed them by adding plays up by player and rescoring points for this league. That license also covers the `ftn_` and `exp_` columns here.
 
@@ -645,9 +649,9 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 ### Game calls
 
 **Files:** `data/game_calls.csv`
-**Source:** Santi's decisions, typed in by hand. **Script:** none; `scripts/rb_ranking.py` reads it
+**Source:** Santi's decisions, typed in by hand. **Script:** none; `scripts/rb_ranking.py`, `scripts/wr_ranking.py` and `scripts/manual_reviews.py` read it
 
-**One row is** one call on which of a back's games count, made for a compelling reason. It replaces his last 5 healthy games. See [the rule](rb-formula.md#when-something-big-changes).
+**One row is** one call on which of a player's games count, made for a compelling reason. For a running back it replaces his last 5 healthy games, and for a receiver his full season. See the rule for [running backs](rb-formula.md#when-something-big-changes) and [receivers](wr-formula.md#which-games-count).
 
 | Column | Meaning |
 |---|---|
@@ -730,9 +734,98 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `next_back` | The back we'd expect to get the next most work; blank if none |
 | `next_back_workload` | The workload we'd expect that back to get |
 
+### WR ranking
+
+**Files:** `data/wr_ranking_<season>.csv`
+**Source:** our own tables, plus nflverse weekly rosters for who is active. **Script:** `scripts/wr_ranking.py`
+
+**One row is** one wide receiver, ranked for the rest of the season. The [WR formula](wr-formula.md) explains the score. The expert ranks are FantasyPros', through DynastyProcess.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `through_week` | The last week of games included |
+| `rank` | Our rank, where 1 is best |
+| `player_id` | Sleeper's player number |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `nfl_team` | The team he plays for now |
+| `injury_status` | Sleeper's status when the script ran; blank if none |
+| `healthy_games` | His healthy games this season, at least 3 |
+| `weeks_used` | The weeks that counted: all his healthy games, unless Santi made a call |
+| `target_share` | His share of his team's targets, where 0.369 is 36.9% |
+| `production` | Points per game from catches, yards and touchdowns, pulled toward the average |
+| `team_pass` | His team's adjusted yards per attempt in those games |
+| `team_pass_rank` | Where that would rank among the 32 teams, where 1 is best |
+| `expected_tds` | Team passing touchdowns per game times his target share; not part of the score |
+| `actual_tds` | Receiving touchdowns he scored per game |
+| `score` | 30% target share, 40% production and 30% team passing, where 0 is an average relevant receiver |
+| `expected_points` | Points in a typical game |
+| `expert_rank` | The experts' rank at wide receiver |
+| `expert_date` | Date of those expert ranks |
+| `gap` | Expert rank minus ours; a plus means we're higher on him |
+| `your_call` | "yes" if one of Santi's calls is in force |
+| `call_kind` | The kind of reason, from the call; blank without one |
+| `call_reason` | Why, from the call; blank without one |
+| `rank_without_call` | His rank if no receiver had a call; blank without a call |
+| `points_without_call` | His expected points on all his healthy games; blank without a call |
+
+### Manual reviews
+
+**Files:** `data/manual_reviews_<season>.csv`
+**Source:** our own tables. **Script:** `scripts/manual_reviews.py`
+
+**One row is** one running back or receiver flagged for one reason, for Santi to look at. A player flagged for two reasons has two rows. It never moves a rank. See [the rules](wr-formula.md#manual-reviews).
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `through_week` | The last week of games included |
+| `group` | `share`, `trade` (any new team) or `teammate` |
+| `order` | Order within the group, biggest change first |
+| `player_id` | Sleeper's player number |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `position` | RB or WR |
+| `nfl_team` | The team he plays for now |
+| `weeks_flagged` | The weeks behind the flag, split by spaces |
+| `reason` | Why he was flagged, in a sentence |
+| `rank_now` | His rank at his position; blank if he isn't ranked |
+| `points_now` | His expected points in a typical game; blank if he isn't ranked |
+| `expert_rank` | The experts' rank at his position; blank if they don't rank him |
+| `recent_weeks` | The recent or matching games: his last two, his games with the new team, or his games without the teammate |
+| `rank_recent` | His rank if only those games counted; blank with fewer than two |
+| `points_recent` | His expected points if only those games counted; blank with fewer than two |
+| `big_change` | For the teammate group: "yes" if his points move by 2 or more, or there are too few games to tell |
+| `teammate` | Who is out; two names are split by ` / `, and the columns after this follow the same order |
+| `teammate_status` | His status when the script ran |
+| `expected_return` | How long he's expected to be out, from the news; blank if none is typed in |
+| `source_name` | Who reported it |
+| `source_url` | Link to the report |
+| `source_date` | Date of the report |
+
+### Teammate news
+
+**Files:** `data/teammate_news.csv`
+**Source:** news reports, typed in by hand. **Script:** none; `scripts/manual_reviews.py` reads it
+
+**One row is** one report on how long an injured player is expected to be out.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season of the injury |
+| `player_id` | Sleeper's player number |
+| `name` | Player name |
+| `last_played` | The last week he had played when the row was typed in; the report stops counting if he plays after that |
+| `out_for_weeks` | "yes" if he may miss several weeks or the season, "no" if someone checked and he isn't hurt that badly. A player on injured reserve counts either way. |
+| `expected_return` | How long he's expected to be out, in a few words |
+| `source_name` | Who reported it |
+| `source_url` | Link to the report |
+| `source_date` | Date of the report |
+
 ## Printed, not saved
 
-`scripts/rb_ranking.py` also prints the backs who may be worth a call.
+`scripts/rb_ranking.py` also prints the backs who may be worth a call. `scripts/manual_reviews.py` prints the absent players whose news needs a check.
 
 
 The [League standings](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/actions/workflows/standings.yml) button runs `scripts/standings.py`, which prints the regular-season standings from Sleeper. It has no schedule and saves no table.

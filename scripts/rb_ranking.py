@@ -34,6 +34,10 @@ MATE_CHANGE = 4  # workload gap, with and without that teammate, worth a look
 LOOK_AT = 50  # only suggest backs we or the experts rank this high
 KINDS = {"situation change", "eyeball test"}  # the reasons a call can have
 LONG_OUT = {"IR", "PUP", "NFI", "Sus", "SUS"}  # left out of the ranking
+TEAM_STATS = (
+    "carries", "targets", "rushing_tds", "receiving_tds",
+    "attempts", "passing_yards", "passing_tds", "passing_interceptions",
+)
 COLUMNS = [
     "season", "through_week", "rank", "player_id", "gsis_id", "name", "nfl_team",
     "injury_status", "healthy_games", "weeks_used", "workload", "expected_tds", "score",
@@ -60,11 +64,15 @@ def average(values):
     return sum(values) / len(values) if values else 0
 
 
-def read_calls(season, statuses):
-    """Santi's calls for this season, by player. Stops if a row doesn't make sense."""
+def read_calls(season, statuses, position="RB"):
+    """Santi's calls for one position this season. Stops if a row doesn't make sense."""
     calls = {}
     for row in read("game_calls.csv"):
         if row["season"] != season:
+            continue
+        if row["player_id"] not in statuses:
+            raise SystemExit(f"{row['name']}'s call has a player_id that isn't on the player list.")
+        if position not in statuses[row["player_id"]]["position"].split("/"):
             continue
         who, mate = row["name"], row["while_out"]
         if row["kind"] not in KINDS:
@@ -122,7 +130,7 @@ class Teams:
             team = game["nfl_team"]
             if game["season"] == season:
                 self.weeks[team].add(when(game))
-            for column in ("carries", "targets", "rushing_tds", "receiving_tds"):
+            for column in TEAM_STATS:
                 self.by_game[team, when(game)][column] += number(game[column])
 
     def per_game(self, team, column):
@@ -172,15 +180,15 @@ def worth_a_look(backs, teams):
     return notes
 
 
-def healthy_games(season, games):
-    """Each running back's healthy games in one season, oldest first."""
+def healthy_games(season, games, position="RB"):
+    """Each player's healthy games at one position in one season, oldest first."""
     skipped = {
         (row["week"], row["gsis_id"]) for row in read(f"skip_games_{season}.csv")
         if row["remove"] == "yes"
     }
     backs = defaultdict(list)
     for game in sorted(games, key=when):
-        if game["position"] == "RB" and game["player_id"] and (game["week"], game["gsis_id"]) not in skipped:
+        if game["position"] == position and game["player_id"] and (game["week"], game["gsis_id"]) not in skipped:
             backs[game["player_id"]].append(game)
     return backs
 

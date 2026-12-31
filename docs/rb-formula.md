@@ -104,7 +104,7 @@ A case is one back in one season. A job he won tended to last, which supports th
 
 A jump or drop in the numbers isn't enough by itself. Each call is labeled with its kind, so the two can be checked separately later.
 
-- Each call is one row in `data/game_calls.csv`: the back, the games that count, the kind of reason, the reason and the date. The script stops if the kind or the reason is missing. A call covers every game from one week onward, and can add earlier weeks that fit too, including weeks from the season before.
+- Each call is one row in `data/game_calls.csv`, which also holds the [receivers' calls](wr-formula.md#which-games-count): the back, the games that count, the kind of reason, the reason and the date. The script stops if the kind or the reason is missing. A call covers every game from one week onward, and can add earlier weeks that fit too, including weeks from the season before.
 - Both parts of the formula use those games for his workload and his share of the team's work. His share always comes from what his team did in those same games. Team scoring still uses this season, because that's the offense he plays in now.
 - The ranking marks him with "yes" in `your_call`, and shows his score and rank without the call.
 - **A call ends by itself** once he has 5 healthy games since the change, because the normal rule has caught up by then. A call that depends on a teammate being out also ends when that teammate is no longer listed as out or on injured reserve. If the teammate leaves the team instead, it carries on. To end one sooner, delete its row.
@@ -117,6 +117,8 @@ A jump or drop in the numbers isn't enough by itself. Each call is labeled with 
 
 - his workload in his last 2 games is at least 8 above or below the 3 games before, or
 - a teammate with a real role is now out, and the back's workload without that teammate differs by 4 or more from his last 5 games.
+
+There's also a list of [manual reviews](wr-formula.md#manual-reviews), which flags backs and receivers in three other situations.
 
 **A big jump isn't enough of a reason by itself.** This is what happened after changes of 8 or more, 2020 to 2026:
 

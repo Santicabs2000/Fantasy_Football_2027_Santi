@@ -2,7 +2,7 @@
 
 How this project's GitHub setup works, how it was built, and every assumption behind the data, with the reason for each.
 
-Its companions are the [data guide](data-guide.md), which lists every source, table and column, and the [RB formula](rb-formula.md), which explains how running backs get ranked.
+Its companions are the [data guide](data-guide.md), which lists every source, table and column, and the [RB formula](rb-formula.md) and [WR formula](wr-formula.md), which explain how players get ranked.
 
 **When a rule changes, this page shows the current rule.** Older versions that matter are under [Changed or dropped](#changed-or-dropped).
 
@@ -17,7 +17,7 @@ Its companions are the [data guide](data-guide.md), which lists every source, ta
 
 ### Scripts
 
-The daily run uses the first twelve, in this order, because later ones read what earlier ones saved.
+The daily run uses the first fourteen, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -32,6 +32,8 @@ The daily run uses the first twelve, in this order, because later ones read what
 | `bailout_points.py` | Splits each player's points into touchdowns, 4th quarter and overtime |
 | `rb_ranking.py` | Ranks running backs, applies Santi's calls and suggests backs worth a look |
 | `rb_handcuffs.py` | Ranks the backups who would do best if their starter went down |
+| `wr_ranking.py` | Ranks wide receivers and applies Santi's calls |
+| `manual_reviews.py` | Lists running backs and receivers whose rank may need a look |
 | `practice_reports.py` | Saves how much each player practiced on each day before a game |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
@@ -80,6 +82,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [27](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/27) | Dec 30, 2026 | The handcuff ranking |
 | [28](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/28) | Dec 30, 2026 | The starter's missed games in the handcuff ranking |
 | [29](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/29) | Dec 30, 2026 | Day-by-day practice reports |
+| [30](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/30) | Dec 31, 2026 | The WR ranking, Santi's four receiver calls and the manual review list, all in the daily run |
 
 Dates are US Central time.
 
@@ -101,7 +104,7 @@ The test results quoted below came from one-off analyses done while building. Th
 |---|---|---|---|
 | A1 | The repository is public | GitHub's free web hosting for the app needs it. The tradeoff is that anyone can see the league's team names, usernames and moves. | Santi |
 | A2 | Everything runs online | Nothing to install, and the laptop can be off | Agreed |
-| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later, the RB ranking and the handcuff ranking | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
+| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later, the RB, handcuff and WR rankings, and the manual reviews | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
 | A4 | One run does everything, one at a time | Two runs saving at the same moment could block each other | Default |
 | A5 | If one part fails, the rest still saves | One broken source shouldn't cost us the others | Default |
 | A6 | Each season has its own files | Santi asked that 2027 never erase 2026. Tested with a pretend 2027 season: all 2026 files stayed the same. | Agreed |
@@ -321,7 +324,7 @@ Runs from inside the 5 matched a separate count of the play-by-play in every sea
 
 The 25% was picked using this same list, so it may do a little worse on other seasons. It still misses Ladd McConkey, Parker Washington, Luther Burden III and Deebo Samuel.
 
-**What isn't proven:** a separate formula for each role didn't predict players' later medians better. It missed by 3.46 points, against 3.43 for one formula (2018 to 2026). Which to use gets decided when the rankings are built.
+**What isn't proven:** a separate formula for each role didn't predict players' later medians better. It missed by 3.46 points, against 3.43 for one formula (2018 to 2026). The WR ranking uses one formula for every role (T14 in the [WR formula](wr-formula.md)).
 
 ### Bailout points
 
@@ -378,6 +381,14 @@ The formula and its assumptions are in the [RB formula](rb-formula.md). Santi's 
 
 The handcuff ranking is a second list, built after the RB ranking because it uses it. Its rules and test are in the [same document](rb-formula.md#handcuff-ranking).
 
+### WR ranking and manual reviews
+
+The formula, the review rules and their assumptions are in the [WR formula](wr-formula.md). The WR ranking reads the same `data/game_calls.csv` as the RB ranking, and each script uses only the calls for its own position.
+
+`data/teammate_news.csv` is typed in from news reports, because no free source we use gives return dates. It holds a few words and a link for each report, not the article.
+
+**Checked when built:** the ranks and points matched the separate code used for testing, receiver by receiver, and so did the review list. Reading only the running backs' calls left the RB ranking exactly as it was.
+
 ## Changed or dropped
 
 | Earlier idea | What happened |
@@ -394,6 +405,7 @@ The handcuff ranking is a second list, built after the RB ranking because it use
 
 - **Week 18:** it's after the league's championship, and many starters rest. For now it counts like any other week.
 - **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
+- **Teammate news goes stale:** the daily run can't read the news. A row in `data/teammate_news.csv` has to be updated by hand. It stops counting by itself only once that teammate plays again.
 - **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
 
 ## Keeping these documents current

@@ -20,6 +20,8 @@ on:
       - scripts/bailout_points.py
       - scripts/rb_ranking.py
       - scripts/rb_handcuffs.py
+      - scripts/wr_ranking.py
+      - scripts/manual_reviews.py
       - scripts/practice_reports.py
       - data/game_calls.csv
       - scripts/sleeper.py
@@ -102,6 +104,18 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/rb_handcuffs.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Uses the same data as the RB ranking, and the calls for receivers.
+      - name: Rank the receivers
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/wr_ranking.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Uses both rankings saved above, plus the reports in data/teammate_news.csv.
+      - name: List the manual reviews
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/manual_reviews.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Comes from one person's archive, so it goes last and gets five minutes at
       # most. If the archive is gone, only this step fails.

@@ -111,15 +111,15 @@ So starting over after every change made rankings worse, which is why it's left 
 
 Each row also shows his rank and points if only the recent or matching games counted. **Read those as a reason to look, not a new rank.** Numbers from two games tend to run high.
 
-**What updates by itself, and what doesn't:**
+**Two things update the list each day:**
 
-| Updates every day at 3:30 AM Eastern | Needs someone to check the news |
+| From the data, at 3:30 AM Eastern | From Claude's news check, about 5 AM Eastern |
 |---|---|
 | The share group | Whether a player who isn't on injured reserve will miss several weeks |
 | The trade group | When anyone is expected back |
 | Teammates on injured reserve or another reserve list, and players taken off one | |
 
-News goes into `data/teammate_news.csv` by hand. Each run prints who needs a check: anyone with a real role who is listed as Out or Doubtful, or has missed two games in a row, and has no report yet. A report stops counting once he plays again.
+The news check starts after the data run, so it sees that morning's injury statuses. Claude reads the reports, updates `data/teammate_news.csv` and runs the review list again. If anything changed, it opens a pull request for Santi to merge. Each data run prints who needs a check: anyone with a real role who is listed as Out or Doubtful, or has missed two games in a row, and has no report yet. A report stops counting once he plays again.
 
 **How good is the share rule?** Flagged players from 2020 to 2026, compared with the usual score for their rank:
 
@@ -179,10 +179,12 @@ It's a modest signal. The teammate and trade groups showed no clear edge in test
 | M12 | Players with a big change, 2 or more points, are marked | The full group is long: 23 players through Week 16 of 2026 | Default |
 | M13 | A script can't judge the news, so a multi-week absence outside injured reserve needs a typed-in report | The free data has no return dates | Default |
 | M14 | A player Santi already made a call on stays off, in every group | He has already decided | Santi |
+| M15 | Claude checks the news every day | Injuries change daily | Santi |
+| M16 | The news check runs after the data run, not with it | It needs that morning's statuses, and the data run often starts 45 minutes late | Default |
+| M17 | The news check pauses once Week 17 is over, until the next season starts | There are no more games to plan for | Default |
 
 ## Still open
 
-- Who checks the news for the teammate group, and how often. No schedule is set.
 - What to do early in a season, before a receiver has 3 healthy games.
 - Which coming changes, such as a new quarterback or offense, need a flag of their own. No current group notices one.
 

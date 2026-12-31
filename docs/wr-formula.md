@@ -111,15 +111,15 @@ So starting over after every change made rankings worse, which is why it's left 
 
 Each row also shows his rank and points if only the recent or matching games counted. **Read those as a reason to look, not a new rank.** Numbers from two games tend to run high.
 
-**What updates by itself, and what doesn't:**
+**Two things feed the list.** The data updates it every day. The news check is off until a week before the 2027 season, then runs every day:
 
-| Updates every day at 3:30 AM Eastern | Needs someone to check the news |
+| From the data, at 3:30 AM Eastern | From Claude's news check, about 5 AM Eastern once it's on |
 |---|---|
 | The share group | Whether a player who isn't on injured reserve will miss several weeks |
 | The trade group | When anyone is expected back |
 | Teammates on injured reserve or another reserve list, and players taken off one | |
 
-News goes into `data/teammate_news.csv` by hand. Each run prints who needs a check: anyone with a real role who is listed as Out or Doubtful, or has missed two games in a row, and has no report yet. A report stops counting once he plays again.
+Until then, `data/teammate_news.csv` stays as it was on Dec 31, 2026. Once it's on, the check starts after the data run, so it sees that morning's injury statuses. Claude reads the reports, updates that file and runs the review list again. Each data run prints who needs a check: anyone with a real role who is listed as Out or Doubtful, or has missed two games in a row, and has no report yet. A report stops counting once he plays again.
 
 **How good is the share rule?** Flagged players from 2020 to 2026, compared with the usual score for their rank:
 
@@ -179,10 +179,13 @@ It's a modest signal. The teammate and trade groups showed no clear edge in test
 | M12 | Players with a big change, 2 or more points, are marked | The full group is long: 23 players through Week 16 of 2026 | Default |
 | M13 | A script can't judge the news, so a multi-week absence outside injured reserve needs a typed-in report | The free data has no return dates | Default |
 | M14 | A player Santi already made a call on stays off, in every group | He has already decided | Santi |
+| M15 | Claude checks the news every day, starting a week before the 2027 season | Santi doesn't need it for the rest of 2026 | Santi |
+| M16 | The news check runs after the data run, not with it | It needs that morning's statuses, and the data run often starts 45 minutes late | Default |
 
 ## Still open
 
-- Who checks the news for the teammate group, and how often. No schedule is set.
+- The date to turn the news check on. The NFL hasn't announced when the 2027 season opens, as far as we could find on Dec 31, 2026.
+- How the news check saves: a pull request each time, or straight to the main copy.
 - What to do early in a season, before a receiver has 3 healthy games.
 - Which coming changes, such as a new quarterback or offense, need a flag of their own. No current group notices one.
 

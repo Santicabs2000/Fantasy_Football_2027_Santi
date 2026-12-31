@@ -83,6 +83,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [28](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/28) | Dec 30, 2026 | The starter's missed games in the handcuff ranking |
 | [29](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/29) | Dec 30, 2026 | Day-by-day practice reports |
 | [30](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/30) | Dec 31, 2026 | The WR ranking, Santi's four receiver calls and the manual review list, all in the daily run |
+| [31](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/31) | Dec 31, 2026 | The plan for a daily news check on injured teammates, in the documents |
 
 Dates are US Central time.
 
@@ -405,7 +406,7 @@ The formula, the review rules and their assumptions are in the [WR formula](wr-f
 
 - **Week 18:** it's after the league's championship, and many starters rest. For now it counts like any other week.
 - **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
-- **Teammate news goes stale:** the daily run can't read the news. A row in `data/teammate_news.csv` has to be updated by hand. It stops counting by itself only once that teammate plays again.
+- **Teammate news goes stale:** the data run can't read the news. From a week before the 2027 season, Claude will check it once a day as a scheduled task outside GitHub ([the steps](wr-formula.md#manual-reviews)). It's off until then, so the rows in `data/teammate_news.csv` date from Dec 31, 2026. A row stops counting by itself only once that teammate plays again.
 - **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
 
 ## Keeping these documents current

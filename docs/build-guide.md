@@ -112,7 +112,7 @@ The first three also run as a test on pull requests that change their files. A t
 | [35](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/35) | Jan 1, 2027 | The TE ranking and Santi's call on Tyler Warren, in the daily run |
 | [36](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/36) | Jan 1, 2027 | Handcuffs ranked only on points, without backs who are already starting |
 | [37](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/37) | Jan 1, 2027 | The web app, rebuilt after every data run |
-| [PRN](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/PRN) | Jan 1, 2027 | The KPIs page, and the accuracy check in the daily run |
+| [38](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/38) | Jan 1, 2027 | The KPIs page, and the accuracy check in the daily run |
 
 Dates are US Central time.
 

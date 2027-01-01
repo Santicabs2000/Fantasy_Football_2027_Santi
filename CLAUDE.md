@@ -4,15 +4,16 @@ Santi is new to coding. Explain things in plain English.
 
 ## Keep the documents current
 
-Five documents describe this project, and they must match the code on `main`:
+Six documents describe this project, and they must match the code on `main`:
 
 - `docs/data-guide.md`: every source, table, refresh time, row and column.
 - `docs/build-guide.md`: how it was built, and every assumption and why.
 - `docs/rb-formula.md`: how running backs are ranked, and every assumption and why.
 - `docs/wr-formula.md`: how receivers are ranked, how players of both positions get flagged for a manual review, and every assumption and why.
 - `docs/qb-formula.md`: how quarterbacks are ranked, and every assumption and why.
+- `docs/te-formula.md`: how tight ends are ranked, and every assumption and why.
 
-Any pull request that adds or changes a source, table, column, script, workflow, schedule, cutoff or rule updates the first two in that same pull request. One that changes how running backs are ranked updates the third, and one that changes how receivers are ranked or how reviews are flagged updates the fourth. One that changes how quarterbacks are ranked updates the fifth. The same steps apply to all five:
+Any pull request that adds or changes a source, table, column, script, workflow, schedule, cutoff or rule updates the first two in that same pull request. One that changes how running backs are ranked updates the third, and one that changes how receivers are ranked or how reviews are flagged updates the fourth. One that changes how quarterbacks are ranked updates the fifth, and one that changes how tight ends are ranked updates the sixth. `scripts/te_ranking.py` runs on the code in `scripts/wr_ranking.py`, so check both pages when that code changes. The same steps apply to all six:
 
 1. Describe the current rule only. Move a replaced one to "Changed or dropped".
 2. Give each new assumption the next free code in its section. Never reuse or renumber codes.

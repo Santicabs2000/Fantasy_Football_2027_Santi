@@ -11,11 +11,13 @@ Every healthy game this season counts equally, unless Santi made a call in
 data/game_calls.csv on which games count. A call never sets a rank by hand.
 
 It only ranks the current season, because the injury
-statuses it reads are today's.
+statuses it reads are today's. te_ranking.py ranks tight ends with the same code
+and its own numbers.
 
 Run it with: python scripts/wr_ranking.py (after the other daily scripts)
 """
 
+from dataclasses import dataclass
 from statistics import mean, stdev
 
 from rb_ranking import (
@@ -26,11 +28,27 @@ from rosters import save
 from sleeper import current_season
 from stats import nflverse
 
-WEIGHTS = {"share": 0.30, "production": 0.40, "passing": 0.30}
-POOL = 48  # the average comes from this many receivers, by points per game
 EXTRA_TARGETS = 50  # average targets mixed in, so a few big plays can't dominate
-AVERAGE_TARGET = 1.82  # points an average target brings
-BASE, PER_POINT = 12.156, 3.814  # turns a score into points in a typical game
+
+
+@dataclass(frozen=True)
+class Rules:
+    """The numbers that differ between receivers and tight ends."""
+
+    position: str
+    plural: str
+    weights: dict
+    pool: int  # the average comes from this many players, by points per game
+    recent_pool: bool  # also count the top players over the last 5 healthy games
+    average_target: float  # points an average target brings
+    base: float  # base and per_point turn a score into points in a typical game
+    per_point: float
+
+
+WR = Rules(
+    position="WR", plural="receivers", weights={"share": 0.30, "production": 0.40, "passing": 0.30},
+    pool=48, recent_pool=True, average_target=1.82, base=12.156, per_point=3.814,
+)
 COLUMNS = [
     "season", "through_week", "rank", "player_id", "gsis_id", "name", "nfl_team",
     "injury_status", "healthy_games", "weeks_used", "target_share", "production",
@@ -51,7 +69,7 @@ def passing(rows):
     return yards / attempts if attempts else 0
 
 
-def parts(games, teams):
+def parts(games, teams, rules=WR):
     """The three parts of the score, and his touchdowns, over the games that count."""
     team = [teams.by_game[game["nfl_team"], when(game)] for game in games]
     targets = sum(number(game["targets"]) for game in games)
@@ -61,7 +79,7 @@ def parts(games, teams):
         + 6 * number(game["receiving_tds"])
         for game in games
     )
-    per_target = (points + EXTRA_TARGETS * AVERAGE_TARGET) / (targets + EXTRA_TARGETS)
+    per_target = (points + EXTRA_TARGETS * rules.average_target) / (targets + EXTRA_TARGETS)
     return {
         "share": share,
         "production": targets / len(games) * per_target,
@@ -71,34 +89,35 @@ def parts(games, teams):
     }
 
 
-def scale(by_player, games, teams):
-    """Average and spread of each part among the relevant receivers.
+def scale(by_player, games, teams, rules=WR):
+    """Average and spread of each part among the relevant players.
 
-    Relevant means the top 48 by points per game, over the season or the last 5
-    healthy games. Injured ones count too, so the scale doesn't move with them.
+    Relevant means the top 48 receivers by points per game, over the season or the
+    last 5 healthy games, or the top 24 tight ends over the season. Injured ones count too, so the scale doesn't move with them.
     """
     played = {}
     for game in games:
-        if game["position"] == "WR" and game["offense_snaps"] not in ("0", "0.0"):
+        if game["position"] == rules.position and game["offense_snaps"] not in ("0", "0.0"):
             played.setdefault(game["player_id"], []).append(number(game["league_points"]))
     enough = [player for player, healthy in by_player.items() if len(healthy) >= MIN_GAMES]
     season = sorted(enough, key=lambda player: -average(played[player]))
     lately = sorted(enough, key=lambda player: -average(
         number(game["league_points"]) for game in by_player[player][-GAMES:]
     ))
-    pool = [parts(by_player[player], teams) for player in {*season[:POOL], *lately[:POOL]}]
-    return {part: (mean(row[part] for row in pool), stdev(row[part] for row in pool)) for part in WEIGHTS}
+    relevant = {*season[:rules.pool], *(lately[:rules.pool] if rules.recent_pool else ())}
+    pool = [parts(by_player[player], teams, rules) for player in relevant]
+    return {part: (mean(row[part] for row in pool), stdev(row[part] for row in pool)) for part in rules.weights}
 
 
-def score(values, middle):
+def score(values, middle, rules=WR):
     return sum(
-        weight * (values[part] - middle[part][0]) / middle[part][1] for part, weight in WEIGHTS.items()
+        weight * (values[part] - middle[part][0]) / middle[part][1] for part, weight in rules.weights.items()
     )
 
 
-def expected_points(value):
-    """Points in a typical game, on the same footing as the RB ranking."""
-    return BASE + PER_POINT * value
+def expected_points(value, rules=WR):
+    """Points in a typical game, on the same footing as the other rankings."""
+    return rules.base + rules.per_point * value
 
 
 def games_that_count(healthy, call, last_season=()):
@@ -113,21 +132,23 @@ def games_that_count(healthy, call, last_season=()):
     return (chosen, True) if chosen else (healthy, False)
 
 
-def main():
+def rank(rules):
+    """Rank one position and save its file."""
+    position = rules.position
     season = current_season()
     before = str(int(season) - 1)
     games, old_games = read(f"player_games_{season}.csv"), read(f"player_games_{before}.csv")
     latest = max(int(game["week"]) for game in games)
-    by_player = healthy_games(season, games, "WR")
-    last_season = healthy_games(before, old_games, "WR")
+    by_player = healthy_games(season, games, position)
+    last_season = healthy_games(before, old_games, position)
     teams = Teams(season, games + old_games)
-    middle = scale(by_player, games, teams)
+    middle = scale(by_player, games, teams, rules)
     offenses = {
         team: passing(teams.by_game[team, week] for week in weeks) for team, weeks in teams.weeks.items()
     }
     statuses = {row["player_id"]: row for row in read("players.csv")}
-    calls = read_calls(season, statuses, "WR")
-    ranks = [row for row in read(f"expert_ranks_{season}.csv") if row["position"] == "WR"]
+    calls = read_calls(season, statuses, position)
+    ranks = [row for row in read(f"expert_ranks_{season}.csv") if row["position"] == position]
     newest = max(row["rank_date"] for row in ranks)
     experts = {row["player_id"]: int(row["position_rank"]) for row in ranks
                if row["rank_date"] == newest and row["player_id"]}
@@ -136,7 +157,7 @@ def main():
     active = {row["gsis_id"] for row in rosters
               if int(row["week"]) == last and row["status"] in ("ACT", "INA")}
 
-    receivers = []
+    players = []
     for player_id, healthy in by_player.items():
         now = statuses.get(player_id)
         if not now or not now["nfl_team"] or player_id not in experts or len(healthy) < MIN_GAMES:
@@ -149,23 +170,23 @@ def main():
             continue
         call = calls.get(player_id)
         used, called = games_that_count(healthy, call, last_season[player_id])
-        values = parts(used, teams)
+        values = parts(used, teams, rules)
         rivals = [value for team, value in offenses.items() if team != healthy[-1]["nfl_team"]]
-        receivers.append({
+        players.append({
             "player_id": player_id, "now": now, "healthy": healthy, "used": used, "values": values,
-            "call": call if called else None, "score": score(values, middle),
-            "plain": score(parts(healthy, teams), middle),
+            "call": call if called else None, "score": score(values, middle, rules),
+            "plain": score(parts(healthy, teams, rules), middle, rules),
             "pass_rank": 1 + sum(value > values["passing"] for value in rivals),
         })
 
-    for rank, man in enumerate(sorted(receivers, key=lambda man: -man["plain"]), 1):
-        man["plain_rank"] = rank
-    receivers.sort(key=lambda man: -man["score"])
+    for place, man in enumerate(sorted(players, key=lambda man: -man["plain"]), 1):
+        man["plain_rank"] = place
+    players.sort(key=lambda man: -man["score"])
     rows = []
-    for rank, man in enumerate(receivers, 1):
+    for place, man in enumerate(players, 1):
         call, values, expert = man["call"], man["values"], experts[man["player_id"]]
         rows.append({
-            "season": season, "through_week": latest, "rank": rank,
+            "season": season, "through_week": latest, "rank": place,
             "player_id": man["player_id"], "gsis_id": man["healthy"][-1]["gsis_id"],
             "name": man["now"]["name"], "nfl_team": man["now"]["nfl_team"],
             "injury_status": man["now"]["injury_status"], "healthy_games": len(man["healthy"]),
@@ -176,23 +197,23 @@ def main():
             "target_share": f"{values['share']:.3f}", "production": f"{values['production']:.2f}",
             "team_pass": f"{values['passing']:.2f}", "team_pass_rank": man["pass_rank"],
             "expected_tds": f"{values['expected_tds']:.2f}", "actual_tds": f"{values['actual_tds']:.2f}",
-            "score": f"{man['score']:.2f}", "expected_points": f"{expected_points(man['score']):.1f}",
-            "expert_rank": expert, "expert_date": newest, "gap": expert - rank,
+            "score": f"{man['score']:.2f}", "expected_points": f"{expected_points(man['score'], rules):.1f}",
+            "expert_rank": expert, "expert_date": newest, "gap": expert - place,
             "your_call": "yes" if call else "", "call_kind": call["kind"] if call else "",
             "call_reason": call["reason"] if call else "",
             "rank_without_call": man["plain_rank"] if call else "",
-            "points_without_call": f"{expected_points(man['plain']):.1f}" if call else "",
+            "points_without_call": f"{expected_points(man['plain'], rules):.1f}" if call else "",
         })
-    save(DATA / f"wr_ranking_{season}.csv", COLUMNS, rows)
+    save(DATA / f"{position.lower()}_ranking_{season}.csv", COLUMNS, rows)
 
-    print(f"## WR ranking through Week {latest}\n\nSaved {len(rows)} receivers. Expert ranks from {newest}.\n")
+    print(f"## {position} ranking through Week {latest}\n\nSaved {len(rows)} {rules.plural}. Expert ranks from {newest}.\n")
     for row in rows:
         if row["your_call"]:
             print(f"- Your call on {row['name']}: rank {row['rank_without_call']} becomes {row['rank']}.")
-    in_force = {man["player_id"] for man in receivers if man["call"]}
+    in_force = {man["player_id"] for man in players if man["call"]}
     for player_id in calls.keys() - in_force:
         print(f"- The call on {calls[player_id]['name']} has ended or isn't used. Its row can be deleted.")
 
 
 if __name__ == "__main__":
-    main()
+    rank(WR)

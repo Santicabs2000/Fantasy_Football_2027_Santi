@@ -4,17 +4,17 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,1,2026_01_ARI_LAC,10232,00-0038559,Michael Wilson,ARI,outside,1,0,7,11.9,outside
 2026,1,2026_01_ARI_LAC,11034,00-0038640,Jalen Brooks,ARI,,0,0,0,,
 2026,1,2026_01_ARI_LAC,11628,00-0039849,Marvin Harrison Jr.,ARI,outside,1,0,3,23.7,outside
-2026,1,2026_01_ARI_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,1,0,6,6.5,outside
+2026,1,2026_01_ARI_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,1,0,6,9.5,outside
 2026,1,2026_01_ARI_LAC,10234,00-0038573,Derius Davis,LAC,slot,1,1,1,55.0,slot
 2026,1,2026_01_ARI_LAC,11635,00-0039915,Ladd McConkey,LAC,slot,1,1,7,13.9,slot
 2026,1,2026_01_ARI_LAC,12509,00-0040727,Tre Harris,LAC,outside,1,0,6,7.8,outside
 2026,1,2026_01_ARI_LAC,13380,00-0041550,Brenen Thompson,LAC,slot,1,1,0,,slot
 2026,1,2026_01_ATL_PIT,6271,00-0035208,Olamide Zaccheaus,ATL,slot,1,1,1,5.0,slot
 2026,1,2026_01_ATL_PIT,7521,00-0036463,Chris Blair,ATL,outside,1,0,0,,outside
-2026,1,2026_01_ATL_PIT,8112,00-0037238,Drake London,ATL,outside,1,0,4,5.5,outside
-2026,1,2026_01_ATL_PIT,8119,00-0037741,Jahan Dotson,ATL,outside,1,0,3,17.3,outside
+2026,1,2026_01_ATL_PIT,8112,00-0037238,Drake London,ATL,outside,1,0,5,3.6,outside
+2026,1,2026_01_ATL_PIT,8119,00-0037741,Jahan Dotson,ATL,outside,1,0,4,12.2,outside
 2026,1,2026_01_ATL_PIT,13320,00-0041044,Zachariah Branch,ATL,slot,1,1,0,,slot
-2026,1,2026_01_ATL_PIT,5846,00-0035640,DK Metcalf,PIT,outside,1,0,10,20.4,deep
+2026,1,2026_01_ATL_PIT,5846,00-0035640,DK Metcalf,PIT,outside,1,0,10,19.8,deep
 2026,1,2026_01_ATL_PIT,6819,00-0036252,Michael Pittman,PIT,outside,1,0,3,11.0,outside
 2026,1,2026_01_ATL_PIT,11630,00-0039739,Roman Wilson,PIT,slot,1,1,6,21.0,slot
 2026,1,2026_01_ATL_PIT,13274,00-0041489,Germie Bernard,PIT,slot,1,1,0,,slot
@@ -155,8 +155,8 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,1,2026_01_WAS_PHI,13301,00-0041040,Antonio Williams,WAS,outside,1,0,4,13.8,outside
 2026,2,2026_02_CAR_ATL,6271,00-0035208,Olamide Zaccheaus,ATL,slot,2,2,4,3.0,slot
 2026,2,2026_02_CAR_ATL,7521,00-0036463,Chris Blair,ATL,outside,2,0,3,8.0,outside
-2026,2,2026_02_CAR_ATL,8112,00-0037238,Drake London,ATL,outside,2,0,9,5.0,outside
-2026,2,2026_02_CAR_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,2,0,7,14.3,outside
+2026,2,2026_02_CAR_ATL,8112,00-0037238,Drake London,ATL,outside,2,0,10,4.1,outside
+2026,2,2026_02_CAR_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,2,0,8,12.1,outside
 2026,2,2026_02_CAR_ATL,13320,00-0041044,Zachariah Branch,ATL,outside,2,1,2,-3.5,slot
 2026,2,2026_02_CAR_ATL,8147,00-0037614,John Metchie III,CAR,outside,1,0,0,,outside
 2026,2,2026_02_CAR_ATL,11157,00-0038840,Brycen Tremayne,CAR,outside,1,0,0,,outside
@@ -218,11 +218,11 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,2,2026_02_JAX_DEN,12492,00-0040134,Pat Bryant,DEN,outside,2,0,7,4.3,outside
 2026,2,2026_02_JAX_DEN,5947,00-0034960,Jakobi Meyers,JAX,outside,2,0,3,16.7,outside
 2026,2,2026_02_JAX_DEN,9487,00-0038606,Parker Washington,JAX,outside,2,0,18,15.5,deep
-2026,2,2026_02_JAX_DEN,11631,00-0039893,Brian Thomas Jr.,JAX,outside,2,0,11,11.5,outside
+2026,2,2026_02_JAX_DEN,11631,00-0039893,Brian Thomas Jr.,JAX,outside,2,0,12,11.5,outside
 2026,2,2026_02_JAX_DEN,12530,00-0040718,Travis Hunter,JAX,,0,0,1,-3.0,
 2026,2,2026_02_JAX_DEN,13394,00-0041100,Josh Cameron,JAX,outside,2,0,2,9.0,outside
-2026,2,2026_02_LV_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,2,0,11,9.4,outside
-2026,2,2026_02_LV_LAC,10234,00-0038573,Derius Davis,LAC,,1,1,2,34.5,slot
+2026,2,2026_02_LV_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,2,0,11,10.5,outside
+2026,2,2026_02_LV_LAC,10234,00-0038573,Derius Davis,LAC,,1,1,2,36.0,slot
 2026,2,2026_02_LV_LAC,11635,00-0039915,Ladd McConkey,LAC,outside,2,1,10,13.1,slot
 2026,2,2026_02_LV_LAC,12509,00-0040727,Tre Harris,LAC,outside,2,0,9,11.4,outside
 2026,2,2026_02_LV_LAC,13380,00-0041550,Brenen Thompson,LAC,outside,2,1,3,14.7,slot
@@ -283,7 +283,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,2,2026_02_PIT_NE,9501,00-0038621,DeMario Douglas,NE,slot,2,2,9,4.9,slot
 2026,2,2026_02_PIT_NE,12547,00-0040131,Kyle Williams,NE,outside,2,0,2,11.5,outside
 2026,2,2026_02_PIT_NE,12542,00-0040563,Efton Chism III,NE,outside,1,0,1,-2.0,outside
-2026,2,2026_02_PIT_NE,5846,00-0035640,DK Metcalf,PIT,outside,2,0,19,14.0,deep
+2026,2,2026_02_PIT_NE,5846,00-0035640,DK Metcalf,PIT,outside,2,0,19,13.7,deep
 2026,2,2026_02_PIT_NE,7757,00-0036862,Ben Skowronek,PIT,,0,0,1,1.0,
 2026,2,2026_02_PIT_NE,11630,00-0039739,Roman Wilson,PIT,slot,2,2,12,12.2,slot
 2026,2,2026_02_PIT_NE,13274,00-0041489,Germie Bernard,PIT,outside,2,1,8,8.8,slot
@@ -318,8 +318,8 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,3,2026_03_ARI_SF,12634,00-0040172,Jordan Watkins,SF,outside,1,0,2,16.5,outside
 2026,3,2026_03_ATL_GB,6271,00-0035208,Olamide Zaccheaus,ATL,outside,3,2,6,2.0,slot
 2026,3,2026_03_ATL_GB,7521,00-0036463,Chris Blair,ATL,outside,3,0,3,8.0,outside
-2026,3,2026_03_ATL_GB,8112,00-0037238,Drake London,ATL,outside,3,0,19,7.5,outside
-2026,3,2026_03_ATL_GB,8119,00-0037741,Jahan Dotson,ATL,outside,3,0,10,14.4,deep
+2026,3,2026_03_ATL_GB,8112,00-0037238,Drake London,ATL,outside,3,0,20,6.9,outside
+2026,3,2026_03_ATL_GB,8119,00-0037741,Jahan Dotson,ATL,outside,3,0,11,12.8,outside
 2026,3,2026_03_ATL_GB,13320,00-0041044,Zachariah Branch,ATL,outside,3,1,4,1.5,slot
 2026,3,2026_03_ATL_GB,8204,00-0037091,Bo Melton,GB,slot,3,1,3,16.0,slot
 2026,3,2026_03_ATL_GB,8168,00-0038090,Skyy Moore,GB,slot,2,1,11,7.1,slot
@@ -351,7 +351,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,3,2026_03_CIN_PIT,7564,00-0036900,Ja'Marr Chase,CIN,outside,3,0,25,8.6,outside
 2026,3,2026_03_CIN_PIT,13264,00-0040785,Dohnte Meyers,CIN,slot,3,2,7,2.3,slot
 2026,3,2026_03_CIN_PIT,13477,00-0041069,Colbie Young,CIN,,2,0,2,3.5,outside
-2026,3,2026_03_CIN_PIT,5846,00-0035640,DK Metcalf,PIT,outside,3,0,24,14.1,deep
+2026,3,2026_03_CIN_PIT,5846,00-0035640,DK Metcalf,PIT,outside,3,0,24,13.9,deep
 2026,3,2026_03_CIN_PIT,6819,00-0036252,Michael Pittman,PIT,outside,2,0,8,9.1,outside
 2026,3,2026_03_CIN_PIT,7757,00-0036862,Ben Skowronek,PIT,,0,0,2,12.0,
 2026,3,2026_03_CIN_PIT,11630,00-0039739,Roman Wilson,PIT,outside,3,2,18,13.7,slot
@@ -374,7 +374,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,3,2026_03_KC_MIA,8117,00-0037666,Jalen Tolbert,MIA,outside,1,0,0,,outside
 2026,3,2026_03_KC_MIA,11421,00-0038824,Ryan Miller,MIA,outside,1,0,4,10.8,outside
 2026,3,2026_03_KC_MIA,11610,00-0039880,Malik Washington,MIA,slot,3,1,23,12.0,slot
-2026,3,2026_03_KC_MIA,13311,00-0041525,Chris Bell,MIA,outside,3,0,10,18.0,deep
+2026,3,2026_03_KC_MIA,13311,00-0041525,Chris Bell,MIA,outside,3,0,11,17.6,deep
 2026,3,2026_03_KC_MIA,13338,00-0041529,Kevin Coleman Jr.,MIA,outside,3,1,6,16.5,slot
 2026,3,2026_03_LAC_BUF,4983,00-0034827,DJ Moore,BUF,outside,3,0,18,15.8,deep
 2026,3,2026_03_LAC_BUF,5970,00-0035500,Greg Dortch,BUF,outside,1,0,0,,outside
@@ -382,8 +382,8 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,3,2026_03_LAC_BUF,8134,00-0037261,Khalil Shakir,BUF,slot,3,2,15,8.2,slot
 2026,3,2026_03_LAC_BUF,11637,00-0039901,Keon Coleman,BUF,outside,3,0,9,12.8,outside
 2026,3,2026_03_LAC_BUF,5086,00-0034272,Marquez Valdes-Scantling,LAC,outside,1,0,1,22.0,outside
-2026,3,2026_03_LAC_BUF,9754,00-0038544,Quentin Johnston,LAC,outside,3,0,17,10.1,outside
-2026,3,2026_03_LAC_BUF,10234,00-0038573,Derius Davis,LAC,,1,1,2,34.5,slot
+2026,3,2026_03_LAC_BUF,9754,00-0038544,Quentin Johnston,LAC,outside,3,0,17,10.8,outside
+2026,3,2026_03_LAC_BUF,10234,00-0038573,Derius Davis,LAC,,1,1,2,36.0,slot
 2026,3,2026_03_LAC_BUF,11635,00-0039915,Ladd McConkey,LAC,outside,3,1,15,13.9,slot
 2026,3,2026_03_LAC_BUF,12509,00-0040727,Tre Harris,LAC,outside,3,0,16,10.1,outside
 2026,3,2026_03_LA_DEN,5045,00-0034348,Courtland Sutton,DEN,outside,3,0,16,9.6,outside
@@ -401,7 +401,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,3,2026_03_LV_NO,12483,00-0040729,Jack Bech,LV,outside,3,1,6,8.3,slot
 2026,3,2026_03_LV_NO,13329,00-0040894,Malik Benson,LV,outside,3,0,4,24.5,outside
 2026,3,2026_03_LV_NO,8200,00-0037231,Kevin Austin Jr.,NO,slot,3,1,1,6.0,slot
-2026,3,2026_03_LV_NO,8144,00-0037239,Chris Olave,NO,outside,3,0,36,13.1,deep
+2026,3,2026_03_LV_NO,8144,00-0037239,Chris Olave,NO,outside,3,0,36,12.9,outside
 2026,3,2026_03_LV_NO,11834,00-0039424,Devaughn Vele,NO,outside,3,1,22,10.3,slot
 2026,3,2026_03_LV_NO,13420,00-0041067,Bryce Lance,NO,outside,3,0,8,13.2,outside
 2026,3,2026_03_MIN_TB,7049,00-0036259,Jauan Jennings,MIN,slot,2,2,3,17.3,slot
@@ -417,7 +417,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,3,2026_03_MIN_TB,13317,00-0041048,Ted Hurst III,TB,outside,3,0,13,19.2,deep
 2026,3,2026_03_NE_JAX,5947,00-0034960,Jakobi Meyers,JAX,outside,3,0,11,10.4,outside
 2026,3,2026_03_NE_JAX,9487,00-0038606,Parker Washington,JAX,outside,3,0,23,14.3,deep
-2026,3,2026_03_NE_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,3,0,12,10.8,outside
+2026,3,2026_03_NE_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,3,0,13,10.9,outside
 2026,3,2026_03_NE_JAX,12530,00-0040718,Travis Hunter,JAX,,0,0,1,-3.0,
 2026,3,2026_03_NE_JAX,13394,00-0041100,Josh Cameron,JAX,outside,3,0,4,9.5,outside
 2026,3,2026_03_NE_JAX,4177,00-0033555,Mack Hollins,NE,outside,3,0,16,12.1,outside
@@ -474,11 +474,11 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,4,2026_04_ARI_NYG,13285,00-0041042,Malachi Fields,NYG,outside,4,0,15,18.4,deep
 2026,4,2026_04_ATL_NO,6271,00-0035208,Olamide Zaccheaus,ATL,outside,4,2,7,2.1,slot
 2026,4,2026_04_ATL_NO,7521,00-0036463,Chris Blair,ATL,outside,4,0,3,8.0,outside
-2026,4,2026_04_ATL_NO,8112,00-0037238,Drake London,ATL,outside,4,0,25,8.3,outside
-2026,4,2026_04_ATL_NO,8119,00-0037741,Jahan Dotson,ATL,outside,4,0,13,15.8,deep
+2026,4,2026_04_ATL_NO,8112,00-0037238,Drake London,ATL,outside,4,0,26,7.8,outside
+2026,4,2026_04_ATL_NO,8119,00-0037741,Jahan Dotson,ATL,outside,4,0,14,14.5,deep
 2026,4,2026_04_ATL_NO,13320,00-0041044,Zachariah Branch,ATL,outside,4,1,6,1.5,slot
 2026,4,2026_04_ATL_NO,8200,00-0037231,Kevin Austin Jr.,NO,,3,1,1,6.0,slot
-2026,4,2026_04_ATL_NO,8144,00-0037239,Chris Olave,NO,outside,4,0,48,13.5,deep
+2026,4,2026_04_ATL_NO,8144,00-0037239,Chris Olave,NO,outside,4,0,48,13.3,deep
 2026,4,2026_04_ATL_NO,11834,00-0039424,Devaughn Vele,NO,slot,4,2,31,10.2,slot
 2026,4,2026_04_ATL_NO,13420,00-0041067,Bryce Lance,NO,outside,4,0,13,16.5,deep
 2026,4,2026_04_ATL_NO,13533,00-0041099,Barion Brown,NO,,0,0,0,,
@@ -537,7 +537,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,4,2026_04_JAX_CIN,13264,00-0040785,Dohnte Meyers,CIN,outside,4,2,16,5.2,slot
 2026,4,2026_04_JAX_CIN,5947,00-0034960,Jakobi Meyers,JAX,outside,4,0,15,9.9,outside
 2026,4,2026_04_JAX_CIN,9487,00-0038606,Parker Washington,JAX,outside,4,0,26,14.1,deep
-2026,4,2026_04_JAX_CIN,11631,00-0039893,Brian Thomas Jr.,JAX,outside,4,0,14,10.5,outside
+2026,4,2026_04_JAX_CIN,11631,00-0039893,Brian Thomas Jr.,JAX,outside,4,0,15,10.6,outside
 2026,4,2026_04_JAX_CIN,13394,00-0041100,Josh Cameron,JAX,outside,4,0,6,7.5,outside
 2026,4,2026_04_KC_LV,8188,00-0038104,Tyquan Thornton,KC,outside,4,0,15,18.7,deep
 2026,4,2026_04_KC_LV,10229,00-0039067,Rashee Rice,KC,slot,4,1,17,7.4,slot
@@ -550,8 +550,8 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,4,2026_04_KC_LV,10213,00-0038563,Tre Tucker,LV,outside,4,0,23,15.5,deep
 2026,4,2026_04_KC_LV,13329,00-0040894,Malik Benson,LV,outside,4,0,4,24.5,outside
 2026,4,2026_04_LAC_SEA,5086,00-0034272,Marquez Valdes-Scantling,LAC,outside,2,0,2,15.5,outside
-2026,4,2026_04_LAC_SEA,9754,00-0038544,Quentin Johnston,LAC,outside,4,0,19,12.5,outside
-2026,4,2026_04_LAC_SEA,10234,00-0038573,Derius Davis,LAC,,1,1,3,25.0,slot
+2026,4,2026_04_LAC_SEA,9754,00-0038544,Quentin Johnston,LAC,outside,4,0,19,13.2,deep
+2026,4,2026_04_LAC_SEA,10234,00-0038573,Derius Davis,LAC,,1,1,3,26.0,slot
 2026,4,2026_04_LAC_SEA,11635,00-0039915,Ladd McConkey,LAC,outside,4,1,17,13.4,slot
 2026,4,2026_04_LAC_SEA,12509,00-0040727,Tre Harris,LAC,outside,4,0,21,12.0,outside
 2026,4,2026_04_LAC_SEA,4039,00-0033908,Cooper Kupp,SEA,outside,4,0,12,9.6,outside
@@ -570,10 +570,10 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,4,2026_04_MIA_MIN,8117,00-0037666,Jalen Tolbert,MIA,outside,2,0,1,-2.0,outside
 2026,4,2026_04_MIA_MIN,11421,00-0038824,Ryan Miller,MIA,,1,0,4,10.8,outside
 2026,4,2026_04_MIA_MIN,11610,00-0039880,Malik Washington,MIA,slot,4,2,28,11.1,slot
-2026,4,2026_04_MIA_MIN,13311,00-0041525,Chris Bell,MIA,outside,4,0,13,19.2,deep
+2026,4,2026_04_MIA_MIN,13311,00-0041525,Chris Bell,MIA,outside,4,0,14,18.9,deep
 2026,4,2026_04_MIA_MIN,13338,00-0041529,Kevin Coleman Jr.,MIA,outside,4,1,10,14.2,slot
 2026,4,2026_04_MIA_MIN,7049,00-0036259,Jauan Jennings,MIN,slot,3,3,4,14.0,slot
-2026,4,2026_04_MIA_MIN,9756,00-0038994,Jordan Addison,MIN,outside,4,0,22,12.4,outside
+2026,4,2026_04_MIA_MIN,9756,00-0038994,Jordan Addison,MIN,outside,4,0,22,13.2,deep
 2026,4,2026_04_MIA_MIN,11911,00-0039710,Jeshaun Jones,MIN,,0,0,0,,
 2026,4,2026_04_MIA_MIN,12496,00-0040154,Tai Felton,MIN,outside,2,0,3,5.3,outside
 2026,4,2026_04_MIA_MIN,13075,00-0040506,Myles Price,MIN,,1,1,3,1.3,slot
@@ -601,7 +601,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,4,2026_04_PIT_CLE,12503,00-0040782,Isaiah Bond,CLE,slot,4,2,2,4.5,slot
 2026,4,2026_04_PIT_CLE,13346,00-0041037,Denzel Boston,CLE,outside,4,0,22,17.4,deep
 2026,4,2026_04_PIT_CLE,13298,00-0041547,KC Concepcion,CLE,slot,4,4,28,6.2,slot
-2026,4,2026_04_PIT_CLE,5846,00-0035640,DK Metcalf,PIT,outside,4,0,33,15.0,deep
+2026,4,2026_04_PIT_CLE,5846,00-0035640,DK Metcalf,PIT,outside,4,0,33,14.8,deep
 2026,4,2026_04_PIT_CLE,6819,00-0036252,Michael Pittman,PIT,outside,3,0,12,9.4,outside
 2026,4,2026_04_PIT_CLE,7757,00-0036862,Ben Skowronek,PIT,,0,0,4,7.2,
 2026,4,2026_04_PIT_CLE,11630,00-0039739,Roman Wilson,PIT,slot,4,3,24,15.3,slot
@@ -618,8 +618,8 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,4,2026_04_TEN_BAL,13279,00-0041438,Carnell Tate,TEN,outside,4,0,32,11.8,outside
 2026,5,2026_05_BAL_ATL,6271,00-0035208,Olamide Zaccheaus,ATL,outside,5,2,7,2.1,slot
 2026,5,2026_05_BAL_ATL,7521,00-0036463,Chris Blair,ATL,,4,0,3,8.0,outside
-2026,5,2026_05_BAL_ATL,8112,00-0037238,Drake London,ATL,outside,5,0,36,9.1,outside
-2026,5,2026_05_BAL_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,5,0,17,16.4,deep
+2026,5,2026_05_BAL_ATL,8112,00-0037238,Drake London,ATL,outside,5,0,37,8.7,outside
+2026,5,2026_05_BAL_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,5,0,18,15.3,deep
 2026,5,2026_05_BAL_ATL,13320,00-0041044,Zachariah Branch,ATL,slot,5,2,8,0.2,slot
 2026,5,2026_05_BAL_ATL,3269,00-0032398,Chris Moore,BAL,,3,0,6,27.5,outside
 2026,5,2026_05_BAL_ATL,7571,00-0036550,Rashod Bateman,BAL,outside,5,0,21,12.5,outside
@@ -651,7 +651,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,5,2026_05_CIN_MIA,8117,00-0037666,Jalen Tolbert,MIA,outside,3,0,3,9.7,outside
 2026,5,2026_05_CIN_MIA,11421,00-0038824,Ryan Miller,MIA,outside,2,0,4,10.8,outside
 2026,5,2026_05_CIN_MIA,11610,00-0039880,Malik Washington,MIA,slot,5,3,36,11.8,slot
-2026,5,2026_05_CIN_MIA,13311,00-0041525,Chris Bell,MIA,outside,5,0,15,19.5,deep
+2026,5,2026_05_CIN_MIA,13311,00-0041525,Chris Bell,MIA,outside,5,0,16,19.2,deep
 2026,5,2026_05_CIN_MIA,13338,00-0041529,Kevin Coleman Jr.,MIA,outside,5,1,17,13.9,deep
 2026,5,2026_05_CLE_NYJ,6783,00-0036407,Jerry Jeudy,CLE,outside,5,0,15,9.0,outside
 2026,5,2026_05_CLE_NYJ,11617,00-0039920,Malachi Corley,CLE,,1,0,0,,outside
@@ -668,7 +668,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,5,2026_05_DEN_LAC,9494,00-0038976,Marvin Mims Jr.,DEN,outside,3,0,5,2.4,outside
 2026,5,2026_05_DEN_LAC,11627,00-0039868,Troy Franklin,DEN,outside,5,2,6,14.0,slot
 2026,5,2026_05_DEN_LAC,5086,00-0034272,Marquez Valdes-Scantling,LAC,outside,3,0,5,12.4,outside
-2026,5,2026_05_DEN_LAC,10234,00-0038573,Derius Davis,LAC,,1,1,3,25.0,slot
+2026,5,2026_05_DEN_LAC,10234,00-0038573,Derius Davis,LAC,,1,1,3,26.0,slot
 2026,5,2026_05_DEN_LAC,12860,00-0040311,Theo Wease Jr.,LAC,outside,1,0,1,12.0,outside
 2026,5,2026_05_DEN_LAC,12509,00-0040727,Tre Harris,LAC,outside,5,0,25,11.4,outside
 2026,5,2026_05_DET_ARI,4454,00-0033307,Kendrick Bourne,ARI,slot,5,5,22,5.8,slot
@@ -695,7 +695,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,5,2026_05_IND_PIT,7496,00-0036182,Nick Westbrook-Ikhine,IND,outside,2,0,1,29.0,outside
 2026,5,2026_05_IND_PIT,9500,00-0038997,Josh Downs,IND,slot,5,3,34,11.1,slot
 2026,5,2026_05_IND_PIT,13333,00-0041132,Deion Burks,IND,outside,4,0,4,30.0,outside
-2026,5,2026_05_IND_PIT,5846,00-0035640,DK Metcalf,PIT,outside,5,0,37,13.8,deep
+2026,5,2026_05_IND_PIT,5846,00-0035640,DK Metcalf,PIT,outside,5,0,37,13.6,deep
 2026,5,2026_05_IND_PIT,7865,00-0036775,Brandon Smith,PIT,outside,1,0,0,,outside
 2026,5,2026_05_IND_PIT,7757,00-0036862,Ben Skowronek,PIT,,0,0,4,7.2,
 2026,5,2026_05_IND_PIT,11630,00-0039739,Roman Wilson,PIT,outside,5,3,25,15.2,slot
@@ -714,7 +714,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,5,2026_05_MIN_NO,11911,00-0039710,Jeshaun Jones,MIN,,0,0,1,31.0,
 2026,5,2026_05_MIN_NO,12496,00-0040154,Tai Felton,MIN,outside,3,0,6,7.7,outside
 2026,5,2026_05_MIN_NO,13075,00-0040506,Myles Price,MIN,outside,2,1,7,-0.4,slot
-2026,5,2026_05_MIN_NO,8144,00-0037239,Chris Olave,NO,outside,5,0,54,13.5,deep
+2026,5,2026_05_MIN_NO,8144,00-0037239,Chris Olave,NO,outside,5,0,54,13.3,deep
 2026,5,2026_05_MIN_NO,10444,00-0038979,Cedric Tillman,NO,slot,1,1,0,,slot
 2026,5,2026_05_MIN_NO,11834,00-0039424,Devaughn Vele,NO,slot,5,3,37,9.6,slot
 2026,5,2026_05_MIN_NO,13420,00-0041067,Bryce Lance,NO,outside,5,0,16,15.0,deep
@@ -724,12 +724,12 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,5,2026_05_NYG_WAS,13285,00-0041042,Malachi Fields,NYG,outside,5,0,17,16.4,deep
 2026,5,2026_05_NYG_WAS,5927,00-0035659,Terry McLaurin,WAS,outside,4,0,26,12.5,outside
 2026,5,2026_05_NYG_WAS,6853,00-0036415,Van Jefferson,WAS,,0,0,0,,
-2026,5,2026_05_NYG_WAS,7587,00-0036626,Dyami Brown,WAS,outside,5,0,15,17.8,deep
+2026,5,2026_05_NYG_WAS,7587,00-0036626,Dyami Brown,WAS,outside,5,0,15,18.2,deep
 2026,5,2026_05_NYG_WAS,8135,00-0037742,Treylon Burks,WAS,outside,4,0,11,19.5,deep
 2026,5,2026_05_NYG_WAS,13301,00-0041040,Antonio Williams,WAS,slot,5,2,22,10.9,slot
 2026,5,2026_05_PHI_JAX,5947,00-0034960,Jakobi Meyers,JAX,outside,5,0,18,10.0,outside
 2026,5,2026_05_PHI_JAX,9487,00-0038606,Parker Washington,JAX,outside,5,0,35,12.7,outside
-2026,5,2026_05_PHI_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,5,0,17,10.9,outside
+2026,5,2026_05_PHI_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,5,0,18,10.9,outside
 2026,5,2026_05_PHI_JAX,12530,00-0040718,Travis Hunter,JAX,,0,0,2,1.0,
 2026,5,2026_05_PHI_JAX,13394,00-0041100,Josh Cameron,JAX,outside,5,0,12,4.9,outside
 2026,5,2026_05_PHI_JAX,7596,00-0036980,Elijah Moore,PHI,outside,3,0,0,,outside
@@ -789,15 +789,15 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,6,2026_06_CAR_PHI,11157,00-0038840,Brycen Tremayne,CAR,outside,4,0,9,16.1,outside
 2026,6,2026_06_CAR_PHI,11646,00-0039491,Jalen Coker,CAR,slot,4,1,35,11.4,slot
 2026,6,2026_06_CAR_PHI,12526,00-0040124,Tetairoa McMillan,CAR,outside,5,0,48,11.5,outside
-2026,6,2026_06_CAR_PHI,7525,00-0036912,DeVonta Smith,PHI,outside,4,0,41,12.2,outside
+2026,6,2026_06_CAR_PHI,7525,00-0036912,DeVonta Smith,PHI,outside,4,0,41,12.4,outside
 2026,6,2026_06_CAR_PHI,7596,00-0036980,Elijah Moore,PHI,outside,4,0,2,6.0,outside
 2026,6,2026_06_CAR_PHI,9486,00-0038393,Dontayvion Wicks,PHI,outside,6,0,32,13.1,deep
 2026,6,2026_06_CAR_PHI,13150,00-0040024,Darius Cooper,PHI,outside,4,1,15,12.3,slot
 2026,6,2026_06_CAR_PHI,13294,00-0040867,Makai Lemon,PHI,slot,6,5,28,5.2,slot
 2026,6,2026_06_CHI_ATL,6271,00-0035208,Olamide Zaccheaus,ATL,outside,6,2,11,5.4,slot
 2026,6,2026_06_CHI_ATL,7521,00-0036463,Chris Blair,ATL,,4,0,3,8.0,outside
-2026,6,2026_06_CHI_ATL,8112,00-0037238,Drake London,ATL,outside,6,0,46,10.2,outside
-2026,6,2026_06_CHI_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,6,0,22,16.6,deep
+2026,6,2026_06_CHI_ATL,8112,00-0037238,Drake London,ATL,outside,6,0,47,9.9,outside
+2026,6,2026_06_CHI_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,6,0,23,15.8,deep
 2026,6,2026_06_CHI_ATL,13320,00-0041044,Zachariah Branch,ATL,outside,6,2,10,1.1,slot
 2026,6,2026_06_CHI_ATL,3634,00-0032464,Kalif Raymond,CHI,outside,6,0,29,6.0,outside
 2026,6,2026_06_CHI_ATL,11620,00-0039919,Rome Odunze,CHI,outside,6,0,33,13.5,deep
@@ -820,7 +820,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,6,2026_06_HOU_JAX,12536,00-0040138,Jaylin Noel,HOU,slot,6,5,21,11.0,slot
 2026,6,2026_06_HOU_JAX,5947,00-0034960,Jakobi Meyers,JAX,outside,6,0,28,10.6,outside
 2026,6,2026_06_HOU_JAX,9487,00-0038606,Parker Washington,JAX,outside,6,0,46,13.0,deep
-2026,6,2026_06_HOU_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,6,0,19,11.5,outside
+2026,6,2026_06_HOU_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,6,0,20,11.6,outside
 2026,6,2026_06_HOU_JAX,12530,00-0040718,Travis Hunter,JAX,,0,0,6,4.0,
 2026,6,2026_06_HOU_JAX,13394,00-0041100,Josh Cameron,JAX,outside,6,0,12,4.9,outside
 2026,6,2026_06_LAC_KC,5374,00-0034386,Justin Watson,KC,,0,0,0,,
@@ -829,12 +829,12 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,6,2026_06_LAC_KC,12863,00-0040298,Andrew Armstrong,KC,outside,1,0,2,7.0,outside
 2026,6,2026_06_LAC_KC,12505,00-0040646,Jalen Royals,KC,outside,4,0,9,5.3,outside
 2026,6,2026_06_LAC_KC,13413,00-0040890,Cyrus Allen,KC,slot,3,2,4,11.8,slot
-2026,6,2026_06_LAC_KC,9754,00-0038544,Quentin Johnston,LAC,outside,5,0,22,14.0,deep
-2026,6,2026_06_LAC_KC,10234,00-0038573,Derius Davis,LAC,outside,2,1,3,25.0,slot
+2026,6,2026_06_LAC_KC,9754,00-0038544,Quentin Johnston,LAC,outside,5,0,22,14.5,deep
+2026,6,2026_06_LAC_KC,10234,00-0038573,Derius Davis,LAC,outside,2,1,3,26.0,slot
 2026,6,2026_06_LAC_KC,11635,00-0039915,Ladd McConkey,LAC,outside,5,1,18,13.2,deep
 2026,6,2026_06_LAC_KC,12670,00-0040184,KeAndre Lambert-Smith,LAC,outside,1,0,9,7.7,outside
 2026,6,2026_06_LAC_KC,12860,00-0040311,Theo Wease Jr.,LAC,slot,2,1,4,8.0,slot
-2026,6,2026_06_NO_NYG,8144,00-0037239,Chris Olave,NO,outside,6,0,61,12.8,outside
+2026,6,2026_06_NO_NYG,8144,00-0037239,Chris Olave,NO,outside,6,0,61,12.7,outside
 2026,6,2026_06_NO_NYG,10444,00-0038979,Cedric Tillman,NO,,1,1,0,,slot
 2026,6,2026_06_NO_NYG,11834,00-0039424,Devaughn Vele,NO,outside,6,3,43,10.3,slot
 2026,6,2026_06_NO_NYG,13420,00-0041067,Bryce Lance,NO,outside,6,0,20,13.2,deep
@@ -852,7 +852,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,6,2026_06_NYJ_NE,8146,00-0037740,Garrett Wilson,NYJ,outside,6,0,48,9.6,outside
 2026,6,2026_06_NYJ_NE,11608,00-0039451,Isaiah Williams,NYJ,,5,3,14,9.1,slot
 2026,6,2026_06_NYJ_NE,13276,00-0041511,Omar Cooper Jr.,NYJ,slot,2,2,8,11.6,slot
-2026,6,2026_06_PIT_TB,5846,00-0035640,DK Metcalf,PIT,outside,6,0,52,12.1,outside
+2026,6,2026_06_PIT_TB,5846,00-0035640,DK Metcalf,PIT,outside,6,0,52,11.9,outside
 2026,6,2026_06_PIT_TB,7865,00-0036775,Brandon Smith,PIT,outside,2,0,0,,outside
 2026,6,2026_06_PIT_TB,8756,00-0037382,Brandon Johnson,PIT,outside,1,0,0,,outside
 2026,6,2026_06_PIT_TB,13274,00-0041489,Germie Bernard,PIT,slot,6,4,32,5.2,slot
@@ -886,7 +886,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,6,2026_06_WAS_SF,12634,00-0040172,Jordan Watkins,SF,outside,4,0,3,16.3,outside
 2026,6,2026_06_WAS_SF,2449,00-0031588,Stefon Diggs,WAS,slot,5,5,38,8.4,slot
 2026,6,2026_06_WAS_SF,5927,00-0035659,Terry McLaurin,WAS,outside,5,0,27,12.9,outside
-2026,6,2026_06_WAS_SF,7587,00-0036626,Dyami Brown,WAS,outside,6,0,16,16.9,deep
+2026,6,2026_06_WAS_SF,7587,00-0036626,Dyami Brown,WAS,outside,6,0,16,17.3,deep
 2026,6,2026_06_WAS_SF,8135,00-0037742,Treylon Burks,WAS,outside,5,0,17,17.1,deep
 2026,6,2026_06_WAS_SF,11650,00-0039355,Luke McCaffrey,WAS,outside,1,0,1,27.0,outside
 2026,6,2026_06_WAS_SF,13301,00-0041040,Antonio Williams,WAS,outside,6,2,26,11.7,slot
@@ -908,7 +908,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,7,2026_07_CLE_TEN,13298,00-0041547,KC Concepcion,CLE,outside,7,6,45,7.6,slot
 2026,7,2026_07_CLE_TEN,8126,00-0038117,Wan'Dale Robinson,TEN,slot,7,6,43,5.8,slot
 2026,7,2026_07_CLE_TEN,12499,00-0040170,Elic Ayomanor,TEN,outside,7,0,21,10.7,outside
-2026,7,2026_07_CLE_TEN,12540,00-0040705,Chimere Dike,TEN,outside,3,0,7,5.4,outside
+2026,7,2026_07_CLE_TEN,12540,00-0040705,Chimere Dike,TEN,outside,3,0,8,4.9,outside
 2026,7,2026_07_CLE_TEN,13279,00-0041438,Carnell Tate,TEN,outside,7,0,51,12.7,outside
 2026,7,2026_07_DAL_PHI,6786,00-0036358,CeeDee Lamb,DAL,outside,7,1,81,10.6,outside
 2026,7,2026_07_DAL_PHI,8137,00-0037247,George Pickens,DAL,outside,7,0,58,11.1,outside
@@ -944,7 +944,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,7,2026_07_IND_MIN,13333,00-0041132,Deion Burks,IND,outside,6,0,7,23.3,outside
 2026,7,2026_07_IND_MIN,7049,00-0036259,Jauan Jennings,MIN,slot,5,5,8,13.9,slot
 2026,7,2026_07_IND_MIN,6794,00-0036322,Justin Jefferson,MIN,outside,5,0,31,10.9,outside
-2026,7,2026_07_IND_MIN,9756,00-0038994,Jordan Addison,MIN,outside,5,0,25,13.2,deep
+2026,7,2026_07_IND_MIN,9756,00-0038994,Jordan Addison,MIN,outside,5,0,25,13.3,deep
 2026,7,2026_07_IND_MIN,12496,00-0040154,Tai Felton,MIN,,3,0,7,8.6,outside
 2026,7,2026_07_IND_MIN,13075,00-0040506,Myles Price,MIN,,2,1,7,-0.4,slot
 2026,7,2026_07_KC_SEA,5374,00-0034386,Justin Watson,KC,outside,1,0,1,3.0,outside
@@ -964,13 +964,13 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,7,2026_07_LA_LV,13270,00-0041399,CJ Daniels,LAR,,0,0,0,,
 2026,7,2026_07_LA_LV,7039,00-0035891,Cody White,LV,outside,7,1,19,9.5,outside
 2026,7,2026_07_LA_LV,8527,00-0037093,Dareke Young,LV,,3,0,3,8.3,outside
-2026,7,2026_07_LA_LV,8180,00-0037291,Jalen Nailor,LV,outside,6,0,20,12.3,outside
+2026,7,2026_07_LA_LV,8180,00-0037291,Jalen Nailor,LV,outside,6,0,20,12.6,outside
 2026,7,2026_07_LA_LV,10213,00-0038563,Tre Tucker,LV,outside,7,0,47,13.2,deep
 2026,7,2026_07_LA_LV,13329,00-0040894,Malik Benson,LV,,6,0,9,15.7,outside
 2026,7,2026_07_MIA_NYJ,11056,00-0038728,Jared Wayne,MIA,outside,6,0,12,15.4,deep
 2026,7,2026_07_MIA_NYJ,11610,00-0039880,Malik Washington,MIA,outside,6,3,39,11.2,slot
 2026,7,2026_07_MIA_NYJ,13296,00-0041523,Caleb Douglas,MIA,outside,3,0,13,10.5,outside
-2026,7,2026_07_MIA_NYJ,13311,00-0041525,Chris Bell,MIA,outside,6,0,19,16.4,deep
+2026,7,2026_07_MIA_NYJ,13311,00-0041525,Chris Bell,MIA,outside,6,0,20,16.2,deep
 2026,7,2026_07_MIA_NYJ,13338,00-0041529,Kevin Coleman Jr.,MIA,outside,6,1,18,13.7,deep
 2026,7,2026_07_MIA_NYJ,4351,00-0033375,Tim Patrick,NYJ,,2,0,6,7.7,outside
 2026,7,2026_07_MIA_NYJ,8146,00-0037740,Garrett Wilson,NYJ,outside,7,0,51,9.6,outside
@@ -997,18 +997,18 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,7,2026_07_NYG_HOU,9497,00-0038938,Jalin Hyatt,NYG,outside,1,0,0,,outside
 2026,7,2026_07_NYG_HOU,11632,00-0039337,Malik Nabers,NYG,outside,7,0,70,11.6,outside
 2026,7,2026_07_NYG_HOU,13285,00-0041042,Malachi Fields,NYG,outside,7,0,30,13.8,deep
-2026,7,2026_07_PIT_NO,8144,00-0037239,Chris Olave,NO,outside,7,0,71,12.3,outside
+2026,7,2026_07_PIT_NO,8144,00-0037239,Chris Olave,NO,outside,7,0,71,12.1,outside
 2026,7,2026_07_PIT_NO,10444,00-0038979,Cedric Tillman,NO,,1,1,0,,slot
 2026,7,2026_07_PIT_NO,11834,00-0039424,Devaughn Vele,NO,slot,7,4,48,9.9,slot
 2026,7,2026_07_PIT_NO,13420,00-0041067,Bryce Lance,NO,outside,7,0,22,12.5,outside
 2026,7,2026_07_PIT_NO,13533,00-0041099,Barion Brown,NO,outside,2,0,4,11.2,outside
-2026,7,2026_07_PIT_NO,5846,00-0035640,DK Metcalf,PIT,outside,7,0,58,12.7,outside
+2026,7,2026_07_PIT_NO,5846,00-0035640,DK Metcalf,PIT,outside,7,0,58,12.6,outside
 2026,7,2026_07_PIT_NO,7865,00-0036775,Brandon Smith,PIT,outside,3,0,2,9.0,outside
 2026,7,2026_07_PIT_NO,8756,00-0037382,Brandon Johnson,PIT,outside,2,0,0,,outside
 2026,7,2026_07_PIT_NO,13274,00-0041489,Germie Bernard,PIT,outside,7,4,37,5.7,slot
 2026,7,2026_07_SF_ATL,7521,00-0036463,Chris Blair,ATL,slot,5,1,4,10.5,outside
-2026,7,2026_07_SF_ATL,8112,00-0037238,Drake London,ATL,outside,7,0,56,9.9,outside
-2026,7,2026_07_SF_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,7,0,25,16.9,deep
+2026,7,2026_07_SF_ATL,8112,00-0037238,Drake London,ATL,outside,7,0,57,9.7,outside
+2026,7,2026_07_SF_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,7,0,26,16.2,deep
 2026,7,2026_07_SF_ATL,13320,00-0041044,Zachariah Branch,ATL,outside,7,2,12,2.5,slot
 2026,7,2026_07_SF_ATL,2197,00-0031236,Brandin Cooks,SF,outside,4,0,8,10.5,outside
 2026,7,2026_07_SF_ATL,4950,00-0034775,Christian Kirk,SF,outside,1,0,0,,outside
@@ -1036,8 +1036,8 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,8,2026_08_ARI_DAL,13726,00-0040930,Camden Brown,DAL,,0,0,0,,
 2026,8,2026_08_ATL_TB,6271,00-0035208,Olamide Zaccheaus,ATL,outside,7,2,13,5.9,slot
 2026,8,2026_08_ATL_TB,7521,00-0036463,Chris Blair,ATL,slot,6,2,4,10.5,slot
-2026,8,2026_08_ATL_TB,8112,00-0037238,Drake London,ATL,outside,8,0,62,10.0,outside
-2026,8,2026_08_ATL_TB,8119,00-0037741,Jahan Dotson,ATL,outside,8,0,30,16.4,deep
+2026,8,2026_08_ATL_TB,8112,00-0037238,Drake London,ATL,outside,8,0,63,9.8,outside
+2026,8,2026_08_ATL_TB,8119,00-0037741,Jahan Dotson,ATL,outside,8,0,31,15.7,deep
 2026,8,2026_08_ATL_TB,13320,00-0041044,Zachariah Branch,ATL,outside,8,2,12,2.5,slot
 2026,8,2026_08_ATL_TB,4037,00-0033921,Chris Godwin Jr.,TB,outside,8,6,35,3.9,slot
 2026,8,2026_08_ATL_TB,6154,00-0035359,David Sills,TB,outside,2,0,0,,outside
@@ -1075,9 +1075,9 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,8,2026_08_CLE_PIT,7595,00-0036630,Tylan Wallace,CLE,slot,4,3,2,-1.5,slot
 2026,8,2026_08_CLE_PIT,11617,00-0039920,Malachi Corley,CLE,,1,0,0,,outside
 2026,8,2026_08_CLE_PIT,12503,00-0040782,Isaiah Bond,CLE,outside,8,4,9,13.3,slot
-2026,8,2026_08_CLE_PIT,13346,00-0041037,Denzel Boston,CLE,outside,8,0,53,15.1,deep
+2026,8,2026_08_CLE_PIT,13346,00-0041037,Denzel Boston,CLE,outside,8,0,54,14.8,deep
 2026,8,2026_08_CLE_PIT,13298,00-0041547,KC Concepcion,CLE,slot,8,7,49,7.4,slot
-2026,8,2026_08_CLE_PIT,5846,00-0035640,DK Metcalf,PIT,outside,8,0,64,12.6,outside
+2026,8,2026_08_CLE_PIT,5846,00-0035640,DK Metcalf,PIT,outside,8,0,64,12.5,outside
 2026,8,2026_08_CLE_PIT,7865,00-0036775,Brandon Smith,PIT,outside,4,0,2,9.0,outside
 2026,8,2026_08_CLE_PIT,8756,00-0037382,Brandon Johnson,PIT,outside,3,0,1,6.0,outside
 2026,8,2026_08_CLE_PIT,13274,00-0041489,Germie Bernard,PIT,slot,8,5,42,5.1,slot
@@ -1088,7 +1088,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,8,2026_08_IND_JAX,13333,00-0041132,Deion Burks,IND,outside,7,0,8,19.6,outside
 2026,8,2026_08_IND_JAX,5947,00-0034960,Jakobi Meyers,JAX,outside,7,0,31,10.5,outside
 2026,8,2026_08_IND_JAX,9487,00-0038606,Parker Washington,JAX,outside,7,0,48,12.9,outside
-2026,8,2026_08_IND_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,7,0,21,12.2,outside
+2026,8,2026_08_IND_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,7,0,22,12.2,outside
 2026,8,2026_08_IND_JAX,12530,00-0040718,Travis Hunter,JAX,,0,0,7,4.3,
 2026,8,2026_08_IND_JAX,13394,00-0041100,Josh Cameron,JAX,outside,7,0,13,6.7,outside
 2026,8,2026_08_KC_DEN,5045,00-0034348,Courtland Sutton,DEN,outside,8,0,37,11.1,outside
@@ -1101,8 +1101,8 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,8,2026_08_KC_DEN,12863,00-0040298,Andrew Armstrong,KC,outside,3,0,4,4.2,outside
 2026,8,2026_08_KC_DEN,12505,00-0040646,Jalen Royals,KC,,5,0,12,5.6,outside
 2026,8,2026_08_KC_DEN,13413,00-0040890,Cyrus Allen,KC,slot,5,4,9,12.6,slot
-2026,8,2026_08_LAC_LA,9754,00-0038544,Quentin Johnston,LAC,outside,6,0,26,13.0,deep
-2026,8,2026_08_LAC_LA,10234,00-0038573,Derius Davis,LAC,,2,1,3,25.0,slot
+2026,8,2026_08_LAC_LA,9754,00-0038544,Quentin Johnston,LAC,outside,6,0,26,13.5,deep
+2026,8,2026_08_LAC_LA,10234,00-0038573,Derius Davis,LAC,,2,1,3,26.0,slot
 2026,8,2026_08_LAC_LA,11635,00-0039915,Ladd McConkey,LAC,outside,6,1,24,12.4,outside
 2026,8,2026_08_LAC_LA,12670,00-0040184,KeAndre Lambert-Smith,LAC,,1,0,9,7.7,outside
 2026,8,2026_08_LAC_LA,12509,00-0040727,Tre Harris,LAC,outside,6,0,28,10.8,outside
@@ -1113,7 +1113,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,8,2026_08_LAC_LA,13270,00-0041399,CJ Daniels,LAR,,0,0,0,,
 2026,8,2026_08_LV_NYJ,7039,00-0035891,Cody White,LV,slot,8,2,19,9.5,slot
 2026,8,2026_08_LV_NYJ,8527,00-0037093,Dareke Young,LV,,3,0,3,8.3,outside
-2026,8,2026_08_LV_NYJ,8180,00-0037291,Jalen Nailor,LV,outside,7,0,24,11.7,outside
+2026,8,2026_08_LV_NYJ,8180,00-0037291,Jalen Nailor,LV,outside,7,0,24,12.0,outside
 2026,8,2026_08_LV_NYJ,10213,00-0038563,Tre Tucker,LV,outside,8,0,48,13.4,deep
 2026,8,2026_08_LV_NYJ,12483,00-0040729,Jack Bech,LV,outside,4,1,6,8.3,slot
 2026,8,2026_08_LV_NYJ,8146,00-0037740,Garrett Wilson,NYJ,outside,8,0,63,10.4,outside
@@ -1126,13 +1126,13 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,8,2026_08_MIN_DET,12535,00-0040669,Isaac TeSlaa,DET,outside,7,1,21,12.4,outside
 2026,8,2026_08_MIN_DET,7049,00-0036259,Jauan Jennings,MIN,slot,6,6,10,11.9,slot
 2026,8,2026_08_MIN_DET,6794,00-0036322,Justin Jefferson,MIN,outside,6,0,40,9.9,outside
-2026,8,2026_08_MIN_DET,9756,00-0038994,Jordan Addison,MIN,outside,6,0,33,15.2,deep
+2026,8,2026_08_MIN_DET,9756,00-0038994,Jordan Addison,MIN,outside,6,0,33,15.3,deep
 2026,8,2026_08_MIN_DET,12496,00-0040154,Tai Felton,MIN,,3,0,7,8.6,outside
 2026,8,2026_08_MIN_DET,13075,00-0040506,Myles Price,MIN,,2,1,7,-0.4,slot
 2026,8,2026_08_NE_MIA,8117,00-0037666,Jalen Tolbert,MIA,outside,4,0,4,9.2,outside
 2026,8,2026_08_NE_MIA,11610,00-0039880,Malik Washington,MIA,slot,7,4,45,10.4,slot
 2026,8,2026_08_NE_MIA,13296,00-0041523,Caleb Douglas,MIA,outside,4,0,19,12.3,outside
-2026,8,2026_08_NE_MIA,13311,00-0041525,Chris Bell,MIA,outside,7,0,24,13.6,deep
+2026,8,2026_08_NE_MIA,13311,00-0041525,Chris Bell,MIA,outside,7,0,26,13.2,deep
 2026,8,2026_08_NE_MIA,13338,00-0041529,Kevin Coleman Jr.,MIA,outside,7,1,21,13.6,deep
 2026,8,2026_08_NE_MIA,9501,00-0038621,DeMario Douglas,NE,slot,8,8,37,10.6,slot
 2026,8,2026_08_NE_MIA,11421,00-0038824,Ryan Miller,NE,,2,0,4,10.8,outside
@@ -1144,7 +1144,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,8,2026_08_PHI_WAS,13294,00-0040867,Makai Lemon,PHI,outside,8,6,45,5.9,slot
 2026,8,2026_08_PHI_WAS,2449,00-0031588,Stefon Diggs,WAS,slot,6,6,44,8.5,slot
 2026,8,2026_08_PHI_WAS,6853,00-0036415,Van Jefferson,WAS,outside,1,0,1,7.0,outside
-2026,8,2026_08_PHI_WAS,7587,00-0036626,Dyami Brown,WAS,outside,7,0,16,16.9,deep
+2026,8,2026_08_PHI_WAS,7587,00-0036626,Dyami Brown,WAS,outside,7,0,16,17.3,deep
 2026,8,2026_08_PHI_WAS,8135,00-0037742,Treylon Burks,WAS,outside,6,0,22,17.6,deep
 2026,8,2026_08_PHI_WAS,11650,00-0039355,Luke McCaffrey,WAS,,1,0,1,27.0,outside
 2026,8,2026_08_PHI_WAS,13301,00-0041040,Antonio Williams,WAS,outside,7,2,33,11.1,slot
@@ -1155,7 +1155,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,8,2026_08_TEN_CIN,4981,00-0034837,Calvin Ridley,TEN,outside,7,0,13,9.0,outside
 2026,8,2026_08_TEN_CIN,8126,00-0038117,Wan'Dale Robinson,TEN,slot,8,7,50,5.8,slot
 2026,8,2026_08_TEN_CIN,12499,00-0040170,Elic Ayomanor,TEN,outside,8,0,26,10.5,outside
-2026,8,2026_08_TEN_CIN,12540,00-0040705,Chimere Dike,TEN,outside,4,0,13,9.2,outside
+2026,8,2026_08_TEN_CIN,12540,00-0040705,Chimere Dike,TEN,outside,4,0,14,8.6,outside
 2026,9,2026_09_ARI_SEA,6847,00-0036331,Devin Duvernay,ARI,outside,2,1,4,3.0,slot
 2026,9,2026_09_ARI_SEA,7812,00-0036646,Simi Fehoko,ARI,slot,4,1,2,21.0,slot
 2026,9,2026_09_ARI_SEA,10232,00-0038559,Michael Wilson,ARI,outside,9,0,88,10.8,outside
@@ -1172,13 +1172,13 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,9,2026_09_BUF_MIN,11637,00-0039901,Keon Coleman,BUF,outside,8,0,33,14.5,deep
 2026,9,2026_09_BUF_MIN,2078,00-0031235,Odell Beckham Jr.,MIN,slot,4,1,1,17.0,slot
 2026,9,2026_09_BUF_MIN,6794,00-0036322,Justin Jefferson,MIN,outside,7,0,51,10.5,outside
-2026,9,2026_09_BUF_MIN,9756,00-0038994,Jordan Addison,MIN,outside,7,0,36,14.9,deep
+2026,9,2026_09_BUF_MIN,9756,00-0038994,Jordan Addison,MIN,outside,7,0,36,15.0,deep
 2026,9,2026_09_BUF_MIN,12496,00-0040154,Tai Felton,MIN,,3,0,7,8.6,outside
 2026,9,2026_09_BUF_MIN,13075,00-0040506,Myles Price,MIN,slot,3,2,11,6.4,slot
 2026,9,2026_09_CIN_ATL,6271,00-0035208,Olamide Zaccheaus,ATL,slot,8,3,16,6.2,slot
 2026,9,2026_09_CIN_ATL,7521,00-0036463,Chris Blair,ATL,slot,7,3,5,14.8,slot
-2026,9,2026_09_CIN_ATL,8112,00-0037238,Drake London,ATL,outside,9,0,67,9.8,outside
-2026,9,2026_09_CIN_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,9,0,32,15.7,deep
+2026,9,2026_09_CIN_ATL,8112,00-0037238,Drake London,ATL,outside,9,0,68,9.6,outside
+2026,9,2026_09_CIN_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,9,0,33,15.2,deep
 2026,9,2026_09_CIN_ATL,12889,00-0040432,Beaux Collins,ATL,outside,1,0,0,,outside
 2026,9,2026_09_CIN_ATL,6801,00-0036410,Tee Higgins,CIN,outside,8,0,67,13.0,deep
 2026,9,2026_09_CIN_ATL,7564,00-0036900,Ja'Marr Chase,CIN,outside,8,0,73,10.1,outside
@@ -1188,9 +1188,9 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,9,2026_09_CLE_NO,6783,00-0036407,Jerry Jeudy,CLE,outside,9,0,28,9.9,outside
 2026,9,2026_09_CLE_NO,7595,00-0036630,Tylan Wallace,CLE,,4,3,3,0.0,slot
 2026,9,2026_09_CLE_NO,11617,00-0039920,Malachi Corley,CLE,,1,0,1,-7.0,outside
-2026,9,2026_09_CLE_NO,13346,00-0041037,Denzel Boston,CLE,outside,9,0,60,14.5,deep
+2026,9,2026_09_CLE_NO,13346,00-0041037,Denzel Boston,CLE,outside,9,0,61,14.3,deep
 2026,9,2026_09_CLE_NO,13298,00-0041547,KC Concepcion,CLE,outside,9,7,55,7.7,slot
-2026,9,2026_09_CLE_NO,8144,00-0037239,Chris Olave,NO,outside,8,0,83,13.3,deep
+2026,9,2026_09_CLE_NO,8144,00-0037239,Chris Olave,NO,outside,8,0,83,13.1,deep
 2026,9,2026_09_CLE_NO,11834,00-0039424,Devaughn Vele,NO,outside,8,4,52,9.9,slot
 2026,9,2026_09_CLE_NO,13281,00-0041029,Jordyn Tyson,NO,outside,1,0,5,2.2,outside
 2026,9,2026_09_CLE_NO,13420,00-0041067,Bryce Lance,NO,outside,8,0,23,12.1,outside
@@ -1223,7 +1223,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,9,2026_09_DET_MIA,11056,00-0038728,Jared Wayne,MIA,,6,0,12,15.4,deep
 2026,9,2026_09_DET_MIA,11610,00-0039880,Malik Washington,MIA,outside,8,4,48,10.5,slot
 2026,9,2026_09_DET_MIA,13296,00-0041523,Caleb Douglas,MIA,outside,5,0,27,12.3,outside
-2026,9,2026_09_DET_MIA,13311,00-0041525,Chris Bell,MIA,outside,8,0,25,13.4,deep
+2026,9,2026_09_DET_MIA,13311,00-0041525,Chris Bell,MIA,outside,8,0,27,13.0,outside
 2026,9,2026_09_DET_MIA,13338,00-0041529,Kevin Coleman Jr.,MIA,outside,8,1,21,13.6,deep
 2026,9,2026_09_GB_NE,8204,00-0037091,Bo Melton,GB,slot,9,2,10,13.1,deep
 2026,9,2026_09_GB_NE,8167,00-0038124,Christian Watson,GB,outside,9,0,74,14.5,deep
@@ -1237,11 +1237,11 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,9,2026_09_GB_NE,12542,00-0040563,Efton Chism III,NE,outside,8,0,25,7.7,outside
 2026,9,2026_09_HOU_LAC,7569,00-0036554,Nico Collins,HOU,outside,6,0,39,12.0,outside
 2026,9,2026_09_HOU_LAC,9504,00-0038608,Kayshon Boutte,HOU,outside,8,0,28,13.2,deep
-2026,9,2026_09_HOU_LAC,10218,00-0038618,Xavier Hutchinson,HOU,slot,8,5,45,11.4,slot
+2026,9,2026_09_HOU_LAC,10218,00-0038618,Xavier Hutchinson,HOU,slot,8,5,45,11.5,slot
 2026,9,2026_09_HOU_LAC,9502,00-0038977,Tank Dell,HOU,outside,2,0,10,15.6,deep
 2026,9,2026_09_HOU_LAC,11628,00-0039849,Marvin Harrison Jr.,HOU,outside,7,0,24,15.4,deep
-2026,9,2026_09_HOU_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,7,0,30,14.3,deep
-2026,9,2026_09_HOU_LAC,10234,00-0038573,Derius Davis,LAC,,2,1,5,18.8,slot
+2026,9,2026_09_HOU_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,7,0,30,14.7,deep
+2026,9,2026_09_HOU_LAC,10234,00-0038573,Derius Davis,LAC,,2,1,5,19.4,slot
 2026,9,2026_09_HOU_LAC,12670,00-0040184,KeAndre Lambert-Smith,LAC,outside,2,0,13,11.5,outside
 2026,9,2026_09_HOU_LAC,12509,00-0040727,Tre Harris,LAC,outside,7,0,35,10.7,outside
 2026,9,2026_09_JAX_BAL,7571,00-0036550,Rashod Bateman,BAL,outside,9,0,31,13.2,deep
@@ -1251,7 +1251,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,9,2026_09_JAX_BAL,13293,00-0040870,Ja'Kobi Lane,BAL,outside,5,0,14,10.6,outside
 2026,9,2026_09_JAX_BAL,5947,00-0034960,Jakobi Meyers,JAX,outside,8,0,37,10.6,outside
 2026,9,2026_09_JAX_BAL,9487,00-0038606,Parker Washington,JAX,outside,8,0,55,12.3,outside
-2026,9,2026_09_JAX_BAL,11631,00-0039893,Brian Thomas Jr.,JAX,outside,8,0,21,12.2,outside
+2026,9,2026_09_JAX_BAL,11631,00-0039893,Brian Thomas Jr.,JAX,outside,8,0,22,12.2,outside
 2026,9,2026_09_JAX_BAL,12530,00-0040718,Travis Hunter,JAX,,0,0,8,3.2,
 2026,9,2026_09_JAX_BAL,13394,00-0041100,Josh Cameron,JAX,outside,8,0,14,6.6,outside
 2026,9,2026_09_LA_WAS,7562,00-0036849,Tutu Atwell,LAR,outside,6,3,13,14.0,slot
@@ -1266,7 +1266,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,9,2026_09_LA_WAS,13760,00-0041176,Jaden Bradley,WAS,outside,1,0,1,11.0,outside
 2026,9,2026_09_LV_SF,7039,00-0035891,Cody White,LV,,8,2,19,9.5,slot
 2026,9,2026_09_LV_SF,8527,00-0037093,Dareke Young,LV,,3,0,3,8.3,outside
-2026,9,2026_09_LV_SF,8180,00-0037291,Jalen Nailor,LV,outside,8,0,28,11.5,outside
+2026,9,2026_09_LV_SF,8180,00-0037291,Jalen Nailor,LV,outside,8,0,28,11.7,outside
 2026,9,2026_09_LV_SF,10213,00-0038563,Tre Tucker,LV,outside,9,0,56,13.8,deep
 2026,9,2026_09_LV_SF,12483,00-0040729,Jack Bech,LV,outside,5,1,8,5.9,outside
 2026,9,2026_09_LV_SF,2197,00-0031236,Brandin Cooks,SF,outside,5,0,10,10.8,outside
@@ -1274,13 +1274,13 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,9,2026_09_LV_SF,5773,00-0034854,KhaDarel Hodge,SF,,3,0,2,10.0,outside
 2026,9,2026_09_LV_SF,11616,00-0039365,Jacob Cowing,SF,outside,8,0,11,12.1,outside
 2026,9,2026_09_LV_SF,12634,00-0040172,Jordan Watkins,SF,outside,6,0,13,16.5,deep
-2026,9,2026_09_NYG_PHI,7090,00-0036309,Darnell Mooney,NYG,slot,8,5,26,13.8,slot
+2026,9,2026_09_NYG_PHI,7090,00-0036309,Darnell Mooney,NYG,slot,8,5,25,13.9,slot
 2026,9,2026_09_NYG_PHI,9497,00-0038938,Jalin Hyatt,NYG,outside,2,0,1,46.0,outside
 2026,9,2026_09_NYG_PHI,11632,00-0039337,Malik Nabers,NYG,outside,8,0,78,11.4,outside
 2026,9,2026_09_NYG_PHI,13285,00-0041042,Malachi Fields,NYG,outside,8,0,35,13.5,deep
 2026,9,2026_09_NYG_PHI,5848,00-0035662,Marquise Brown,PHI,outside,4,1,8,15.1,slot
 2026,9,2026_09_NYG_PHI,7596,00-0036980,Elijah Moore,PHI,outside,7,0,6,5.7,outside
-2026,9,2026_09_NYG_PHI,13150,00-0040024,Darius Cooper,PHI,outside,7,1,32,12.3,outside
+2026,9,2026_09_NYG_PHI,13150,00-0040024,Darius Cooper,PHI,outside,7,1,32,12.2,outside
 2026,9,2026_09_NYG_PHI,13294,00-0040867,Makai Lemon,PHI,slot,9,7,54,6.3,slot
 2026,9,2026_09_NYJ_KC,10229,00-0039067,Rashee Rice,KC,outside,6,1,32,4.9,outside
 2026,9,2026_09_NYJ_KC,11624,00-0039894,Xavier Worthy,KC,outside,8,0,47,7.9,outside
@@ -1316,35 +1316,35 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,10,2026_10_CAR_NO,11626,00-0039342,Xavier Legette,CAR,outside,3,0,6,16.2,outside
 2026,10,2026_10_CAR_NO,11646,00-0039491,Jalen Coker,CAR,slot,8,3,53,10.1,slot
 2026,10,2026_10_CAR_NO,12526,00-0040124,Tetairoa McMillan,CAR,outside,9,0,78,11.2,outside
-2026,10,2026_10_CAR_NO,8144,00-0037239,Chris Olave,NO,outside,9,0,87,12.9,outside
+2026,10,2026_10_CAR_NO,8144,00-0037239,Chris Olave,NO,outside,9,0,87,12.8,outside
 2026,10,2026_10_CAR_NO,11834,00-0039424,Devaughn Vele,NO,outside,9,4,54,9.6,slot
 2026,10,2026_10_CAR_NO,13281,00-0041029,Jordyn Tyson,NO,outside,2,0,18,5.4,outside
-2026,10,2026_10_CAR_NO,13420,00-0041067,Bryce Lance,NO,,8,0,23,12.1,outside
+2026,10,2026_10_CAR_NO,13420,00-0041067,Bryce Lance,NO,slot,9,1,23,12.1,outside
 2026,10,2026_10_CAR_NO,13533,00-0041099,Barion Brown,NO,,2,0,5,19.0,outside
 2026,10,2026_10_HOU_CLE,6783,00-0036407,Jerry Jeudy,CLE,outside,10,0,32,11.3,outside
 2026,10,2026_10_HOU_CLE,7595,00-0036630,Tylan Wallace,CLE,slot,5,4,5,0.2,slot
 2026,10,2026_10_HOU_CLE,11617,00-0039920,Malachi Corley,CLE,,1,0,4,2.2,outside
 2026,10,2026_10_HOU_CLE,12503,00-0040782,Isaiah Bond,CLE,,8,4,9,13.3,slot
-2026,10,2026_10_HOU_CLE,13346,00-0041037,Denzel Boston,CLE,outside,10,0,62,14.3,deep
+2026,10,2026_10_HOU_CLE,13346,00-0041037,Denzel Boston,CLE,outside,10,0,63,14.1,deep
 2026,10,2026_10_HOU_CLE,13298,00-0041547,KC Concepcion,CLE,outside,10,7,63,8.5,slot
 2026,10,2026_10_HOU_CLE,7569,00-0036554,Nico Collins,HOU,outside,7,0,55,11.4,outside
 2026,10,2026_10_HOU_CLE,9504,00-0038608,Kayshon Boutte,HOU,outside,9,0,29,14.1,deep
-2026,10,2026_10_HOU_CLE,10218,00-0038618,Xavier Hutchinson,HOU,slot,9,6,54,11.9,slot
+2026,10,2026_10_HOU_CLE,10218,00-0038618,Xavier Hutchinson,HOU,slot,9,6,54,12.0,slot
 2026,10,2026_10_HOU_CLE,9502,00-0038977,Tank Dell,HOU,outside,3,0,14,13.1,deep
 2026,10,2026_10_JAX_TEN,5947,00-0034960,Jakobi Meyers,JAX,outside,9,0,43,11.3,outside
 2026,10,2026_10_JAX_TEN,9487,00-0038606,Parker Washington,JAX,outside,9,0,64,12.8,outside
-2026,10,2026_10_JAX_TEN,11631,00-0039893,Brian Thomas Jr.,JAX,outside,9,0,25,11.4,outside
+2026,10,2026_10_JAX_TEN,11631,00-0039893,Brian Thomas Jr.,JAX,outside,9,0,26,11.5,outside
 2026,10,2026_10_JAX_TEN,12530,00-0040718,Travis Hunter,JAX,,0,0,10,2.8,
 2026,10,2026_10_JAX_TEN,13394,00-0041100,Josh Cameron,JAX,outside,9,0,17,8.4,outside
 2026,10,2026_10_JAX_TEN,4981,00-0034837,Calvin Ridley,TEN,outside,8,0,13,9.0,outside
 2026,10,2026_10_JAX_TEN,8126,00-0038117,Wan'Dale Robinson,TEN,slot,9,8,54,6.3,slot
 2026,10,2026_10_JAX_TEN,12499,00-0040170,Elic Ayomanor,TEN,outside,9,0,36,10.1,outside
 2026,10,2026_10_JAX_TEN,12520,00-0040522,Xavier Restrepo,TEN,slot,1,1,3,7.3,slot
-2026,10,2026_10_JAX_TEN,12540,00-0040705,Chimere Dike,TEN,outside,5,0,16,9.8,outside
+2026,10,2026_10_JAX_TEN,12540,00-0040705,Chimere Dike,TEN,outside,5,0,17,9.3,outside
 2026,10,2026_10_KC_ATL,6271,00-0035208,Olamide Zaccheaus,ATL,slot,9,4,20,7.0,slot
 2026,10,2026_10_KC_ATL,7521,00-0036463,Chris Blair,ATL,outside,8,3,9,12.8,slot
-2026,10,2026_10_KC_ATL,8112,00-0037238,Drake London,ATL,outside,10,0,79,10.1,outside
-2026,10,2026_10_KC_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,10,0,38,15.6,deep
+2026,10,2026_10_KC_ATL,8112,00-0037238,Drake London,ATL,outside,10,0,80,9.9,outside
+2026,10,2026_10_KC_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,10,0,39,15.2,deep
 2026,10,2026_10_KC_ATL,12889,00-0040432,Beaux Collins,ATL,outside,2,0,2,19.0,outside
 2026,10,2026_10_KC_ATL,9500,00-0038997,Josh Downs,KC,slot,10,7,62,9.7,slot
 2026,10,2026_10_KC_ATL,10229,00-0039067,Rashee Rice,KC,outside,7,1,38,5.7,outside
@@ -1358,8 +1358,8 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,10,2026_10_LAC_BAL,11629,00-0039792,Devontez Walker,BAL,,8,1,9,23.6,outside
 2026,10,2026_10_LAC_BAL,12699,00-0040075,LaJohntay Wester,BAL,,4,1,6,2.7,slot
 2026,10,2026_10_LAC_BAL,13293,00-0040870,Ja'Kobi Lane,BAL,outside,6,0,25,15.4,deep
-2026,10,2026_10_LAC_BAL,9754,00-0038544,Quentin Johnston,LAC,outside,8,0,31,14.0,deep
-2026,10,2026_10_LAC_BAL,10234,00-0038573,Derius Davis,LAC,outside,3,1,5,18.8,slot
+2026,10,2026_10_LAC_BAL,9754,00-0038544,Quentin Johnston,LAC,outside,8,0,31,14.4,deep
+2026,10,2026_10_LAC_BAL,10234,00-0038573,Derius Davis,LAC,outside,3,1,5,19.4,slot
 2026,10,2026_10_LAC_BAL,12670,00-0040184,KeAndre Lambert-Smith,LAC,,2,0,13,11.5,outside
 2026,10,2026_10_LAC_BAL,12860,00-0040311,Theo Wease Jr.,LAC,slot,3,2,5,7.6,slot
 2026,10,2026_10_LAC_BAL,12509,00-0040727,Tre Harris,LAC,outside,8,0,40,11.0,outside
@@ -1412,7 +1412,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,10,2026_10_PIT_CIN,13274,00-0041489,Germie Bernard,PIT,slot,9,6,45,6.2,slot
 2026,10,2026_10_SEA_LV,7039,00-0035891,Cody White,LV,outside,9,2,20,10.2,outside
 2026,10,2026_10_SEA_LV,8527,00-0037093,Dareke Young,LV,,3,0,3,8.3,outside
-2026,10,2026_10_SEA_LV,8180,00-0037291,Jalen Nailor,LV,outside,9,0,32,11.6,outside
+2026,10,2026_10_SEA_LV,8180,00-0037291,Jalen Nailor,LV,outside,9,0,32,11.8,outside
 2026,10,2026_10_SEA_LV,10213,00-0038563,Tre Tucker,LV,outside,10,0,58,13.7,deep
 2026,10,2026_10_SEA_LV,12483,00-0040729,Jack Bech,LV,slot,6,2,15,8.1,slot
 2026,10,2026_10_SEA_LV,4039,00-0033908,Cooper Kupp,SEA,outside,10,3,35,8.8,slot
@@ -1430,7 +1430,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,10,2026_10_SF_DAL,5872,00-0035719,Deebo Samuel Sr.,SF,outside,6,0,23,2.2,outside
 2026,10,2026_10_SF_DAL,11616,00-0039365,Jacob Cowing,SF,outside,9,0,11,12.1,outside
 2026,10,2026_10_SF_DAL,12634,00-0040172,Jordan Watkins,SF,outside,7,0,16,16.8,deep
-2026,10,2026_10_WAS_NYG,7090,00-0036309,Darnell Mooney,NYG,slot,9,6,31,12.9,slot
+2026,10,2026_10_WAS_NYG,7090,00-0036309,Darnell Mooney,NYG,slot,9,6,30,12.9,slot
 2026,10,2026_10_WAS_NYG,9497,00-0038938,Jalin Hyatt,NYG,outside,3,0,1,46.0,outside
 2026,10,2026_10_WAS_NYG,11632,00-0039337,Malik Nabers,NYG,outside,9,0,85,11.4,outside
 2026,10,2026_10_WAS_NYG,13285,00-0041042,Malachi Fields,NYG,outside,9,0,39,13.8,deep
@@ -1470,7 +1470,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,11,2026_11_CIN_WAS,13301,00-0041040,Antonio Williams,WAS,outside,10,2,52,10.3,outside
 2026,11,2026_11_IND_HOU,7569,00-0036554,Nico Collins,HOU,outside,8,0,60,12.0,outside
 2026,11,2026_11_IND_HOU,9504,00-0038608,Kayshon Boutte,HOU,outside,10,0,31,14.4,deep
-2026,11,2026_11_IND_HOU,10218,00-0038618,Xavier Hutchinson,HOU,slot,10,7,57,11.3,slot
+2026,11,2026_11_IND_HOU,10218,00-0038618,Xavier Hutchinson,HOU,slot,10,7,57,11.4,slot
 2026,11,2026_11_IND_HOU,9502,00-0038977,Tank Dell,HOU,outside,4,0,18,11.6,outside
 2026,11,2026_11_IND_HOU,3155,00-0032951,Laquon Treadwell,IND,outside,11,0,33,11.2,outside
 2026,11,2026_11_IND_HOU,6427,00-0035021,Ashton Dulin,IND,outside,6,0,15,11.8,outside
@@ -1480,14 +1480,14 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,11,2026_11_IND_HOU,13333,00-0041132,Deion Burks,IND,outside,10,0,14,17.7,deep
 2026,11,2026_11_JAX_NYG,5947,00-0034960,Jakobi Meyers,JAX,outside,10,0,53,11.4,outside
 2026,11,2026_11_JAX_NYG,9487,00-0038606,Parker Washington,JAX,slot,10,1,81,13.3,deep
-2026,11,2026_11_JAX_NYG,11631,00-0039893,Brian Thomas Jr.,JAX,outside,10,0,28,12.3,outside
+2026,11,2026_11_JAX_NYG,11631,00-0039893,Brian Thomas Jr.,JAX,outside,10,0,29,12.3,outside
 2026,11,2026_11_JAX_NYG,12530,00-0040718,Travis Hunter,JAX,,0,0,11,2.0,
 2026,11,2026_11_JAX_NYG,13394,00-0041100,Josh Cameron,JAX,outside,10,0,24,10.1,outside
-2026,11,2026_11_JAX_NYG,7090,00-0036309,Darnell Mooney,NYG,slot,10,7,36,15.8,slot
+2026,11,2026_11_JAX_NYG,7090,00-0036309,Darnell Mooney,NYG,slot,10,7,35,15.9,slot
 2026,11,2026_11_JAX_NYG,11306,00-0038496,Xavier Gipson,NYG,,0,0,1,6.0,
 2026,11,2026_11_JAX_NYG,9497,00-0038938,Jalin Hyatt,NYG,slot,4,1,3,28.7,slot
 2026,11,2026_11_JAX_NYG,11632,00-0039337,Malik Nabers,NYG,outside,10,0,97,11.4,outside
-2026,11,2026_11_JAX_NYG,13285,00-0041042,Malachi Fields,NYG,outside,10,0,44,14.2,deep
+2026,11,2026_11_JAX_NYG,13285,00-0041042,Malachi Fields,NYG,outside,10,0,45,13.7,deep
 2026,11,2026_11_LV_DEN,5045,00-0034348,Courtland Sutton,DEN,outside,10,0,48,11.1,outside
 2026,11,2026_11_LV_DEN,7526,00-0036613,Jaylen Waddle,DEN,outside,10,1,58,10.9,outside
 2026,11,2026_11_LV_DEN,9494,00-0038976,Marvin Mims Jr.,DEN,outside,8,2,18,5.7,slot
@@ -1495,7 +1495,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,11,2026_11_LV_DEN,12492,00-0040134,Pat Bryant,DEN,outside,6,2,21,7.2,slot
 2026,11,2026_11_LV_DEN,7039,00-0035891,Cody White,LV,outside,10,2,20,10.2,outside
 2026,11,2026_11_LV_DEN,8527,00-0037093,Dareke Young,LV,,3,0,3,8.3,outside
-2026,11,2026_11_LV_DEN,8180,00-0037291,Jalen Nailor,LV,outside,10,0,37,11.6,outside
+2026,11,2026_11_LV_DEN,8180,00-0037291,Jalen Nailor,LV,outside,10,0,37,11.8,outside
 2026,11,2026_11_LV_DEN,10213,00-0038563,Tre Tucker,LV,outside,11,0,68,14.1,deep
 2026,11,2026_11_LV_DEN,12483,00-0040729,Jack Bech,LV,slot,7,3,24,8.0,slot
 2026,11,2026_11_MIA_BUF,4983,00-0034827,DJ Moore,BUF,outside,8,0,48,14.1,deep
@@ -1506,7 +1506,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,11,2026_11_MIA_BUF,8117,00-0037666,Jalen Tolbert,MIA,outside,6,0,7,13.3,outside
 2026,11,2026_11_MIA_BUF,11610,00-0039880,Malik Washington,MIA,outside,10,4,57,10.5,slot
 2026,11,2026_11_MIA_BUF,13296,00-0041523,Caleb Douglas,MIA,outside,7,0,45,13.4,deep
-2026,11,2026_11_MIA_BUF,13311,00-0041525,Chris Bell,MIA,outside,9,0,29,13.4,deep
+2026,11,2026_11_MIA_BUF,13311,00-0041525,Chris Bell,MIA,outside,9,0,31,13.0,deep
 2026,11,2026_11_MIA_BUF,13338,00-0041529,Kevin Coleman Jr.,MIA,outside,10,1,28,12.7,outside
 2026,11,2026_11_MIN_SF,7049,00-0036259,Jauan Jennings,MIN,outside,7,6,16,11.6,slot
 2026,11,2026_11_MIN_SF,6794,00-0036322,Justin Jefferson,MIN,outside,9,0,73,9.9,outside
@@ -1523,13 +1523,13 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,11,2026_11_NO_CHI,13079,00-0040277,Jahdae Walker,CHI,,4,0,2,17.5,outside
 2026,11,2026_11_NO_CHI,12519,00-0040735,Luther Burden III,CHI,outside,10,2,69,7.5,outside
 2026,11,2026_11_NO_CHI,13411,00-0041051,Zavion Thomas,CHI,outside,7,1,13,16.7,deep
-2026,11,2026_11_NO_CHI,8144,00-0037239,Chris Olave,NO,outside,10,0,102,13.0,deep
+2026,11,2026_11_NO_CHI,8144,00-0037239,Chris Olave,NO,outside,10,0,102,12.9,outside
 2026,11,2026_11_NO_CHI,11834,00-0039424,Devaughn Vele,NO,outside,10,4,61,9.7,slot
 2026,11,2026_11_NO_CHI,13281,00-0041029,Jordyn Tyson,NO,outside,3,0,20,4.8,outside
-2026,11,2026_11_NO_CHI,13420,00-0041067,Bryce Lance,NO,outside,9,0,24,12.5,outside
+2026,11,2026_11_NO_CHI,13420,00-0041067,Bryce Lance,NO,outside,10,1,24,12.5,outside
 2026,11,2026_11_NO_CHI,13533,00-0041099,Barion Brown,NO,,2,0,5,19.0,outside
-2026,11,2026_11_NYJ_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,9,0,33,13.4,deep
-2026,11,2026_11_NYJ_LAC,10234,00-0038573,Derius Davis,LAC,outside,4,1,5,18.8,slot
+2026,11,2026_11_NYJ_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,9,0,33,13.8,deep
+2026,11,2026_11_NYJ_LAC,10234,00-0038573,Derius Davis,LAC,outside,4,1,5,19.4,slot
 2026,11,2026_11_NYJ_LAC,11635,00-0039915,Ladd McConkey,LAC,outside,7,1,32,11.5,outside
 2026,11,2026_11_NYJ_LAC,12860,00-0040311,Theo Wease Jr.,LAC,,3,2,5,7.6,slot
 2026,11,2026_11_NYJ_LAC,12509,00-0040727,Tre Harris,LAC,outside,9,0,42,10.9,outside
@@ -1537,12 +1537,12 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,11,2026_11_NYJ_LAC,4351,00-0033375,Tim Patrick,NYJ,outside,3,0,7,6.4,outside
 2026,11,2026_11_NYJ_LAC,8146,00-0037740,Garrett Wilson,NYJ,outside,10,0,82,11.0,outside
 2026,11,2026_11_NYJ_LAC,11625,00-0039890,Adonai Mitchell,NYJ,outside,7,0,45,17.6,deep
-2026,11,2026_11_PIT_PHI,7525,00-0036912,DeVonta Smith,PHI,outside,5,0,53,12.0,outside
+2026,11,2026_11_PIT_PHI,7525,00-0036912,DeVonta Smith,PHI,outside,5,0,53,12.1,outside
 2026,11,2026_11_PIT_PHI,7596,00-0036980,Elijah Moore,PHI,outside,8,0,6,5.7,outside
 2026,11,2026_11_PIT_PHI,8414,00-0037132,Britain Covey,PHI,,0,0,0,,
-2026,11,2026_11_PIT_PHI,13150,00-0040024,Darius Cooper,PHI,outside,8,1,37,12.1,outside
+2026,11,2026_11_PIT_PHI,13150,00-0040024,Darius Cooper,PHI,outside,8,1,37,12.0,outside
 2026,11,2026_11_PIT_PHI,13294,00-0040867,Makai Lemon,PHI,slot,10,8,57,6.3,slot
-2026,11,2026_11_PIT_PHI,5846,00-0035640,DK Metcalf,PIT,outside,10,0,74,13.7,deep
+2026,11,2026_11_PIT_PHI,5846,00-0035640,DK Metcalf,PIT,outside,10,0,74,13.6,deep
 2026,11,2026_11_PIT_PHI,7757,00-0036862,Ben Skowronek,PIT,outside,2,0,5,5.8,outside
 2026,11,2026_11_PIT_PHI,11630,00-0039739,Roman Wilson,PIT,outside,6,3,31,15.2,slot
 2026,11,2026_11_PIT_PHI,13200,00-0040618,Max Hurleman,PIT,outside,1,0,7,10.6,outside
@@ -1563,11 +1563,11 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,11,2026_11_TEN_DAL,4981,00-0034837,Calvin Ridley,TEN,outside,9,0,19,9.9,outside
 2026,11,2026_11_TEN_DAL,12499,00-0040170,Elic Ayomanor,TEN,outside,10,0,39,9.9,outside
 2026,11,2026_11_TEN_DAL,12520,00-0040522,Xavier Restrepo,TEN,slot,2,2,4,6.8,slot
-2026,11,2026_11_TEN_DAL,12540,00-0040705,Chimere Dike,TEN,slot,6,1,23,9.7,outside
+2026,11,2026_11_TEN_DAL,12540,00-0040705,Chimere Dike,TEN,slot,6,1,24,9.3,outside
 2026,11,2026_11_TEN_DAL,13279,00-0041438,Carnell Tate,TEN,outside,8,0,56,12.3,outside
 2026,12,2026_12_ATL_MIN,6271,00-0035208,Olamide Zaccheaus,ATL,outside,10,4,21,7.5,slot
 2026,12,2026_12_ATL_MIN,7521,00-0036463,Chris Blair,ATL,outside,9,3,9,12.8,slot
-2026,12,2026_12_ATL_MIN,8112,00-0037238,Drake London,ATL,outside,11,0,89,10.7,outside
+2026,12,2026_12_ATL_MIN,8112,00-0037238,Drake London,ATL,outside,11,0,90,10.5,outside
 2026,12,2026_12_ATL_MIN,12889,00-0040432,Beaux Collins,ATL,outside,3,0,3,14.3,outside
 2026,12,2026_12_ATL_MIN,7049,00-0036259,Jauan Jennings,MIN,outside,8,6,17,11.1,slot
 2026,12,2026_12_ATL_MIN,6794,00-0036322,Justin Jefferson,MIN,outside,10,0,86,9.7,outside
@@ -1580,7 +1580,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,12,2026_12_BAL_HOU,13293,00-0040870,Ja'Kobi Lane,BAL,slot,8,1,25,15.4,deep
 2026,12,2026_12_BAL_HOU,7569,00-0036554,Nico Collins,HOU,outside,9,0,68,13.0,outside
 2026,12,2026_12_BAL_HOU,11320,00-0038519,Nikko Remigio,HOU,,0,0,1,0.0,
-2026,12,2026_12_BAL_HOU,10218,00-0038618,Xavier Hutchinson,HOU,slot,11,8,60,10.9,slot
+2026,12,2026_12_BAL_HOU,10218,00-0038618,Xavier Hutchinson,HOU,slot,11,8,60,11.0,slot
 2026,12,2026_12_BAL_HOU,9502,00-0038977,Tank Dell,HOU,outside,5,0,24,11.4,outside
 2026,12,2026_12_BAL_HOU,11628,00-0039849,Marvin Harrison Jr.,HOU,outside,8,0,28,15.3,deep
 2026,12,2026_12_CAR_TB,8147,00-0037614,John Metchie III,CAR,slot,10,5,27,7.4,slot
@@ -1606,7 +1606,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,12,2026_12_DEN_PIT,9494,00-0038976,Marvin Mims Jr.,DEN,outside,9,2,18,5.7,outside
 2026,12,2026_12_DEN_PIT,11627,00-0039868,Troy Franklin,DEN,outside,11,2,18,14.6,deep
 2026,12,2026_12_DEN_PIT,12492,00-0040134,Pat Bryant,DEN,slot,7,3,28,7.9,slot
-2026,12,2026_12_DEN_PIT,5846,00-0035640,DK Metcalf,PIT,outside,11,0,78,13.6,deep
+2026,12,2026_12_DEN_PIT,5846,00-0035640,DK Metcalf,PIT,outside,11,0,78,13.5,deep
 2026,12,2026_12_DEN_PIT,6819,00-0036252,Michael Pittman,PIT,outside,4,0,14,10.4,outside
 2026,12,2026_12_DEN_PIT,11630,00-0039739,Roman Wilson,PIT,outside,7,3,32,15.9,slot
 2026,12,2026_12_DEN_PIT,13274,00-0041489,Germie Bernard,PIT,slot,11,7,57,6.7,slot
@@ -1637,12 +1637,12 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,12,2026_12_LV_CLE,12503,00-0040782,Isaiah Bond,CLE,outside,9,4,9,13.3,slot
 2026,12,2026_12_LV_CLE,13298,00-0041547,KC Concepcion,CLE,slot,11,8,71,8.9,slot
 2026,12,2026_12_LV_CLE,8527,00-0037093,Dareke Young,LV,,3,0,3,8.3,outside
-2026,12,2026_12_LV_CLE,8180,00-0037291,Jalen Nailor,LV,outside,11,0,37,11.6,outside
+2026,12,2026_12_LV_CLE,8180,00-0037291,Jalen Nailor,LV,outside,11,0,37,11.8,outside
 2026,12,2026_12_LV_CLE,10213,00-0038563,Tre Tucker,LV,outside,12,0,70,14.1,deep
 2026,12,2026_12_LV_CLE,12483,00-0040729,Jack Bech,LV,outside,8,3,25,7.6,slot
 2026,12,2026_12_LV_CLE,13329,00-0040894,Malik Benson,LV,,6,0,9,15.7,outside
-2026,12,2026_12_NE_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,10,0,36,13.2,deep
-2026,12,2026_12_NE_LAC,10234,00-0038573,Derius Davis,LAC,,4,1,5,18.8,slot
+2026,12,2026_12_NE_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,10,0,36,13.5,deep
+2026,12,2026_12_NE_LAC,10234,00-0038573,Derius Davis,LAC,,4,1,5,19.4,slot
 2026,12,2026_12_NE_LAC,11635,00-0039915,Ladd McConkey,LAC,outside,8,1,38,11.9,outside
 2026,12,2026_12_NE_LAC,12670,00-0040184,KeAndre Lambert-Smith,LAC,outside,3,0,16,11.5,outside
 2026,12,2026_12_NE_LAC,12509,00-0040727,Tre Harris,LAC,outside,10,0,50,10.3,outside
@@ -1655,10 +1655,10 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,12,2026_12_NO_CIN,11068,00-0038839,Mitchell Tinsley,CIN,outside,6,1,9,11.9,outside
 2026,12,2026_12_NO_CIN,13264,00-0040785,Dohnte Meyers,CIN,slot,11,8,31,6.3,slot
 2026,12,2026_12_NO_CIN,13477,00-0041069,Colbie Young,CIN,outside,7,1,5,4.4,outside
-2026,12,2026_12_NO_CIN,8144,00-0037239,Chris Olave,NO,outside,11,0,113,13.9,deep
+2026,12,2026_12_NO_CIN,8144,00-0037239,Chris Olave,NO,outside,11,0,113,13.8,deep
 2026,12,2026_12_NO_CIN,11834,00-0039424,Devaughn Vele,NO,slot,11,5,69,9.7,slot
 2026,12,2026_12_NO_CIN,13281,00-0041029,Jordyn Tyson,NO,outside,4,0,27,7.0,outside
-2026,12,2026_12_NO_CIN,13420,00-0041067,Bryce Lance,NO,slot,10,1,24,12.5,outside
+2026,12,2026_12_NO_CIN,13420,00-0041067,Bryce Lance,NO,slot,11,2,24,12.5,outside
 2026,12,2026_12_NO_CIN,13533,00-0041099,Barion Brown,NO,,2,0,5,19.0,outside
 2026,12,2026_12_NYG_IND,3155,00-0032951,Laquon Treadwell,IND,outside,12,0,36,12.0,outside
 2026,12,2026_12_NYG_IND,6427,00-0035021,Ashton Dulin,IND,outside,7,0,16,11.1,outside
@@ -1666,14 +1666,14 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,12,2026_12_NYG_IND,6927,00-0036271,Quez Watkins,IND,outside,2,0,4,30.0,outside
 2026,12,2026_12_NYG_IND,11762,00-0039816,Anthony Gould,IND,slot,3,2,10,13.0,slot
 2026,12,2026_12_NYG_IND,13333,00-0041132,Deion Burks,IND,outside,11,0,15,17.7,deep
-2026,12,2026_12_NYG_IND,7090,00-0036309,Darnell Mooney,NYG,slot,11,8,37,15.3,slot
+2026,12,2026_12_NYG_IND,7090,00-0036309,Darnell Mooney,NYG,slot,11,8,36,15.4,slot
 2026,12,2026_12_NYG_IND,11306,00-0038496,Xavier Gipson,NYG,,0,0,1,6.0,
 2026,12,2026_12_NYG_IND,11632,00-0039337,Malik Nabers,NYG,outside,11,0,103,11.3,outside
-2026,12,2026_12_NYG_IND,13285,00-0041042,Malachi Fields,NYG,outside,11,0,52,15.2,deep
+2026,12,2026_12_NYG_IND,13285,00-0041042,Malachi Fields,NYG,outside,11,0,53,14.8,deep
 2026,12,2026_12_NYJ_MIA,8117,00-0037666,Jalen Tolbert,MIA,outside,7,0,8,14.6,outside
 2026,12,2026_12_NYJ_MIA,11610,00-0039880,Malik Washington,MIA,outside,11,4,59,10.3,slot
 2026,12,2026_12_NYJ_MIA,13296,00-0041523,Caleb Douglas,MIA,outside,8,0,54,13.1,deep
-2026,12,2026_12_NYJ_MIA,13311,00-0041525,Chris Bell,MIA,outside,10,0,34,12.9,outside
+2026,12,2026_12_NYJ_MIA,13311,00-0041525,Chris Bell,MIA,outside,10,0,36,12.6,outside
 2026,12,2026_12_NYJ_MIA,13338,00-0041529,Kevin Coleman Jr.,MIA,slot,11,2,32,12.7,outside
 2026,12,2026_12_NYJ_MIA,4351,00-0033375,Tim Patrick,NYJ,outside,4,0,7,6.4,outside
 2026,12,2026_12_NYJ_MIA,8146,00-0037740,Garrett Wilson,NYJ,outside,11,0,87,11.3,outside
@@ -1685,10 +1685,10 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,12,2026_12_PHI_DAL,8917,00-0037801,KaVontae Turpin,DAL,,5,5,14,6.9,slot
 2026,12,2026_12_PHI_DAL,11783,00-0039410,Ryan Flournoy,DAL,outside,12,2,55,7.6,outside
 2026,12,2026_12_PHI_DAL,13726,00-0040930,Camden Brown,DAL,slot,4,1,1,15.0,slot
-2026,12,2026_12_PHI_DAL,7525,00-0036912,DeVonta Smith,PHI,outside,6,0,67,13.3,deep
+2026,12,2026_12_PHI_DAL,7525,00-0036912,DeVonta Smith,PHI,outside,6,0,67,13.4,deep
 2026,12,2026_12_PHI_DAL,7596,00-0036980,Elijah Moore,PHI,outside,9,0,11,14.7,deep
 2026,12,2026_12_PHI_DAL,8414,00-0037132,Britain Covey,PHI,,0,0,0,,
-2026,12,2026_12_PHI_DAL,13150,00-0040024,Darius Cooper,PHI,outside,9,1,39,12.8,outside
+2026,12,2026_12_PHI_DAL,13150,00-0040024,Darius Cooper,PHI,outside,9,1,39,12.7,outside
 2026,12,2026_12_PHI_DAL,13294,00-0040867,Makai Lemon,PHI,slot,11,9,63,6.7,slot
 2026,12,2026_12_SEA_SF,4039,00-0033908,Cooper Kupp,SEA,outside,11,3,40,8.3,slot
 2026,12,2026_12_SEA_SF,8676,00-0037545,Rashid Shaheed,SEA,outside,9,0,33,10.8,outside
@@ -1701,14 +1701,14 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,12,2026_12_SEA_SF,11616,00-0039365,Jacob Cowing,SF,,9,0,11,12.1,outside
 2026,12,2026_12_TEN_JAX,5947,00-0034960,Jakobi Meyers,JAX,outside,11,0,61,10.9,outside
 2026,12,2026_12_TEN_JAX,7746,00-0036841,Austin Trammell,JAX,,0,0,0,,
-2026,12,2026_12_TEN_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,11,0,30,13.0,outside
+2026,12,2026_12_TEN_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,11,0,31,12.9,outside
 2026,12,2026_12_TEN_JAX,12530,00-0040718,Travis Hunter,JAX,,0,0,13,2.1,
 2026,12,2026_12_TEN_JAX,13394,00-0041100,Josh Cameron,JAX,outside,11,0,30,8.9,outside
 2026,12,2026_12_TEN_JAX,13554,00-0041106,C.J. Williams,JAX,,1,0,1,-1.0,outside
 2026,12,2026_12_TEN_JAX,4981,00-0034837,Calvin Ridley,TEN,outside,10,0,20,9.6,outside
 2026,12,2026_12_TEN_JAX,12499,00-0040170,Elic Ayomanor,TEN,outside,11,0,43,10.2,outside
 2026,12,2026_12_TEN_JAX,12520,00-0040522,Xavier Restrepo,TEN,,2,2,6,4.8,slot
-2026,12,2026_12_TEN_JAX,12540,00-0040705,Chimere Dike,TEN,outside,7,1,31,7.5,outside
+2026,12,2026_12_TEN_JAX,12540,00-0040705,Chimere Dike,TEN,outside,7,1,32,7.3,outside
 2026,12,2026_12_TEN_JAX,13279,00-0041438,Carnell Tate,TEN,outside,9,0,65,12.0,outside
 2026,12,2026_12_WAS_ARI,4080,00-0033891,Zay Jones,ARI,outside,3,0,5,14.6,outside
 2026,12,2026_12_WAS_ARI,6847,00-0036331,Devin Duvernay,ARI,,2,1,7,6.1,slot
@@ -1736,7 +1736,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,13,2026_13_CAR_MIN,12526,00-0040124,Tetairoa McMillan,CAR,outside,12,0,103,11.0,outside
 2026,13,2026_13_CAR_MIN,7039,00-0035891,Cody White,MIN,slot,11,3,20,10.2,slot
 2026,13,2026_13_CAR_MIN,6794,00-0036322,Justin Jefferson,MIN,outside,11,0,105,9.6,outside
-2026,13,2026_13_CAR_MIN,9756,00-0038994,Jordan Addison,MIN,outside,8,0,41,13.7,deep
+2026,13,2026_13_CAR_MIN,9756,00-0038994,Jordan Addison,MIN,outside,8,0,41,13.8,deep
 2026,13,2026_13_CAR_MIN,11911,00-0039710,Jeshaun Jones,MIN,,1,0,2,19.5,outside
 2026,13,2026_13_CAR_MIN,12496,00-0040154,Tai Felton,MIN,outside,7,0,28,8.7,outside
 2026,13,2026_13_CIN_CLE,7564,00-0036900,Ja'Marr Chase,CIN,outside,12,0,124,11.0,outside
@@ -1747,7 +1747,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,13,2026_13_CIN_CLE,6783,00-0036407,Jerry Jeudy,CLE,outside,12,0,42,12.4,outside
 2026,13,2026_13_CIN_CLE,7595,00-0036630,Tylan Wallace,CLE,outside,7,4,11,7.9,slot
 2026,13,2026_13_CIN_CLE,12503,00-0040782,Isaiah Bond,CLE,outside,10,4,9,13.3,slot
-2026,13,2026_13_CIN_CLE,13346,00-0041037,Denzel Boston,CLE,outside,11,0,63,14.4,deep
+2026,13,2026_13_CIN_CLE,13346,00-0041037,Denzel Boston,CLE,outside,11,0,64,14.2,deep
 2026,13,2026_13_CIN_CLE,13298,00-0041547,KC Concepcion,CLE,slot,12,9,74,8.9,slot
 2026,13,2026_13_DAL_SEA,5086,00-0034272,Marquez Valdes-Scantling,DAL,outside,4,0,5,12.4,outside
 2026,13,2026_13_DAL_SEA,6786,00-0036358,CeeDee Lamb,DAL,outside,13,1,152,10.4,outside
@@ -1761,7 +1761,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,13,2026_13_DAL_SEA,12497,00-0040648,Tory Horton,SEA,outside,11,1,19,8.6,outside
 2026,13,2026_13_DET_ATL,6271,00-0035208,Olamide Zaccheaus,ATL,slot,11,5,21,7.5,slot
 2026,13,2026_13_DET_ATL,7521,00-0036463,Chris Blair,ATL,outside,10,3,13,14.2,slot
-2026,13,2026_13_DET_ATL,8112,00-0037238,Drake London,ATL,outside,12,0,100,10.6,outside
+2026,13,2026_13_DET_ATL,8112,00-0037238,Drake London,ATL,outside,12,0,101,10.5,outside
 2026,13,2026_13_DET_ATL,12889,00-0040432,Beaux Collins,ATL,outside,4,0,4,21.2,outside
 2026,13,2026_13_DET_ATL,13320,00-0041044,Zachariah Branch,ATL,outside,9,2,17,5.4,outside
 2026,13,2026_13_DET_ATL,7547,00-0036963,Amon-Ra St. Brown,DET,outside,12,2,116,9.0,outside
@@ -1774,16 +1774,16 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,13,2026_13_GB_NO,12482,00-0040009,Savion Williams,GB,slot,7,5,19,6.9,slot
 2026,13,2026_13_GB_NO,12501,00-0040667,Matthew Golden,GB,outside,12,0,115,14.6,deep
 2026,13,2026_13_GB_NO,13770,00-0040948,J. Michael Sturdivant,GB,outside,7,1,10,13.4,deep
-2026,13,2026_13_GB_NO,8144,00-0037239,Chris Olave,NO,outside,12,0,120,14.1,deep
+2026,13,2026_13_GB_NO,8144,00-0037239,Chris Olave,NO,outside,12,0,120,14.0,deep
 2026,13,2026_13_GB_NO,11834,00-0039424,Devaughn Vele,NO,outside,12,5,74,9.6,slot
 2026,13,2026_13_GB_NO,13281,00-0041029,Jordyn Tyson,NO,slot,5,1,29,7.8,outside
-2026,13,2026_13_GB_NO,13420,00-0041067,Bryce Lance,NO,,10,1,24,12.5,outside
+2026,13,2026_13_GB_NO,13420,00-0041067,Bryce Lance,NO,,11,2,24,12.5,outside
 2026,13,2026_13_HOU_PIT,7569,00-0036554,Nico Collins,HOU,outside,10,0,75,12.5,outside
-2026,13,2026_13_HOU_PIT,10218,00-0038618,Xavier Hutchinson,HOU,slot,12,9,67,10.9,slot
+2026,13,2026_13_HOU_PIT,10218,00-0038618,Xavier Hutchinson,HOU,slot,12,9,67,11.0,slot
 2026,13,2026_13_HOU_PIT,9502,00-0038977,Tank Dell,HOU,outside,6,0,29,11.1,outside
 2026,13,2026_13_HOU_PIT,11628,00-0039849,Marvin Harrison Jr.,HOU,outside,9,0,34,14.5,deep
 2026,13,2026_13_HOU_PIT,12848,00-0040049,Josh Kelly,HOU,slot,1,1,1,-2.0,slot
-2026,13,2026_13_HOU_PIT,5846,00-0035640,DK Metcalf,PIT,outside,12,0,85,13.3,deep
+2026,13,2026_13_HOU_PIT,5846,00-0035640,DK Metcalf,PIT,outside,12,0,85,13.2,deep
 2026,13,2026_13_HOU_PIT,6819,00-0036252,Michael Pittman,PIT,outside,5,0,16,10.6,outside
 2026,13,2026_13_HOU_PIT,11630,00-0039739,Roman Wilson,PIT,slot,8,4,33,16.3,slot
 2026,13,2026_13_HOU_PIT,13200,00-0040618,Max Hurleman,PIT,outside,2,0,10,12.9,outside
@@ -1794,7 +1794,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,13,2026_13_JAX_CHI,12519,00-0040735,Luther Burden III,CHI,outside,12,2,82,7.6,outside
 2026,13,2026_13_JAX_CHI,13411,00-0041051,Zavion Thomas,CHI,outside,8,1,16,19.4,deep
 2026,13,2026_13_JAX_CHI,5947,00-0034960,Jakobi Meyers,JAX,outside,12,0,76,10.6,outside
-2026,13,2026_13_JAX_CHI,11631,00-0039893,Brian Thomas Jr.,JAX,outside,12,0,33,13.9,deep
+2026,13,2026_13_JAX_CHI,11631,00-0039893,Brian Thomas Jr.,JAX,outside,12,0,34,13.9,deep
 2026,13,2026_13_JAX_CHI,12530,00-0040718,Travis Hunter,JAX,,0,0,16,5.9,
 2026,13,2026_13_JAX_CHI,13394,00-0041100,Josh Cameron,JAX,outside,12,0,36,8.2,outside
 2026,13,2026_13_JAX_CHI,13554,00-0041106,C.J. Williams,JAX,,1,0,2,-2.0,outside
@@ -1807,7 +1807,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,13,2026_13_KC_LA,11168,00-0038359,Xavier Smith,LAR,outside,6,4,5,3.6,slot
 2026,13,2026_13_KC_LA,12718,00-0040590,Konata Mumpfield,LAR,outside,12,5,36,13.5,slot
 2026,13,2026_13_KC_LA,13270,00-0041399,CJ Daniels,LAR,outside,4,1,4,8.2,slot
-2026,13,2026_13_LAC_TB,9754,00-0038544,Quentin Johnston,LAC,outside,11,0,40,13.6,deep
+2026,13,2026_13_LAC_TB,9754,00-0038544,Quentin Johnston,LAC,outside,11,0,40,13.9,deep
 2026,13,2026_13_LAC_TB,11635,00-0039915,Ladd McConkey,LAC,outside,9,1,47,11.6,outside
 2026,13,2026_13_LAC_TB,12670,00-0040184,KeAndre Lambert-Smith,LAC,,3,0,16,11.5,outside
 2026,13,2026_13_LAC_TB,12860,00-0040311,Theo Wease Jr.,LAC,outside,4,2,5,7.6,slot
@@ -1826,7 +1826,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,13,2026_13_MIA_DEN,6798,00-0036387,Jalen Reagor,MIA,outside,2,1,1,4.0,slot
 2026,13,2026_13_MIA_DEN,8117,00-0037666,Jalen Tolbert,MIA,outside,8,0,10,11.4,outside
 2026,13,2026_13_MIA_DEN,13296,00-0041523,Caleb Douglas,MIA,outside,9,0,60,13.3,deep
-2026,13,2026_13_MIA_DEN,13311,00-0041525,Chris Bell,MIA,outside,11,0,37,13.5,deep
+2026,13,2026_13_MIA_DEN,13311,00-0041525,Chris Bell,MIA,outside,11,0,39,13.2,deep
 2026,13,2026_13_MIA_DEN,13338,00-0041529,Kevin Coleman Jr.,MIA,slot,12,3,35,13.3,slot
 2026,13,2026_13_PHI_ARI,2334,00-0032208,Phillip Dorsett,ARI,outside,1,0,0,,outside
 2026,13,2026_13_PHI_ARI,7812,00-0036646,Simi Fehoko,ARI,outside,8,1,17,13.2,deep
@@ -1835,13 +1835,13 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,13,2026_13_PHI_ARI,7525,00-0036912,DeVonta Smith,PHI,outside,7,0,75,12.8,outside
 2026,13,2026_13_PHI_ARI,7596,00-0036980,Elijah Moore,PHI,outside,10,0,11,14.7,deep
 2026,13,2026_13_PHI_ARI,8414,00-0037132,Britain Covey,PHI,,0,0,1,-4.0,
-2026,13,2026_13_PHI_ARI,13150,00-0040024,Darius Cooper,PHI,outside,10,1,44,13.2,deep
+2026,13,2026_13_PHI_ARI,13150,00-0040024,Darius Cooper,PHI,outside,10,1,44,13.1,deep
 2026,13,2026_13_PHI_ARI,13294,00-0040867,Makai Lemon,PHI,slot,12,10,67,6.7,slot
-2026,13,2026_13_SF_NYG,7090,00-0036309,Darnell Mooney,NYG,outside,12,8,42,17.0,slot
+2026,13,2026_13_SF_NYG,7090,00-0036309,Darnell Mooney,NYG,outside,12,8,41,17.1,slot
 2026,13,2026_13_SF_NYG,11306,00-0038496,Xavier Gipson,NYG,,0,0,2,1.0,
 2026,13,2026_13_SF_NYG,9497,00-0038938,Jalin Hyatt,NYG,,4,1,3,28.7,slot
 2026,13,2026_13_SF_NYG,11632,00-0039337,Malik Nabers,NYG,outside,12,0,109,11.9,outside
-2026,13,2026_13_SF_NYG,13285,00-0041042,Malachi Fields,NYG,outside,12,0,59,14.5,deep
+2026,13,2026_13_SF_NYG,13285,00-0041042,Malachi Fields,NYG,outside,12,0,60,14.2,deep
 2026,13,2026_13_SF_NYG,1479,00-0030279,Keenan Allen,SF,outside,12,0,79,8.4,outside
 2026,13,2026_13_SF_NYG,2216,00-0031408,Mike Evans,SF,outside,9,0,60,14.0,deep
 2026,13,2026_13_SF_NYG,3286,00-0032775,Demarcus Robinson,SF,outside,6,0,10,10.7,outside
@@ -1853,18 +1853,18 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,13,2026_13_WAS_TEN,13279,00-0041438,Carnell Tate,TEN,outside,10,0,74,12.1,outside
 2026,13,2026_13_WAS_TEN,2449,00-0031588,Stefon Diggs,WAS,slot,11,11,77,8.0,slot
 2026,13,2026_13_WAS_TEN,6853,00-0036415,Van Jefferson,WAS,outside,6,0,13,14.5,deep
-2026,13,2026_13_WAS_TEN,7587,00-0036626,Dyami Brown,WAS,outside,8,0,19,19.7,deep
+2026,13,2026_13_WAS_TEN,7587,00-0036626,Dyami Brown,WAS,outside,8,0,19,20.0,deep
 2026,13,2026_13_WAS_TEN,8135,00-0037742,Treylon Burks,WAS,outside,10,0,33,18.1,deep
 2026,13,2026_13_WAS_TEN,13963,00-0041317,Nick DeGennaro,WAS,,0,0,0,,
 2026,14,2026_14_ATL_CLE,6271,00-0035208,Olamide Zaccheaus,ATL,slot,12,6,21,7.5,slot
 2026,14,2026_14_ATL_CLE,7521,00-0036463,Chris Blair,ATL,outside,11,3,13,14.2,slot
-2026,14,2026_14_ATL_CLE,8112,00-0037238,Drake London,ATL,slot,13,1,112,10.6,outside
-2026,14,2026_14_ATL_CLE,8119,00-0037741,Jahan Dotson,ATL,outside,11,0,42,15.2,deep
+2026,14,2026_14_ATL_CLE,8112,00-0037238,Drake London,ATL,slot,13,1,113,10.5,outside
+2026,14,2026_14_ATL_CLE,8119,00-0037741,Jahan Dotson,ATL,outside,11,0,43,14.8,deep
 2026,14,2026_14_ATL_CLE,13320,00-0041044,Zachariah Branch,ATL,slot,10,3,22,5.1,slot
 2026,14,2026_14_ATL_CLE,6783,00-0036407,Jerry Jeudy,CLE,outside,13,0,46,11.9,outside
 2026,14,2026_14_ATL_CLE,7595,00-0036630,Tylan Wallace,CLE,outside,8,4,12,7.7,slot
 2026,14,2026_14_ATL_CLE,11617,00-0039920,Malachi Corley,CLE,outside,3,0,5,2.8,outside
-2026,14,2026_14_ATL_CLE,13346,00-0041037,Denzel Boston,CLE,outside,12,0,65,13.9,deep
+2026,14,2026_14_ATL_CLE,13346,00-0041037,Denzel Boston,CLE,outside,12,0,66,13.7,deep
 2026,14,2026_14_ATL_CLE,13298,00-0041547,KC Concepcion,CLE,slot,13,10,84,8.3,slot
 2026,14,2026_14_BUF_GB,4983,00-0034827,DJ Moore,BUF,outside,11,0,67,13.0,deep
 2026,14,2026_14_BUF_GB,5970,00-0035500,Greg Dortch,BUF,outside,3,0,1,45.0,outside
@@ -1885,7 +1885,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,14,2026_14_CHI_MIA,6798,00-0036387,Jalen Reagor,MIA,outside,3,1,3,3.0,slot
 2026,14,2026_14_CHI_MIA,8117,00-0037666,Jalen Tolbert,MIA,outside,9,0,16,13.7,deep
 2026,14,2026_14_CHI_MIA,13296,00-0041523,Caleb Douglas,MIA,outside,10,0,64,12.9,outside
-2026,14,2026_14_CHI_MIA,13311,00-0041525,Chris Bell,MIA,outside,12,0,45,13.5,deep
+2026,14,2026_14_CHI_MIA,13311,00-0041525,Chris Bell,MIA,outside,12,0,47,13.3,deep
 2026,14,2026_14_CHI_MIA,13338,00-0041529,Kevin Coleman Jr.,MIA,slot,13,4,39,13.8,slot
 2026,14,2026_14_DEN_NYJ,5045,00-0034348,Courtland Sutton,DEN,outside,13,0,62,11.3,outside
 2026,14,2026_14_DEN_NYJ,7526,00-0036613,Jaylen Waddle,DEN,outside,13,1,75,10.2,outside
@@ -1898,12 +1898,12 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,14,2026_14_DEN_NYJ,13276,00-0041511,Omar Cooper Jr.,NYJ,outside,7,3,29,6.5,slot
 2026,14,2026_14_HOU_WAS,7569,00-0036554,Nico Collins,HOU,outside,11,0,84,12.4,outside
 2026,14,2026_14_HOU_WAS,11320,00-0038519,Nikko Remigio,HOU,,0,0,1,0.0,
-2026,14,2026_14_HOU_WAS,10218,00-0038618,Xavier Hutchinson,HOU,slot,13,10,77,10.9,slot
+2026,14,2026_14_HOU_WAS,10218,00-0038618,Xavier Hutchinson,HOU,slot,13,10,77,11.0,slot
 2026,14,2026_14_HOU_WAS,9502,00-0038977,Tank Dell,HOU,outside,7,0,32,10.5,outside
 2026,14,2026_14_HOU_WAS,11628,00-0039849,Marvin Harrison Jr.,HOU,outside,10,0,42,13.2,deep
 2026,14,2026_14_HOU_WAS,2449,00-0031588,Stefon Diggs,WAS,outside,12,11,82,8.0,slot
 2026,14,2026_14_HOU_WAS,6853,00-0036415,Van Jefferson,WAS,outside,7,0,14,13.7,deep
-2026,14,2026_14_HOU_WAS,7587,00-0036626,Dyami Brown,WAS,outside,9,0,19,19.7,deep
+2026,14,2026_14_HOU_WAS,7587,00-0036626,Dyami Brown,WAS,outside,9,0,19,20.0,deep
 2026,14,2026_14_HOU_WAS,8135,00-0037742,Treylon Burks,WAS,outside,11,0,34,18.6,deep
 2026,14,2026_14_HOU_WAS,13760,00-0041176,Jaden Bradley,WAS,slot,2,1,1,11.0,slot
 2026,14,2026_14_IND_PHI,3155,00-0032951,Laquon Treadwell,IND,outside,13,0,43,12.0,outside
@@ -1911,10 +1911,10 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,14,2026_14_IND_PHI,6927,00-0036271,Quez Watkins,IND,outside,3,0,6,34.5,outside
 2026,14,2026_14_IND_PHI,11762,00-0039816,Anthony Gould,IND,slot,4,3,15,11.5,slot
 2026,14,2026_14_IND_PHI,13333,00-0041132,Deion Burks,IND,outside,12,0,16,17.3,deep
-2026,14,2026_14_IND_PHI,7525,00-0036912,DeVonta Smith,PHI,outside,8,0,79,12.5,outside
+2026,14,2026_14_IND_PHI,7525,00-0036912,DeVonta Smith,PHI,outside,8,0,79,12.6,outside
 2026,14,2026_14_IND_PHI,7596,00-0036980,Elijah Moore,PHI,outside,11,0,11,14.7,deep
 2026,14,2026_14_IND_PHI,8414,00-0037132,Britain Covey,PHI,slot,1,1,3,2.7,slot
-2026,14,2026_14_IND_PHI,13150,00-0040024,Darius Cooper,PHI,outside,11,1,47,12.6,outside
+2026,14,2026_14_IND_PHI,13150,00-0040024,Darius Cooper,PHI,outside,11,1,47,12.4,outside
 2026,14,2026_14_IND_PHI,13294,00-0040867,Makai Lemon,PHI,slot,13,11,72,6.8,slot
 2026,14,2026_14_KC_CIN,6801,00-0036410,Tee Higgins,CIN,outside,11,0,82,12.7,outside
 2026,14,2026_14_KC_CIN,7564,00-0036900,Ja'Marr Chase,CIN,outside,13,0,132,10.7,outside
@@ -1926,13 +1926,13 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,14,2026_14_KC_CIN,11624,00-0039894,Xavier Worthy,KC,outside,13,0,63,10.6,outside
 2026,14,2026_14_KC_CIN,12863,00-0040298,Andrew Armstrong,KC,outside,8,0,7,12.1,outside
 2026,14,2026_14_KC_CIN,13413,00-0040890,Cyrus Allen,KC,outside,11,4,26,15.3,slot
-2026,14,2026_14_LAC_LV,9754,00-0038544,Quentin Johnston,LAC,outside,12,0,48,14.1,deep
-2026,14,2026_14_LAC_LV,10234,00-0038573,Derius Davis,LAC,outside,5,1,6,18.0,outside
+2026,14,2026_14_LAC_LV,9754,00-0038544,Quentin Johnston,LAC,outside,12,0,48,14.3,deep
+2026,14,2026_14_LAC_LV,10234,00-0038573,Derius Davis,LAC,outside,5,1,6,18.5,outside
 2026,14,2026_14_LAC_LV,11635,00-0039915,Ladd McConkey,LAC,outside,10,1,54,11.1,outside
 2026,14,2026_14_LAC_LV,12670,00-0040184,KeAndre Lambert-Smith,LAC,outside,4,0,17,12.5,outside
 2026,14,2026_14_LAC_LV,12803,00-0040461,Luke Grimm,LAC,,0,0,0,,
 2026,14,2026_14_LAC_LV,8527,00-0037093,Dareke Young,LV,outside,4,0,4,9.8,outside
-2026,14,2026_14_LAC_LV,8180,00-0037291,Jalen Nailor,LV,outside,12,0,41,12.1,outside
+2026,14,2026_14_LAC_LV,8180,00-0037291,Jalen Nailor,LV,outside,12,0,41,12.2,outside
 2026,14,2026_14_LAC_LV,8253,00-0037487,Deven Thompkins,LV,slot,1,1,3,6.0,slot
 2026,14,2026_14_LAC_LV,10213,00-0038563,Tre Tucker,LV,outside,13,0,77,14.3,deep
 2026,14,2026_14_LAC_LV,12483,00-0040729,Jack Bech,LV,slot,9,4,27,8.0,slot
@@ -1958,26 +1958,26 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,14,2026_14_NO_CAR,11157,00-0038840,Brycen Tremayne,CAR,,10,0,15,14.5,deep
 2026,14,2026_14_NO_CAR,11646,00-0039491,Jalen Coker,CAR,outside,12,3,81,9.9,slot
 2026,14,2026_14_NO_CAR,12526,00-0040124,Tetairoa McMillan,CAR,outside,13,0,109,10.8,outside
-2026,14,2026_14_NO_CAR,8144,00-0037239,Chris Olave,NO,outside,13,0,131,14.2,deep
+2026,14,2026_14_NO_CAR,8144,00-0037239,Chris Olave,NO,outside,13,0,131,14.1,deep
 2026,14,2026_14_NO_CAR,11506,00-0038740,Jalen Cropper,NO,,0,0,0,,
 2026,14,2026_14_NO_CAR,10444,00-0038979,Cedric Tillman,NO,outside,2,1,0,,slot
 2026,14,2026_14_NO_CAR,11834,00-0039424,Devaughn Vele,NO,outside,13,5,78,9.6,slot
 2026,14,2026_14_NO_CAR,13281,00-0041029,Jordyn Tyson,NO,outside,6,1,34,7.5,outside
-2026,14,2026_14_NYG_SEA,7090,00-0036309,Darnell Mooney,NYG,slot,13,9,43,17.4,slot
+2026,14,2026_14_NYG_SEA,7090,00-0036309,Darnell Mooney,NYG,slot,13,9,42,17.5,slot
 2026,14,2026_14_NYG_SEA,11306,00-0038496,Xavier Gipson,NYG,outside,1,0,3,4.7,outside
 2026,14,2026_14_NYG_SEA,9497,00-0038938,Jalin Hyatt,NYG,slot,5,2,3,28.7,slot
 2026,14,2026_14_NYG_SEA,11632,00-0039337,Malik Nabers,NYG,outside,13,0,118,11.6,outside
-2026,14,2026_14_NYG_SEA,13285,00-0041042,Malachi Fields,NYG,outside,13,0,63,15.0,deep
+2026,14,2026_14_NYG_SEA,13285,00-0041042,Malachi Fields,NYG,outside,13,0,64,14.6,deep
 2026,14,2026_14_NYG_SEA,4039,00-0033908,Cooper Kupp,SEA,outside,13,3,42,8.0,outside
 2026,14,2026_14_NYG_SEA,8676,00-0037545,Rashid Shaheed,SEA,outside,11,0,38,10.1,outside
 2026,14,2026_14_NYG_SEA,9488,00-0038543,Jaxon Smith-Njigba,SEA,outside,13,0,129,10.9,outside
 2026,14,2026_14_NYG_SEA,12497,00-0040648,Tory Horton,SEA,outside,12,1,19,8.6,outside
 2026,14,2026_14_PIT_JAX,5947,00-0034960,Jakobi Meyers,JAX,outside,13,0,88,10.1,outside
 2026,14,2026_14_PIT_JAX,7746,00-0036841,Austin Trammell,JAX,,0,0,0,,
-2026,14,2026_14_PIT_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,13,0,37,15.5,deep
+2026,14,2026_14_PIT_JAX,11631,00-0039893,Brian Thomas Jr.,JAX,outside,13,0,38,15.4,deep
 2026,14,2026_14_PIT_JAX,12530,00-0040718,Travis Hunter,JAX,,0,0,16,5.9,
 2026,14,2026_14_PIT_JAX,13394,00-0041100,Josh Cameron,JAX,outside,13,0,42,7.6,outside
-2026,14,2026_14_PIT_JAX,5846,00-0035640,DK Metcalf,PIT,outside,13,0,91,13.5,deep
+2026,14,2026_14_PIT_JAX,5846,00-0035640,DK Metcalf,PIT,outside,13,0,91,13.4,deep
 2026,14,2026_14_PIT_JAX,6819,00-0036252,Michael Pittman,PIT,outside,6,0,17,10.4,outside
 2026,14,2026_14_PIT_JAX,11630,00-0039739,Roman Wilson,PIT,outside,9,4,34,16.4,slot
 2026,14,2026_14_PIT_JAX,13200,00-0040618,Max Hurleman,PIT,outside,3,0,10,12.9,outside
@@ -2003,8 +2003,8 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,14,2026_14_TEN_DET,12520,00-0040522,Xavier Restrepo,TEN,slot,4,4,18,2.9,slot
 2026,14,2026_14_TEN_DET,13279,00-0041438,Carnell Tate,TEN,outside,11,0,85,12.4,outside
 2026,15,2026_15_ATL_WAS,7521,00-0036463,Chris Blair,ATL,outside,12,3,17,12.6,slot
-2026,15,2026_15_ATL_WAS,8112,00-0037238,Drake London,ATL,outside,14,1,113,10.5,outside
-2026,15,2026_15_ATL_WAS,8119,00-0037741,Jahan Dotson,ATL,outside,12,0,49,15.7,deep
+2026,15,2026_15_ATL_WAS,8112,00-0037238,Drake London,ATL,outside,14,1,114,10.4,outside
+2026,15,2026_15_ATL_WAS,8119,00-0037741,Jahan Dotson,ATL,outside,12,0,50,15.3,deep
 2026,15,2026_15_ATL_WAS,13320,00-0041044,Zachariah Branch,ATL,slot,11,4,26,6.7,slot
 2026,15,2026_15_ATL_WAS,2449,00-0031588,Stefon Diggs,WAS,slot,13,12,88,8.3,slot
 2026,15,2026_15_ATL_WAS,6853,00-0036415,Van Jefferson,WAS,outside,8,0,15,14.8,deep
@@ -2015,7 +2015,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,15,2026_15_BAL_PIT,9997,00-0039064,Zay Flowers,BAL,outside,13,4,108,7.0,slot
 2026,15,2026_15_BAL_PIT,13293,00-0040870,Ja'Kobi Lane,BAL,outside,10,1,36,15.9,deep
 2026,15,2026_15_BAL_PIT,13268,00-0040876,Elijah Sarratt,BAL,slot,3,2,2,10.5,slot
-2026,15,2026_15_BAL_PIT,5846,00-0035640,DK Metcalf,PIT,outside,14,0,98,13.2,deep
+2026,15,2026_15_BAL_PIT,5846,00-0035640,DK Metcalf,PIT,outside,14,0,98,13.1,deep
 2026,15,2026_15_BAL_PIT,6819,00-0036252,Michael Pittman,PIT,outside,7,0,20,9.7,outside
 2026,15,2026_15_BAL_PIT,11630,00-0039739,Roman Wilson,PIT,outside,10,4,36,17.1,slot
 2026,15,2026_15_BAL_PIT,13200,00-0040618,Max Hurleman,PIT,,3,0,12,12.7,outside
@@ -2043,13 +2043,13 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,15,2026_15_CLE_NYG,6783,00-0036407,Jerry Jeudy,CLE,outside,14,0,47,11.9,outside
 2026,15,2026_15_CLE_NYG,7595,00-0036630,Tylan Wallace,CLE,,8,4,12,7.7,slot
 2026,15,2026_15_CLE_NYG,11617,00-0039920,Malachi Corley,CLE,,3,0,5,2.8,outside
-2026,15,2026_15_CLE_NYG,13346,00-0041037,Denzel Boston,CLE,outside,13,0,70,14.1,deep
+2026,15,2026_15_CLE_NYG,13346,00-0041037,Denzel Boston,CLE,outside,13,0,71,13.9,deep
 2026,15,2026_15_CLE_NYG,13621,00-0041342,Dillon Bell,CLE,slot,1,1,0,,slot
 2026,15,2026_15_CLE_NYG,13298,00-0041547,KC Concepcion,CLE,outside,14,10,87,8.5,slot
 2026,15,2026_15_CLE_NYG,11306,00-0038496,Xavier Gipson,NYG,,1,0,3,4.7,outside
 2026,15,2026_15_CLE_NYG,9497,00-0038938,Jalin Hyatt,NYG,outside,6,2,4,26.8,slot
 2026,15,2026_15_CLE_NYG,11632,00-0039337,Malik Nabers,NYG,outside,14,0,126,11.7,outside
-2026,15,2026_15_CLE_NYG,13285,00-0041042,Malachi Fields,NYG,outside,14,0,65,15.0,deep
+2026,15,2026_15_CLE_NYG,13285,00-0041042,Malachi Fields,NYG,outside,14,0,66,14.7,deep
 2026,15,2026_15_DAL_LA,6786,00-0036358,CeeDee Lamb,DAL,outside,14,1,156,10.4,outside
 2026,15,2026_15_DAL_LA,8137,00-0037247,George Pickens,DAL,outside,13,0,115,13.7,deep
 2026,15,2026_15_DAL_LA,8917,00-0037801,KaVontae Turpin,DAL,,5,5,14,6.9,slot
@@ -2065,7 +2065,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,15,2026_15_DEN_LV,11627,00-0039868,Troy Franklin,DEN,outside,14,2,27,15.6,deep
 2026,15,2026_15_DEN_LV,12492,00-0040134,Pat Bryant,DEN,outside,10,4,51,9.8,slot
 2026,15,2026_15_DEN_LV,8527,00-0037093,Dareke Young,LV,outside,5,0,4,9.8,outside
-2026,15,2026_15_DEN_LV,8180,00-0037291,Jalen Nailor,LV,outside,13,0,41,12.1,outside
+2026,15,2026_15_DEN_LV,8180,00-0037291,Jalen Nailor,LV,outside,13,0,41,12.2,outside
 2026,15,2026_15_DEN_LV,8253,00-0037487,Deven Thompkins,LV,outside,2,1,3,6.0,slot
 2026,15,2026_15_DEN_LV,10213,00-0038563,Tre Tucker,LV,outside,14,0,79,14.0,deep
 2026,15,2026_15_DEN_LV,13329,00-0040894,Malik Benson,LV,outside,7,0,9,15.7,outside
@@ -2090,12 +2090,12 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,15,2026_15_IND_TEN,12520,00-0040522,Xavier Restrepo,TEN,slot,5,5,28,2.8,slot
 2026,15,2026_15_IND_TEN,13279,00-0041438,Carnell Tate,TEN,outside,12,0,88,12.1,outside
 2026,15,2026_15_JAX_HOU,7569,00-0036554,Nico Collins,HOU,outside,12,0,91,11.9,outside
-2026,15,2026_15_JAX_HOU,10218,00-0038618,Xavier Hutchinson,HOU,slot,14,11,83,11.0,slot
+2026,15,2026_15_JAX_HOU,10218,00-0038618,Xavier Hutchinson,HOU,slot,14,11,83,11.1,slot
 2026,15,2026_15_JAX_HOU,9502,00-0038977,Tank Dell,HOU,outside,8,0,39,11.6,outside
 2026,15,2026_15_JAX_HOU,11628,00-0039849,Marvin Harrison Jr.,HOU,outside,11,0,47,13.0,deep
 2026,15,2026_15_JAX_HOU,5947,00-0034960,Jakobi Meyers,JAX,outside,14,0,93,10.2,outside
 2026,15,2026_15_JAX_HOU,9487,00-0038606,Parker Washington,JAX,outside,11,1,89,12.8,outside
-2026,15,2026_15_JAX_HOU,11631,00-0039893,Brian Thomas Jr.,JAX,outside,14,0,39,15.2,deep
+2026,15,2026_15_JAX_HOU,11631,00-0039893,Brian Thomas Jr.,JAX,outside,14,0,40,15.1,deep
 2026,15,2026_15_JAX_HOU,12530,00-0040718,Travis Hunter,JAX,,0,0,16,5.9,
 2026,15,2026_15_JAX_HOU,13394,00-0041100,Josh Cameron,JAX,outside,14,0,44,7.4,outside
 2026,15,2026_15_MIA_GB,8204,00-0037091,Bo Melton,GB,outside,13,2,17,12.4,outside
@@ -2106,7 +2106,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,15,2026_15_MIA_GB,13770,00-0040948,J. Michael Sturdivant,GB,,7,1,10,13.4,deep
 2026,15,2026_15_MIA_GB,8117,00-0037666,Jalen Tolbert,MIA,outside,10,0,17,13.9,deep
 2026,15,2026_15_MIA_GB,13296,00-0041523,Caleb Douglas,MIA,outside,11,0,65,13.1,deep
-2026,15,2026_15_MIA_GB,13311,00-0041525,Chris Bell,MIA,outside,13,0,49,12.7,outside
+2026,15,2026_15_MIA_GB,13311,00-0041525,Chris Bell,MIA,outside,13,0,51,12.5,outside
 2026,15,2026_15_MIA_GB,13338,00-0041529,Kevin Coleman Jr.,MIA,outside,14,4,41,14.0,slot
 2026,15,2026_15_NE_KC,9500,00-0038997,Josh Downs,KC,outside,15,11,88,9.7,slot
 2026,15,2026_15_NE_KC,10229,00-0039067,Rashee Rice,KC,outside,12,2,64,5.8,outside
@@ -2147,8 +2147,8 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,15,2026_15_SEA_PHI,8676,00-0037545,Rashid Shaheed,SEA,outside,12,0,38,10.1,outside
 2026,15,2026_15_SEA_PHI,9488,00-0038543,Jaxon Smith-Njigba,SEA,outside,14,0,137,11.0,outside
 2026,15,2026_15_SEA_PHI,12497,00-0040648,Tory Horton,SEA,outside,13,1,20,8.7,outside
-2026,15,2026_15_SF_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,13,0,57,12.8,outside
-2026,15,2026_15_SF_LAC,10234,00-0038573,Derius Davis,LAC,outside,6,1,11,14.7,deep
+2026,15,2026_15_SF_LAC,9754,00-0038544,Quentin Johnston,LAC,outside,13,0,57,13.0,deep
+2026,15,2026_15_SF_LAC,10234,00-0038573,Derius Davis,LAC,outside,6,1,11,15.0,deep
 2026,15,2026_15_SF_LAC,11635,00-0039915,Ladd McConkey,LAC,outside,11,1,58,11.3,outside
 2026,15,2026_15_SF_LAC,12670,00-0040184,KeAndre Lambert-Smith,LAC,outside,5,0,19,12.2,outside
 2026,15,2026_15_SF_LAC,12803,00-0040461,Luke Grimm,LAC,outside,1,0,0,,outside
@@ -2202,7 +2202,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,16,2026_16_CLE_BAL,6783,00-0036407,Jerry Jeudy,CLE,outside,15,0,48,11.9,outside
 2026,16,2026_16_CLE_BAL,7595,00-0036630,Tylan Wallace,CLE,outside,9,4,14,7.4,slot
 2026,16,2026_16_CLE_BAL,11617,00-0039920,Malachi Corley,CLE,,3,0,7,3.7,outside
-2026,16,2026_16_CLE_BAL,13346,00-0041037,Denzel Boston,CLE,outside,14,0,76,13.9,deep
+2026,16,2026_16_CLE_BAL,13346,00-0041037,Denzel Boston,CLE,outside,14,0,77,13.8,deep
 2026,16,2026_16_CLE_BAL,13621,00-0041342,Dillon Bell,CLE,slot,2,2,0,,slot
 2026,16,2026_16_CLE_BAL,13298,00-0041547,KC Concepcion,CLE,slot,15,11,94,8.6,slot
 2026,16,2026_16_GB_CHI,3634,00-0032464,Kalif Raymond,CHI,outside,15,2,70,8.0,outside
@@ -2219,9 +2219,9 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,16,2026_16_HOU_PHI,7569,00-0036554,Nico Collins,HOU,outside,13,0,96,11.5,outside
 2026,16,2026_16_HOU_PHI,11320,00-0038519,Nikko Remigio,HOU,,0,0,1,0.0,
 2026,16,2026_16_HOU_PHI,9504,00-0038608,Kayshon Boutte,HOU,outside,11,0,31,14.4,deep
-2026,16,2026_16_HOU_PHI,10218,00-0038618,Xavier Hutchinson,HOU,slot,15,12,89,10.6,slot
+2026,16,2026_16_HOU_PHI,10218,00-0038618,Xavier Hutchinson,HOU,slot,15,12,89,10.7,slot
 2026,16,2026_16_HOU_PHI,11628,00-0039849,Marvin Harrison Jr.,HOU,outside,12,0,55,12.7,outside
-2026,16,2026_16_HOU_PHI,7525,00-0036912,DeVonta Smith,PHI,outside,10,0,93,12.7,outside
+2026,16,2026_16_HOU_PHI,7525,00-0036912,DeVonta Smith,PHI,outside,10,0,93,12.8,outside
 2026,16,2026_16_HOU_PHI,7596,00-0036980,Elijah Moore,PHI,outside,13,0,13,14.0,deep
 2026,16,2026_16_HOU_PHI,8414,00-0037132,Britain Covey,PHI,,2,1,3,2.7,slot
 2026,16,2026_16_HOU_PHI,8114,00-0038092,Erik Ezukanma,PHI,,1,0,0,,outside
@@ -2233,18 +2233,18 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,16,2026_16_JAX_DAL,11783,00-0039410,Ryan Flournoy,DAL,slot,15,4,68,6.9,slot
 2026,16,2026_16_JAX_DAL,5947,00-0034960,Jakobi Meyers,JAX,outside,15,0,97,10.2,outside
 2026,16,2026_16_JAX_DAL,9487,00-0038606,Parker Washington,JAX,outside,12,1,96,13.0,outside
-2026,16,2026_16_JAX_DAL,11631,00-0039893,Brian Thomas Jr.,JAX,outside,15,0,43,15.4,deep
+2026,16,2026_16_JAX_DAL,11631,00-0039893,Brian Thomas Jr.,JAX,outside,15,0,44,15.3,deep
 2026,16,2026_16_JAX_DAL,13394,00-0041100,Josh Cameron,JAX,outside,15,0,44,7.4,outside
 2026,16,2026_16_JAX_DAL,13554,00-0041106,C.J. Williams,JAX,outside,2,0,2,-2.0,outside
-2026,16,2026_16_LAC_MIA,9754,00-0038544,Quentin Johnston,LAC,outside,14,0,64,12.2,outside
-2026,16,2026_16_LAC_MIA,10234,00-0038573,Derius Davis,LAC,outside,7,1,13,20.6,deep
+2026,16,2026_16_LAC_MIA,9754,00-0038544,Quentin Johnston,LAC,outside,14,0,64,12.4,outside
+2026,16,2026_16_LAC_MIA,10234,00-0038573,Derius Davis,LAC,outside,7,1,13,20.8,deep
 2026,16,2026_16_LAC_MIA,11635,00-0039915,Ladd McConkey,LAC,outside,12,1,64,10.7,outside
 2026,16,2026_16_LAC_MIA,12670,00-0040184,KeAndre Lambert-Smith,LAC,outside,6,0,20,11.8,outside
 2026,16,2026_16_LAC_MIA,12803,00-0040461,Luke Grimm,LAC,,1,0,0,,outside
 2026,16,2026_16_LAC_MIA,8117,00-0037666,Jalen Tolbert,MIA,outside,11,0,17,13.9,deep
 2026,16,2026_16_LAC_MIA,,00-0040302,A.J. Henning,MIA,outside,1,0,0,,outside
 2026,16,2026_16_LAC_MIA,13296,00-0041523,Caleb Douglas,MIA,outside,12,0,78,12.6,outside
-2026,16,2026_16_LAC_MIA,13311,00-0041525,Chris Bell,MIA,outside,14,0,54,12.3,outside
+2026,16,2026_16_LAC_MIA,13311,00-0041525,Chris Bell,MIA,outside,14,0,56,12.1,outside
 2026,16,2026_16_LAC_MIA,13338,00-0041529,Kevin Coleman Jr.,MIA,outside,15,4,44,14.5,slot
 2026,16,2026_16_LA_SEA,7562,00-0036849,Tutu Atwell,LAR,outside,12,6,23,17.4,slot
 2026,16,2026_16_LA_SEA,11168,00-0038359,Xavier Smith,LAR,slot,8,6,9,2.3,slot
@@ -2272,7 +2272,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,16,2026_16_NYG_DET,11306,00-0038496,Xavier Gipson,NYG,,1,0,4,3.0,outside
 2026,16,2026_16_NYG_DET,9497,00-0038938,Jalin Hyatt,NYG,slot,7,3,6,25.0,slot
 2026,16,2026_16_NYG_DET,11632,00-0039337,Malik Nabers,NYG,outside,15,0,134,11.9,outside
-2026,16,2026_16_NYG_DET,13285,00-0041042,Malachi Fields,NYG,outside,15,0,69,14.7,deep
+2026,16,2026_16_NYG_DET,13285,00-0041042,Malachi Fields,NYG,outside,15,0,70,14.4,deep
 2026,16,2026_16_SF_KC,9500,00-0038997,Josh Downs,KC,slot,16,12,91,9.8,slot
 2026,16,2026_16_SF_KC,10229,00-0039067,Rashee Rice,KC,outside,13,2,73,5.3,outside
 2026,16,2026_16_SF_KC,11624,00-0039894,Xavier Worthy,KC,outside,15,0,67,11.2,outside
@@ -2285,7 +2285,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,16,2026_16_SF_KC,12634,00-0040172,Jordan Watkins,SF,slot,12,1,22,13.5,deep
 2026,16,2026_16_TB_ATL,6271,00-0035208,Olamide Zaccheaus,ATL,slot,13,7,24,7.8,slot
 2026,16,2026_16_TB_ATL,7521,00-0036463,Chris Blair,ATL,slot,13,4,19,11.5,slot
-2026,16,2026_16_TB_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,13,0,56,16.0,deep
+2026,16,2026_16_TB_ATL,8119,00-0037741,Jahan Dotson,ATL,outside,13,0,57,15.6,deep
 2026,16,2026_16_TB_ATL,12460,00-0040438,Antwane Wells Jr.,ATL,outside,1,0,1,14.0,outside
 2026,16,2026_16_TB_ATL,13320,00-0041044,Zachariah Branch,ATL,outside,12,4,31,6.8,slot
 2026,16,2026_16_TB_ATL,4037,00-0033921,Chris Godwin Jr.,TB,slot,14,10,60,5.3,slot
@@ -2294,7 +2294,7 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,16,2026_16_TB_ATL,12485,00-0040237,Tez Johnson,TB,outside,15,0,33,14.4,deep
 2026,16,2026_16_TB_ATL,13317,00-0041048,Ted Hurst III,TB,outside,15,1,64,13.6,deep
 2026,16,2026_16_TEN_LV,8527,00-0037093,Dareke Young,LV,,5,0,4,9.8,outside
-2026,16,2026_16_TEN_LV,8180,00-0037291,Jalen Nailor,LV,outside,14,0,43,11.7,outside
+2026,16,2026_16_TEN_LV,8180,00-0037291,Jalen Nailor,LV,outside,14,0,43,11.9,outside
 2026,16,2026_16_TEN_LV,10213,00-0038563,Tre Tucker,LV,outside,15,0,81,13.9,deep
 2026,16,2026_16_TEN_LV,12483,00-0040729,Jack Bech,LV,outside,10,4,27,8.0,slot
 2026,16,2026_16_TEN_LV,13329,00-0040894,Malik Benson,LV,slot,8,1,9,15.7,outside
@@ -2304,10 +2304,18 @@ season,week,game_id,player_id,gsis_id,name,nfl_team,lined_up,games_tagged,slot_g
 2026,16,2026_16_TEN_LV,12520,00-0040522,Xavier Restrepo,TEN,slot,6,6,37,3.8,slot
 2026,16,2026_16_WAS_MIN,7039,00-0035891,Cody White,MIN,slot,14,6,25,10.0,slot
 2026,16,2026_16_WAS_MIN,6794,00-0036322,Justin Jefferson,MIN,outside,14,0,139,9.4,outside
-2026,16,2026_16_WAS_MIN,9756,00-0038994,Jordan Addison,MIN,outside,11,0,62,12.2,outside
+2026,16,2026_16_WAS_MIN,9756,00-0038994,Jordan Addison,MIN,outside,11,0,62,12.3,outside
 2026,16,2026_16_WAS_MIN,12496,00-0040154,Tai Felton,MIN,,8,0,30,8.3,outside
 2026,16,2026_16_WAS_MIN,13075,00-0040506,Myles Price,MIN,slot,8,5,25,6.2,slot
 2026,16,2026_16_WAS_MIN,2449,00-0031588,Stefon Diggs,WAS,outside,14,12,89,8.2,slot
 2026,16,2026_16_WAS_MIN,6853,00-0036415,Van Jefferson,WAS,outside,9,0,15,14.8,deep
 2026,16,2026_16_WAS_MIN,13301,00-0041040,Antonio Williams,WAS,outside,13,2,67,9.9,outside
 2026,16,2026_16_WAS_MIN,13760,00-0041176,Jaden Bradley,WAS,,3,1,4,19.5,slot
+2026,17,2026_17_BAL_CIN,9997,00-0039064,Zay Flowers,BAL,outside,15,4,129,7.8,slot
+2026,17,2026_17_BAL_CIN,13101,00-0040259,Gage Larvadain,BAL,outside,2,0,3,0.3,outside
+2026,17,2026_17_BAL_CIN,13293,00-0040870,Ja'Kobi Lane,BAL,outside,12,1,46,15.4,deep
+2026,17,2026_17_BAL_CIN,6801,00-0036410,Tee Higgins,CIN,outside,14,0,105,13.8,deep
+2026,17,2026_17_BAL_CIN,7564,00-0036900,Ja'Marr Chase,CIN,outside,16,0,173,11.0,outside
+2026,17,2026_17_BAL_CIN,10226,00-0038619,Andrei Iosivas,CIN,slot,8,4,18,12.8,slot
+2026,17,2026_17_BAL_CIN,13264,00-0040785,Dohnte Meyers,CIN,slot,16,11,38,6.9,slot
+2026,17,2026_17_BAL_CIN,13477,00-0041069,Colbie Young,CIN,slot,11,4,13,6.4,slot

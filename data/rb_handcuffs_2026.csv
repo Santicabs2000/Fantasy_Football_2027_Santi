@@ -1,31 +1,31 @@
 season,through_week,rank,player_id,gsis_id,name,nfl_team,injury_status,starter_id,starter,starter_status,starter_games,starter_missed,starter_missed_share,starter_workload,workload_with_starter,shares_work,games_without_starter,workload_without_starter,backup_share,takeover_workload,takeover_tds,takeover_score,expected_points,from_main_ranking,next_back,next_back_workload
-2026,16,1,13337,00-0041013,Emmett Johnson,KC,,8151,Kenneth Walker III,,83,13,0.16,27.2,5.5,,3,30.2,0.85,25.5,0.86,34.1,15.5,,,
-2026,16,2,9506,00-0038951,Sean Tucker,TB,,11584,Bucky Irving,Out,49,9,0.18,26.8,4.2,,2,31.2,0.52,25.2,0.82,33.4,15.2,yes,Josh Williams,10.9
-2026,16,3,11729,00-0039364,Sione Vaki,DET,Questionable,9221,Jahmyr Gibbs,,66,3,0.05,31.9,8.8,,0,,0.81,25.1,1.03,35.4,16.1,,Isiah Pacheco,7.7
-2026,16,4,8207,00-0037120,Tyler Goodson,DAL,Questionable,7588,Javonte Williams,,100,15,0.15,22.3,10.3,yes,0,,0.91,22.0,1.00,32.0,14.7,,,
-2026,16,5,11435,00-0038797,Emanuel Wilson,SEA,Questionable,9753,Zach Charbonnet,Questionable,66,10,0.15,21.6,14.8,yes,8,24.4,0.87,23.8,0.72,31.0,14.2,,Velus Jones Jr.,5.1
-2026,16,6,8150,00-0037840,Kyren Williams,LAR,,11586,Blake Corum,,49,3,0.06,25.0,14.0,yes,0,,0.93,25.2,0.76,32.9,15.0,,,
-2026,16,7,11583,00-0039344,Jonathon Brooks,CAR,,7594,Chuba Hubbard,,100,6,0.06,31.0,8.5,,0,,0.65,21.3,0.95,30.7,14.1,,Trevor Etienne,12.0
-2026,16,8,4147,00-0033526,Samaje Perine,CIN,,9224,Chase Brown,,66,8,0.12,19.1,9.9,,1,27.6,0.73,19.8,0.65,26.3,12.3,,Tahj Brooks,8.1
-2026,16,9,13305,00-0040878,Mike Washington Jr.,LV,Questionable,12527,Ashton Jeanty,,32,0,0.00,27.2,9.8,,0,,0.83,23.3,0.49,28.2,13.1,,Dylan Laube,7.2
-2026,16,10,13424,00-0041125,Seth McGowan,IND,,6813,Jonathan Taylor,,116,17,0.15,25.0,7.1,,0,,0.64,18.2,0.71,25.3,11.9,,DJ Giddens,10.7
-2026,16,11,13414,00-0041052,Kaelon Black,SF,,4034,Christian McCaffrey,,116,37,0.32,26.0,6.5,,0,,0.60,17.6,0.74,25.1,11.8,,Jordan James,11.7
-2026,16,12,6806,00-0036158,J.K. Dobbins,JAX,,12490,Bhayshul Tuten,,32,4,0.12,22.2,13.3,yes,0,,0.53,17.6,0.69,24.5,11.5,,Chris Rodriguez Jr.,11.2
-2026,16,13,8408,00-0037525,Jordan Mason,MIN,,4199,Aaron Jones Sr.,,116,15,0.13,17.0,13.9,yes,0,,0.87,19.7,0.48,24.5,11.5,,DeeJay Dallas,6.6
-2026,16,14,12489,00-0040730,RJ Harvey,DEN,,13345,Jonah Coleman,,15,4,0.27,20.6,14.5,yes,4,14.9,0.84,18.2,0.52,23.4,11.1,,Tyler Badie,5.3
-2026,16,15,6039,00-0035537,Ty Johnson,BUF,,8138,James Cook III,,82,1,0.01,23.2,7.8,,0,,0.71,18.7,0.66,25.3,11.9,,Ray Davis,9.1
-2026,16,16,7021,00-0036139,Rico Dowdle,PIT,,8228,Jaylen Warren,,83,4,0.05,20.3,14.7,yes,0,,0.82,21.2,0.38,25.0,11.7,,Lew Nichols,7.8
-2026,16,17,11579,00-0039373,Audric Estime,NO,Questionable,7543,Travis Etienne Jr.,,83,7,0.08,19.1,11.7,yes,1,16.9,0.70,17.8,0.68,24.6,11.6,,Alvin Kamara,12.6
-2026,16,18,8154,00-0037746,Brian Robinson Jr.,ATL,,9509,Bijan Robinson,,66,1,0.02,27.3,11.5,yes,1,11.8,0.61,18.4,0.52,23.6,11.1,,Khalil Herbert,9.0
-2026,16,19,12491,00-0040556,Corey Kiner,NE,,7611,Rhamondre Stevenson,Questionable,100,15,0.15,25.3,6.4,,0,,0.63,17.9,0.43,22.2,10.6,,Lan Larison,10.7
-2026,16,20,12469,00-0040162,Dylan Sampson,CLE,,12512,Quinshon Judkins,,32,6,0.19,16.2,14.5,yes,2,18.0,0.69,17.8,0.40,21.7,10.4,,Raheim Sanders,13.1
-2026,16,21,11655,00-0039384,Tyrone Tracy Jr.,NYG,,12481,Cam Skattebo,,32,11,0.34,16.8,11.0,yes,0,,0.69,16.7,0.50,21.7,10.4,,Devin Singletary,12.7
-2026,16,22,8132,00-0037263,Tyler Allgeier,ARI,,13287,Jeremiyah Love,,15,8,0.53,18.7,10.2,yes,8,17.1,0.84,17.7,0.33,21.0,10.1,,Zonovan Knight,9.8
-2026,16,23,9225,00-0038555,Tank Bigsby,PHI,,4866,Saquon Barkley,IR,116,27,0.23,12.7,8.5,,1,15.8,0.43,15.8,0.49,20.7,9.9,yes,A.J. Dillon,11.0
-2026,16,24,11647,00-0039391,Kimani Vidal,LAC,,12507,Omarion Hampton,,32,8,0.25,21.6,8.4,,0,,0.59,16.5,0.37,20.2,9.7,,Keaton Mitchell,11.8
-2026,16,25,11199,00-0038705,Emari Demercado,HOU,,12474,Woody Marks,,32,2,0.06,18.6,9.6,,1,8.8,0.91,17.4,0.35,20.8,10.0,,,
-2026,16,26,10235,00-0039021,Roschon Johnson,CHI,,6790,D'Andre Swift,,116,13,0.11,18.9,10.0,,1,0.0,0.65,13.4,0.56,18.9,9.2,,Salvon Ahmed,9.5
-2026,16,27,4663,00-0033699,Austin Ekeler,WAS,,12533,Jacory Croskey-Merritt,,32,4,0.12,18.3,9.0,,4,10.8,0.62,13.3,0.35,16.8,8.3,,Rachaad White,12.9
-2026,16,28,13288,00-0040886,Nicholas Singleton,TEN,,5967,Tony Pollard,,116,4,0.03,31.8,0.8,,0,,0.44,14.6,0.44,19.0,9.2,,Julius Chestnut,5.4
-2026,16,29,11643,00-0039874,Jaylen Wright,MIA,,12495,Ollie Gordon II,Questionable,32,2,0.06,23.4,4.1,,2,12.8,0.44,13.2,0.31,16.4,8.1,,Kaytron Allen,13.1
-2026,16,30,11370,00-0038685,Chris Brooks,GB,,5850,Josh Jacobs,,116,17,0.15,26.4,5.8,,6,6.0,0.56,10.3,0.32,13.5,7.0,,Kaleb Johnson,9.4
+2026,17,1,13337,00-0041013,Emmett Johnson,KC,,8151,Kenneth Walker III,,83,13,0.16,27.2,5.5,,3,30.2,0.85,25.5,0.86,34.1,15.5,,,
+2026,17,2,9506,00-0038951,Sean Tucker,TB,,11584,Bucky Irving,Out,49,9,0.18,26.8,4.2,,2,31.2,0.52,25.2,0.82,33.4,15.2,yes,Josh Williams,10.9
+2026,17,3,11729,00-0039364,Sione Vaki,DET,Questionable,9221,Jahmyr Gibbs,Questionable,66,3,0.05,31.9,8.8,,0,,0.81,25.1,1.03,35.4,16.1,,Isiah Pacheco,7.7
+2026,17,4,8207,00-0037120,Tyler Goodson,DAL,Questionable,7588,Javonte Williams,,100,15,0.15,22.3,10.3,yes,0,,0.91,22.0,1.00,32.0,14.7,,,
+2026,17,5,11435,00-0038797,Emanuel Wilson,SEA,,9753,Zach Charbonnet,Questionable,66,10,0.15,21.6,14.8,yes,8,24.4,0.87,23.8,0.72,31.0,14.2,,Velus Jones Jr.,5.1
+2026,17,6,8150,00-0037840,Kyren Williams,LAR,,11586,Blake Corum,,49,3,0.06,25.0,14.0,yes,0,,0.93,25.2,0.76,32.9,15.0,,,
+2026,17,7,11583,00-0039344,Jonathon Brooks,CAR,,7594,Chuba Hubbard,,100,6,0.06,31.0,8.5,,0,,0.65,21.3,0.95,30.7,14.1,,Trevor Etienne,12.0
+2026,17,8,4147,00-0033526,Samaje Perine,CIN,,9224,Chase Brown,,67,8,0.12,18.0,10.3,yes,1,27.6,0.74,19.5,0.62,25.8,12.1,,Tahj Brooks,8.0
+2026,17,9,13305,00-0040878,Mike Washington Jr.,LV,Questionable,12527,Ashton Jeanty,,32,0,0.00,27.2,9.8,,0,,0.83,23.3,0.49,28.2,13.1,,Dylan Laube,7.2
+2026,17,10,13424,00-0041125,Seth McGowan,IND,,6813,Jonathan Taylor,,116,17,0.15,25.0,7.1,,0,,0.64,18.2,0.71,25.3,11.9,,DJ Giddens,10.7
+2026,17,11,13414,00-0041052,Kaelon Black,SF,,4034,Christian McCaffrey,Doubtful,116,37,0.32,26.0,6.5,,0,,0.60,17.6,0.74,25.1,11.8,,Jordan James,11.7
+2026,17,12,6806,00-0036158,J.K. Dobbins,JAX,,12490,Bhayshul Tuten,,32,4,0.12,22.2,13.3,yes,0,,0.53,17.6,0.69,24.5,11.5,,Chris Rodriguez Jr.,11.2
+2026,17,13,8408,00-0037525,Jordan Mason,MIN,,4199,Aaron Jones Sr.,,116,15,0.13,17.0,13.9,yes,0,,0.87,19.7,0.48,24.5,11.5,,DeeJay Dallas,6.6
+2026,17,14,12489,00-0040730,RJ Harvey,DEN,,13345,Jonah Coleman,,15,4,0.27,20.6,14.5,yes,4,14.9,0.84,18.2,0.52,23.4,11.1,,Tyler Badie,5.3
+2026,17,15,6039,00-0035537,Ty Johnson,BUF,,8138,James Cook III,,82,1,0.01,23.2,7.8,,0,,0.71,18.7,0.66,25.3,11.9,,Ray Davis,9.1
+2026,17,16,7021,00-0036139,Rico Dowdle,PIT,,8228,Jaylen Warren,,83,4,0.05,20.3,14.7,yes,0,,0.82,21.2,0.38,25.0,11.7,,Lew Nichols,7.8
+2026,17,17,11579,00-0039373,Audric Estime,NO,Questionable,7543,Travis Etienne Jr.,,83,7,0.08,19.1,11.7,yes,1,16.9,0.70,17.8,0.68,24.6,11.6,,Alvin Kamara,12.6
+2026,17,18,8154,00-0037746,Brian Robinson Jr.,ATL,,9509,Bijan Robinson,,66,1,0.02,27.3,11.5,yes,1,11.8,0.61,18.4,0.52,23.6,11.1,,Khalil Herbert,9.0
+2026,17,19,12491,00-0040556,Corey Kiner,NE,,7611,Rhamondre Stevenson,Questionable,100,15,0.15,25.3,6.4,,0,,0.63,17.9,0.43,22.2,10.6,,Lan Larison,10.7
+2026,17,20,12469,00-0040162,Dylan Sampson,CLE,,12512,Quinshon Judkins,,32,6,0.19,16.2,14.5,yes,2,18.0,0.69,17.8,0.40,21.7,10.4,,Raheim Sanders,13.1
+2026,17,21,11655,00-0039384,Tyrone Tracy Jr.,NYG,,12481,Cam Skattebo,,32,11,0.34,16.4,11.0,yes,0,,0.69,16.5,0.50,21.5,10.3,,Devin Singletary,12.7
+2026,17,22,8132,00-0037263,Tyler Allgeier,ARI,,13287,Jeremiyah Love,,15,8,0.53,18.7,10.2,yes,8,17.1,0.84,17.7,0.33,21.0,10.1,,Zonovan Knight,9.8
+2026,17,23,9225,00-0038555,Tank Bigsby,PHI,,4866,Saquon Barkley,IR,116,27,0.23,12.7,8.5,,1,15.8,0.43,15.8,0.49,20.7,9.9,yes,A.J. Dillon,11.0
+2026,17,24,11647,00-0039391,Kimani Vidal,LAC,,12507,Omarion Hampton,,32,8,0.25,21.6,8.4,,0,,0.59,16.5,0.37,20.2,9.7,,Keaton Mitchell,11.8
+2026,17,25,11199,00-0038705,Emari Demercado,HOU,,12474,Woody Marks,Questionable,32,2,0.06,18.6,9.6,,1,8.8,0.91,17.4,0.35,20.8,10.0,,,
+2026,17,26,10235,00-0039021,Roschon Johnson,CHI,,6790,D'Andre Swift,,116,13,0.11,18.9,10.0,,1,0.0,0.65,13.4,0.56,18.9,9.2,,Salvon Ahmed,9.5
+2026,17,27,4663,00-0033699,Austin Ekeler,WAS,,12533,Jacory Croskey-Merritt,,32,4,0.12,18.3,9.0,,4,10.8,0.62,13.3,0.35,16.8,8.3,,Rachaad White,12.9
+2026,17,28,13288,00-0040886,Nicholas Singleton,TEN,,5967,Tony Pollard,,116,4,0.03,31.8,0.8,,0,,0.44,14.6,0.44,19.0,9.2,,Julius Chestnut,5.4
+2026,17,29,11643,00-0039874,Jaylen Wright,MIA,,12495,Ollie Gordon II,,32,2,0.06,23.4,4.1,,2,12.8,0.44,13.2,0.31,16.4,8.1,,Kaytron Allen,13.1
+2026,17,30,11370,00-0038685,Chris Brooks,GB,,5850,Josh Jacobs,Questionable,116,17,0.15,26.4,5.8,,6,6.0,0.56,10.3,0.32,13.5,7.0,,Kaleb Johnson,9.4

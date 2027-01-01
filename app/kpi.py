@@ -64,9 +64,20 @@ def summary(rows, kind):
         miss = lambda r, who: abs(r[who] - r["finish"])
         # Hits and misses are about players who mattered: ranked or finished in the middle group or better.
         near = lambda who: [r for r in mine if min(r[who], r["finish"]) <= groups[1][0] and r[who] <= groups[2][0] and r["games_counted"] >= enough]
-        out[pos] = dict(g=[grade(mine, *g) for g in groups], size=min(sum(r["week"] == w for r in mine) for w in {r["week"] for r in mine}),
-            hu=best([r for r in near("us") if hit(r, "us", groups)], lambda r: miss(r, "ex") - miss(r, "us")), mu=best(near("us"), lambda r: miss(r, "us")),
-            he=best([r for r in near("ex") if hit(r, "ex", groups)], lambda r: miss(r, "us") - miss(r, "ex")), me=best(near("ex"), lambda r: miss(r, "ex")))
+        us, ex = near("us"), near("ex")
+        def extremes(week=None):
+            """The biggest hits and misses, over every list or in one week's."""
+            a, b = ([r for r in rows if week in (None, r["week"])] for rows in (us, ex))
+            return dict(hu=best([r for r in a if hit(r, "us", groups)], lambda r: miss(r, "ex") - miss(r, "us")), mu=best(a, lambda r: miss(r, "us")),
+                he=best([r for r in b if hit(r, "ex", groups)], lambda r: miss(r, "us") - miss(r, "ex")), me=best(b, lambda r: miss(r, "ex")))
+        def week(w):
+            """One week's list: hits and tries for both in each group, and its own hits and misses."""
+            mine_w, count = [r for r in mine if r["week"] == w], lambda who, top, by: [sum(abs(r[who] - r["finish"]) <= by for r in mine_w if r[who] <= top), sum(r[who] <= top for r in mine_w)]
+            return dict(w=w, k=weeks[w], n=len(mine_w), g=[dict(top=top, by=by, us=count("us", top, by), ex=count("ex", top, by)) for top, by in groups], **extremes(w))
+        by_week = [week(w) for w in sorted({r["week"] for r in mine})]
+        out[pos] = dict(g=[grade(mine, *g) for g in groups], size=min(w["n"] for w in by_week), wk=by_week, **extremes())
+        for i, g in enumerate(out[pos]["g"]):
+            assert all(sum(w["g"][i][who][j] for w in by_week) == g[who][j] for who in ("us", "ex") for j in (0, 1)), (pos, g)
     used = sorted({r["week"] for r in rows})
     return dict(lists=len(used), weeks=used, early=int(early), games=max((weeks[w] for w in used), default=0), pos=out)
 

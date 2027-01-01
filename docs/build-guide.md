@@ -112,7 +112,7 @@ The first three also run as a test on pull requests that change their files. A t
 | [35](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/35) | Jan 1, 2027 | The TE ranking and Santi's call on Tyler Warren, in the daily run |
 | [36](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/36) | Jan 1, 2027 | Handcuffs ranked only on points, without backs who are already starting |
 | [37](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/37) | Jan 1, 2027 | The web app, rebuilt after every data run |
-| [38](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/38) | Jan 1, 2027 | The KPIs page, and the accuracy check in the daily run |
+| [38](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/38) | Jan 1, 2027 | The KPIs page with its week-by-week view, and the accuracy check in the daily run |
 
 Dates are US Central time.
 
@@ -484,6 +484,8 @@ Averages run about a point above a typical game, because big games pull them up.
 | K10 | Weeks before we saved ranks are rebuilt from the games played by then, without Santi's calls, and shown apart from real ones | The calls were made late in the season. The formulas were also chosen with this season in view, so rebuilt results flatter us. | Default |
 | K11 | A gap is called luck unless it holds up in 95% of redraws of the players | The same players are in many lists, so 400 tries aren't 400 separate tests. With under four weeks of games, it's always called luck. | Default |
 | K12 | A big hit is a player one side had inside its cutoff while the other was far off. A big miss is the furthest from his finish. Both need four games and a rank or finish in the middle group, and each player shows once. | A close rank both sides had isn't news, and neither is a deep bench player | Default |
+| K13 | The page opens on the overall numbers, and a second view shows a bar chart by week with each week's own hits and misses | Santi asked for both | Santi |
+| K14 | A week means the week the ranking was made, scored on the rest of the season as in K3 | The weeks then add up to the overall numbers. The other reading is that week's games alone, which would mostly show luck. | Default |
 
 **What the rebuilt lists show** (Weeks 4 to 13 of 2026, scored through Week 16):
 

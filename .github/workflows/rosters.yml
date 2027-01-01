@@ -102,7 +102,7 @@ jobs:
         shell: bash
         run: python3 scripts/rb_ranking.py | tee "$GITHUB_STEP_SUMMARY"
 
-      # Uses the RB ranking saved above.
+      # Uses the same data as the RB ranking.
       - name: Rank the handcuffs
         if: ${{ !cancelled() }}
         shell: bash

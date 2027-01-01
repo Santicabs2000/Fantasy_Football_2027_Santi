@@ -188,15 +188,11 @@ This is a separate list, saved in `data/rb_handcuffs_<season>.csv` by `scripts/r
 3. **Expected touchdowns** come from that work and his team's scoring, as in Part 2.
 4. **Points in a typical game** = 1.33 + 0.416 × (workload + 10 × expected touchdowns).
 
-If the starter is already out, the backup's row in the main ranking is used instead, so Santi's calls count here too.
+The list goes from most to fewest points.
 
-**Close calls:** some starters miss more games than others, which matters when picking a backup to stash. The list goes from most to fewest points, with one exception:
+**If the starter is already out,** his backup isn't a handcuff anymore. He's starting now, so he comes off this list and the main ranking judges him. He returns once the starter does. A starter who is only doubtful or questionable hasn't been ruled out, so his backup stays.
 
-1. Take the best handcuff left, and everyone within 1 point of him.
-2. In that group, the ones whose starter has missed 10% or more of his games go first. After that, it's by points.
-3. Repeat with whoever is left.
-
-This never changes the expected points. It stays small because past injuries say little about future ones. For lead backs from 2020 to 2026, the link between games missed in one season and the next was only 0.16, where 0 is none and 1 is perfect.
+**How likely the starter is to miss a game** doesn't count. Santi weighs that by hand. We tested it on 2,457 starter-weeks from 2020 to 2026: starters who had missed more than 20% of their past games missed at least one of their next 4 games 23% of the time, against 26% for those who had missed 3% or less.
 
 ### How well does it work?
 
@@ -262,13 +258,10 @@ So read it as tiers, not an exact order. In 71% of the takeovers, the back it pi
 | F36 | The work a handcuff takes over is estimated as [above](#handcuff-ranking) | The numbers fit what backups got in 2020 to 2025 | Default |
 | F37 | His games without the starter count next to an estimate worth 4 games | One or two games can mislead. Weights from 2 to 8 did about the same. | Default |
 | F38 | A game without the starter doesn't count if the backup got hurt in it and didn't come back | It doesn't show his full role. Santi spotted this with Sione Vaki in Week 14. The left-hurt rule skips part-timers, so it missed that game. The change made no real difference in the test. | Default |
-| F39 | If the starter is out now, the main ranking's number is used | Both lists then agree, and Santi's calls count | Default |
 | F40 | Fullbacks don't count | They mostly block and don't take over the job | Default |
 | F41 | Only backs on an active roster count, and not ones who are out | They're the ones who could take over now | Default |
-| F42 | Games the starter has missed can change the order of handcuffs within 1 point of each other, but not their points | A backup is worth more if his starter is hurt more often, but past injuries are a weak guide. | Agreed |
-| F43 | "Within 1 point" is measured from the best handcuff left | Otherwise a chain of close calls could move someone a long way | Default |
-| F44 | Only missing 10% or more of his games puts a starter's handcuff ahead | A gap like 18% against 16% is too small to mean anything | Default |
-| F45 | A missed game is any team game without an offensive snap since the starter's first season, going back to 2020 | It's what our data shows. It also counts rest days, suspensions and games he was held out of. | Default |
+| F46 | Handcuffs are ranked only on the points we expect if they start | The chance that a starter misses a game is hard to predict, so Santi weighs it by hand | Santi |
+| F47 | A backup whose starter is out comes off the list | He's starting, so he isn't a handcuff anymore. Santi decided it for Sean Tucker; using it for every backup is Claude's reading. | Default |
 
 ## How we test
 
@@ -317,6 +310,9 @@ These are for later. Nothing is built, and none of them changes a back's score. 
 | A workload trend shown at 40% | Lowered to 30% by Santi after he saw the mock-up |
 | A lower trend cutoff for drops than for jumps | Claude suggested it; Santi chose the same cutoff both ways |
 | An adjustment only when the quarterback or line changes | Claude suggested it as a way to keep team environment; dropped by F20 |
+| Use the main ranking's number for a handcuff whose starter is out (F39) | Replaced by F47 |
+| Put handcuffs within 1 point in order of how often their starter has missed games (F42 to F45) | Dropped by Santi; replaced by F46 |
+| Multiply a handcuff's extra points by the chance his starter misses a game | Claude proposed it from Santi's idea; Santi dropped it as fluky (F46) |
 
 ## Keeping this document current
 

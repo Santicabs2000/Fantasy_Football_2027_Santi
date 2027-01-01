@@ -91,6 +91,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [33](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/33) | Jan 1, 2027 | The QB ranking and Santi's call on Cam Ward, in the daily run |
 | [34](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/34) | Jan 1, 2027 | The right week on expected changes while a week is under way |
 | [35](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/35) | Jan 1, 2027 | The TE ranking and Santi's call on Tyler Warren, in the daily run |
+| [36](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/36) | Jan 1, 2027 | Handcuffs ranked only on points, without backs who are already starting |
 
 Dates are US Central time.
 
@@ -387,7 +388,7 @@ The formula and its assumptions are in the [RB formula](rb-formula.md). Santi's 
 
 **Checked when built:** without the call, the scores match the separate code used for testing, back by back.
 
-The handcuff ranking is a second list, built after the RB ranking because it uses it. Its rules and test are in the [same document](rb-formula.md#handcuff-ranking).
+The handcuff ranking is a second list. It uses the same data and points formula as the RB ranking. Its rules and test are in the [same document](rb-formula.md#handcuff-ranking).
 
 ### WR ranking and manual reviews
 

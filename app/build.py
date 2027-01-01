@@ -66,8 +66,10 @@ for r in wrank:
     assert len(cnt) == len(used), r["name"]
     ok = [g for g in all_ if g["season"] == "2026" and (g["week"], g["gsis_id"]) not in skip]
     last, sh = ok[-5:], lambda g: 100 * n(g["target_share"])
-    w = [sh(g) for g in last]
-    tr = (np.mean(w[-2:]) / np.mean(w[:-2]) - 1) if len(w) == 5 and np.mean(w[:-2]) > 0 else None
+    # Arrow (Santi, Jan 1, 2027): his last 3 healthy games against the median of the ones before, which needs 3 of them.
+    w = [sh(g) for g in ok]
+    new, usual = float(np.mean(w[-3:])), float(np.median(w[:-3])) if len(w) >= 6 else None
+    tr = new / usual - 1 if usual else None
     o = owner.get(r["player_id"])
     row = lambda g: dict(w=int(g["week"]), opp=g["opponent"], t=int(n(g["targets"])), c=int(n(g["receptions"])), yd=int(n(g["receiving_yards"])), l=round(sh(g), 1), p=round(n(g["league_points"]), 1))
     ch = []
@@ -78,7 +80,7 @@ for r in wrank:
     old = [dict(row(g), u=1, why="", y=2025) for g in cnt if g["season"] == "2025"]
     d = dict(pos=r["pos"], old=old, id=re.sub(r"[^a-z]+", "-", r["name"].lower()).strip("-"), r=int(r["rank"]), n=r["name"], tm=r["nfl_team"], st=r["injury_status"],
         p=round(n(r["expected_points"]), 1), e=int(r["expert_rank"]) if r["expert_rank"] else None, g=int(r["gap"]) if r["gap"] else None, tr=None if tr is None else round(tr, 3),
-        t2=round(float(np.mean(w[-2:])), 1), t3=round(float(np.mean(w[:-2])), 1) if len(w) == 5 else None,
+        t2=round(new, 1), t3=None if usual is None else round(usual, 1),
         last=[row(g) for g in last][::-1], ch=ch, x=n(r["expected_tds"]), td=n(r["actual_tds"]), k=len(cnt), ts=round(100 * n(r["target_share"]), 1),
         tp=round(n(r["team_pass"]), 1), tpr=int(float(r["team_pass_rank"])), own=o["team"] if o else "", me=int(bool(o and o["roster_id"] == "11")), slot=o["slot"] if o else "")
     if r["your_call"]:

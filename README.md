@@ -1,9 +1,9 @@
 # Fantasy_Football_2027_Santi
 This is just an AI learning project and using fantasy football as a vehicle
 
-## The app
+## The app: Trust Me Bro
 
-The `app` folder builds a phone-sized page from the tables in `data`, after every daily run.
+The `app` folder builds [a phone-sized page](https://santicabs2000.github.io/Fantasy_Football_2027_Santi/) from the tables in `data`, after every daily run.
 
 Expert ranks are from FantasyPros, by way of DynastyProcess. Stats are from nflverse.
 

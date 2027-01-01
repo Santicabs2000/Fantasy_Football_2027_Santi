@@ -113,6 +113,7 @@ The first three also run as a test on pull requests that change their files. A t
 | [36](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/36) | Jan 1, 2027 | Handcuffs ranked only on points, without backs who are already starting |
 | [37](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/37) | Jan 1, 2027 | The web app, rebuilt after every data run |
 | [38](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/38) | Jan 1, 2027 | The KPIs page with its week-by-week view, and the accuracy check in the daily run |
+| [39](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/39) | Jan 1, 2027 | The app's name, and a new trend arrow for WRs and TEs |
 
 Dates are US Central time.
 
@@ -517,6 +518,9 @@ One page with four tabs: Rankings, Reviews, Trades and Stashes. The KPIs and "Ho
 | D9 | A flagged player who isn't ranked is left out of Reviews | He has no player page to open | Default |
 | D10 | If a player in a "How it works" example isn't ranked any more, the next best on Santi's team takes his place | The example always uses real, current numbers | Default |
 | D11 | Search engines are asked not to list the page | It's for one league | Default |
+| D12 | The app is called Trust Me Bro | Santi picked the name | Santi |
+| D13 | The trend arrow for WRs and TEs compares his share of the targets in his last 3 healthy games with the median of his earlier ones this season | It's the rule Santi chose for QBs, so one odd earlier game can't set the bar. He needs 3 earlier games. RBs keep [their own rule](rb-formula.md#ideas-for-the-web-app). | Agreed |
+| D14 | That arrow shows at a change of 40% or more, and of at least 5 points of share | On Jan 1, 2027 it flagged 16 of our top 60 WRs and 5 of our top 24 TEs. The 5 points keep out players who barely get targets. Shuffling each player's games gave a 40% change about 18% of the time, so an arrow is a reason to look, not proof. | Default |
 
 **Typed by hand, so it can go out of date:** `young_notes.py`, `notes.json`, and the rules and source list on the "How it works" page, which are in `template.html`. Any pull request that changes a formula, a rule or a source also changes that page.
 
@@ -530,6 +534,7 @@ One page with four tabs: Rankings, Reviews, Trades and Stashes. The KPIs and "Ho
 | Remove QB games with under 20 passes | Dropped by Santi. In QB games since 2018 with at least 90% of the snaps, 111 of 4,212 fit. Removing them didn't help predictions. |
 | Remove every left-hurt game | Replaced by S1 |
 | Remove every steady-rain game | Replaced by S2 |
+| A WR or TE trend arrow from his last 2 healthy games against the 3 before, at 50% | Replaced by D13 and D14 |
 | Size an expected change from a player's games with and without the teammate, with at least three together | Replaced by C3 and C4. It was only used in the web app's mock-up. |
 | Use the expert ranks without saving them, or save them in a private repository | Replaced by E1 |
 

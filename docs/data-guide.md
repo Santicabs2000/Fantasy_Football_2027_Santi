@@ -38,13 +38,14 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [RB handcuffs](#rb-handcuffs) | One backup running back | Replaces the season's file | After new stats, injury statuses, roster moves or calls |
 | [WR ranking](#wr-ranking) | One wide receiver | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
 | [Manual reviews](#manual-reviews) | One player flagged for one reason | Replaces the season's file | After new stats, injury statuses, calls or teammate news |
+| [Expected changes](#expected-changes) | One player whose points should drop when a teammate is back | Replaces the season's file | After new stats, injury statuses, practice reports or calls |
 | [Teammate news](#teammate-news) | One report on an absent player | Nothing; Claude's daily news check will update it from a week before the 2027 season | Not until then |
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
 
 ### Which seasons we have
 
-Current rosters, daily copies, the player list, weekly rosters, moves, practice reports, game calls, the RB ranking, the RB handcuffs, the WR ranking, the manual reviews and the teammate news cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
+Current rosters, daily copies, the player list, weekly rosters, moves, practice reports, game calls, the RB ranking, the RB handcuffs, the WR ranking, the manual reviews, the expected changes and the teammate news cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
 
 The daily run only updates the current season. 2020 to 2025 were loaded once, on Dec 29, 2026, and don't change. Some things are missing in those older files:
 
@@ -803,6 +804,37 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `source_name` | Who reported it |
 | `source_url` | Link to the report |
 | `source_date` | Date of the report |
+
+### Expected changes
+
+**Files:** `data/expected_changes_<season>.csv`
+**Source:** our own tables. **Script:** `scripts/expected_changes.py`
+
+**One row is** one running back or receiver whose points should drop because a teammate is coming back, or just did. It never changes his points or rank. See [the rules](build-guide.md#expected-changes).
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `through_week` | The last week of games included |
+| `player_id` | Sleeper's player number |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `position` | RB or WR |
+| `nfl_team` | The team he plays for now |
+| `when` | The next week, such as `Week 17`; `no sign yet` if the teammate isn't close; `next season` if only Week 17 is left and the teammate isn't close |
+| `label` | `5+`, `3 to 5` or `size unknown`. Receivers always get `size unknown`. |
+| `points_now` | His expected points in a typical game |
+| `points_then` | His expected points with the teammate back; blank for receivers |
+| `change` | The difference between the two; blank for receivers |
+| `games_counted` | How many games his rank is based on |
+| `games_without` | How many of those the teammate missed |
+| `teammate_id` | The teammate's Sleeper player number |
+| `teammate` | The teammate. If several qualify, the one closest to returning, then the one with the most work in the missed games. |
+| `teammate_position` | RB, WR or TE |
+| `teammate_status` | `already back`, `could be back`, or his injury status when the script ran |
+| `teammate_last_week` | The last week he played |
+| `teammate_role` | A back's workload per game, or a receiver's or tight end's share of team targets (0.20 is 20%) |
+| `other_teammates` | Others who also qualify, split by ` / ` |
 
 ### Teammate news
 

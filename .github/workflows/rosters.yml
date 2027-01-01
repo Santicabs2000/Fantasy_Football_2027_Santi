@@ -23,6 +23,7 @@ on:
       - scripts/wr_ranking.py
       - scripts/manual_reviews.py
       - scripts/practice_reports.py
+      - scripts/expected_changes.py
       - data/game_calls.csv
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
@@ -117,13 +118,19 @@ jobs:
         shell: bash
         run: python3 scripts/manual_reviews.py | tee "$GITHUB_STEP_SUMMARY"
 
-      # Comes from one person's archive, so it goes last and gets five minutes at
+      # Comes from one person's archive, so it goes near the end and gets five minutes at
       # most. If the archive is gone, only this step fails.
       - name: Save the practice reports
         if: ${{ !cancelled() }}
         timeout-minutes: 5
         shell: bash
         run: python3 scripts/practice_reports.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Uses both rankings and the practice reports saved above.
+      - name: List the expected changes
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/expected_changes.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Saves whatever worked. Pull request checks skip this step, so they
       # never change any files.

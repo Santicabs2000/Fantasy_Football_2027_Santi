@@ -17,7 +17,7 @@ Its companions are the [data guide](data-guide.md), which lists every source, ta
 
 ### Scripts
 
-The daily run uses the first fourteen, in this order, because later ones read what earlier ones saved.
+The daily run uses the first fifteen, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -35,6 +35,7 @@ The daily run uses the first fourteen, in this order, because later ones read wh
 | `wr_ranking.py` | Ranks wide receivers and applies Santi's calls |
 | `manual_reviews.py` | Lists running backs and receivers whose rank may need a look |
 | `practice_reports.py` | Saves how much each player practiced on each day before a game |
+| `expected_changes.py` | Lists players whose points should drop when a teammate is back |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
 | `check_docs.py` | Checks that these two documents match the data and scripts |
@@ -390,6 +391,39 @@ The formula, the review rules and their assumptions are in the [WR formula](wr-f
 
 **Checked when built:** the ranks and points matched the separate code used for testing, receiver by receiver, and so did the review list. Reading only the running backs' calls left the RB ranking exactly as it was.
 
+### Expected changes
+
+The script starts from the teammates. It finds every running back, receiver and tight end with a real role who is hurt or just came back. Then it checks who on that team is ranked on games without him.
+
+- **Running backs:** change = 1 - 0.38 x the teammate's workload per game x the share of counted games he missed. Workload is carries plus 1.9 x targets. A drop of 3 to 5 points or of 5+ gets a label; anything smaller doesn't.
+- **Receivers:** "size unknown" when a teammate with a real share of the targets missed at least 60% of the counted games.
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| C1 | Labels are for changes of 3 to 5 points and of 5 or more | Smaller changes are noise | Santi |
+| C2 | The list is found by a script every day, starting from the absent teammates | The first list was put together by hand and missed receivers such as Harrison Wallace III, and backs on waivers | Santi |
+| C3 | A back's drop comes from the teammate's workload, not from games they played together | Many pairs have hardly played together. Fitted on 2020 to 2026; the test is below. | Default |
+| C4 | Receivers get a label with no size | They did drop, but nothing we tried predicted how much. Comparing a receiver's games with and without the teammate had no link to what happened next. | Default |
+| C5 | For receivers, the teammate must have missed at least 60% of the counted games | Their ranking counts the whole season, so a short absence barely shows in it | Default |
+| C6 | A real role is a workload of 8+ for a back, or 14.5% of team targets for a receiver or tight end, over at least three games with the team | The same cutoffs as the manual reviews | Default |
+| C7 | The teammate must have been hurt | A healthy player who was benched isn't coming back to his old role | Default |
+| C8 | A teammate who is out "could be back" next week if he practiced, or if he isn't ruled out and isn't listed as missing practice. "Already back" means he played the last game after missing at least two in a row. | A script can see these signs. It can't read the news. | Default |
+| C9 | There are no labels for a boost | When a teammate went down, others usually gained less than 3 points. The exception, a lead back's backup, is covered by the handcuff ranking. | Default |
+| C10 | Only players expected to score at least 5 points are listed | The test only covered them | Default |
+| C11 | If several teammates qualify, only one sets the size | Adding them up wasn't tested. The others are named in the table. | Default |
+
+**The test, 2020 to 2026.** We rebuilt each week's list using only what was known then, and compared points per game before and after the teammate returned.
+
+| Label before the return | Cases | We said | What happened | Fell 3 or more |
+|---|---|---|---|---|
+| RB, 5+ | 24 | -6.2 | -6.5 | 92% |
+| RB, 3 to 5 | 49 | -4.0 | -4.8 | 73% |
+| WR, size unknown | 64 | no number | -2.5 | 48% (27% is normal) |
+
+Setting the numbers without the season being tested gave about the same result. Backs with a label held steady for as long as the teammate stayed out.
+
+**What isn't proven:** the label misses things. Of 84 backs who fell 5 or more after a teammate's return, 41 had a label. In 27 of the 73 labeled cases it only appeared the week before. Nothing was tested across an offseason, so "next season" assumes both players stay on the team with similar roles.
+
 ## Changed or dropped
 
 | Earlier idea | What happened |
@@ -400,6 +434,7 @@ The formula, the review rules and their assumptions are in the [WR formula](wr-f
 | Remove QB games with under 20 passes | Dropped by Santi. In QB games since 2018 with at least 90% of the snaps, 111 of 4,212 fit. Removing them didn't help predictions. |
 | Remove every left-hurt game | Replaced by S1 |
 | Remove every steady-rain game | Replaced by S2 |
+| Size an expected change from a player's games with and without the teammate, with at least three together | Replaced by C3 and C4. It was only used in the web app's mock-up. |
 | Use the expert ranks without saving them, or save them in a private repository | Replaced by E1 |
 
 ## Open questions and known gaps

@@ -35,7 +35,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [Bailout points](#bailout-points) | One player in one NFL game | Rebuilds the season from Week 1 | After games are played |
 | [Game calls](#game-calls) | One of Santi's calls on which games count | Nothing; it's typed in | When Santi makes or ends a call |
 | [RB ranking](#rb-ranking) | One running back | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
-| [RB handcuffs](#rb-handcuffs) | One backup running back | Replaces the season's file | After new stats, injury statuses, roster moves or calls |
+| [RB handcuffs](#rb-handcuffs) | One backup running back | Replaces the season's file | After new stats, injury statuses or roster moves |
 | [WR ranking](#wr-ranking) | One wide receiver | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
 | [QB ranking](#qb-ranking) | One starting quarterback | Replaces the season's file | After new stats, expert ranks, injury statuses, calls or teammate news |
 | [TE ranking](#te-ranking) | One tight end | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
@@ -705,13 +705,13 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 **Files:** `data/rb_handcuffs_<season>.csv`
 **Source:** our own tables, plus nflverse weekly rosters and play-by-play. **Script:** `scripts/rb_handcuffs.py`
 
-**One row is** the next back up on one NFL team, ranked by how he should do if the starter goes down. The [RB formula](rb-formula.md#handcuff-ranking) explains the estimate. A team has no row if its next back already does too much beside the starter.
+**One row is** the next back up on one NFL team, ranked by how he should do if the starter goes down. The [RB formula](rb-formula.md#handcuff-ranking) explains the estimate. A team has no row if its next back already does too much beside the starter, or if the starter is out and the backup is starting now.
 
 | Column | Meaning |
 |---|---|
 | `season` | Season year |
 | `through_week` | The last week of games included |
-| `rank` | Our rank among handcuffs, where 1 is best; [close calls](rb-formula.md#handcuff-ranking) can put a back above one with slightly more points |
+| `rank` | Our rank among handcuffs, where 1 is the most expected points |
 | `player_id` | Sleeper's player number |
 | `gsis_id` | The NFL's player number |
 | `name` | Player name |
@@ -720,9 +720,6 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `starter_id` | Sleeper's player number for the starter |
 | `starter` | The starter he'd replace |
 | `starter_status` | The starter's status on Sleeper; blank if none |
-| `starter_games` | His team's games since the starter's first season, going back to 2020 |
-| `starter_missed` | How many of those he played no offensive snap in, for any reason |
-| `starter_missed_share` | The share he missed, where 0.16 is 16% |
 | `starter_workload` | The starter's workload in his last 5 healthy games |
 | `workload_with_starter` | The handcuff's workload in the last 5 healthy games they both played |
 | `shares_work` | "yes" if that is 10 or more |
@@ -733,7 +730,6 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `takeover_tds` | Touchdowns per game we'd expect if he takes over |
 | `takeover_score` | Workload plus 10 times expected touchdowns |
 | `expected_points` | Points in a typical game if he takes over |
-| `from_main_ranking` | "yes" if the starter is out now, so the workload, touchdowns and score come from the RB ranking |
 | `next_back` | The back we'd expect to get the next most work; blank if none |
 | `next_back_workload` | The workload we'd expect that back to get |
 

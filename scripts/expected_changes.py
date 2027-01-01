@@ -40,9 +40,17 @@ COLUMNS = [
 ORDER = ["already back", "could be back", "out"]
 
 
-def returning(season, games, teams, statuses):
-    """Teammates with a real role who are out or just back, by team and position."""
+def next_weeks(season, games):
+    """Each team's next week. In a week that's under way, teams yet to play still have it ahead."""
     latest = max(int(game["week"]) for game in games)
+    done = {game["nfl_team"] for game in games if int(game["week"]) == latest}
+    # Teams on a bye aren't in that week's practice reports.
+    playing = {row["nfl_team"] for row in read(f"practice_reports_{season}.csv") if int(row["week"]) == latest}
+    return defaultdict(lambda: latest + 1, {team: latest for team in playing - done})
+
+
+def returning(season, games, teams, statuses, upcoming):
+    """Teammates with a real role who are out or just back, by team and position."""
     hurt = {
         (row["player_id"], int(row["week"])) for row in read(f"injury_reports_{season}.csv")
         if row["game_status"] in ("Out", "Doubtful")
@@ -51,7 +59,7 @@ def returning(season, games, teams, statuses):
     for row in read(f"practice_reports_{season}.csv"):
         if row["roster_status"] == "reserve list":
             hurt.add((row["player_id"], int(row["week"])))
-        if int(row["week"]) == latest + 1:
+        if int(row["week"]) == upcoming[row["nfl_team"]]:
             practice[row["player_id"]] = [row[f"practice_{day}"] for day in (1, 2, 3)]
     by_player = defaultdict(list)
     for game in games:
@@ -110,7 +118,8 @@ def main():
     teams = Teams(season, games)
     latest = max(int(game["week"]) for game in games)
     statuses = {row["player_id"]: row for row in read("players.csv")}
-    mates = returning(season, games, teams, statuses)
+    upcoming = next_weeks(season, games)
+    mates = returning(season, games, teams, statuses, upcoming)
     # A call can count games from last season, when the teammate may have been out too.
     last_season = {
         (game["player_id"], game["nfl_team"], int(game["week"]))
@@ -139,10 +148,11 @@ def main():
             # The teammate who can be back first, then the one with the bigger role.
             reasons.sort(key=lambda reason: reason[:2])
             _, _, mate, without, size, change = reasons[0]
-            if mate["state"] == "out":
-                when = "next season" if latest + 1 >= LAST_WEEK else "no sign yet"
+            week = upcoming[team]
+            if week > LAST_WEEK or mate["state"] == "out" and week == LAST_WEEK:
+                when = "next season"
             else:
-                when = f"Week {latest + 1}"
+                when = "no sign yet" if mate["state"] == "out" else f"Week {week}"
             rows.append({
                 "season": season, "through_week": latest, "player_id": ours["player_id"],
                 "gsis_id": ours["gsis_id"], "name": ours["name"], "position": position, "nfl_team": team,

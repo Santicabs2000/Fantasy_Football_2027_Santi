@@ -412,17 +412,18 @@ The script starts from the teammates. It finds every running back, receiver and 
 | C10 | Only players expected to score at least 5 points are listed | The test only covered them | Default |
 | C11 | If several teammates qualify, only one sets the size | Adding them up wasn't tested. The others are named in the table. | Default |
 
-**The test, 2020 to 2026.** We rebuilt each week's list using only what was known then, and compared points per game before and after the teammate returned.
+**The test, 2020 to 2026.** We rebuilt each week's list using only what was known then. Then we compared a player's expected points with what he scored in his next two to four games beside the returning teammate. Each player and teammate count once per season.
 
-| Label before the return | Cases | We said | What happened | Fell 3 or more |
+| Label at the return | Cases | We said | Average change | Scored less |
 |---|---|---|---|---|
-| RB, 5+ | 24 | -6.2 | -6.5 | 92% |
-| RB, 3 to 5 | 49 | -4.0 | -4.8 | 73% |
-| WR, size unknown | 64 | no number | -2.5 | 48% (27% is normal) |
+| RB, 5+ | 25 | -6.6 | -5.5 | 23 |
+| RB, 3 to 5 | 30 | -3.9 | -2.8 | 21 |
+| RB, no label | 89 | under 3 | -0.8 | 57 |
+| WR, size unknown | 50 | no number | -2.0 | 38 |
 
-Setting the numbers without the season being tested gave about the same result. Backs with a label held steady for as long as the teammate stayed out.
+Averages run about a point above a typical game, because big games pull them up. Expected points describe a typical game. Measured that way, the two labeled groups of backs fell 5.9 and 3.6. Backs whose label was showing held steady for as long as the teammate stayed out.
 
-**What isn't proven:** the label misses things. Of 84 backs who fell 5 or more after a teammate's return, 41 had a label. In 27 of the 73 labeled cases it only appeared the week before. Nothing was tested across an offseason, so "next season" assumes both players stay on the team with similar roles.
+**What isn't proven:** the label misses things. Of 47 backs who averaged 5 or more below their expected points after a return, 25 had no label. For 16 of them, the teammate's role was under 15 in workload, and for another 8 he had missed no more than half of the counted games. About 7 of the 25 would be expected by chance. Labeling drops of 2 or more would have caught 10 more, but added 36 labels, and 16 of those backs fell by less than a point or scored more. About four in ten labels only appeared the week before the return. Nothing was tested across an offseason, so "next season" assumes both players stay on the team with similar roles.
 
 ## Changed or dropped
 

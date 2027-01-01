@@ -38,6 +38,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [RB handcuffs](#rb-handcuffs) | One backup running back | Replaces the season's file | After new stats, injury statuses, roster moves or calls |
 | [WR ranking](#wr-ranking) | One wide receiver | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
 | [QB ranking](#qb-ranking) | One starting quarterback | Replaces the season's file | After new stats, expert ranks, injury statuses, calls or teammate news |
+| [TE ranking](#te-ranking) | One tight end | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
 | [Manual reviews](#manual-reviews) | One player flagged for one reason | Replaces the season's file | After new stats, injury statuses, calls or teammate news |
 | [Expected changes](#expected-changes) | One player whose points should drop when a teammate is back | Replaces the season's file | After new stats, injury statuses, practice reports or calls |
 | [Teammate news](#teammate-news) | One report on an absent player | Nothing; Claude's daily news check will update it from a week before the 2027 season | Not until then |
@@ -46,7 +47,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 
 ### Which seasons we have
 
-Current rosters, daily copies, the player list, weekly rosters, moves, practice reports, game calls, the RB ranking, the RB handcuffs, the WR ranking, the QB ranking, the manual reviews, the expected changes and the teammate news cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
+Current rosters, daily copies, the player list, weekly rosters, moves, practice reports, game calls, the RB ranking, the RB handcuffs, the WR ranking, the QB ranking, the TE ranking, the manual reviews, the expected changes and the teammate news cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
 
 The daily run only updates the current season. 2020 to 2025 were loaded once, on Dec 29, 2026, and don't change. Some things are missing in those older files:
 
@@ -72,7 +73,7 @@ All of them are free and need no password.
 | nflverse player stats | Box-score stats | After each group of games during the season. NFL corrections are usually in by Thursday. | `stats.py`, `advanced_stats.py` |
 | nflverse snap counts | Plays each player was on the field for (originally from Pro Football Reference) | Several times a day during the season | `stats.py` |
 | nflverse injuries | The NFL's weekly injury reports | Daily during the season | `stats.py` |
-| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py`, `rb_ranking.py`, `rb_handcuffs.py`, `wr_ranking.py`, `qb_ranking.py`, `practice_reports.py` |
+| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py`, `rb_ranking.py`, `rb_handcuffs.py`, `wr_ranking.py`, `qb_ranking.py`, `te_ranking.py`, `practice_reports.py` |
 | nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `stats.py`, `weather.py`, `expert_ranks.py`, `qb_ranking.py`, `practice_reports.py` |
 | nflverse play-by-play | Notes such as "was injured during the play", who touched the ball, and how each play went | After each group of games during the season | `skip_games.py`, `advanced_stats.py`, `bailout_points.py`, `rb_handcuffs.py` |
 | [practice-report-archive](https://github.com/russellkt/practice-report-archive) | Who practiced on each day, copied from the NFL's injury page | Evenings, Wednesday to Saturday, during the season. Some days are missing. | `practice_reports.py` |
@@ -651,9 +652,9 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 ### Game calls
 
 **Files:** `data/game_calls.csv`
-**Source:** Santi's decisions, typed in by hand. **Script:** none; `scripts/rb_ranking.py`, `scripts/wr_ranking.py`, `scripts/qb_ranking.py` and `scripts/manual_reviews.py` read it
+**Source:** Santi's decisions, typed in by hand. **Script:** none; `scripts/rb_ranking.py`, `scripts/wr_ranking.py`, `scripts/qb_ranking.py`, `scripts/te_ranking.py` and `scripts/manual_reviews.py` read it
 
-**One row is** one call on which of a player's games count, made for a compelling reason. For a running back it replaces his last 5 healthy games, and for a receiver or quarterback his full season. See the rule for [running backs](rb-formula.md#when-something-big-changes), [receivers](wr-formula.md#which-games-count) and [quarterbacks](qb-formula.md#which-games-count).
+**One row is** one call on which of a player's games count, made for a compelling reason. For a running back it replaces his last 5 healthy games, and for a receiver, quarterback or tight end his full season. See the rule for [running backs](rb-formula.md#when-something-big-changes), [receivers](wr-formula.md#which-games-count), [quarterbacks](qb-formula.md#which-games-count) and [tight ends](te-formula.md#which-games-count).
 
 | Column | Meaning |
 |---|---|
@@ -811,6 +812,42 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `call_reason` | Why, from the call; blank without one |
 | `rank_without_call` | His rank if no quarterback had a call; blank without a call |
 | `points_without_call` | His expected points on all his healthy starts; blank without a call |
+
+### TE ranking
+
+**Files:** `data/te_ranking_<season>.csv`
+**Source:** our own tables, plus nflverse weekly rosters for who is active. **Script:** `scripts/te_ranking.py`, using the code in `scripts/wr_ranking.py`
+
+**One row is** one tight end, ranked for the rest of the season. The [TE formula](te-formula.md) explains the score. The expert ranks are FantasyPros', through DynastyProcess.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `through_week` | The last week of games included |
+| `rank` | Our rank, where 1 is best |
+| `player_id` | Sleeper's player number |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `nfl_team` | The team he plays for now |
+| `injury_status` | Sleeper's status when the script ran; blank if none |
+| `healthy_games` | His healthy games this season, at least 3 |
+| `weeks_used` | The weeks that counted: all his healthy games, unless Santi made a call |
+| `target_share` | His share of his team's targets, where 0.274 is 27.4% |
+| `production` | Points per game from catches, yards and touchdowns, pulled toward the average |
+| `team_pass` | His team's adjusted yards per attempt in those games |
+| `team_pass_rank` | Where that would rank among the 32 teams, where 1 is best |
+| `expected_tds` | Team passing touchdowns per game times his target share; not part of the score |
+| `actual_tds` | Receiving touchdowns he scored per game |
+| `score` | 35% target share, 50% production and 15% team passing, where 0 is an average relevant tight end |
+| `expected_points` | Points in a typical game |
+| `expert_rank` | The experts' rank at tight end |
+| `expert_date` | Date of those expert ranks |
+| `gap` | Expert rank minus ours; a plus means we're higher on him |
+| `your_call` | "yes" if one of Santi's calls is in force |
+| `call_kind` | The kind of reason, from the call; blank without one |
+| `call_reason` | Why, from the call; blank without one |
+| `rank_without_call` | His rank if no tight end had a call; blank without a call |
+| `points_without_call` | His expected points on all his healthy games; blank without a call |
 
 ### Manual reviews
 

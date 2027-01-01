@@ -2,7 +2,7 @@
 
 How this project's GitHub setup works, how it was built, and every assumption behind the data, with the reason for each.
 
-Its companions are the [data guide](data-guide.md), which lists every source, table and column, and the [RB formula](rb-formula.md), [WR formula](wr-formula.md) and [QB formula](qb-formula.md), which explain how players get ranked.
+Its companions are the [data guide](data-guide.md), which lists every source, table and column, and the [RB formula](rb-formula.md), [WR formula](wr-formula.md), [QB formula](qb-formula.md) and [TE formula](te-formula.md), which explain how players get ranked.
 
 **When a rule changes, this page shows the current rule.** Older versions that matter are under [Changed or dropped](#changed-or-dropped).
 
@@ -17,7 +17,7 @@ Its companions are the [data guide](data-guide.md), which lists every source, ta
 
 ### Scripts
 
-The daily run uses the first sixteen, in this order, because later ones read what earlier ones saved.
+The daily run uses the first seventeen, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -34,6 +34,7 @@ The daily run uses the first sixteen, in this order, because later ones read wha
 | `rb_handcuffs.py` | Ranks the backups who would do best if their starter went down |
 | `wr_ranking.py` | Ranks wide receivers and applies Santi's calls |
 | `qb_ranking.py` | Ranks starting quarterbacks, applies Santi's calls and takes points off for missing receivers |
+| `te_ranking.py` | Ranks tight ends with the code in `wr_ranking.py` and its own numbers, and applies Santi's calls |
 | `manual_reviews.py` | Lists running backs and receivers whose rank may need a look |
 | `practice_reports.py` | Saves how much each player practiced on each day before a game |
 | `expected_changes.py` | Lists players whose points should drop when a teammate is back |
@@ -89,6 +90,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [32](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/32) | Dec 31, 2026 | The expected changes when a teammate is back, in the daily run |
 | [33](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/33) | Jan 1, 2027 | The QB ranking and Santi's call on Cam Ward, in the daily run |
 | [34](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/34) | Jan 1, 2027 | The right week on expected changes while a week is under way |
+| [35](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/35) | Jan 1, 2027 | The TE ranking and Santi's call on Tyler Warren, in the daily run |
 
 Dates are US Central time.
 
@@ -110,7 +112,7 @@ The test results quoted below came from one-off analyses done while building. Th
 |---|---|---|---|
 | A1 | The repository is public | GitHub's free web hosting for the app needs it. The tradeoff is that anyone can see the league's team names, usernames and moves. | Santi |
 | A2 | Everything runs online | Nothing to install, and the laptop can be off | Agreed |
-| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later, the RB, handcuff, WR and QB rankings, and the manual reviews | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
+| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later, the RB, handcuff, WR, QB and TE rankings, and the manual reviews | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
 | A4 | One run does everything, one at a time | Two runs saving at the same moment could block each other | Default |
 | A5 | If one part fails, the rest still saves | One broken source shouldn't cost us the others | Default |
 | A6 | Each season has its own files | Santi asked that 2027 never erase 2026. Tested with a pretend 2027 season: all 2026 files stayed the same. | Agreed |
@@ -400,6 +402,12 @@ The formula, the review rules and their assumptions are in the [WR formula](wr-f
 The formula and its assumptions are in the [QB formula](qb-formula.md). It reads the same `data/game_calls.csv`, and it gets each team's points from nflverse's schedule. It also reads `data/teammate_news.csv` to learn whether a missing receiver is done for the season.
 
 **Checked when built:** the 27 quarterbacks came out in the order Santi approved on Jan 1, 2027, and pretending Carnell Tate was ruled out moved Cam Ward from 12th to 14th.
+
+### TE ranking
+
+The formula and its assumptions are in the [TE formula](te-formula.md). It reads the same `data/game_calls.csv`. The steps are the receivers' steps, so `te_ranking.py` holds only the tight ends' numbers and `wr_ranking.py` does the work.
+
+**Checked when built:** the top ten came out in the order Santi approved on Jan 1, 2027, apart from his call, which moves Tyler Warren from 8th to 4th. The WR ranking file didn't change at all.
 
 ### Expected changes
 

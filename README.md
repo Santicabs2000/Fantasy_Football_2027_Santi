@@ -8,3 +8,4 @@ This is just an AI learning project and using fantasy football as a vehicle
 - [RB formula](docs/rb-formula.md): how running backs get ranked, and every assumption with the reason for it.
 - [WR formula](docs/wr-formula.md): how receivers get ranked, which players get flagged for a review, and every assumption with the reason for it.
 - [QB formula](docs/qb-formula.md): how quarterbacks get ranked, and every assumption with the reason for it.
+- [TE formula](docs/te-formula.md): how tight ends get ranked, and every assumption with the reason for it.

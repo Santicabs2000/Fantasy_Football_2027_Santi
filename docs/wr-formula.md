@@ -2,7 +2,7 @@
 
 How the wide receiver rankings work, how players get flagged for a manual review, and every assumption behind both, with the reason and whose call it was.
 
-Its companions are the [RB formula](rb-formula.md), the [data guide](data-guide.md), which explains the columns, and the [build guide](build-guide.md), which covers how the data was built.
+Its companions are the [RB formula](rb-formula.md), the [TE formula](te-formula.md), which reuses these steps with its own numbers, the [data guide](data-guide.md), which explains the columns, and the [build guide](build-guide.md), which covers how the data was built.
 
 **Status on Dec 31, 2026:** the formula is settled. `scripts/wr_ranking.py` builds the ranking and saves it in `data/wr_ranking_<season>.csv`, every day at 3:30 AM Eastern. The [manual reviews](#manual-reviews) update in the same run.
 

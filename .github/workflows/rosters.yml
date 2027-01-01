@@ -22,6 +22,7 @@ on:
       - scripts/rb_handcuffs.py
       - scripts/wr_ranking.py
       - scripts/qb_ranking.py
+      - scripts/te_ranking.py
       - scripts/manual_reviews.py
       - scripts/practice_reports.py
       - scripts/expected_changes.py
@@ -118,6 +119,12 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/qb_ranking.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Uses the same code as the receivers, and the calls for tight ends.
+      - name: Rank the tight ends
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/te_ranking.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Uses the RB and WR rankings saved above, plus the reports in data/teammate_news.csv.
       - name: List the manual reviews

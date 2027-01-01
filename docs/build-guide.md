@@ -85,6 +85,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [29](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/29) | Dec 30, 2026 | Day-by-day practice reports |
 | [30](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/30) | Dec 31, 2026 | The WR ranking, Santi's four receiver calls and the manual review list, all in the daily run |
 | [31](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/31) | Dec 31, 2026 | The plan for a daily news check on injured teammates, in the documents |
+| [32](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/32) | Dec 31, 2026 | The expected changes when a teammate is back, in the daily run |
 
 Dates are US Central time.
 
@@ -402,13 +403,13 @@ The script starts from the teammates. It finds every running back, receiver and 
 |---|---|---|---|
 | C1 | Labels are for changes of 3 to 5 points and of 5 or more | Smaller changes are noise | Santi |
 | C2 | The list is found by a script every day, starting from the absent teammates | The first list was put together by hand and missed receivers such as Harrison Wallace III, and backs on waivers | Santi |
-| C3 | A back's drop comes from the teammate's workload, not from games they played together | Many pairs have hardly played together. Fitted on 2020 to 2026; the test is below. | Default |
-| C4 | Receivers get a label with no size | They did drop, but nothing we tried predicted how much. Comparing a receiver's games with and without the teammate had no link to what happened next. | Default |
-| C5 | For receivers, the teammate must have missed at least 60% of the counted games | Their ranking counts the whole season, so a short absence barely shows in it | Default |
+| C3 | A back's drop comes from the teammate's workload, not from games they played together | Many pairs have hardly played together. Fitted on 2020 to 2026; the test is below. | Agreed |
+| C4 | Receivers get a label with no size | They did drop, but nothing we tried predicted how much. Comparing a receiver's games with and without the teammate had no link to what happened next. | Agreed |
+| C5 | For receivers, the teammate must have missed at least 60% of the counted games | Their ranking counts the whole season, so a short absence barely shows in it | Agreed |
 | C6 | A real role is a workload of 8+ for a back, or 14.5% of team targets for a receiver or tight end, over at least three games with the team | The same cutoffs as the manual reviews | Default |
 | C7 | The teammate must have been hurt | A healthy player who was benched isn't coming back to his old role | Default |
 | C8 | A teammate who is out "could be back" next week if he practiced, or if he isn't ruled out and isn't listed as missing practice. "Already back" means he played the last game after missing at least two in a row. | A script can see these signs. It can't read the news. | Default |
-| C9 | There are no labels for a boost | When a teammate went down, others usually gained less than 3 points. The exception, a lead back's backup, is covered by the handcuff ranking. | Default |
+| C9 | There are no labels for a boost | When a teammate went down, others usually gained less than 3 points. The exception, a lead back's backup, is covered by the handcuff ranking. | Agreed |
 | C10 | Only players expected to score at least 5 points are listed | The test only covered them | Default |
 | C11 | If several teammates qualify, only one sets the size | Adding them up wasn't tested. The others are named in the table. | Default |
 

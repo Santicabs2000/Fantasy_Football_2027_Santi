@@ -506,7 +506,7 @@ One page with four tabs: Rankings, Reviews, Trades and Stashes. The KPIs and "Ho
 
 | Code | What we assume | Why | Whose call |
 |---|---|---|---|
-| D1 | GitHub Pages hosts it | It's free, it updates in the same run as the data, and it needs no new account | Default |
+| D1 | GitHub Pages hosts it | It's free, it updates in the same run as the data, and it needs no new account | Agreed |
 | D2 | It's rebuilt after every data run, even if one step of the run failed | A table that failed keeps its last good version, so the page still works | Default |
 | D3 | If the page's numbers don't match the rankings, nothing is published and the older page stays up | An old page with its date showing is better than a wrong one | Default |
 | D4 | The time of the last build is at the top of the rankings | An old page is then easy to spot | Default |

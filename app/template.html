@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Fantasy rankings app</title>
+<title>Trust Me Bro</title>
 <meta name="robots" content="noindex">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Fantasy"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-title" content="Trust Me Bro"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#ffffff">
 <link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png"><link rel="manifest" href="manifest.json">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
@@ -23,7 +23,7 @@ h2{font-size:23px}
 #player header :focus-visible{outline-color:#fff}
 .in{max-width:620px;margin:auto;padding-inline:16px}
 header .in{padding-block:18px 16px}
-header h1{font-size:36px}#player header .in{padding-block:12px 12px}#player h1{font-size:32px}#player section{padding-block:14px}header p{margin:4px 0 0;font-size:15px}
+header h1{font-size:36px}header .nm{margin:0 0 2px;font-weight:600;color:var(--ink)!important}#player header .in{padding-block:12px 12px}#player h1{font-size:32px}#player section{padding-block:14px}header p{margin:4px 0 0;font-size:15px}
 .row,.cols{display:grid;grid-template-columns:28px minmax(0,1fr) 74px 40px 40px 20px;gap:7px;align-items:center;width:100%;text-align:left;padding-inline:max(16px,calc(50vw - 294px))}
 .cols{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:2px solid var(--ink);font-size:13px;line-height:1.15;font-weight:600;color:var(--soft);padding-block:8px}
 .cols>:nth-child(n+4),.row>:nth-child(n+4){text-align:right}
@@ -145,7 +145,7 @@ th:first-child,td:first-child{text-align:left}
 .kx{display:flex;padding-right:36px;font:600 15px/22px "Barlow Condensed","Arial Narrow",sans-serif;text-align:center;color:var(--soft)}.kx span{flex:1}.kx .on{background:#111;color:#fff;border-radius:0 0 5px 5px}
 .kn{background:#f0f0f0;border-radius:10px;padding:10px 12px;font-size:15px;line-height:1.4;margin:0 0 4px!important}.kn b{font-weight:600}</style></head><body>
 <main id="list">
-<header><div class="in"><div class="hd"><h1>Rankings</h1><span class="hb2"><button id="b-kpi">KPIs</button><button id="b-how">How it works</button></span></div><p id="when"></p><div class="pos" role="group" aria-label="Position"><button data-pos="">FLEX</button><button data-pos="RB">RB</button><button data-pos="WR">WR</button><button data-pos="QB">QB</button><button data-pos="TE">TE</button></div></div></header>
+<header><div class="in"><p class="nm">Trust Me Bro</p><div class="hd"><h1>Rankings</h1><span class="hb2"><button id="b-kpi">KPIs</button><button id="b-how">How it works</button></span></div><p id="when"></p><div class="pos" role="group" aria-label="Position"><button data-pos="">FLEX</button><button data-pos="RB">RB</button><button data-pos="WR">WR</button><button data-pos="QB">QB</button><button data-pos="TE">TE</button></div></div></header>
 <div id="ranked">
 <div class="in find"><input id="q" type="search" placeholder="Search players" aria-label="Search players" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"></div>
 <div class="in filt" role="group" aria-label="Filter players"><button id="f-all">All</button><button id="f-mine">My team</button><button id="f-free">Waivers</button><select id="f-team" aria-label="Another team"></select></div>
@@ -158,7 +158,7 @@ th:first-child,td:first-child{text-align:left}
 <p><b>Drop expected</b> means a teammate with a real role missed most of the games behind his points, and is coming back or just did. Red means a drop of 3 or more. Outlined means we expect a drop but can't size it. They don't change the points or the order. 2027 labels don't affect Week 17.</p>
 <p><b>Points</b> is the PPR score we'd expect in a typical week.</p>
 <p><b>Gap</b> is how many spots higher (+) or lower (−) we have him than the experts at his position. Gaps of 10 or more are in color.</p>
-<p><b>Arrow</b> shows a change in how much he's used. RBs, WRs and TEs: his last 2 healthy games against the 3 before. For a running back, it means his workload (carries plus 1.9 for each target) changed by at least 30%. For a WR or TE, it means his share of his team's targets changed by at least 50%. QBs: his passes plus runs over his last 3 starts that count, at least 20% above or below his median in the earlier ones. He needs 3 earlier starts.</p>
+<p><b>Arrow</b> shows a change in how much he's used. <b>RBs:</b> his workload (carries plus 1.9 for each target) in his last 2 healthy games is at least 30% above or below the 3 before. <b>WRs and TEs:</b> his share of his team's targets in his last 3 healthy games is at least 40% above or below his median in the earlier ones, and at least 5 points, such as 15% to 21%. <b>QBs:</b> his passes plus runs in his last 3 starts that count are at least 20% above or below his median in the earlier ones. All but RBs need 3 earlier games.</p>
 <p><b>WR1, RB1, QB1, TE1</b> and so on is his rank at his own position. FLEX lists RBs and WRs, and a search there finds QBs and TEs too.</p>
 <p><b>Receivers out</b> beside a QB means good receivers are out and his points are already lower for it.</p>
 <p id="src"></p></div>
@@ -217,13 +217,14 @@ const M=/*META*/{};
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const day=s=>{const[y,m,d]=s.split('-');return new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric'})};
 const built=new Date(M.built).toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
-const CUT={RB:.3,WR:.5,QB:.2,TE:.5},FIRST=60;
+// A WR or TE also needs a change of 5 points in target share, so a player who barely gets targets has no arrow.
+const CUT={RB:.3,WR:.4,QB:.2,TE:.4},STEP={WR:5,TE:5},FIRST=60;
 // Players Santi likes. Stars he adds or removes are remembered on this device only.
 let likes={},showAll=false,ys={},from='',at='',who='all',role='',kind='cuffs',freeOnly=false;
 try{likes=JSON.parse(localStorage.getItem('likes'))||likes}catch(e){}
 const ltext=l=>`Drop expected: ${l.lv==5?'5+ points':l.lv==3?'3 to 5 points':'size unknown'}, ${esc(l.when)}`;
 const star=(on,c='star')=>`<svg class="${c}" viewBox="0 0 24 24" role="img" aria-label="${on?'You like him':'Not starred'}" fill="${on?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2.8l2.8 6 6.5.8-4.8 4.5 1.3 6.5L12 17.4l-5.8 3.2 1.3-6.5L2.7 9.6l6.5-.8z"/></svg>`;
-const dir=p=>p.tr===null?'':p.tr>=CUT[p.pos]?'up':p.tr<=-CUT[p.pos]?'dn':'';
+const dir=p=>p.tr===null||Math.abs(p.t2-p.t3)<(STEP[p.pos]||0)?'':p.tr>=CUT[p.pos]?'up':p.tr<=-CUT[p.pos]?'dn':'';
 const arrow=d=>d?`<svg class="arr ${d}" viewBox="0 0 24 24" role="img" aria-label="Trend ${d=='up'?'up':'down'}" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="${d=='up'?'M12 20V4M5 11l7-7 7 7':'M12 4v16M5 13l7 7 7-7'}"/></svg>`:'';
 const sign=g=>g===null?'–':g>0?'+'+g:g<0?'−'+-g:'0';
 const TAG={Questionable:'Q',Doubtful:'D'},tag=(p,full)=>p.st?`<span class="tag" aria-label="${esc(p.st)}">${esc(full?p.st:TAG[p.st]||p.st)}</span>`:'';
@@ -367,7 +368,7 @@ ${Q?qtiles(p):`<button class="tile" data-go="w"><b class="big">${R?p.ts.toFixed(
 ${hc?`<p class="sub">If ${esc(hc.s)} goes down, we'd expect ${hc.p.toFixed(1)} points a game. Handcuff rank: ${hc.r} of ${S.cuffs.length}.</p>`:''}
 </div></section></div>
 <div data-p="g"><section><div class="in"><h2>Last ${p.last.length} healthy ${Q?'starts':'games'}${o?`, plus ${o} from 2025`:''}</h2>${Q?qgames(p):`<table><thead><tr><th>Week</th>${R?'<th>Targets</th><th>Catches</th><th>Yards</th>':'<th>Carries</th><th>Targets</th>'}<th>PPR</th></tr></thead><tbody>${[...p.last,...p.old.slice().reverse()].map(g=>`<tr><td>${g.y?g.y+' Week ':''}${g.w} vs ${g.opp}</td>${R?`<td>${g.t}</td><td>${g.c}</td><td>${g.yd}</td>`:`<td>${g.c}</td><td>${g.t}</td>`}<td><b>${g.p.toFixed(1)}</b></td></tr>`).join('')}</tbody></table>`}</div></section></div>
-<div data-p="w"><section><div class="in"><h2>${Q?'Passing and running points':R?'Share of team targets':'Workload'} by week</h2>${t?`<p>${arrow(t)} ${p.t2}${pc} ${Q?'passes and runs a game ':R?'':'a game '}over his last ${Q?3:2}, ${t=='up'?'up':'down'} from ${Q?`a median of ${p.t3} in his earlier starts`:`${p.t3}${pc} in the 3 before`}.</p>`:''}
+<div data-p="w"><section><div class="in"><h2>${Q?'Passing and running points':R?'Share of team targets':'Workload'} by week</h2>${t?`<p>${arrow(t)} ${p.t2}${pc} ${Q?'passes and runs a game ':R?'':'a game '}over his last ${Q||R?3:2}, ${t=='up'?'up':'down'} from ${Q||R?`a median of ${p.t3}${pc} in his earlier ${Q?'starts':'healthy games'}`:`${p.t3} in the 3 before`}.</p>`:''}
 <p class="sub" id="say" aria-live="polite">${say(p,end)}</p>
 <div class="plot" ${cols}>${grid.join('')}${Array.from({length:n},(_,i)=>{const k=slot(i),g=A[k];return g?`<button class="${g.u?'u':''}" data-w="${k}" style="--h:${g.l/top*100}%" aria-pressed="false" aria-label="${wk(g)}, ${Q?'points':R?'target share':'workload'} ${g.l}${pc}"></button>`:off(i)?'<div class="bye" role="img" aria-label="Bye week"><span>Bye</span></div>':'<span></span>'}).join('')}</div>
 <div class="wk" ${cols}>${Array.from({length:n},(_,i)=>`<span>${o?i<o?p.old[i].w:i==o?'':i-o:i+1}</span>`).join('')}${o?`<span class="yr" style="grid-column:1/span ${o+1}">2025</span><span class="yr" style="grid-column:${o+2}/-1">2026</span>`:''}</div>
@@ -501,9 +502,9 @@ RB:{title:'Workload + 10 × expected TDs',avg:'Everyone starts at',names:['Carri
  steps:e=>[['Workload',`${f1(e.c)} carries + 1.9 × ${f1(e.t)} targets = ${f1(e.wl)}`],['Expected TDs',`${e.tm} runs in ${f1(e.run)} TDs a game and he gets ${pc(e.cs)} of the carries. It throws ${f1(e.pas)} and he gets ${pc(e.ts)} of the targets. That makes about ${e.x.toFixed(2)} TDs a game for him.`],['Score',`${f1(e.wl)} + 10 × ${e.x.toFixed(2)} = ${f1(e.s)}`],['Points in a typical week',`${f1(e.base)} + ${e.slope.toFixed(2)} × ${f1(e.s)} = ${f1(e.end)}`]],
  rules:["A call ends once he has 5 healthy games since the change, or when the teammate it depends on is back.|1","If a call is about how two backs split the work, both are judged on the same games.|1","Handcuffs are ranked only on points if they start. Once the starter is out, his backup comes off that list."]},
 WR:{title:'30% target share + 40% production + 30% team passing',avg:'Average top WR',names:['Target share','Production','Team passing'],
- defs:[['Target share',"His targets divided by his team's. It's the part that lasts best."],['Production','PPR points a game from catches, yards and TDs. '+MIXED],['Team passing',"How well his team throws: yards per pass, plus 20 yards for each TD, minus 45 for each interception."]],rules:["A call lasts until you remove it, or until the teammate it depends on is back.|1"]},
+ defs:[['Target share',"His targets divided by his team's. It's the part that lasts best."],['Production','PPR points a game from catches, yards and TDs. '+MIXED],['Team passing',"How well his team throws: yards per pass, plus 20 yards for each TD, minus 45 for each interception."]],rules:["A call lasts until you remove it, or until the teammate it depends on is back.|1","The trend arrow compares his last 3 healthy games with his own median in the earlier ones. It shows when his share of the targets is up or down by 40% or more, and by at least 5 points, such as 15% to 21%.|1"]},
 TE:{title:'35% target share + 50% production + 15% team passing',avg:'Average top TE',names:['Target share','Production','Team passing'],
- defs:[['Target share',"His targets divided by his team's. It was the best single clue to what a TE does next."],['Production','PPR points a game from catches, yards and TDs. '+MIXED],['Team passing',"How well his team throws: yards per pass, plus 20 yards for each TD, minus 45 for each interception. It counts half as much as it does for WRs."]],rules:["A call lasts until you remove it, or until the teammate it depends on is back.|1","Spotlight only shows TEs in our top 10."]},
+ defs:[['Target share',"His targets divided by his team's. It was the best single clue to what a TE does next."],['Production','PPR points a game from catches, yards and TDs. '+MIXED],['Team passing',"How well his team throws: yards per pass, plus 20 yards for each TD, minus 45 for each interception. It counts half as much as it does for WRs."]],rules:["A call lasts until you remove it, or until the teammate it depends on is back.|1","Spotlight only shows TEs in our top 10.","The trend arrow compares his last 3 healthy games with his own median in the earlier ones. It shows when his share of the targets is up or down by 40% or more, and by at least 5 points, such as 15% to 21%.|1"]},
 QB:{title:'40% passing + 40% running + 20% team points',avg:'Average top QB',names:['Passing','Running','Team points','Receivers out'],
  defs:[['Passing points','From yards, TDs and interceptions, per healthy start.'],['Running points','From rushing yards and TDs, per healthy start. Running holds up better than passing from one half of a season to the next.'],['Team points','All the points his NFL team scores in a game.']],
  steps:e=>[['His averages',`Over ${e.k} starts: ${f1(e.v[0])} passing points, ${f1(e.v[1])} running points and ${f1(e.v[2])} team points a game. TDs count half as scored and half as expected, so luck matters less.`],['Mix in 8 average games',`This keeps a few hot starts from carrying a QB. He goes to ${f1(e.x[0])}, ${f1(e.x[1])} and ${f1(e.x[2])}.`],['Compare with the average top-24 QB',`That's ${f1(e.m[0])}, ${f1(e.m[1])} and ${f1(e.m[2])}. Each gap is weighted 40, 40 and 20, then turned into points.`],['Add it up',`${f1(e.start)} for an average top QB ${e.add.map(a=>(a<0?'− ':'+ ')+f1(Math.abs(a))).join(' ')} = ${f1(e.end)}`]],

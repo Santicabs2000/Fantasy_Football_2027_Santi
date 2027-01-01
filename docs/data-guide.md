@@ -862,7 +862,7 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `name` | Player name |
 | `position` | RB or WR |
 | `nfl_team` | The team he plays for now |
-| `when` | The next week, such as `Week 17`; `no sign yet` if the teammate isn't close; `next season` if only Week 17 is left and the teammate isn't close |
+| `when` | The team's next week, such as `Week 17`; `no sign yet` if the teammate isn't close; `next season` if only Week 17 is left and the teammate isn't close, or if the team has already played in Week 17 |
 | `label` | `5+`, `3 to 5` or `size unknown`. Receivers always get `size unknown`. |
 | `points_now` | His expected points in a typical game |
 | `points_then` | His expected points with the teammate back; blank for receivers |

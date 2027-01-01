@@ -88,6 +88,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [31](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/31) | Dec 31, 2026 | The plan for a daily news check on injured teammates, in the documents |
 | [32](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/32) | Dec 31, 2026 | The expected changes when a teammate is back, in the daily run |
 | [33](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/33) | Jan 1, 2027 | The QB ranking and Santi's call on Cam Ward, in the daily run |
+| [34](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/34) | Jan 1, 2027 | The right week on expected changes while a week is under way |
 
 Dates are US Central time.
 
@@ -420,6 +421,7 @@ The script starts from the teammates. It finds every running back, receiver and 
 | C9 | There are no labels for a boost | When a teammate went down, others usually gained less than 3 points. The exception, a lead back's backup, is covered by the handcuff ranking. | Agreed |
 | C10 | Only players expected to score at least 5 points are listed | The test only covered them | Default |
 | C11 | If several teammates qualify, only one sets the size | Adding them up wasn't tested. The others are named in the table. | Default |
+| C12 | While a week is under way, teams that haven't played yet still have that week ahead | Before this, one Thursday game moved every label on to the next week, so "Week 17" became "Week 18" on Jan 1, 2027 | Default |
 
 **The test, 2020 to 2026.** We rebuilt each week's list using only what was known then. Then we compared a player's expected points with what he scored in his next two to four games beside the returning teammate. Each player and teammate count once per season.
 

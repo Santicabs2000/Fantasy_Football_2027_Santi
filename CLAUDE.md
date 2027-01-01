@@ -21,6 +21,8 @@ Any pull request that adds or changes a source, table, column, script, workflow,
 4. Add the pull request to "How it was built", and clear any open question it settles.
 5. Commit the new or changed CSV files too, then run `python3 scripts/check_docs.py`.
 
+A change to a formula, rule or source also updates the app's "How it works" page, whose wording is typed in `app/template.html` (`HOW`, `ALLRULES` and `SRC`).
+
 The check only compares names. It can't tell whether an explanation or a cutoff is out of date, so read the affected section.
 
 ## This repository is public

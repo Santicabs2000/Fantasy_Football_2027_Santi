@@ -1,0 +1,65 @@
+name: Publish the app
+
+# When it runs: after every "Update league data" run on main, when a change to the
+# app reaches main, and when someone presses "Run workflow". On pull requests
+# that change the app it only builds the page, as a test, and publishes nothing.
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - app/**
+      - .github/workflows/app.yml
+  pull_request:
+    paths:
+      - app/**
+      - .github/workflows/app.yml
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # After a data run, main is newer than the copy that started the run.
+      - name: Get the newest files from this repository
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+
+      - name: Get Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Get numpy, which the app's math uses
+        run: pip install numpy==2.5.3
+
+      # Stops here if the page's numbers don't match the rankings. The page
+      # that's already up then stays up.
+      - name: Build the page
+        run: python app/build.py site
+
+      - name: Hand the page to GitHub Pages
+        if: ${{ github.event_name != 'pull_request' }}
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  publish:
+    needs: build
+    if: ${{ github.event_name != 'pull_request' }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    concurrency: publish-app
+    steps:
+      - name: Put the page online
+        id: publish
+        uses: actions/deploy-pages@v5

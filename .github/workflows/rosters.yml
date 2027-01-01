@@ -157,3 +157,13 @@ jobs:
           git diff --cached --quiet && echo "Nothing changed." && exit 0
           git commit -m "Update league data"
           git push
+
+  # Builds the app from the files saved above, even if one of the steps failed.
+  app:
+    needs: update
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/app.yml

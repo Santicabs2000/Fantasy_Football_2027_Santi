@@ -9,6 +9,7 @@ Its companion is the [build guide](build-guide.md), which covers how the project
 Everything refreshes in one run, **every day at 3:30 AM Eastern**. GitHub starts one of its own computers, runs the scripts, and saves whatever changed. It can start late, sometimes by most of an hour. The exceptions are [game calls](#game-calls) and [teammate news](#teammate-news), which are typed in.
 
 - **To update sooner,** open [Update league data](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/actions/workflows/rosters.yml) and press **Run workflow**.
+- **The web app** is rebuilt from these tables at the end of every run.
 - **If part of a run fails,** that page shows a red X. The table that failed keeps its last good version, and the others still save.
 - **A daily run doesn't mean daily changes.** A table only changes when its source has something new. Anything a source posts after 3:30 AM arrives with the next day's run.
 
@@ -89,6 +90,8 @@ All of them are free and need no password.
 **Credit:** `pfr_` stats are from Pro Football Reference, through nflverse. Charting is FTN Data via nflverse, and expected stats are from ffopportunity by ffverse. FTN and ffopportunity data are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and we changed them by adding plays up by player and rescoring points for this league. That license also covers the `ftn_` and `exp_` columns here.
 
 nflverse is a volunteer project that publishes NFL data [on GitHub](https://github.com/nflverse/nflverse-data). Its update times above come from [its own schedule page](https://github.com/nflverse/nflreadr/blob/main/vignettes/articles/nflverse_data_schedule.Rmd), read on Dec 30, 2026.
+
+The web app also uses nflverse's draft picks for 2025 and 2026. They were saved once, in `app/draft_picks.csv`, and don't refresh. They need replacing after the 2027 draft.
 
 ## Columns that appear in many tables
 

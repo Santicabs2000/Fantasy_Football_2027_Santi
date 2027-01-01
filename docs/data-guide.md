@@ -42,6 +42,8 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [TE ranking](#te-ranking) | One tight end | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
 | [Manual reviews](#manual-reviews) | One player flagged for one reason | Replaces the season's file | After new stats, injury statuses, calls or teammate news |
 | [Expected changes](#expected-changes) | One player whose points should drop when a teammate is back | Replaces the season's file | After new stats, injury statuses, practice reports or calls |
+| [Ranking history](#ranking-history) | One player in our ranks on one date | Adds today's ranks, drops copies no expert list will use | Every day during the season |
+| [Accuracy](#accuracy) | One player in one week's lists, ours and the experts' | Rebuilds the season from its first list | After each full week of games, and when new expert ranks arrive |
 | [Teammate news](#teammate-news) | One report on an absent player | Nothing; Claude's daily news check will update it from a week before the 2027 season | Not until then |
 
 "Rebuilds" means the run downloads every week again, so corrections to old weeks come through. If the new download is missing a week we already have, the run keeps the old file and stops with an error.
@@ -912,6 +914,53 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `teammate_last_week` | The last week he played |
 | `teammate_role` | A back's workload per game, or a receiver's or tight end's share of team targets (0.20 is 20%) |
 | `other_teammates` | Others who also qualify, split by ` / ` |
+
+### Ranking history
+
+**Files:** `data/ranking_history_<season>.csv`
+**Source:** our own four rankings. **Script:** `scripts/accuracy.py`
+
+**One row is** one player in our ranks, as they stood on one date. Santi's calls are included, because that's what the app showed. The first copy is from Jan 1, 2027.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `saved_on` | The date the ranks were saved, US Eastern time |
+| `position` | RB, WR, QB or TE |
+| `rank` | His rank at his position that day |
+| `player_id` | Sleeper's player number |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `nfl_team` | His team that day |
+
+### Accuracy
+
+**Files:** `data/accuracy_<season>.csv`
+**Source:** our own tables, the FantasyPros expert ranks by way of DynastyProcess, and nflverse's schedule and weekly rosters. **Script:** `scripts/accuracy.py`
+
+**One row is** one player who was in both our ranks and the experts' on one Friday, with where he finished. See [the rules](build-guide.md#kpis).
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `week` | The week the lists were for |
+| `list_date` | The date of the experts' list. Only games after it count. |
+| `kind` | `saved` if our ranks were stored before the games, `rebuilt` if the formula was run later on the games played by then |
+| `saved_on` | The date our ranks were saved; blank if rebuilt |
+| `position` | RB, WR, QB or TE |
+| `player_id` | Sleeper's player number |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `nfl_team` | His team when the list came out |
+| `our_list_rank` | His rank in our full list |
+| `expert_list_rank` | His rank in the experts' full list |
+| `counted` | "yes" if he counted in at least half of his team's games after that date |
+| `our_rank` | Our rank for him among the players who counted; blank if he didn't |
+| `expert_rank` | The experts' rank for him among the same players |
+| `finish` | His rank by median weekly score among the same players |
+| `median_points` | His median weekly score after that date |
+| `games_counted` | Games that went into it, including 0s for games he sat out healthy |
+| `team_games` | Games his team played after that date, in finished weeks |
 
 ### Teammate news
 

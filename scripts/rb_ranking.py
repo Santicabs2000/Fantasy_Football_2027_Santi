@@ -180,12 +180,13 @@ def worth_a_look(backs, teams):
     return notes
 
 
-def healthy_games(season, games, position="RB"):
+def healthy_games(season, games, position="RB", skipped=None):
     """Each player's healthy games at one position in one season, oldest first."""
-    skipped = {
-        (row["week"], row["gsis_id"]) for row in read(f"skip_games_{season}.csv")
-        if row["remove"] == "yes"
-    }
+    if skipped is None:
+        skipped = {
+            (row["week"], row["gsis_id"]) for row in read(f"skip_games_{season}.csv")
+            if row["remove"] == "yes"
+        }
     backs = defaultdict(list)
     for game in sorted(games, key=when):
         if game["position"] == position and game["player_id"] and (game["week"], game["gsis_id"]) not in skipped:

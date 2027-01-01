@@ -37,6 +37,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 | [RB ranking](#rb-ranking) | One running back | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
 | [RB handcuffs](#rb-handcuffs) | One backup running back | Replaces the season's file | After new stats, injury statuses, roster moves or calls |
 | [WR ranking](#wr-ranking) | One wide receiver | Replaces the season's file | After new stats, expert ranks, injury statuses or calls |
+| [QB ranking](#qb-ranking) | One starting quarterback | Replaces the season's file | After new stats, expert ranks, injury statuses, calls or teammate news |
 | [Manual reviews](#manual-reviews) | One player flagged for one reason | Replaces the season's file | After new stats, injury statuses, calls or teammate news |
 | [Expected changes](#expected-changes) | One player whose points should drop when a teammate is back | Replaces the season's file | After new stats, injury statuses, practice reports or calls |
 | [Teammate news](#teammate-news) | One report on an absent player | Nothing; Claude's daily news check will update it from a week before the 2027 season | Not until then |
@@ -45,7 +46,7 @@ In file names, `<season>` is a year such as 2026, and `<date>` is a day such as 
 
 ### Which seasons we have
 
-Current rosters, daily copies, the player list, weekly rosters, moves, practice reports, game calls, the RB ranking, the RB handcuffs, the WR ranking, the manual reviews, the expected changes and the teammate news cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
+Current rosters, daily copies, the player list, weekly rosters, moves, practice reports, game calls, the RB ranking, the RB handcuffs, the WR ranking, the QB ranking, the manual reviews, the expected changes and the teammate news cover 2026 only. The other tables have a file for **each season from 2020 to 2026**.
 
 The daily run only updates the current season. 2020 to 2025 were loaded once, on Dec 29, 2026, and don't change. Some things are missing in those older files:
 
@@ -71,8 +72,8 @@ All of them are free and need no password.
 | nflverse player stats | Box-score stats | After each group of games during the season. NFL corrections are usually in by Thursday. | `stats.py`, `advanced_stats.py` |
 | nflverse snap counts | Plays each player was on the field for (originally from Pro Football Reference) | Several times a day during the season | `stats.py` |
 | nflverse injuries | The NFL's weekly injury reports | Daily during the season | `stats.py` |
-| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py`, `rb_ranking.py`, `rb_handcuffs.py`, `wr_ranking.py`, `practice_reports.py` |
-| nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `stats.py`, `weather.py`, `expert_ranks.py`, `practice_reports.py` |
+| nflverse weekly rosters and player IDs | Links between ID systems, birth dates, jersey numbers, injured reserve, and where each WR lined up | Weekly rosters daily; player IDs regularly | `stats.py`, `skip_games.py`, `receiver_roles.py`, `rb_ranking.py`, `rb_handcuffs.py`, `wr_ranking.py`, `qb_ranking.py`, `practice_reports.py` |
+| nflverse schedules | Kickoff times, scores, stadiums, roofs | Every few minutes on game days | `stats.py`, `weather.py`, `expert_ranks.py`, `qb_ranking.py`, `practice_reports.py` |
 | nflverse play-by-play | Notes such as "was injured during the play", who touched the ball, and how each play went | After each group of games during the season | `skip_games.py`, `advanced_stats.py`, `bailout_points.py`, `rb_handcuffs.py` |
 | [practice-report-archive](https://github.com/russellkt/practice-report-archive) | Who practiced on each day, copied from the NFL's injury page | Evenings, Wednesday to Saturday, during the season. Some days are missing. | `practice_reports.py` |
 | [NOAA hourly records](https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly) | Rain, wind and temperature at airports (US government) | We've seen it run 2 to 3 days behind | `weather.py` |
@@ -82,7 +83,7 @@ All of them are free and need no password.
 | [FTN](https://ftnfantasy.com) | Hand-charted plays, such as drops, through nflverse | Several times a day, once FTN has charted a game. On Dec 29 only Monday's game was missing. | `advanced_stats.py` |
 | ESPN | Quarterback rating (QBR), through nflverse | Not listed on nflverse's schedule page | `advanced_stats.py` |
 | [ffopportunity](https://github.com/ffverse/ffopportunity) | What an average player would do with the same chances | It had every 2026 game on Dec 29 | `advanced_stats.py` |
-| News sites, each named and linked in its row | A few words on how long an injured player is out | Read by Claude; daily from a week before the 2027 season | `manual_reviews.py`, through `teammate_news.csv` |
+| News sites, each named and linked in its row | A few words on how long an injured player is out | Read by Claude; daily from a week before the 2027 season | `manual_reviews.py` and `qb_ranking.py`, through `teammate_news.csv` |
 
 **Credit:** `pfr_` stats are from Pro Football Reference, through nflverse. Charting is FTN Data via nflverse, and expected stats are from ffopportunity by ffverse. FTN and ffopportunity data are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and we changed them by adding plays up by player and rescoring points for this league. That license also covers the `ftn_` and `exp_` columns here.
 
@@ -650,9 +651,9 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 ### Game calls
 
 **Files:** `data/game_calls.csv`
-**Source:** Santi's decisions, typed in by hand. **Script:** none; `scripts/rb_ranking.py`, `scripts/wr_ranking.py` and `scripts/manual_reviews.py` read it
+**Source:** Santi's decisions, typed in by hand. **Script:** none; `scripts/rb_ranking.py`, `scripts/wr_ranking.py`, `scripts/qb_ranking.py` and `scripts/manual_reviews.py` read it
 
-**One row is** one call on which of a player's games count, made for a compelling reason. For a running back it replaces his last 5 healthy games, and for a receiver his full season. See the rule for [running backs](rb-formula.md#when-something-big-changes) and [receivers](wr-formula.md#which-games-count).
+**One row is** one call on which of a player's games count, made for a compelling reason. For a running back it replaces his last 5 healthy games, and for a receiver or quarterback his full season. See the rule for [running backs](rb-formula.md#when-something-big-changes), [receivers](wr-formula.md#which-games-count) and [quarterbacks](qb-formula.md#which-games-count).
 
 | Column | Meaning |
 |---|---|
@@ -771,6 +772,46 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `rank_without_call` | His rank if no receiver had a call; blank without a call |
 | `points_without_call` | His expected points on all his healthy games; blank without a call |
 
+### QB ranking
+
+**Files:** `data/qb_ranking_<season>.csv`
+**Source:** our own tables, plus nflverse's schedule for team points and its weekly rosters for who is active. **Script:** `scripts/qb_ranking.py`
+
+**One row is** one starting quarterback, ranked for the rest of the season. The [QB formula](qb-formula.md) explains the score. The expert ranks are FantasyPros', through DynastyProcess.
+
+| Column | Meaning |
+|---|---|
+| `season` | Season year |
+| `through_week` | The last week of games included |
+| `rank` | Our rank, where 1 is best |
+| `player_id` | Sleeper's player number |
+| `gsis_id` | The NFL's player number |
+| `name` | Player name |
+| `nfl_team` | The team he plays for now |
+| `injury_status` | Sleeper's status when the script ran; blank if none |
+| `healthy_starts` | His healthy starts this season, at least 3 |
+| `weeks_used` | The weeks that counted: all his healthy starts, unless Santi made a call |
+| `passing_points` | Passing points per start, with touchdowns counted half as scored and half as expected; before average games are mixed in |
+| `running_points` | Running points per start, counted the same way |
+| `team_points` | Points his NFL team scored per start, from every source |
+| `passing_tds` | Passing touchdowns he threw per start |
+| `expected_passing_tds` | What an average quarterback would throw on the same passes |
+| `rushing_tds` | Rushing touchdowns he scored per start |
+| `expected_rushing_tds` | What an average runner would score on the same runs |
+| `score` | 40% passing, 40% running and 20% team points, where 0 is an average relevant quarterback |
+| `points_before_injuries` | Points in a typical game, before missing receivers count |
+| `teammates_out` | Good receivers and tight ends who are out now, split by `;`; blank if none |
+| `teammate_change` | Points taken off for them, less the credit for starts he already made without them |
+| `expected_points` | Points in a typical game: `points_before_injuries` plus `teammate_change`. This sets the rank. |
+| `expert_rank` | The experts' rank at quarterback |
+| `expert_date` | Date of those expert ranks |
+| `gap` | Expert rank minus ours; a plus means we're higher on him |
+| `your_call` | "yes" if one of Santi's calls is in force |
+| `call_kind` | The kind of reason, from the call; blank without one |
+| `call_reason` | Why, from the call; blank without one |
+| `rank_without_call` | His rank if no quarterback had a call; blank without a call |
+| `points_without_call` | His expected points on all his healthy starts; blank without a call |
+
 ### Manual reviews
 
 **Files:** `data/manual_reviews_<season>.csv`
@@ -839,7 +880,7 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 ### Teammate news
 
 **Files:** `data/teammate_news.csv`
-**Source:** news reports, read by Claude and typed in. **Script:** none; `scripts/manual_reviews.py` reads it
+**Source:** news reports, read by Claude and typed in. **Script:** none; `scripts/manual_reviews.py` and `scripts/qb_ranking.py` read it
 
 **One row is** one report on how long an injured player is expected to be out.
 
@@ -850,7 +891,7 @@ The start of a column's name says where it comes from: `pfr_` is Pro Football Re
 | `name` | Player name |
 | `last_played` | The last week he had played when the row was typed in; the report stops counting if he plays after that |
 | `out_for_weeks` | "yes" if he may miss several weeks or the season, "no" if someone checked and he isn't hurt that badly. A player on injured reserve counts either way. |
-| `expected_return` | How long he's expected to be out, in a few words |
+| `expected_return` | How long he's expected to be out, in a few words. The QB ranking looks for the word "season" here, so use it only when he's done for the season. |
 | `source_name` | Who reported it |
 | `source_url` | Link to the report |
 | `source_date` | Date of the report |

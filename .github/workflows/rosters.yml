@@ -21,6 +21,7 @@ on:
       - scripts/rb_ranking.py
       - scripts/rb_handcuffs.py
       - scripts/wr_ranking.py
+      - scripts/qb_ranking.py
       - scripts/manual_reviews.py
       - scripts/practice_reports.py
       - scripts/expected_changes.py
@@ -112,7 +113,13 @@ jobs:
         shell: bash
         run: python3 scripts/wr_ranking.py | tee "$GITHUB_STEP_SUMMARY"
 
-      # Uses both rankings saved above, plus the reports in data/teammate_news.csv.
+      # Uses the same data, the calls for quarterbacks and data/teammate_news.csv.
+      - name: Rank the quarterbacks
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/qb_ranking.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Uses the RB and WR rankings saved above, plus the reports in data/teammate_news.csv.
       - name: List the manual reviews
         if: ${{ !cancelled() }}
         shell: bash
@@ -126,7 +133,7 @@ jobs:
         shell: bash
         run: python3 scripts/practice_reports.py | tee "$GITHUB_STEP_SUMMARY"
 
-      # Uses both rankings and the practice reports saved above.
+      # Uses the RB and WR rankings and the practice reports saved above.
       - name: List the expected changes
         if: ${{ !cancelled() }}
         shell: bash

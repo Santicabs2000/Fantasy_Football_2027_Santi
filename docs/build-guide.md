@@ -2,7 +2,7 @@
 
 How this project's GitHub setup works, how it was built, and every assumption behind the data, with the reason for each.
 
-Its companions are the [data guide](data-guide.md), which lists every source, table and column, and the [RB formula](rb-formula.md) and [WR formula](wr-formula.md), which explain how players get ranked.
+Its companions are the [data guide](data-guide.md), which lists every source, table and column, and the [RB formula](rb-formula.md), [WR formula](wr-formula.md) and [QB formula](qb-formula.md), which explain how players get ranked.
 
 **When a rule changes, this page shows the current rule.** Older versions that matter are under [Changed or dropped](#changed-or-dropped).
 
@@ -17,7 +17,7 @@ Its companions are the [data guide](data-guide.md), which lists every source, ta
 
 ### Scripts
 
-The daily run uses the first fifteen, in this order, because later ones read what earlier ones saved.
+The daily run uses the first sixteen, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -33,6 +33,7 @@ The daily run uses the first fifteen, in this order, because later ones read wha
 | `rb_ranking.py` | Ranks running backs, applies Santi's calls and suggests backs worth a look |
 | `rb_handcuffs.py` | Ranks the backups who would do best if their starter went down |
 | `wr_ranking.py` | Ranks wide receivers and applies Santi's calls |
+| `qb_ranking.py` | Ranks starting quarterbacks, applies Santi's calls and takes points off for missing receivers |
 | `manual_reviews.py` | Lists running backs and receivers whose rank may need a look |
 | `practice_reports.py` | Saves how much each player practiced on each day before a game |
 | `expected_changes.py` | Lists players whose points should drop when a teammate is back |
@@ -86,6 +87,7 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [30](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/30) | Dec 31, 2026 | The WR ranking, Santi's four receiver calls and the manual review list, all in the daily run |
 | [31](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/31) | Dec 31, 2026 | The plan for a daily news check on injured teammates, in the documents |
 | [32](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/32) | Dec 31, 2026 | The expected changes when a teammate is back, in the daily run |
+| [33](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/33) | Jan 1, 2027 | The QB ranking and Santi's call on Cam Ward, in the daily run |
 
 Dates are US Central time.
 
@@ -107,7 +109,7 @@ The test results quoted below came from one-off analyses done while building. Th
 |---|---|---|---|
 | A1 | The repository is public | GitHub's free web hosting for the app needs it. The tradeoff is that anyone can see the league's team names, usernames and moves. | Santi |
 | A2 | Everything runs online | Nothing to install, and the laptop can be off | Agreed |
-| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later, the RB, handcuff and WR rankings, and the manual reviews | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
+| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later, the RB, handcuff, WR and QB rankings, and the manual reviews | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
 | A4 | One run does everything, one at a time | Two runs saving at the same moment could block each other | Default |
 | A5 | If one part fails, the rest still saves | One broken source shouldn't cost us the others | Default |
 | A6 | Each season has its own files | Santi asked that 2027 never erase 2026. Tested with a pretend 2027 season: all 2026 files stayed the same. | Agreed |
@@ -392,6 +394,12 @@ The formula, the review rules and their assumptions are in the [WR formula](wr-f
 
 **Checked when built:** the ranks and points matched the separate code used for testing, receiver by receiver, and so did the review list. Reading only the running backs' calls left the RB ranking exactly as it was.
 
+### QB ranking
+
+The formula and its assumptions are in the [QB formula](qb-formula.md). It reads the same `data/game_calls.csv`, and it gets each team's points from nflverse's schedule. It also reads `data/teammate_news.csv` to learn whether a missing receiver is done for the season.
+
+**Checked when built:** the 27 quarterbacks came out in the order Santi approved on Jan 1, 2027, and pretending Carnell Tate was ruled out moved Cam Ward from 12th to 14th.
+
 ### Expected changes
 
 The script starts from the teammates. It finds every running back, receiver and tight end with a real role who is hurt or just came back. Then it checks who on that team is ranked on games without him.
@@ -443,7 +451,7 @@ Averages run about a point above a typical game, because big games pull them up.
 
 - **Week 18:** it's after the league's championship, and many starters rest. For now it counts like any other week.
 - **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
-- **Teammate news goes stale:** the data run can't read the news. From a week before the 2027 season, Claude will check it once a day as a scheduled task outside GitHub ([the steps](wr-formula.md#manual-reviews)). It's off until then, so the rows in `data/teammate_news.csv` date from Dec 31, 2026. A row stops counting by itself only once that teammate plays again.
+- **Teammate news goes stale:** the data run can't read the news. From a week before the 2027 season, Claude will check it once a day as a scheduled task outside GitHub ([the steps](wr-formula.md#manual-reviews)). It's off until then, so the rows in `data/teammate_news.csv` date from Dec 31, 2026. The QB ranking uses them too. A row stops counting by itself only once that teammate plays again.
 - **New season:** Sleeper gives the league a new ID each year. Update `LEAGUE_ID` in `scripts/sleeper.py` for 2027. The stats step will show an error until nflverse publishes that season's files.
 
 ## Keeping these documents current

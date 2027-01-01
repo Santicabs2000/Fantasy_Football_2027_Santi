@@ -12,12 +12,13 @@ Its companions are the [data guide](data-guide.md), which lists every source, ta
 2. **Scripts** are text files of instructions, written in Python. Each one downloads something, tidies it and saves a table.
 3. **A workflow** tells GitHub when to run the scripts. GitHub uses its own computers, so nothing runs on a laptop.
 4. **The tables** are CSV files in the `data` folder, which open like a simple spreadsheet.
+5. **The app** is one web page built from those tables after every run. [The web app](#the-web-app) explains it.
 
 **How a change gets made:** Claude makes it on a separate copy called a *branch* and opens a *pull request*, a page showing exactly what would change. GitHub tests it. Nothing reaches the main copy until Santi presses **Merge**. The one exception is the daily run, which saves fresh data by itself.
 
 ### Scripts
 
-The daily run uses the first seventeen, in this order, because later ones read what earlier ones saved.
+The daily run uses the first eighteen, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -38,19 +39,37 @@ The daily run uses the first seventeen, in this order, because later ones read w
 | `manual_reviews.py` | Lists running backs and receivers whose rank may need a look |
 | `practice_reports.py` | Saves how much each player practiced on each day before a game |
 | `expected_changes.py` | Lists players whose points should drop when a teammate is back |
+| `accuracy.py` | Saves our ranks, and compares them and the experts' with where players finished |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
-| `check_docs.py` | Checks that these two documents match the data and scripts |
+| `check_docs.py` | Checks that these two documents match the data, scripts and app files |
+
+The app's own files are in the `app` folder:
+
+| File | What it does |
+|---|---|
+| `build.py` | Puts the tables into the page, and checks that the page's numbers match the rankings |
+| `qb.py` | Splits each quarterback's starts into passing, running and team points |
+| `trades.py` | Works out the experts' points and the last-three-games tags for the Trades page |
+| `young.py` | Lists the young draft picks on the Stashes page |
+| `young_notes.py` | What's holding each young player back, written by hand |
+| `kpi.py` | Works out the hit rates, biggest hits and biggest misses on the KPIs page |
+| `formulas.py` | Works out the examples on the "How it works" page |
+| `template.html` | The page's design, buttons and wording |
+| `notes.json` | Hand-written news beside some "Drop expected" labels |
+| `draft_picks.csv` | Rounds 1 to 4 of the 2025 and 2026 NFL drafts |
+| `icon.png`, `manifest.json` | The Home Screen icon and name |
 
 ### Workflows
 
 | Workflow | File | When it runs |
 |---|---|---|
 | Update league data | `rosters.yml` | Daily at 3:30 AM Eastern, or from its button |
+| Publish the app | `app.yml` | After every "Update league data" run, when a change to the app is merged, or from its button |
 | League standings | `standings.yml` | Only from its button |
 | Check the documents | `docs.yml` | On every pull request |
 
-The first two also run as a test on pull requests that change their scripts. A test never saves data.
+The first three also run as a test on pull requests that change their files. A test never saves data or publishes the app.
 
 ### How it was built
 
@@ -92,6 +111,8 @@ The first two also run as a test on pull requests that change their scripts. A t
 | [34](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/34) | Jan 1, 2027 | The right week on expected changes while a week is under way |
 | [35](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/35) | Jan 1, 2027 | The TE ranking and Santi's call on Tyler Warren, in the daily run |
 | [36](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/36) | Jan 1, 2027 | Handcuffs ranked only on points, without backs who are already starting |
+| [37](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/37) | Jan 1, 2027 | The web app, rebuilt after every data run |
+| [38](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/38) | Jan 1, 2027 | The KPIs page with its week-by-week view, and the accuracy check in the daily run |
 
 Dates are US Central time.
 
@@ -113,12 +134,12 @@ The test results quoted below came from one-off analyses done while building. Th
 |---|---|---|---|
 | A1 | The repository is public | GitHub's free web hosting for the app needs it. The tradeoff is that anyone can see the league's team names, usernames and moves. | Santi |
 | A2 | Everything runs online | Nothing to install, and the laptop can be off | Agreed |
-| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later, the RB, handcuff, WR, QB and TE rankings, and the manual reviews | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
+| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later, the RB, handcuff, WR, QB and TE rankings, the manual reviews and the accuracy check | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
 | A4 | One run does everything, one at a time | Two runs saving at the same moment could block each other | Default |
 | A5 | If one part fails, the rest still saves | One broken source shouldn't cost us the others | Default |
 | A6 | Each season has its own files | Santi asked that 2027 never erase 2026. Tested with a pretend 2027 season: all 2026 files stayed the same. | Agreed |
 | A7 | A download that's missing saved weeks is rejected | A source having a bad day shouldn't erase good data. It only catches whole missing weeks, not missing players. | Default |
-| A8 | Tables are CSV files, and scripts use only what comes with Python | GitHub can display them, and there are no add-ons to break | Default |
+| A8 | Tables are CSV files, and the data scripts use only what comes with Python | GitHub can display them, and there are no add-ons to break. The app is the exception: it also needs numpy, a math add-on, kept at one version. | Default |
 | A9 | Missing data gets added one item at a time, each merged before the next | Easier to follow and check | Santi |
 
 ### Rosters and moves
@@ -445,6 +466,60 @@ Averages run about a point above a typical game, because big games pull them up.
 
 **What isn't proven:** the label misses things. Of 47 backs who averaged 5 or more below their expected points after a return, 25 had no label. For 16 of them, the teammate's role was under 15 in workload, and for another 8 he had missed no more than half of the counted games. About 7 of the 25 would be expected by chance. Labeling drops of 2 or more would have caught 10 more, but added 36 labels, and 16 of those backs fell by less than a point or scored more. For receivers, 17 of the 50 with a label fell 5 or more, against about 5 expected by chance. Of 197 without one, 23 did, close to the 19 expected by chance. Lowering the 60% cutoff to 50% added 52 labels whose average change was zero. About four in ten labels for backs only appeared the week before the return. Nothing was tested across an offseason, so "next season" assumes both players stay on the team with similar roles.
 
+### KPIs
+
+**The rule:** each Friday's expert list is paired with our ranks from the same day. Both are compared with where players finished from then through Week 17. The app shows how often each came close.
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| K1 | RBs and WRs: within 3 spots for the top 20, 5 for the top 40 and 10 for the top 80. QBs and TEs: the same spots for the top 5, 10 and 20. | Santi's cutoffs. Using the same 3, 5 and 10 spots for QBs and TEs is our reading. | Santi |
+| K2 | The groups overlap: the top 40 includes the top 20 | The plain meaning of "top 40" | Default |
+| K3 | A player's finish is his rank by median weekly score for the rest of the season | It's what our rankings predict, and the experts' lists are rest-of-season too. One week's finish would mostly be luck. | Default |
+| K4 | Only games after the day of the experts' list count | Their list comes out on Friday, after the Thursday game. Ours is from the same day, so neither side knows more. | Default |
+| K5 | A list counts once it has four full weeks of games. Until a real list gets there, the app shows the real ones that have any. | With fewer, one odd game decides the finish. Lists from Week 15 on never get there. | Default |
+| K6 | Games he missed hurt, or left hurt with a low score, don't count. He needs to count in at least half his team's games. | We're checking how well he was ranked, not guessing injuries. Everyone on reserve or on the final injury report counts as hurt. | Default |
+| K7 | A game he missed while healthy counts as 0, and so does being released | Losing his job is a real miss for whoever ranked him high | Default |
+| K8 | Only players on both lists count, and both lists and the finish are numbered again without the ones left out | It's the same test for both. Otherwise one injury would push everyone below him up a spot. | Default |
+| K9 | Each side's top 20 is its own | The question is how good a top-20 rank from us is, next to a top-20 rank from them | Default |
+| K10 | Weeks before we saved ranks are rebuilt from the games played by then, without Santi's calls, and shown apart from real ones | The calls were made late in the season. The formulas were also chosen with this season in view, so rebuilt results flatter us. | Default |
+| K11 | A gap is called luck unless it holds up in 95% of redraws of the players | The same players are in many lists, so 400 tries aren't 400 separate tests. With under four weeks of games, it's always called luck. | Default |
+| K12 | A big hit is a player one side had inside its cutoff while the other was far off. A big miss is the furthest from his finish. Both need four games and a rank or finish in the middle group, and each player shows once. | A close rank both sides had isn't news, and neither is a deep bench player | Default |
+| K13 | The page opens on the overall numbers, and a second view shows a bar chart by week with each week's own hits and misses | Santi asked for both | Santi |
+| K14 | A week means the week the ranking was made, scored on the rest of the season as in K3 | The weeks then add up to the overall numbers. The other reading is that week's games alone, which would mostly show luck. | Default |
+
+**What the rebuilt lists show** (Weeks 4 to 13 of 2026, scored through Week 16):
+
+| | Us | Experts |
+|---|---|---|
+| RB, top 20 / 40 / 80 | 32% / 37% / 64% | 26% / 39% / 66% |
+| WR, top 20 / 40 / 80 | 24% / 29% / 43% | 32% / 36% / 48% |
+| QB, top 5 / 10 / 20 | 52% / 59% / 95% | 46% / 56% / 90% |
+| TE, top 5 / 10 / 20 | 82% / 72% / 78% | 76% / 71% / 73% |
+
+None of the gaps is big enough to rule out luck. Receivers are the weak spot: the experts were ahead in all three groups.
+
+**What isn't perfect:** the rebuilt lists use injury reports and rosters by week, but not the news about which absent receivers were done for the season. Whether a player left a game hurt is also judged with the whole season in view. Run on the newest data, the rebuild put every player without a call in the same order as the real rankings.
+
+### The web app
+
+One page with four tabs: Rankings, Reviews, Trades and Stashes. The KPIs and "How it works" pages open from buttons on Rankings. It reads the tables in `data` and changes none of them.
+
+| Code | What we assume | Why | Whose call |
+|---|---|---|---|
+| D1 | GitHub Pages hosts it | It's free, it updates in the same run as the data, and it needs no new account | Agreed |
+| D2 | It's rebuilt after every data run, even if one step of the run failed | A table that failed keeps its last good version, so the page still works | Default |
+| D3 | If the page's numbers don't match the rankings, nothing is published and the older page stays up | An old page with its date showing is better than a wrong one | Default |
+| D4 | The time of the last build is at the top of the rankings | An old page is then easy to spot | Default |
+| D5 | Saved trade ideas and stars stay on his device | The repository and the page are public. They don't carry over to another device. | Default |
+| D6 | A news note about one week disappears once that week is over | It would be wrong by then | Default |
+| D7 | The notes on young players are written by hand, and show their date | They need judgment. Santi will have Claude redo them every three weeks during the season. | Santi |
+| D8 | A young player with no note yet still shows, without a label | One missing note shouldn't stop the page | Default |
+| D9 | A flagged player who isn't ranked is left out of Reviews | He has no player page to open | Default |
+| D10 | If a player in a "How it works" example isn't ranked any more, the next best on Santi's team takes his place | The example always uses real, current numbers | Default |
+| D11 | Search engines are asked not to list the page | It's for one league | Default |
+
+**Typed by hand, so it can go out of date:** `young_notes.py`, `notes.json`, and the rules and source list on the "How it works" page, which are in `template.html`. Any pull request that changes a formula, a rule or a source also changes that page.
+
 ## Changed or dropped
 
 | Earlier idea | What happened |
@@ -460,6 +535,8 @@ Averages run about a point above a typical game, because big games pull them up.
 
 ## Open questions and known gaps
 
+- **Injury tags in the app are from the morning.** A player ruled out 90 minutes before kickoff still shows his morning tag. Pressing the button again the same day doesn't change that (R3).
+- **The app is set up for 2026.** Its file names and rules name the season, so it needs an update before the 2027 season.
 - **Week 18:** it's after the league's championship, and many starters rest. For now it counts like any other week.
 - **A missed week of expert ranks:** each run only sees the newest set. If the daily run fails for a whole week, that set has to be added by hand from DynastyProcess's archive.
 - **Teammate news goes stale:** the data run can't read the news. From a week before the 2027 season, Claude will check it once a day as a scheduled task outside GitHub ([the steps](wr-formula.md#manual-reviews)). It's off until then, so the rows in `data/teammate_news.csv` date from Dec 31, 2026. The QB ranking uses them too. A row stops counting by itself only once that teammate plays again.

@@ -1,6 +1,12 @@
 # Fantasy_Football_2027_Santi
 This is just an AI learning project and using fantasy football as a vehicle
 
+## The app
+
+The `app` folder builds a phone-sized page from the tables in `data`, after every daily run.
+
+Expert ranks are from FantasyPros, by way of DynastyProcess. Stats are from nflverse.
+
 ## Documents
 
 - [Data guide](docs/data-guide.md): every data source and table, how often it refreshes, and what the rows and columns mean.

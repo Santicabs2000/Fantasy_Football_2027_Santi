@@ -1,7 +1,7 @@
 """Check that the two documents still match the data, scripts and workflows.
 
 docs/data-guide.md   must list every table in data/ with exactly its columns
-docs/build-guide.md  must mention every script and workflow
+docs/build-guide.md  must mention every script, workflow and app file
 
 It compares names only. It can't tell whether an explanation is out of date.
 
@@ -57,7 +57,7 @@ def main():
     for name in sorted(documented.keys() - found):
         problems.append(f"data-guide.md describes {name}, which doesn't exist.")
 
-    for path in sorted([*ROOT.glob("scripts/*.py"), *ROOT.glob(".github/workflows/*.yml")]):
+    for path in sorted([*ROOT.glob("scripts/*.py"), *ROOT.glob("app/*.*"), *ROOT.glob(".github/workflows/*.yml")]):
         if f"`{path.name}`" not in build_guide:
             problems.append(f"build-guide.md doesn't mention {path.name}.")
 
@@ -66,7 +66,7 @@ def main():
         for problem in problems:
             print(f"- {problem}")
         raise SystemExit(1)
-    print(f"The documents match: {len(found)} kinds of table, and every script and workflow.")
+    print(f"The documents match: {len(found)} kinds of table, and every script, workflow and app file.")
 
 
 if __name__ == "__main__":

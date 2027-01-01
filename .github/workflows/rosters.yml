@@ -26,6 +26,7 @@ on:
       - scripts/manual_reviews.py
       - scripts/practice_reports.py
       - scripts/expected_changes.py
+      - scripts/accuracy.py
       - data/game_calls.csv
       - scripts/sleeper.py
       - .github/workflows/rosters.yml
@@ -145,6 +146,12 @@ jobs:
         if: ${{ !cancelled() }}
         shell: bash
         run: python3 scripts/expected_changes.py | tee "$GITHUB_STEP_SUMMARY"
+
+      # Uses the expert ranks, all four rankings and the player games saved above.
+      - name: Check how accurate the ranks were
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: python3 scripts/accuracy.py | tee "$GITHUB_STEP_SUMMARY"
 
       # Saves whatever worked. Pull request checks skip this step, so they
       # never change any files.

@@ -201,6 +201,8 @@ import formulas
 meta["young"] = young.WRITTEN
 meta["built"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
 meta["how"] = formulas.build(D, rank, wrank, qrank, out0, teams, g26, skip, float(base), float(slope))
+import kpi
+meta["kpi"] = kpi.build(D)
 html = (here / "template.html").read_text(encoding="utf-8")
 js = json.dumps(out, ensure_ascii=False, separators=(",", ":")).replace("},{\"old\"", "},\n{\"old\"").replace("<", "\\u003c")
 OUT.mkdir(parents=True, exist_ok=True)

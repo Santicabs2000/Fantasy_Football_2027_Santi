@@ -72,7 +72,7 @@ def score(parts):
     return total
 
 
-def good_targets(season, games):
+def good_targets(season, games, skipped=None):
     """Every receiver and tight end with 14+ points a game for a team, by team."""
     found = defaultdict(list)
     played = defaultdict(set)
@@ -80,7 +80,7 @@ def good_targets(season, games):
         if game["position"] in ("WR", "TE") and number(game["offense_snaps"]):
             played[game["player_id"], game["nfl_team"]].add(when(game))
     for position in ("WR", "TE"):
-        for player_id, healthy in healthy_games(season, games, position).items():
+        for player_id, healthy in healthy_games(season, games, position, skipped).items():
             by_team = defaultdict(list)
             for game in healthy:
                 if when(game) in played[player_id, game["nfl_team"]]:
@@ -152,6 +152,21 @@ def starters(games, hurt):
     return found
 
 
+def final_scores(seasons):
+    """Points each NFL team scored in each finished game."""
+    scored = {}
+    for game in regular_season(nflverse("schedules/games.csv"), "game_type"):
+        if game["season"] in seasons and game["home_score"] not in ("", "NA"):
+            for side in ("home", "away"):
+                team = TEAM_CODES.get(game[f"{side}_team"], game[f"{side}_team"])
+                scored[team, when(game)] = number(game[f"{side}_score"])
+    return scored
+
+
+def started(game, scored):
+    return number(game["offense_snap_pct"]) >= START and (game["nfl_team"], when(game)) in scored
+
+
 def main():
     season = current_season()
     before = str(int(season) - 1)
@@ -162,20 +177,12 @@ def main():
         for year in (before, season) for row in read(f"advanced_stats_{year}.csv")
         if row["position"] == "QB"
     }
-    scored = {}
-    for game in regular_season(nflverse("schedules/games.csv"), "game_type"):
-        if game["season"] in (before, season) and game["home_score"] not in ("", "NA"):
-            for side in ("home", "away"):
-                team = TEAM_CODES.get(game[f"{side}_team"], game[f"{side}_team"])
-                scored[team, when(game)] = number(game[f"{side}_score"])
+    scored = final_scores((before, season))
 
     def starts(year, rows):
         """His healthy starts. A game waits until its snap counts and final score are in."""
         return defaultdict(list, {
-            player_id: [
-                game for game in healthy
-                if number(game["offense_snap_pct"]) >= START and (game["nfl_team"], when(game)) in scored
-            ]
+            player_id: [game for game in healthy if started(game, scored)]
             for player_id, healthy in healthy_games(year, rows, "QB").items()
         })
 

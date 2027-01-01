@@ -18,7 +18,7 @@ Its companions are the [data guide](data-guide.md), which lists every source, ta
 
 ### Scripts
 
-The daily run uses the first seventeen, in this order, because later ones read what earlier ones saved.
+The daily run uses the first eighteen, in this order, because later ones read what earlier ones saved.
 
 | Script | What it does |
 |---|---|
@@ -39,6 +39,7 @@ The daily run uses the first seventeen, in this order, because later ones read w
 | `manual_reviews.py` | Lists running backs and receivers whose rank may need a look |
 | `practice_reports.py` | Saves how much each player practiced on each day before a game |
 | `expected_changes.py` | Lists players whose points should drop when a teammate is back |
+| `accuracy.py` | Saves our ranks, and compares them and the experts' with where players finished |
 | `standings.py` | Prints the standings; not part of the daily run |
 | `sleeper.py` | Shared code for talking to Sleeper; holds the league ID |
 | `check_docs.py` | Checks that these two documents match the data, scripts and app files |
@@ -52,6 +53,7 @@ The app's own files are in the `app` folder:
 | `trades.py` | Works out the experts' points and the last-three-games tags for the Trades page |
 | `young.py` | Lists the young draft picks on the Stashes page |
 | `young_notes.py` | What's holding each young player back, written by hand |
+| `kpi.py` | Works out the hit rates, biggest hits and biggest misses on the KPIs page |
 | `formulas.py` | Works out the examples on the "How it works" page |
 | `template.html` | The page's design, buttons and wording |
 | `notes.json` | Hand-written news beside some "Drop expected" labels |
@@ -110,6 +112,7 @@ The first three also run as a test on pull requests that change their files. A t
 | [35](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/35) | Jan 1, 2027 | The TE ranking and Santi's call on Tyler Warren, in the daily run |
 | [36](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/36) | Jan 1, 2027 | Handcuffs ranked only on points, without backs who are already starting |
 | [37](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/37) | Jan 1, 2027 | The web app, rebuilt after every data run |
+| [PRN](https://github.com/Santicabs2000/Fantasy_Football_2027_Santi/pull/PRN) | Jan 1, 2027 | The KPIs page, and the accuracy check in the daily run |
 
 Dates are US Central time.
 
@@ -131,7 +134,7 @@ The test results quoted below came from one-off analyses done while building. Th
 |---|---|---|---|
 | A1 | The repository is public | GitHub's free web hosting for the app needs it. The tradeoff is that anyone can see the league's team names, usernames and moves. | Santi |
 | A2 | Everything runs online | Nothing to install, and the laptop can be off | Agreed |
-| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later, the RB, handcuff, WR, QB and TE rankings, and the manual reviews | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
+| A3 | Everything refreshes daily at 3:30 AM Eastern, including each data set added later, the RB, handcuff, WR, QB and TE rankings, the manual reviews and the accuracy check | Moves from the day before show up by morning. The first scheduled run, on Dec 30, 2026, saved its data but started 45 minutes late. | Santi |
 | A4 | One run does everything, one at a time | Two runs saving at the same moment could block each other | Default |
 | A5 | If one part fails, the rest still saves | One broken source shouldn't cost us the others | Default |
 | A6 | Each season has its own files | Santi asked that 2027 never erase 2026. Tested with a pretend 2027 season: all 2026 files stayed the same. | Agreed |
@@ -463,9 +466,41 @@ Averages run about a point above a typical game, because big games pull them up.
 
 **What isn't proven:** the label misses things. Of 47 backs who averaged 5 or more below their expected points after a return, 25 had no label. For 16 of them, the teammate's role was under 15 in workload, and for another 8 he had missed no more than half of the counted games. About 7 of the 25 would be expected by chance. Labeling drops of 2 or more would have caught 10 more, but added 36 labels, and 16 of those backs fell by less than a point or scored more. For receivers, 17 of the 50 with a label fell 5 or more, against about 5 expected by chance. Of 197 without one, 23 did, close to the 19 expected by chance. Lowering the 60% cutoff to 50% added 52 labels whose average change was zero. About four in ten labels for backs only appeared the week before the return. Nothing was tested across an offseason, so "next season" assumes both players stay on the team with similar roles.
 
+### KPIs
+
+**The rule:** each Friday's expert list is paired with our ranks from the same day. Both are compared with where players finished from then through Week 17. The app shows how often each came close.
+
+| # | Assumption | Why | Who |
+|---|---|---|---|
+| K1 | RBs and WRs: within 3 spots for the top 20, 5 for the top 40 and 10 for the top 80. QBs and TEs: the same spots for the top 5, 10 and 20. | Santi's cutoffs. Using the same 3, 5 and 10 spots for QBs and TEs is our reading. | Santi |
+| K2 | The groups overlap: the top 40 includes the top 20 | The plain meaning of "top 40" | Default |
+| K3 | A player's finish is his rank by median weekly score for the rest of the season | It's what our rankings predict, and the experts' lists are rest-of-season too. One week's finish would mostly be luck. | Default |
+| K4 | Only games after the day of the experts' list count | Their list comes out on Friday, after the Thursday game. Ours is from the same day, so neither side knows more. | Default |
+| K5 | A list counts once it has four full weeks of games. Until a real list gets there, the app shows the real ones that have any. | With fewer, one odd game decides the finish. Lists from Week 15 on never get there. | Default |
+| K6 | Games he missed hurt, or left hurt with a low score, don't count. He needs to count in at least half his team's games. | We're checking how well he was ranked, not guessing injuries. Everyone on reserve or on the final injury report counts as hurt. | Default |
+| K7 | A game he missed while healthy counts as 0, and so does being released | Losing his job is a real miss for whoever ranked him high | Default |
+| K8 | Only players on both lists count, and both lists and the finish are numbered again without the ones left out | It's the same test for both. Otherwise one injury would push everyone below him up a spot. | Default |
+| K9 | Each side's top 20 is its own | The question is how good a top-20 rank from us is, next to a top-20 rank from them | Default |
+| K10 | Weeks before we saved ranks are rebuilt from the games played by then, without Santi's calls, and shown apart from real ones | The calls were made late in the season. The formulas were also chosen with this season in view, so rebuilt results flatter us. | Default |
+| K11 | A gap is called luck unless it holds up in 95% of redraws of the players | The same players are in many lists, so 400 tries aren't 400 separate tests. With under four weeks of games, it's always called luck. | Default |
+| K12 | A big hit is a player one side had inside its cutoff while the other was far off. A big miss is the furthest from his finish. Both need four games and a rank or finish in the middle group, and each player shows once. | A close rank both sides had isn't news, and neither is a deep bench player | Default |
+
+**What the rebuilt lists show** (Weeks 4 to 13 of 2026, scored through Week 16):
+
+| | Us | Experts |
+|---|---|---|
+| RB, top 20 / 40 / 80 | 32% / 37% / 64% | 26% / 39% / 66% |
+| WR, top 20 / 40 / 80 | 24% / 29% / 43% | 32% / 36% / 48% |
+| QB, top 5 / 10 / 20 | 52% / 59% / 95% | 46% / 56% / 90% |
+| TE, top 5 / 10 / 20 | 82% / 72% / 78% | 76% / 71% / 73% |
+
+None of the gaps is big enough to rule out luck. Receivers are the weak spot: the experts were ahead in all three groups.
+
+**What isn't perfect:** the rebuilt lists use injury reports and rosters by week, but not the news about which absent receivers were done for the season. Whether a player left a game hurt is also judged with the whole season in view. Run on the newest data, the rebuild put every player without a call in the same order as the real rankings.
+
 ### The web app
 
-One page with four tabs: Rankings, Reviews, Trades and Stashes. It reads the tables in `data` and changes none of them.
+One page with four tabs: Rankings, Reviews, Trades and Stashes. The KPIs and "How it works" pages open from buttons on Rankings. It reads the tables in `data` and changes none of them.
 
 | Code | What we assume | Why | Whose call |
 |---|---|---|---|
